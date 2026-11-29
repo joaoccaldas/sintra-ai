@@ -7,8 +7,53 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 13:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:33:34 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Anthropic denies that Claude is ‘trained to sabotage work’]]></title>
+    <description><![CDATA[Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.]]></description>
+    <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’]]></title>
+    <description><![CDATA[After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.]]></description>
+    <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Code-driven AI illustrations are more useful than images from dedicated image models]]></title>
+    <description><![CDATA[An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discuss]]></description>
+    <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Sakana AI’s CEO says its homegrown models are about more than Japan’s national security]]></title>
+    <description><![CDATA[Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.]]></description>
+    <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-charts-pie 0.1a0]]></title>
+    <description><![CDATA[Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite)]]></description>
+    <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts-pie</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[datasette-charts 0.4a0]]></title>
@@ -83,15 +128,6 @@
   </item>
 
   <item>
-    <title><![CDATA[The New York Times warns photographers not to update Photoshop over AI features]]></title>
-    <description><![CDATA[My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fi]]></description>
-    <link>https://simonwillison.net/2026/Nov/26/hn-50651685</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/hn-50651685</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
@@ -110,46 +146,10 @@
   </item>
 
   <item>
-    <title><![CDATA[Quoting Scott Aaronson]]></title>
-    <description><![CDATA[It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondw]]></description>
-    <link>https://simonwillison.net/2026/Nov/25/scott-aaronson</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/25/scott-aaronson</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[S&P considers Nvidia credit downgrade over governance and ‘key man’ risks]]></title>
     <description><![CDATA[The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.]]></description>
     <link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work]]></title>
-    <description><![CDATA[OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.]]></description>
-    <link>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it]]></title>
-    <description><![CDATA[Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.]]></description>
-    <link>https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’]]></title>
-    <description><![CDATA[Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.]]></description>
-    <link>https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd</guid>
     <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
