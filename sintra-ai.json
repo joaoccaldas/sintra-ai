@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:47:16.546045+00:00",
+  "generatedAt": "2026-11-29T20:48:57.340842+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,16 @@
   "itemCount": 44,
   "items": [
     {
+      "id": "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "summary": "Comments",
+      "publishedAt": "2026-11-29T18:28:11+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "357dfc9cdadffc92dfd9a93ad021bc7bc8b85d6d663105818bd8ae1be7b15890",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
@@ -28,7 +38,7 @@
       "id": "3289ff63ea3c50ec85d71da863a3382acd709bf0bef6fd3efe84531c8b1ce01b",
       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
       "url": "https://pequalnp.com/pnp",
-      "summary": "87 points · 81 comments on Hacker News",
+      "summary": "90 points · 86 comments on Hacker News",
       "publishedAt": "2026-11-29T13:43:04+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +58,7 @@
       "id": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "summary": "Comments",
+      "summary": "569 points · 175 comments on Hacker News",
       "publishedAt": "2026-11-28T20:19:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +68,7 @@
       "id": "f25ded1bf7e13e714cdb7684c7db96d60ff408c839bd68484572cbe7276d93b3",
       "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
       "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
-      "summary": "73 points · 18 comments on Hacker News",
+      "summary": "74 points · 18 comments on Hacker News",
       "publishedAt": "2026-11-28T20:10:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -88,7 +98,7 @@
       "id": "a2d076bc663efa7a0f1456f4e7c820242a76f5a0fd44ca9001e5a0bc96aac959",
       "title": "If AI takes every job who will buy things?",
       "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "summary": "66 points · 181 comments on Hacker News",
+      "summary": "66 points · 183 comments on Hacker News",
       "publishedAt": "2026-11-28T16:09:11+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -100,16 +110,6 @@
       "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
       "summary": "186 points · 72 comments on Hacker News",
       "publishedAt": "2026-11-28T14:52:45+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9f6b58ac18e38bc5152420bb1568655e6bd0ccd3800099e4a4e968f16639d3b2",
-      "title": "AI Isn't That Dangerous",
-      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-      "summary": "59 points · 76 comments on Hacker News",
-      "publishedAt": "2026-11-28T14:42:41+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -457,7 +457,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T14:43:21.191077+00:00",
+    "generatedAt": "2026-11-29T20:48:58.072830+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1580,7 +1580,7 @@
         ],
         "value": 6.0246,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-29T14:43:21.191041+00:00",
+        "retrievedAt": "2026-11-29T20:48:58.072782+00:00",
         "stale": false
       },
       {
@@ -2704,7 +2704,7 @@
         ],
         "value": 11.208,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-29T14:43:21.191069+00:00",
+        "retrievedAt": "2026-11-29T20:48:58.072822+00:00",
         "stale": false
       },
       {
@@ -3828,7 +3828,7 @@
         ],
         "value": 1.0957,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-29T14:43:21.191077+00:00",
+        "retrievedAt": "2026-11-29T20:48:58.072830+00:00",
         "stale": false
       },
       {
