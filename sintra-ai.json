@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:11:30.900915+00:00",
+  "generatedAt": "2026-11-29T02:32:35.888072+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,13 +15,113 @@
   "itemCount": 44,
   "items": [
     {
-      "id": "37881cc6652cee7391573b356ac3979ddaea9a70de21f21c9df6fa1975ad27a2",
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "summary": "162 points · 119 comments on Hacker News",
-      "publishedAt": "2026-11-28T01:32:56+00:00",
+      "id": "2af49dfd9704840b118ce7595b1d212f51442b38ef6ebd8d6d0c449c579e59bc",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "summary": "Comments",
+      "publishedAt": "2026-11-28T20:19:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f25ded1bf7e13e714cdb7684c7db96d60ff408c839bd68484572cbe7276d93b3",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+      "summary": "54 points · 13 comments on Hacker News",
+      "publishedAt": "2026-11-28T20:10:36+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7c875fdd7738d5e8023f734f4ae95e7f4a8fa567759f871c2be9ce894e392fc3",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "publishedAt": "2026-11-28T17:46:47+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discuss",
+      "publishedAt": "2026-11-28T17:45:40+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a2d076bc663efa7a0f1456f4e7c820242a76f5a0fd44ca9001e5a0bc96aac959",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "summary": "54 points · 166 comments on Hacker News",
+      "publishedAt": "2026-11-28T16:09:11+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7894c64dc70e906c996c87748f0ded78f3a24c69770d5240af9d95424d522400",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "summary": "Comments",
+      "publishedAt": "2026-11-28T14:52:45+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9f6b58ac18e38bc5152420bb1568655e6bd0ccd3800099e4a4e968f16639d3b2",
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "summary": "59 points · 72 comments on Hacker News",
+      "publishedAt": "2026-11-28T14:42:41+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "bb7d17bdebf7d9e2a04799c631fc2d772d3726f035a4d5d8ec71c35a24f7500a",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "summary": "Comments",
+      "publishedAt": "2026-11-28T14:09:39+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3b601806e50ea4100b9067aac2a04f43db0584aaa067eba91b6e7d0ef4d64933",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "publishedAt": "2026-11-28T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "26a48ef67e2ddeb133279d360003dd8201edfcb4d83813dd5f73ad56b9ef3e2a",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite)",
+      "publishedAt": "2026-11-28T06:28:23+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -32,56 +132,6 @@
       "publishedAt": "2026-11-27T23:57:17+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b7f18d41d591cfabe522bc450cd042eaca4000559ee8039f1a95084c88eccd0a",
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "summary": "Comments",
-      "publishedAt": "2026-11-27T21:07:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "351e6279ef6bf02117160cb5d093c8e8614305e6a2ba1da4066479450cad023b",
-      "title": "Banks look to dump AI debt",
-      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "summary": "37 points · 6 comments on Hacker News",
-      "publishedAt": "2026-11-27T20:56:17+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c6ad98147159ef5c5ac85e7b1d7cc9f7bb7fd09d564be3cbfe107d4c7d03606a",
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "summary": "Comments",
-      "publishedAt": "2026-11-27T20:23:14+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "117d78644729ba213d55127efc66d916452e1ae8e5ba7f7a6fbb9e231cf5ed61",
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "summary": "211 points · 247 comments on Hacker News",
-      "publishedAt": "2026-11-27T17:45:31+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ff46556d3568b91149add839946c72a5e4cdb6d8111fd10f5366b91eb7a5677a",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "summary": "Comments",
-      "publishedAt": "2026-11-27T15:01:50+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -215,16 +265,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "fc654cd8c7a75232f8f6cfa269cc11b2923dd660969085d52e0871a9eb74a09a",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685",
-      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fi",
-      "publishedAt": "2026-11-26T05:08:46+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "3d2697b636d74b834fc0e7341d4d275b2177cb68cfa6554cf0431f54189d28f2",
       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
       "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
@@ -245,51 +285,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "3c53fbfc405d080f0b262faedbaede80b9004a3e81fc673b56aadb152d45e2a0",
-      "title": "Quoting Scott Aaronson",
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson",
-      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondw",
-      "publishedAt": "2026-11-25T23:26:32+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "77bb663b6361291f59eed3bc9700812376d792b63f1a4b4d72220e13fb2eb4b7",
       "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
       "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
       "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
       "publishedAt": "2026-11-25T22:44:32+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3a73412d0df0bb71aee562a425b08d3f2461f253768d55d33dc63666ac00f07d",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "publishedAt": "2026-11-25T20:03:27+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c3986ed0d71a9c0fde5f04331b6721aa7c5a4c31e880ddfdba0adae03d7e93c7",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "publishedAt": "2026-11-25T19:54:57+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "71a07b1df043fc19097fadccd2a6744a3232831c46c902e31fe1ee7a85249162",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "publishedAt": "2026-11-25T19:44:24+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -457,7 +457,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-28T05:13:27.154431+00:00",
+    "generatedAt": "2026-11-29T02:32:38.602473+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1580,8 +1580,8 @@
         ],
         "value": 6.0246,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-28T05:13:27.154327+00:00",
-        "stale": true
+        "retrievedAt": "2026-11-29T02:32:38.602420+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2704,8 +2704,8 @@
         ],
         "value": 11.208,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-28T05:13:27.154424+00:00",
-        "stale": true
+        "retrievedAt": "2026-11-29T02:32:38.602466+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -3828,8 +3828,8 @@
         ],
         "value": 1.0957,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-28T05:13:27.154431+00:00",
-        "stale": true
+        "retrievedAt": "2026-11-29T02:32:38.602473+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
