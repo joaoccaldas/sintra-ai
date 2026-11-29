@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:42:08.571790+00:00",
+  "generatedAt": "2026-11-29T14:43:18.406915+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 44,
   "items": [
+    {
+      "id": "3289ff63ea3c50ec85d71da863a3382acd709bf0bef6fd3efe84531c8b1ce01b",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "summary": "Comments",
+      "publishedAt": "2026-11-29T13:43:04+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "2af49dfd9704840b118ce7595b1d212f51442b38ef6ebd8d6d0c449c579e59bc",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -38,7 +48,7 @@
       "id": "f25ded1bf7e13e714cdb7684c7db96d60ff408c839bd68484572cbe7276d93b3",
       "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
       "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
-      "summary": "70 points · 16 comments on Hacker News",
+      "summary": "71 points · 17 comments on Hacker News",
       "publishedAt": "2026-11-28T20:10:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -68,7 +78,7 @@
       "id": "a2d076bc663efa7a0f1456f4e7c820242a76f5a0fd44ca9001e5a0bc96aac959",
       "title": "If AI takes every job who will buy things?",
       "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "summary": "61 points · 167 comments on Hacker News",
+      "summary": "63 points · 171 comments on Hacker News",
       "publishedAt": "2026-11-28T16:09:11+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -78,7 +88,7 @@
       "id": "7894c64dc70e906c996c87748f0ded78f3a24c69770d5240af9d95424d522400",
       "title": "Physics Breakthrough Simulator",
       "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "summary": "183 points · 72 comments on Hacker News",
+      "summary": "184 points · 72 comments on Hacker News",
       "publishedAt": "2026-11-28T14:52:45+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -90,16 +100,6 @@
       "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
       "summary": "59 points · 75 comments on Hacker News",
       "publishedAt": "2026-11-28T14:42:41+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bb7d17bdebf7d9e2a04799c631fc2d772d3726f035a4d5d8ec71c35a24f7500a",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "summary": "132 points · 93 comments on Hacker News",
-      "publishedAt": "2026-11-28T14:09:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -457,7 +457,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T10:13:21.880965+00:00",
+    "generatedAt": "2026-11-29T14:43:21.191077+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1580,7 +1580,7 @@
         ],
         "value": 6.0246,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-29T08:32:44.331812+00:00",
+        "retrievedAt": "2026-11-29T14:43:21.191041+00:00",
         "stale": false
       },
       {
@@ -2704,7 +2704,7 @@
         ],
         "value": 11.208,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-29T08:32:44.331826+00:00",
+        "retrievedAt": "2026-11-29T14:43:21.191069+00:00",
         "stale": false
       },
       {
@@ -3828,7 +3828,7 @@
         ],
         "value": 1.0957,
         "period": "2026-11-27",
-        "retrievedAt": "2026-11-29T08:32:44.331829+00:00",
+        "retrievedAt": "2026-11-29T14:43:21.191077+00:00",
         "stale": false
       },
       {
