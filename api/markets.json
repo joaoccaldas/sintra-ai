@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "resolvedAt": "2026-11-29T09:37:50.571Z",
+  "resolvedAt": "2026-11-29T11:39:27.264Z",
   "rows": [
     {
       "id": "EUR-USD",
@@ -3438,9 +3438,9 @@
       ],
       "value": 1.54316373266217,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.720838+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "NY.GDP.MKTP.KD.ZG-BRA",
@@ -3503,9 +3503,9 @@
       ],
       "value": 2.2857464902475,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.720821+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -3568,9 +3568,9 @@
       ],
       "value": 2.16138195623856,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.720840+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -3633,9 +3633,9 @@
       ],
       "value": 1.4110724231835,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.720835+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "FP.CPI.TOTL.ZG-SWE",
@@ -3698,9 +3698,9 @@
       ],
       "value": 0.679015259300199,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.880963+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "FP.CPI.TOTL.ZG-BRA",
@@ -3763,9 +3763,9 @@
       ],
       "value": 5.01675279604836,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.880950+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "FP.CPI.TOTL.ZG-USA",
@@ -3828,9 +3828,9 @@
       ],
       "value": 2.94952520485207,
       "period": "2024-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.880965+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "FP.CPI.TOTL.ZG-EMU",
@@ -3893,9 +3893,9 @@
       ],
       "value": 2.46605755272817,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.880961+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "SL.UEM.TOTL.ZS-SWE",
@@ -3958,9 +3958,9 @@
       ],
       "value": 8.694,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.665084+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4023,9 +4023,9 @@
       ],
       "value": 5.97,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.665053+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "SL.UEM.TOTL.ZS-USA",
@@ -4088,9 +4088,9 @@
       ],
       "value": 4.198,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.665090+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     },
     {
       "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4153,9 +4153,9 @@
       ],
       "value": 6.28355946264135,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-29T09:37:50.571Z",
+      "retrievedAt": "2026-11-29T10:13:21.665077+00:00",
       "stale": false,
-      "delivery": "public-provider"
+      "delivery": "ondai-feeds"
     }
   ]
 }
