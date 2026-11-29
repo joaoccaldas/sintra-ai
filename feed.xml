@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 22:51:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:52:31 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[sqlite-utils 4.2.2]]></title>
+    <description><![CDATA[Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and Lu]]></description>
+    <link>https://simonwillison.net/2026/Nov/29/sqlite-utils</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/sqlite-utils</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[From smart contact lenses to smart bandages, tech is getting closer to the human body]]></title>
+    <description><![CDATA[Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.]]></description>
+    <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Whatever you do with AI, don’t use it to secretly record your dates]]></title>
@@ -74,6 +92,15 @@
   </item>
 
   <item>
+    <title><![CDATA[datasette-charts 0.5a0]]></title>
+    <description><![CDATA[Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric va]]></description>
+    <link>https://simonwillison.net/2026/Nov/28/datasette-charts</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
     <title><![CDATA[datasette-charts 0.4a0]]></title>
     <description><![CDATA[Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the ho]]></description>
     <link>https://simonwillison.net/2026/Nov/27/datasette-charts</link>
@@ -101,39 +128,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Nvidia hits pause on chip shipments to Southeast Asia]]></title>
-    <description><![CDATA[Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.]]></description>
-    <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Jack Despain Zhou]]></title>
-    <description><![CDATA[Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly seriou]]></description>
-    <link>https://simonwillison.net/2026/Nov/26/jack-despain-zhou</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/jack-despain-zhou</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
     <guid isPermaLink="true">https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</guid>
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[sqlite3_rsync: Database Remote-Copy Tool For SQLite]]></title>
-    <description><![CDATA[sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as "experimental" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood on]]></description>
-    <link>https://simonwillison.net/2026/Nov/26/sqlite3-rsync</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/sqlite3-rsync</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
