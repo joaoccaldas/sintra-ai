@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:50:15.149720+00:00",
+  "generatedAt": "2026-11-29T23:52:01.537874+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,26 @@
   ],
   "itemCount": 44,
   "items": [
+    {
+      "id": "e4cec6c9ac7277f2d46d81e104adc071944d2dde26dfa35d0a585bad29c40f7b",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and Lu",
+      "publishedAt": "2026-11-29T22:28:22+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a3fee5fc8afbd7315b2913061f511ed0f8d77bd9b234ade8066e7fcf4f548556",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "publishedAt": "2026-11-29T21:54:57+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "8e4bba6cb4448b8e0e4d20d6332d9f29d2a35209acb858c1520907ffdebc9b7b",
       "title": "Whatever you do with AI, don’t use it to secretly record your dates",
@@ -48,8 +68,18 @@
       "id": "3289ff63ea3c50ec85d71da863a3382acd709bf0bef6fd3efe84531c8b1ce01b",
       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
       "url": "https://pequalnp.com/pnp",
-      "summary": "91 points · 87 comments on Hacker News",
+      "summary": "92 points · 87 comments on Hacker News",
       "publishedAt": "2026-11-29T13:43:04+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2603dfb9f4e999e184c99e825506458004cae7b169eb87d67bcc05861aae2e68",
+      "title": "AI judges men more harshly: Gender bias in artificial intelligence",
+      "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
+      "summary": "31 points · 5 comments on Hacker News",
+      "publishedAt": "2026-11-29T11:09:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -68,7 +98,7 @@
       "id": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "summary": "574 points · 174 comments on Hacker News",
+      "summary": "583 points · 174 comments on Hacker News",
       "publishedAt": "2026-11-28T20:19:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -115,16 +145,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "7894c64dc70e906c996c87748f0ded78f3a24c69770d5240af9d95424d522400",
-      "title": "Physics Breakthrough Simulator",
-      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "summary": "186 points · 72 comments on Hacker News",
-      "publishedAt": "2026-11-28T14:52:45+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "3b601806e50ea4100b9067aac2a04f43db0584aaa067eba91b6e7d0ef4d64933",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
@@ -140,6 +160,16 @@
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
       "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite)",
       "publishedAt": "2026-11-28T06:28:23+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2d2735a204cee46edacbd9550f5877fbd82ea2aa4bd98bb16eff42118ad6a61d",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
+      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric va",
+      "publishedAt": "2026-11-28T02:50:55+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -235,26 +265,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "33b3d08d99aeb285e8bea951b21c283a79e73fe0c4ddc226362308ff333d8753",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "publishedAt": "2026-11-26T20:03:54+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "dbe542754cd1612143a2eaa3ddd1710f7a623a3911b9014bc21d928db773bab8",
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly seriou",
-      "publishedAt": "2026-11-26T15:09:31+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -262,16 +272,6 @@
       "publishedAt": "2026-11-26T11:37:17+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d44a29290b4311e2732a912eea738dddef836a986ffb101b74205cc9cd854b02",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync",
-      "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood on",
-      "publishedAt": "2026-11-26T06:08:25+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
