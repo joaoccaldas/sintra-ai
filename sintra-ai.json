@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:52:01.537874+00:00",
+  "generatedAt": "2026-11-30T00:53:17.981770+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 44,
   "items": [
+    {
+      "id": "e079ec726cf17149085dc1128ccc0a23bedc5adffc375d7759d9253996a71b68",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in ",
+      "publishedAt": "2026-11-29T23:58:09+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "e4cec6c9ac7277f2d46d81e104adc071944d2dde26dfa35d0a585bad29c40f7b",
       "title": "sqlite-utils 4.2.2",
@@ -98,7 +108,7 @@
       "id": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "summary": "583 points · 174 comments on Hacker News",
+      "summary": "584 points · 174 comments on Hacker News",
       "publishedAt": "2026-11-28T20:19:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -242,16 +252,6 @@
       "publishedAt": "2026-11-27T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4fb8ef7a2b51ab3040758a6816d5b11c93ccfb081a356fea519ee60c20e79e89",
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "publishedAt": "2026-11-27T00:26:17+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
