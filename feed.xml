@@ -7,8 +7,62 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 13:02:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:04:32 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Granite Embedding Vision R2: Fast, Flexible Visual Document Search]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[This startup uses AI to predict building and bridge collapses from space]]></title>
+    <description><![CDATA[Caelus Space uses AI and satellite images to detect tiny structural shifts]]></description>
+    <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Next-gen CPU startup Nuvacore hits $2.2B valuation]]></title>
+    <description><![CDATA[The eight-months-old startup raised a $200 million Series A led by Coatue.]]></description>
+    <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AutoFA: Towards Targeted AI Improvement]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/nvidia/autofa</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google]]></title>
+    <description><![CDATA[Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Qu]]></description>
+    <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Greater Zurich: A frontier lab for physical AI]]></title>
+    <description><![CDATA[Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drink]]></description>
+    <link>https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
 
   <item>
     <title><![CDATA[Edge AI in wonderland]]></title>
@@ -74,39 +128,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Anthropic denies that Claude is ‘trained to sabotage work’]]></title>
-    <description><![CDATA[Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.]]></description>
-    <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’]]></title>
-    <description><![CDATA[After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.]]></description>
-    <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Code-driven AI illustrations are more useful than images from dedicated image models]]></title>
     <description><![CDATA[An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discuss]]></description>
     <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Sakana AI’s CEO says its homegrown models are about more than Japan’s national security]]></title>
-    <description><![CDATA[Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.]]></description>
-    <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
   </item>
 
   <item>
@@ -142,33 +169,6 @@
     <link>https://huggingface.co/blog/video-trainium3</link>
     <guid isPermaLink="true">https://huggingface.co/blog/video-trainium3</guid>
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/training-swarms</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/training-swarms</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
   </item>
 
