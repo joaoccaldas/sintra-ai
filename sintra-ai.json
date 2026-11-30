@@ -1581,7 +1581,7 @@
         "value": 6.0246,
         "period": "2026-11-27",
         "retrievedAt": "2026-11-29T20:48:58.072782+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2705,7 +2705,7 @@
         "value": 11.208,
         "period": "2026-11-27",
         "retrievedAt": "2026-11-29T20:48:58.072822+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -3829,7 +3829,7 @@
         "value": 1.0957,
         "period": "2026-11-27",
         "retrievedAt": "2026-11-29T20:48:58.072830+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
