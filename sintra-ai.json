@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:04:18.671613+00:00",
+  "generatedAt": "2026-11-30T19:34:49.843611+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,86 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "7c1321a2c59ac1a5299becb3ec0212ca9bf60af3d06985995ed57174f2f5ac5c",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge",
+      "publishedAt": "2026-11-30T18:19:07+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c0bada3b98935a14da0a0637b42272e45e28a38e75326a05f60fc6b83af439f3",
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "summary": "Comments",
+      "publishedAt": "2026-11-30T18:13:02+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b91e50038da0e87839ef06ac19c28f89d3c7456397017d737a2c4290f540b26b",
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "summary": "46 points · 2 comments on Hacker News",
+      "publishedAt": "2026-11-30T17:23:22+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "10fac881cc4375c8722903ab6bfd4072bb3add143fdb62800b1d2d2a95b21b38",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f30145d2ccadc44f9eca0fe17b32de54a1a3f9a006512fd39a7f8b06b7481259",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "publishedAt": "2026-11-30T16:44:41+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "290e789f9c7ca5f7c78a01ebda6a228ab60bb9b9294bcb00c817601eea0763e3",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthroug",
+      "publishedAt": "2026-11-30T16:40:30+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "summary": "",
+      "publishedAt": "2026-11-30T16:17:39+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ab534a9f94d36bb9573db603cee1a93be22e7987e0eff0303b00814607c88914",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "publishedAt": "2026-11-30T16:15:45+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "44262681ed304effc170c63deb9998298402391cd2fca2a9b46cf73b54a557c2",
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
@@ -26,9 +106,9 @@
     },
     {
       "id": "680377d631f793a3b83b2f8cd549ff8bcadf226e96325dad58192fe99f433555",
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
       "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
       "publishedAt": "2026-11-30T15:45:19+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -75,26 +155,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "65dc89df7966b153659535539901c7638ecc2867c51349ab96f345392be18c7a",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
-      "publishedAt": "2026-11-30T14:23:06+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3a6bbf2492cfd8dc68790b77a74918c527d10a7e2388c9086bb764b46f2f9b36",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
-      "publishedAt": "2026-11-30T14:11:43+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88",
       "title": "AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -105,13 +165,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "85e8ca34c90fa0366f76ede90383da2ef2933d5f076f2e825ada7191e3b75bdb",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Qu",
-      "publishedAt": "2026-11-30T13:47:50+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "7137582ce07d7867c8bff5e5583e2a226cf12253b8a17ece665d1dac3c22b3fe",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "summary": "Comments",
+      "publishedAt": "2026-11-30T13:35:52+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -126,9 +186,9 @@
     },
     {
       "id": "01e28322f70070feefe08dac9f5c4e0c82442c70170d048c8031acbced1520fe",
-      "title": "AI is Now Smarter than Me",
+      "title": "AI is now smarter than me",
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "summary": "76 points · 51 comments on Hacker News",
+      "summary": "124 points · 101 comments on Hacker News",
       "publishedAt": "2026-11-30T12:56:40+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -158,10 +218,20 @@
       "id": "0bb7c26a63fa0d9d2b24bf4451b6dcf86ceacb99d8a4bee498c124a44eef135a",
       "title": "AWS Launches Quick Docs, Sheets and Slides",
       "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "summary": "43 points · 25 comments on Hacker News",
+      "summary": "46 points · 26 comments on Hacker News",
       "publishedAt": "2026-11-30T09:02:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -172,6 +242,16 @@
       "publishedAt": "2026-11-30T01:08:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -192,36 +272,6 @@
       "publishedAt": "2026-11-29T22:28:22+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "summary": "307 points · 151 comments on Hacker News",
-      "publishedAt": "2026-11-29T18:28:11+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3289ff63ea3c50ec85d71da863a3382acd709bf0bef6fd3efe84531c8b1ce01b",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
-      "summary": "94 points · 87 comments on Hacker News",
-      "publishedAt": "2026-11-29T13:43:04+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2603dfb9f4e999e184c99e825506458004cae7b169eb87d67bcc05861aae2e68",
-      "title": "AI judges men more harshly: Gender bias in artificial intelligence",
-      "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
-      "summary": "31 points · 5 comments on Hacker News",
-      "publishedAt": "2026-11-29T11:09:56+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -335,16 +385,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "summary": "",
-      "publishedAt": "2026-11-26T11:37:17+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1684673b3d07d7df12762c18e4bc847728c4828b88f0b2e765371a8292b368ff",
       "title": "AI is straining America’s open records systems",
       "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems",
@@ -425,36 +465,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "89a905d5eae9fa3ef5a8af6c1b3d6471a3626169568a0058a355675d3a41557f",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "summary": "",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a3c9028eefd69cfd15ff27f48e02556532b9ed7a8c483b2a5ba430ca611a8783",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c708d8c1e7cbbd50a2bd09c623ef823de520aeff4917d67f71ad1cf2e97b2e13",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for",
-      "publishedAt": "2026-11-23T17:36:08+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4f5fe20de68e9dfdec37bc312e73f8b092a226bb2cfacfa2a0e45f240086046a",
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
@@ -472,16 +482,6 @@
       "publishedAt": "2026-11-23T16:59:40+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6691469f1dc34a795664478a1f215653c4c0e1c156284ede437016ba3fce96c3",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report",
-      "publishedAt": "2026-11-20T18:15:15+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
       "color": "#5B48D9"
     }
   ],
