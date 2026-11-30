@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 23:52:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:53:51 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison]]></title>
+    <description><![CDATA[Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in ]]></description>
+    <link>https://simonwillison.net/2026/Nov/29/lennys-podcast</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[sqlite-utils 4.2.2]]></title>
@@ -105,15 +114,6 @@
     <description><![CDATA[Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the ho]]></description>
     <link>https://simonwillison.net/2026/Nov/27/datasette-charts</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-charts</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-mcp 0.4]]></title>
-    <description><![CDATA[Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette]]></description>
-    <link>https://simonwillison.net/2026/Nov/27/datasette-mcp</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-mcp</guid>
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>

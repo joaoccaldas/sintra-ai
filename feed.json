@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "content_text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in ",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-11-29T00:00:00.000Z",
+      "tags": [
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
       "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
       "title": "sqlite-utils 4.2.2",
@@ -211,26 +231,6 @@
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
       "title": "datasette-charts 0.4a0",
       "content_text": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the ho",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-11-27T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "title": "datasette-mcp 0.4",
-      "content_text": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
