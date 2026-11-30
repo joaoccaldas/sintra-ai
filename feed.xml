@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 09:48:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:01:35 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Edge AI in wonderland]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AI learns from us. How can we learn from AI?]]></title>
+    <description><![CDATA[“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science ]]></description>
+    <link>https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
 
   <item>
     <title><![CDATA[Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison]]></title>
@@ -151,24 +169,6 @@
     <link>https://huggingface.co/blog/training-swarms</link>
     <guid isPermaLink="true">https://huggingface.co/blog/training-swarms</guid>
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Where scientists draw the line on AI agents]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[An Indic Voice Agent with CUGA]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
   </item>
 
