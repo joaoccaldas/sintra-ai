@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:27:50.593077+00:00",
+  "generatedAt": "2026-11-30T07:33:30.289719+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 44,
   "items": [
+    {
+      "id": "736bcfb92a8cdfb02ddceb6cefb200d4d2cc7dc526e3381afd5e8cf0913ed41a",
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "summary": "Authors: Ayhan Suleymanzade, Sean McLeish, Sehoon Kim, Jinwoo Kim, Antoine Bosselut · arXiv:2611.33896v1 Announce Type: cross Abstract: Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model paramet",
+      "publishedAt": "2026-11-30T01:08:47+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "e079ec726cf17149085dc1128ccc0a23bedc5adffc375d7759d9253996a71b68",
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -58,7 +68,7 @@
       "id": "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a",
       "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
       "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "summary": "Comments",
+      "summary": "291 points · 128 comments on Hacker News",
       "publishedAt": "2026-11-29T18:28:11+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -78,7 +88,7 @@
       "id": "3289ff63ea3c50ec85d71da863a3382acd709bf0bef6fd3efe84531c8b1ce01b",
       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
       "url": "https://pequalnp.com/pnp",
-      "summary": "92 points · 87 comments on Hacker News",
+      "summary": "94 points · 87 comments on Hacker News",
       "publishedAt": "2026-11-29T13:43:04+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +118,7 @@
       "id": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "summary": "590 points · 177 comments on Hacker News",
+      "summary": "595 points · 180 comments on Hacker News",
       "publishedAt": "2026-11-28T20:19:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -118,7 +128,7 @@
       "id": "f25ded1bf7e13e714cdb7684c7db96d60ff408c839bd68484572cbe7276d93b3",
       "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
       "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
-      "summary": "74 points · 18 comments on Hacker News",
+      "summary": "75 points · 18 comments on Hacker News",
       "publishedAt": "2026-11-28T20:10:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -142,16 +152,6 @@
       "publishedAt": "2026-11-28T17:45:40+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a2d076bc663efa7a0f1456f4e7c820242a76f5a0fd44ca9001e5a0bc96aac959",
-      "title": "If AI takes every job who will buy things?",
-      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "summary": "67 points · 183 comments on Hacker News",
-      "publishedAt": "2026-11-28T16:09:11+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
