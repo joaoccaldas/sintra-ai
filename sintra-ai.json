@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:34:49.843611+00:00",
+  "generatedAt": "2026-11-30T20:58:17.589805+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 47,
+  "itemCount": 48,
   "items": [
+    {
+      "id": "31b76658de041f9b7a4b0a7e038d1d69c7597922acbc2d44f6395b67038cc777",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "publishedAt": "2026-11-30T20:09:28+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "7c1321a2c59ac1a5299becb3ec0212ca9bf60af3d06985995ed57174f2f5ac5c",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
@@ -35,10 +45,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "bdba46125a1204742d595bfe83ea53b6f45e919d50569e589e1d6f64f2088358",
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "summary": "Comments",
+      "publishedAt": "2026-11-30T17:47:14+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "b91e50038da0e87839ef06ac19c28f89d3c7456397017d737a2c4290f540b26b",
       "title": "Anthropic is pausing the release of advanced AI models to improve safety",
       "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-      "summary": "46 points · 2 comments on Hacker News",
+      "summary": "49 points · 2 comments on Hacker News",
       "publishedAt": "2026-11-30T17:23:22+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -52,6 +72,16 @@
       "publishedAt": "2026-11-30T17:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -125,16 +155,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "941f2fd8333f000ebce0ed937f6410b8c34246a7123967353aa8923a59de68f7",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "publishedAt": "2026-11-30T15:05:53+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7ba84b2c2c80261c49c0b4b1a3e9367ec7389e71f46a218e8e7eac548596cb1c",
       "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
       "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
@@ -188,7 +208,7 @@
       "id": "01e28322f70070feefe08dac9f5c4e0c82442c70170d048c8031acbced1520fe",
       "title": "AI is now smarter than me",
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "summary": "124 points · 101 comments on Hacker News",
+      "summary": "159 points · 160 comments on Hacker News",
       "publishedAt": "2026-11-30T12:56:40+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -218,7 +238,7 @@
       "id": "0bb7c26a63fa0d9d2b24bf4451b6dcf86ceacb99d8a4bee498c124a44eef135a",
       "title": "AWS Launches Quick Docs, Sheets and Slides",
       "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "summary": "46 points · 26 comments on Hacker News",
+      "summary": "48 points · 27 comments on Hacker News",
       "publishedAt": "2026-11-30T09:02:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -235,20 +255,20 @@
       "color": "#5B48D9"
     },
     {
-      "id": "736bcfb92a8cdfb02ddceb6cefb200d4d2cc7dc526e3381afd5e8cf0913ed41a",
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "summary": "Authors: Ayhan Suleymanzade, Sean McLeish, Sehoon Kim, Jinwoo Kim, Antoine Bosselut · arXiv:2611.33896v1 Announce Type: cross Abstract: Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model paramet",
-      "publishedAt": "2026-11-30T01:08:47+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "publishedAt": "2026-11-30T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
@@ -455,16 +475,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "8655fa232145e9222b30b013c2ca5dd441bfff5fdc7abcfcd599dfb50f86a47a",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/index/ifood",
-      "summary": "",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4f5fe20de68e9dfdec37bc312e73f8b092a226bb2cfacfa2a0e45f240086046a",
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
@@ -487,7 +497,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T15:04:03.973061+00:00",
+    "generatedAt": "2026-11-30T21:47:58.321226+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1614,7 +1624,7 @@
         ],
         "value": 6.0563,
         "period": "2026-11-30",
-        "retrievedAt": "2026-11-30T15:04:03.973035+00:00",
+        "retrievedAt": "2026-11-30T21:47:58.321176+00:00",
         "stale": false
       },
       {
@@ -2742,7 +2752,7 @@
         ],
         "value": 11.232,
         "period": "2026-11-30",
-        "retrievedAt": "2026-11-30T15:04:03.973058+00:00",
+        "retrievedAt": "2026-11-30T21:47:58.321218+00:00",
         "stale": false
       },
       {
@@ -3870,7 +3880,7 @@
         ],
         "value": 1.0894,
         "period": "2026-11-30",
-        "retrievedAt": "2026-11-30T15:04:03.973061+00:00",
+        "retrievedAt": "2026-11-30T21:47:58.321226+00:00",
         "stale": false
       },
       {
