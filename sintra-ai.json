@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:44:22.135778+00:00",
+  "generatedAt": "2026-11-30T12:01:07.880899+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,28 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 44,
+  "itemCount": 45,
   "items": [
+    {
+      "id": "6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "summary": "",
+      "publishedAt": "2026-11-30T11:16:32+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "212234cfad4c34d41ec5dce9f1c01740c334c59ebd3dd9b7d629d95c1d9fff1d",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science ",
+      "publishedAt": "2026-11-30T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "736bcfb92a8cdfb02ddceb6cefb200d4d2cc7dc526e3381afd5e8cf0913ed41a",
       "title": "Looped Models are Fast Multi-Token Predictors",
@@ -68,7 +88,7 @@
       "id": "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a",
       "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
       "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "summary": "296 points · 130 comments on Hacker News",
+      "summary": "296 points · 133 comments on Hacker News",
       "publishedAt": "2026-11-29T18:28:11+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -118,7 +138,7 @@
       "id": "e03d97fc25a0e7e71c18b1d2d7c09742ff51f91850ae72d51ca6ce38a8d01e14",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "summary": "600 points · 180 comments on Hacker News",
+      "summary": "601 points · 180 comments on Hacker News",
       "publishedAt": "2026-11-28T20:19:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -305,16 +325,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "0077e07924e43bf73f6b214e80c2636fd705749c1e6b72af3b822ac4ce5e9fb4",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "summary": "",
-      "publishedAt": "2026-11-25T10:22:09+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1684673b3d07d7df12762c18e4bc847728c4828b88f0b2e765371a8292b368ff",
       "title": "AI is straining America’s open records systems",
       "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems",
@@ -457,7 +467,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T09:01:56.681156+00:00",
+    "generatedAt": "2026-11-30T10:15:54.433708+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -3892,7 +3902,7 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.720821+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.433697+00:00",
         "stale": false
       },
       {
@@ -3956,7 +3966,7 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.720835+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.433704+00:00",
         "stale": false
       },
       {
@@ -4020,7 +4030,7 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.720838+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.433706+00:00",
         "stale": false
       },
       {
@@ -4084,7 +4094,7 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.720840+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.433708+00:00",
         "stale": false
       },
       {
@@ -4148,7 +4158,7 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.880950+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.407877+00:00",
         "stale": false
       },
       {
@@ -4212,7 +4222,7 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.880961+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.407902+00:00",
         "stale": false
       },
       {
@@ -4276,7 +4286,7 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.880963+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.407909+00:00",
         "stale": false
       },
       {
@@ -4340,7 +4350,7 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.880965+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.407914+00:00",
         "stale": false
       },
       {
@@ -4404,7 +4414,7 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.665053+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.425845+00:00",
         "stale": false
       },
       {
@@ -4468,7 +4478,7 @@
         ],
         "value": 6.28355946264135,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.665077+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.425858+00:00",
         "stale": false
       },
       {
@@ -4532,7 +4542,7 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.665084+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.425860+00:00",
         "stale": false
       },
       {
@@ -4596,7 +4606,7 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-29T10:13:21.665090+00:00",
+        "retrievedAt": "2026-11-30T10:15:54.425862+00:00",
         "stale": false
       }
     ]
