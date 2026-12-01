@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:07:07.429026+00:00",
+  "generatedAt": "2026-12-01T16:07:20.903494+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,56 @@
   ],
   "itemCount": 48,
   "items": [
+    {
+      "id": "fe25c703d223b6b8eb834e64b11efa8ef3c6ed4782e305b31e0db40265cc8581",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "publishedAt": "2026-12-01T16:01:24+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:56:55+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:50:26+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "publishedAt": "2026-12-01T15:10:22+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "47039b6f15b882948630823ce328bbd2645045cb22b1d19be957937e11747f20",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads",
+      "publishedAt": "2026-12-01T15:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "96d1bd943170e056a963bc108dc9ea47aac27159bb507f112f9a97cd9c29d714",
       "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
@@ -78,7 +128,7 @@
       "id": "4c3e6d49a415a32e44584b8a7036b25d74d16141f6ac72519f04c1d45efac508",
       "title": "It seems a Gemini ban might not be limited to just Gemini",
       "url": "https://flaviocopes.com/google-ai-account-bans",
-      "summary": "41 points · 16 comments on Hacker News",
+      "summary": "45 points · 18 comments on Hacker News",
       "publishedAt": "2026-12-01T08:57:09+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -178,7 +228,7 @@
       "id": "9dc569750c7cc40d59b98dd09274eef295ef13c93d5a71934d530fb8d1026f2f",
       "title": "GPT-6 Astra sabotages AI safety efforts",
       "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
-      "summary": "88 points · 35 comments on Hacker News",
+      "summary": "88 points · 36 comments on Hacker News",
       "publishedAt": "2026-12-01T00:22:15+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -198,30 +248,10 @@
       "id": "e7b6b60b07bc0f69253f8afd9793feccc503484f165c16510c73f550758833a3",
       "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
       "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30",
-      "summary": "32 points · 6 comments on Hacker News",
+      "summary": "33 points · 6 comments on Hacker News",
       "publishedAt": "2026-11-30T21:43:30+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "06fe4a7f7faa0298863f6709fcf2432cbbba274c9c78f8c08c8cd23084a89337",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "publishedAt": "2026-11-30T21:17:40+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "31b76658de041f9b7a4b0a7e038d1d69c7597922acbc2d44f6395b67038cc777",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "publishedAt": "2026-11-30T20:09:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -312,36 +342,6 @@
       "publishedAt": "2026-11-30T15:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "summary": "",
-      "publishedAt": "2026-11-30T13:56:10+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6e62ade8a830917d72c5410ecd4d0fff457606862a97669d3bfbe0c7f7d53226",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drink",
-      "publishedAt": "2026-11-30T13:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "summary": "",
-      "publishedAt": "2026-11-30T11:16:32+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
