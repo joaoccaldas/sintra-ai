@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:31:17.205919+00:00",
+  "generatedAt": "2026-12-01T14:07:03.434138+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,46 @@
   "itemCount": 48,
   "items": [
     {
+      "id": "96d1bd943170e056a963bc108dc9ea47aac27159bb507f112f9a97cd9c29d714",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "publishedAt": "2026-12-01T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9d92c78bfc088a89ebd02e01b4207b58924d55ff3b07d58f571d09db6d79fa7e",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "publishedAt": "2026-12-01T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "24020cfb18c1da36461636bf81e7e294f056f23def72ff31e9a471a2eb9d38b5",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one",
+      "publishedAt": "2026-12-01T13:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "785781b940289d4b25d35d68c024368a1b1e07f743f9491b41cab50a20f6adcd",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "summary": "Comments",
+      "publishedAt": "2026-12-01T12:13:00+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "10d091ae75cc53d7b230793bdda855f49b1313856bcf53c585b4971d5fe56330",
       "title": "Raising the stakes for enterprise networks with AI modernization",
       "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
@@ -28,7 +68,7 @@
       "id": "bed660c75f46d5cd3502835576ef858b2736d31309e9c9594e37a8584b5dea90",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers abou",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researche",
       "publishedAt": "2026-12-01T10:25:16+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
@@ -38,7 +78,7 @@
       "id": "4c3e6d49a415a32e44584b8a7036b25d74d16141f6ac72519f04c1d45efac508",
       "title": "It seems a Gemini ban might not be limited to just Gemini",
       "url": "https://flaviocopes.com/google-ai-account-bans",
-      "summary": "35 points · 12 comments on Hacker News",
+      "summary": "39 points · 15 comments on Hacker News",
       "publishedAt": "2026-12-01T08:57:09+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -155,6 +195,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "e7b6b60b07bc0f69253f8afd9793feccc503484f165c16510c73f550758833a3",
+      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30",
+      "summary": "31 points · 6 comments on Hacker News",
+      "publishedAt": "2026-11-30T21:43:30+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "06fe4a7f7faa0298863f6709fcf2432cbbba274c9c78f8c08c8cd23084a89337",
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
       "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
@@ -205,36 +255,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "c0bada3b98935a14da0a0637b42272e45e28a38e75326a05f60fc6b83af439f3",
-      "title": "No WiFi on British Airways today: SSL certificate expired",
-      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-      "summary": "214 points · 128 comments on Hacker News",
-      "publishedAt": "2026-11-30T18:13:02+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bdba46125a1204742d595bfe83ea53b6f45e919d50569e589e1d6f64f2088358",
-      "title": "Compare AI models side by side in a spreadsheet format",
-      "url": "https://gentable.ai/",
-      "summary": "50 points · 12 comments on Hacker News",
-      "publishedAt": "2026-11-30T17:47:14+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "10fac881cc4375c8722903ab6bfd4072bb3add143fdb62800b1d2d2a95b21b38",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "publishedAt": "2026-11-30T17:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988",
       "title": "How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
@@ -242,16 +262,6 @@
       "publishedAt": "2026-11-30T17:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f30145d2ccadc44f9eca0fe17b32de54a1a3f9a006512fd39a7f8b06b7481259",
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "publishedAt": "2026-11-30T16:44:41+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -332,16 +342,6 @@
       "publishedAt": "2026-11-30T11:16:32+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "212234cfad4c34d41ec5dce9f1c01740c334c59ebd3dd9b7d629d95c1d9fff1d",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science ",
-      "publishedAt": "2026-11-30T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
