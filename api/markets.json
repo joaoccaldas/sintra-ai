@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "resolvedAt": "2026-12-01T11:20:11.505Z",
+  "resolvedAt": "2026-12-01T12:03:17.282Z",
   "rows": [
     {
       "id": "EUR-USD",
@@ -1047,7 +1047,7 @@
       ],
       "value": 1.0894,
       "period": "2026-11-30",
-      "retrievedAt": "2026-12-01T11:20:11.505Z",
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -2096,7 +2096,7 @@
       ],
       "value": 11.232,
       "period": "2026-11-30",
-      "retrievedAt": "2026-12-01T11:20:11.505Z",
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3145,7 +3145,7 @@
       ],
       "value": 6.0563,
       "period": "2026-11-30",
-      "retrievedAt": "2026-12-01T11:20:11.505Z",
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3210,9 +3210,9 @@
       ],
       "value": 1.54316373266217,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.433706+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "NY.GDP.MKTP.KD.ZG-BRA",
@@ -3275,9 +3275,9 @@
       ],
       "value": 2.2857464902475,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.433697+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -3340,9 +3340,9 @@
       ],
       "value": 2.16138195623856,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.433708+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -3405,9 +3405,9 @@
       ],
       "value": 1.4110724231835,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.433704+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "FP.CPI.TOTL.ZG-SWE",
@@ -3470,9 +3470,9 @@
       ],
       "value": 0.679015259300199,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.407909+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "FP.CPI.TOTL.ZG-BRA",
@@ -3535,9 +3535,9 @@
       ],
       "value": 5.01675279604836,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.407877+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "FP.CPI.TOTL.ZG-USA",
@@ -3600,9 +3600,9 @@
       ],
       "value": 2.94952520485207,
       "period": "2024-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.407914+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "FP.CPI.TOTL.ZG-EMU",
@@ -3665,9 +3665,9 @@
       ],
       "value": 2.46605755272817,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.407902+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "SL.UEM.TOTL.ZS-SWE",
@@ -3730,9 +3730,9 @@
       ],
       "value": 8.694,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.425860+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "SL.UEM.TOTL.ZS-BRA",
@@ -3795,9 +3795,9 @@
       ],
       "value": 5.97,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.425845+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "SL.UEM.TOTL.ZS-USA",
@@ -3860,9 +3860,9 @@
       ],
       "value": 4.198,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.425862+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     },
     {
       "id": "SL.UEM.TOTL.ZS-EMU",
@@ -3925,9 +3925,9 @@
       ],
       "value": 6.28355946264135,
       "period": "2025-01-01",
-      "retrievedAt": "2026-11-30T10:15:54.425858+00:00",
-      "stale": true,
-      "delivery": "last-good"
+      "retrievedAt": "2026-12-01T12:03:17.282Z",
+      "stale": false,
+      "delivery": "public-provider"
     }
   ]
 }
