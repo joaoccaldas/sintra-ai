@@ -7,8 +7,53 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 15:08:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:09:02 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Google expands its tools for publishers as search traffic dries up]]></title>
+    <description><![CDATA[Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.]]></description>
+    <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Harness Engineering Through Configuration: What VAKRA Taught CUGA]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Huang defends China chip strategy, denies national security violations]]></title>
+    <description><![CDATA[Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.]]></description>
+    <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Building the next cognitive network]]></title>
+    <description><![CDATA[For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads]]></description>
+    <link>https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
 
   <item>
     <title><![CDATA[FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome]]></title>
@@ -83,24 +128,6 @@
   </item>
 
   <item>
-    <title><![CDATA[OpenAI echoes Anthropic’s call to pace AI, minus the details]]></title>
-    <description><![CDATA[A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.]]></description>
-    <link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.]]></title>
-    <description><![CDATA[OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.]]></description>
-    <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Week Progress]]></title>
     <description><![CDATA[Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I buil]]></description>
     <link>https://simonwillison.net/2026/Nov/30/week-progress</link>
@@ -143,33 +170,6 @@
     <guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Granite Embedding Vision R2: Fast, Flexible Visual Document Search]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[We're rolling out a new model training control for Search Services History.]]></title>
-    <description><![CDATA[Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.]]></description>
-    <link>https://blog.google/products-and-platforms/products/search/search-services-history-controls</link>
-    <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-services-history-controls</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
   </item>
 
   <item>
