@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:58:17.589805+00:00",
+  "generatedAt": "2026-12-01T10:29:27.575144+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,126 @@
   "itemCount": 48,
   "items": [
     {
+      "id": "e43c5fff712c1a32e64ea97ecb9ad7fff7a5328ad1a73ab3b0efb113d9d87ea9",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api",
+      "summary": "121 points · 36 comments on Hacker News",
+      "publishedAt": "2026-12-01T08:51:47+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7ed52d05c039e2e416b4fdce10ded9b0045f652b8e907bc2e4bcee8afa3916a6",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "publishedAt": "2026-12-01T08:30:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b23dde9f733522e45571a2f0c733cd848048cbef706ee0397bfa1086738b5925",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "00e191709717d0356d4106081eaa347859b72e984cd98e9d850ee647d52d73d0",
+      "title": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
+      "url": "https://arxiv.org/abs/2611.36508",
+      "summary": "Authors: Arjun Sharma, Rahul Patel · arXiv:2611.36508v1 Announce Type: new Abstract: Image-quality improvements after sparse-view computed tomography (CT) reconstruction do not necessarily preserve clinically relevant pulmonary nodule measurements.We assessed ",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "018c0e048315c82d22debb8d11c27e93abeeba7f386c6ea456e6f8ac809bcb90",
+      "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
+      "url": "https://arxiv.org/abs/2611.36621",
+      "summary": "Authors: Megha Thukral, Yusuf Ali, Harish Haresamudram, Shruthi K. Hiremath, Katrin H\\\"ansel, Zsolt Kira, Thomas Pl\\\"otz · arXiv:2611.36621v1 Announce Type: new Abstract: Multimodal Medical Large Language Models (MedLLMs) are increasingly being explored in var",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "028949f0d9814bea26fe4f22378901c2d49d10a89573f55f8bfe7ffe56758115",
+      "title": "TIMA: Test-Time Internalization for Agentic Memory",
+      "url": "https://arxiv.org/abs/2611.35707",
+      "summary": "Authors: Xiaohang Sui, Yongjian Fu, Yizhe Zhao, Sheng Yue, Ju Ren · arXiv:2611.35707v1 Announce Type: new Abstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While laten",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "036b7d94b2040cebf3c44713dbe7a0fd48b128ef5d1535289e411b386690b232",
+      "title": "RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization",
+      "url": "https://arxiv.org/abs/2611.36162",
+      "summary": "Authors: Shuang Jin, Jinbiao Chen, Guoyun Zhang, Yue Zhao, Junyu Zhang, Guanyi Wang, Hanzhang Qin · arXiv:2611.36162v1 Announce Type: new Abstract: Robust optimization (RO) and distributionally robust optimization (DRO) help decision makers manage uncertainty,",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "060b4c0bc959101421bfafc1ab230f0556e60536e526e21eb8e3042acae1ae5e",
+      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "url": "https://arxiv.org/abs/2611.35886",
+      "summary": "Authors: Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang · arXiv:2611.35886v1 Announce Type: new Abstract: LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction ",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "09127e58b4ae8fae1eff46e2c4037c40f4d1e69b94e9cb5dbddbcec4bd2adb03",
+      "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
+      "url": "https://arxiv.org/abs/2611.36690",
+      "summary": "Authors: Simon Hegelich, Habiba Sarhan, Morteza Shahrezaye, Kolja Hegelich, Ralf Schneider · arXiv:2611.36690v1 Announce Type: new Abstract: Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and s",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9dc569750c7cc40d59b98dd09274eef295ef13c93d5a71934d530fb8d1026f2f",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+      "summary": "88 points · 35 comments on Hacker News",
+      "publishedAt": "2026-12-01T00:22:15+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "summary": "",
+      "publishedAt": "2026-11-30T22:15:02+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "06fe4a7f7faa0298863f6709fcf2432cbbba274c9c78f8c08c8cd23084a89337",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "publishedAt": "2026-11-30T21:17:40+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "31b76658de041f9b7a4b0a7e038d1d69c7597922acbc2d44f6395b67038cc777",
       "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
       "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
@@ -22,6 +142,26 @@
       "publishedAt": "2026-11-30T20:09:28+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "dd91bbeb33a5350870850c6f1d35c41a48a66ceaca6ebdae41cbd9d852b9fe58",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I buil",
+      "publishedAt": "2026-11-30T19:57:27+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7823fede14c0f4a59700c4627de9b9a0081ed6f95758b33098eeef0b303aee44",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "summary": "464 points · 176 comments on Hacker News",
+      "publishedAt": "2026-11-30T19:48:01+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -36,9 +176,9 @@
     },
     {
       "id": "c0bada3b98935a14da0a0637b42272e45e28a38e75326a05f60fc6b83af439f3",
-      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "title": "No WiFi on British Airways today: SSL certificate expired",
       "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-      "summary": "Comments",
+      "summary": "212 points · 128 comments on Hacker News",
       "publishedAt": "2026-11-30T18:13:02+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +188,7 @@
       "id": "bdba46125a1204742d595bfe83ea53b6f45e919d50569e589e1d6f64f2088358",
       "title": "Compare AI models side by side in a spreadsheet format",
       "url": "https://gentable.ai/",
-      "summary": "Comments",
+      "summary": "48 points · 12 comments on Hacker News",
       "publishedAt": "2026-11-30T17:47:14+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +198,7 @@
       "id": "b91e50038da0e87839ef06ac19c28f89d3c7456397017d737a2c4290f540b26b",
       "title": "Anthropic is pausing the release of advanced AI models to improve safety",
       "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-      "summary": "49 points · 2 comments on Hacker News",
+      "summary": "50 points · 2 comments on Hacker News",
       "publishedAt": "2026-11-30T17:23:22+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -115,36 +255,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "ab534a9f94d36bb9573db603cee1a93be22e7987e0eff0303b00814607c88914",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "publishedAt": "2026-11-30T16:15:45+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "44262681ed304effc170c63deb9998298402391cd2fca2a9b46cf73b54a557c2",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "publishedAt": "2026-11-30T15:59:45+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "680377d631f793a3b83b2f8cd549ff8bcadf226e96325dad58192fe99f433555",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "publishedAt": "2026-11-30T15:45:19+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "d8ce1ccdf4ac4fcbf88f2cde6333f722dbb5a1ae2d5179e249bad0231e194705",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -185,16 +295,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "7137582ce07d7867c8bff5e5583e2a226cf12253b8a17ece665d1dac3c22b3fe",
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "summary": "Comments",
-      "publishedAt": "2026-11-30T13:35:52+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "6e62ade8a830917d72c5410ecd4d0fff457606862a97669d3bfbe0c7f7d53226",
       "title": "Greater Zurich: A frontier lab for physical AI",
       "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
@@ -202,16 +302,6 @@
       "publishedAt": "2026-11-30T13:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "01e28322f70070feefe08dac9f5c4e0c82442c70170d048c8031acbced1520fe",
-      "title": "AI is now smarter than me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "summary": "159 points · 160 comments on Hacker News",
-      "publishedAt": "2026-11-30T12:56:40+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -232,16 +322,6 @@
       "publishedAt": "2026-11-30T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0bb7c26a63fa0d9d2b24bf4451b6dcf86ceacb99d8a4bee498c124a44eef135a",
-      "title": "AWS Launches Quick Docs, Sheets and Slides",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "summary": "48 points · 27 comments on Hacker News",
-      "publishedAt": "2026-11-30T09:02:38+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -322,86 +402,6 @@
       "publishedAt": "2026-11-28T02:50:55+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9e4ae7f8dcf438b2715795872bfbbdbe0309da82692efe9bde89646e34de759c",
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the ho",
-      "publishedAt": "2026-11-27T23:57:17+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "02759bacfd83054aa77ba9b297e338261b82b40d5251f09fe4ef1eb5ea7dcc55",
-      "title": "How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches",
-      "url": "https://arxiv.org/abs/2611.33639",
-      "summary": "Authors: Zax Shen, Hanling Zhang, Zixu Wang · arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. Reasoning models let such a reviewer trade cost for diligence through an effo",
-      "publishedAt": "2026-11-27T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0971793c315994bfa53571b4a0344e4bbd5c13a2e708e84b5c78cb45cbdfc2de",
-      "title": "FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal",
-      "url": "https://arxiv.org/abs/2611.33879",
-      "summary": "Authors: Hieu Man, Chao Shang, Rui Dong, Devang Kulshreshtha, Yanjun Qi, Sandesh Swamy · arXiv:2611.33879v1 Announce Type: new Abstract: When a guardrail rejects an LLM agent's action, its message reaches any attacker observing the trajectory: a fixed refusal ",
-      "publishedAt": "2026-11-27T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0bff6de8479343f0ea63184551ef016cd721e70fa04a440d1b9236a922a41515",
-      "title": "Extraneous Cognitive Load in Large Language Models",
-      "url": "https://arxiv.org/abs/2611.33197",
-      "summary": "Authors: Arushi Gupta, Sheng Liu, James Zou · arXiv:2611.33197v1 Announce Type: new Abstract: Cognitive Load Theory (CLT) shows that human problem-solving is affected by both intrinsic load, arising from task difficulty, and extraneous load, arising from how t",
-      "publishedAt": "2026-11-27T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0c967c5457f158cd3679ca1c5f42efe9a05e69bf35d06a5bf0f1079ec04092b8",
-      "title": "SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts",
-      "url": "https://arxiv.org/abs/2611.34190",
-      "summary": "Authors: Zhongliang Guo, Yan Lin, Yifei Qian, Shuai Zhao, Luwei Xiao, Daizong Liu, Chun Pong Lau · arXiv:2611.34190v1 Announce Type: new Abstract: Providers watermark the outputs of large language models, while applications sample many responses per prompt for",
-      "publishedAt": "2026-11-27T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0d14209f3e1d8d99672fe34eae9a1e835c2e678bca0fef245fde53eee77ceb5b",
-      "title": "REI: Learning Ideation from Repository Evolution",
-      "url": "https://arxiv.org/abs/2611.33183",
-      "summary": "Authors: Muyu Zou, Xiang Feng, Yufei Xu, Shanshan Ye, Zulong Chen, Lingyu Mu, Jinxin Hu, Jing Zhang · arXiv:2611.33183v1 Announce Type: cross Abstract: As AI systems become increasingly capable of executing and evaluating experiments, ideation is emerging as a",
-      "publishedAt": "2026-11-27T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "10ed00215806bc4a22af9c0f744cc00f74724ca6e42176f550d5e912633320de",
-      "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
-      "url": "https://arxiv.org/abs/2611.33617",
-      "summary": "Authors: Shen Chen, Lei Li, Jiajun Sun, Zitian Wang, Huaping Zhang, Peng Wu · arXiv:2611.33617v1 Announce Type: new Abstract: Computer-aided design (CAD) provides the geometric foundation for rotors in fluid rotating machinery. However, creating models for dif",
-      "publishedAt": "2026-11-27T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c2bd7953104652e48b060cb836c5b0b220f5916987e34c7cb4215ee5c922c5b1",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "summary": "",
-      "publishedAt": "2026-11-27T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -3945,7 +3945,7 @@
         "value": 2.2857464902475,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.433697+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4009,7 +4009,7 @@
         "value": 1.4110724231835,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.433704+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4073,7 +4073,7 @@
         "value": 1.54316373266217,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.433706+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4137,7 +4137,7 @@
         "value": 2.16138195623856,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.433708+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4201,7 +4201,7 @@
         "value": 5.01675279604836,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.407877+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4265,7 +4265,7 @@
         "value": 2.46605755272817,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.407902+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4329,7 +4329,7 @@
         "value": 0.679015259300199,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.407909+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4393,7 +4393,7 @@
         "value": 2.94952520485207,
         "period": "2024-01-01",
         "retrievedAt": "2026-11-30T10:15:54.407914+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4457,7 +4457,7 @@
         "value": 5.97,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.425845+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4521,7 +4521,7 @@
         "value": 6.28355946264135,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.425858+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4585,7 +4585,7 @@
         "value": 8.694,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.425860+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4649,7 +4649,7 @@
         "value": 4.198,
         "period": "2025-01-01",
         "retrievedAt": "2026-11-30T10:15:54.425862+00:00",
-        "stale": false
+        "stale": true
       }
     ]
   }
