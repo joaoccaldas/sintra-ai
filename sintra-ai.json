@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:55:59.632575+00:00",
+  "generatedAt": "2026-12-02T09:56:15.639082+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 48,
   "items": [
+    {
+      "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "summary": "Comments",
+      "publishedAt": "2026-12-02T01:56:11+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e",
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -242,16 +252,6 @@
       "publishedAt": "2026-12-01T13:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "785781b940289d4b25d35d68c024368a1b1e07f743f9491b41cab50a20f6adcd",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "summary": "218 points · 184 comments on Hacker News",
-      "publishedAt": "2026-12-01T12:13:00+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -497,7 +497,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T16:21:46.388403+00:00",
+    "generatedAt": "2026-12-02T10:22:07.436589+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -3956,8 +3956,8 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.433697+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.436568+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4020,8 +4020,8 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.433704+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.436585+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4084,8 +4084,8 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.433706+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.436587+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4148,8 +4148,8 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.433708+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.436589+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4212,8 +4212,8 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.407877+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.313316+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4276,8 +4276,8 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.407902+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.313368+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4340,8 +4340,8 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.407909+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.313374+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4404,8 +4404,8 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.407914+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.313377+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4468,8 +4468,8 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.425845+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.292187+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4532,8 +4532,8 @@
         ],
         "value": 6.28355946264135,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.425858+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.292208+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4596,8 +4596,8 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.425860+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.292211+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4660,8 +4660,8 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-11-30T10:15:54.425862+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-02T10:22:07.292214+00:00",
+        "stale": false
       }
     ]
   }
