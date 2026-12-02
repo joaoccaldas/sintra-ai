@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:07:20.903494+00:00",
+  "generatedAt": "2026-12-02T08:55:59.632575+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,13 +15,183 @@
   "itemCount": 48,
   "items": [
     {
-      "id": "fe25c703d223b6b8eb834e64b11efa8ef3c6ed4782e305b31e0db40265cc8581",
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-      "publishedAt": "2026-12-01T16:01:24+00:00",
+      "id": "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: ev",
+      "publishedAt": "2026-12-01T23:59:01+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "37aaabfdfb8745e68111632f9f8360d477c89077bb3ba5cf073cc901e1e39c88",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "publishedAt": "2026-12-01T23:45:58+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e8bc786bcefd719a134dff13300ba64608e113ff455491c6839699f018b2073f",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "publishedAt": "2026-12-01T23:25:16+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5e0ab50437b6d30a320c38a4c400136cc3324319a1c11e584f3f8e32e1696db5",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one",
+      "publishedAt": "2026-12-01T23:08:10+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d55d33eb3a8140974d12253209fbc1fa36825ac9e7e09e2e35668a2bc58112c8",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migra",
+      "publishedAt": "2026-12-01T21:53:09+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8aba8b10a1c3397e20c193490f43dd4b63f741ca04118fff46b767180b3da058",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8d864c36271a572f5f7b933aa54379d2a13354bf743b052aac8a9a9946aecd44",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "publishedAt": "2026-12-01T21:21:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "14608c7b8cfaf2ca60f29395dc9b918e9158841dc28f21d6d3a0bed95e655590",
+      "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general",
+      "summary": "44 points · 5 comments on Hacker News",
+      "publishedAt": "2026-12-01T21:20:50+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b09ee60cd6b9e0410a1a535e3dea32b8fc96b750f451cc815958000f68115370",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "publishedAt": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0d7d2ed84f91dc41f3362493e163b59c29239b75beb7385431387e5f3c2a4d07",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). T",
+      "publishedAt": "2026-12-01T20:48:54+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1f757ccfb01c7136447a62111766f4c590e6bb6bb1c8d95cf81995509be221a7",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "publishedAt": "2026-12-01T20:16:23+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0f959239c215d14cdb1be80e1ebd6f2a306b72c730395d6897a645658e5f4084",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+      "summary": "Comments",
+      "publishedAt": "2026-12-01T18:05:55+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "aefb1c9234289f7ff7c5148a74bae923c4f74426f97bc97ba31cdad4cc8f658e",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "summary": "Comments",
+      "publishedAt": "2026-12-01T17:06:27+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "summary": "",
+      "publishedAt": "2026-12-01T17:01:46+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "publishedAt": "2026-12-01T16:58:29+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-01T16:30:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Comments",
+      "publishedAt": "2026-12-01T16:27:59+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "40767f2242060206ad4db80486644705d7f22f3978b7b0f8b363f3366668c33a",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding t",
+      "publishedAt": "2026-12-01T16:10:18+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -45,16 +215,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "publishedAt": "2026-12-01T15:10:22+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "47039b6f15b882948630823ce328bbd2645045cb22b1d19be957937e11747f20",
       "title": "Building the next cognitive network",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
@@ -65,23 +225,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "96d1bd943170e056a963bc108dc9ea47aac27159bb507f112f9a97cd9c29d714",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "publishedAt": "2026-12-01T14:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9d92c78bfc088a89ebd02e01b4207b58924d55ff3b07d58f571d09db6d79fa7e",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "publishedAt": "2026-12-01T14:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "6654c81a11bb9c90b9bbac2a044bad9c23a202bc588880b6673c6127b54fed29",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "summary": "60 points · 35 comments on Hacker News",
+      "publishedAt": "2026-12-01T14:24:52+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -98,7 +248,7 @@
       "id": "785781b940289d4b25d35d68c024368a1b1e07f743f9491b41cab50a20f6adcd",
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "summary": "Comments",
+      "summary": "218 points · 184 comments on Hacker News",
       "publishedAt": "2026-12-01T12:13:00+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -121,46 +271,6 @@
       "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researche",
       "publishedAt": "2026-12-01T10:25:16+00:00",
       "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4c3e6d49a415a32e44584b8a7036b25d74d16141f6ac72519f04c1d45efac508",
-      "title": "It seems a Gemini ban might not be limited to just Gemini",
-      "url": "https://flaviocopes.com/google-ai-account-bans",
-      "summary": "45 points · 18 comments on Hacker News",
-      "publishedAt": "2026-12-01T08:57:09+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e43c5fff712c1a32e64ea97ecb9ad7fff7a5328ad1a73ab3b0efb113d9d87ea9",
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api",
-      "summary": "Comments",
-      "publishedAt": "2026-12-01T08:51:47+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7ed52d05c039e2e416b4fdce10ded9b0045f652b8e907bc2e4bcee8afa3916a6",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "publishedAt": "2026-12-01T08:30:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b23dde9f733522e45571a2f0c733cd848048cbef706ee0397bfa1086738b5925",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "publishedAt": "2026-12-01T08:00:00+00:00",
-      "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
     },
@@ -225,13 +335,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "9dc569750c7cc40d59b98dd09274eef295ef13c93d5a71934d530fb8d1026f2f",
-      "title": "GPT-6 Astra sabotages AI safety efforts",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
-      "summary": "88 points · 36 comments on Hacker News",
-      "publishedAt": "2026-12-01T00:22:15+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "237a347245eb66050799fd91123dd2cfce03d788a82ba0140c763627fa2e9126",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette",
+      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . He",
+      "publishedAt": "2026-12-01T00:04:32+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -242,36 +352,6 @@
       "publishedAt": "2026-11-30T22:15:02+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e7b6b60b07bc0f69253f8afd9793feccc503484f165c16510c73f550758833a3",
-      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30",
-      "summary": "33 points · 6 comments on Hacker News",
-      "publishedAt": "2026-11-30T21:43:30+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "dd91bbeb33a5350870850c6f1d35c41a48a66ceaca6ebdae41cbd9d852b9fe58",
-      "title": "Week Progress",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
-      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I buil",
-      "publishedAt": "2026-11-30T19:57:27+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7823fede14c0f4a59700c4627de9b9a0081ed6f95758b33098eeef0b303aee44",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "summary": "Comments",
-      "publishedAt": "2026-11-30T19:48:01+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -375,56 +455,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "e079ec726cf17149085dc1128ccc0a23bedc5adffc375d7759d9253996a71b68",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in ",
-      "publishedAt": "2026-11-29T23:58:09+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e4cec6c9ac7277f2d46d81e104adc071944d2dde26dfa35d0a585bad29c40f7b",
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
-      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and Lu",
-      "publishedAt": "2026-11-29T22:28:22+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discuss",
-      "publishedAt": "2026-11-28T17:45:40+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "26a48ef67e2ddeb133279d360003dd8201edfcb4d83813dd5f73ad56b9ef3e2a",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
-      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite)",
-      "publishedAt": "2026-11-28T06:28:23+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2d2735a204cee46edacbd9550f5877fbd82ea2aa4bd98bb16eff42118ad6a61d",
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
-      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric va",
-      "publishedAt": "2026-11-28T02:50:55+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "a7a0adf7d6c734e350c9ea11283c0fe8c513cc2bb1d3bcd56555bd53c3f8d9a6",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
@@ -463,41 +493,11 @@
       "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
-    },
-    {
-      "id": "7e14b56be674430859075a7f0bce62ec43b4bbfbd056d91f846c666ac01fbfaf",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4f5fe20de68e9dfdec37bc312e73f8b092a226bb2cfacfa2a0e45f240086046a",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "publishedAt": "2026-11-23T17:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "895b540db6a8889e694ca9f9b509808f44f14c578e93735626eea109f5cda62f",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "publishedAt": "2026-11-23T16:59:40+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T21:47:58.321226+00:00",
+    "generatedAt": "2026-12-01T16:21:46.388403+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1620,11 +1620,15 @@
           {
             "date": "2026-11-30",
             "value": 6.0563
+          },
+          {
+            "date": "2026-12-01",
+            "value": 6.0606
           }
         ],
-        "value": 6.0563,
-        "period": "2026-11-30",
-        "retrievedAt": "2026-11-30T21:47:58.321176+00:00",
+        "value": 6.0606,
+        "period": "2026-12-01",
+        "retrievedAt": "2026-12-01T16:21:46.388381+00:00",
         "stale": true
       },
       {
@@ -2748,11 +2752,15 @@
           {
             "date": "2026-11-30",
             "value": 11.232
+          },
+          {
+            "date": "2026-12-01",
+            "value": 11.196
           }
         ],
-        "value": 11.232,
-        "period": "2026-11-30",
-        "retrievedAt": "2026-11-30T21:47:58.321218+00:00",
+        "value": 11.196,
+        "period": "2026-12-01",
+        "retrievedAt": "2026-12-01T16:21:46.388401+00:00",
         "stale": true
       },
       {
@@ -3876,11 +3884,15 @@
           {
             "date": "2026-11-30",
             "value": 1.0894
+          },
+          {
+            "date": "2026-12-01",
+            "value": 1.0907
           }
         ],
-        "value": 1.0894,
-        "period": "2026-11-30",
-        "retrievedAt": "2026-11-30T21:47:58.321226+00:00",
+        "value": 1.0907,
+        "period": "2026-12-01",
+        "retrievedAt": "2026-12-01T16:21:46.388403+00:00",
         "stale": true
       },
       {
