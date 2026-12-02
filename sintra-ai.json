@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:01:32.267514+00:00",
+  "generatedAt": "2026-12-02T23:26:00.795602+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 46,
   "items": [
+    {
+      "id": "e7398d2446d88f07c83bc277d526ecb80e4b5c233c2d94247bbd8d2c82174077",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "Comments",
+      "publishedAt": "2026-12-02T21:26:00+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "200523ad9b3342c1341a7868d154b5b7f1228983c4e96086d76f837cf3a670d1",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
@@ -45,10 +55,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "a106ffe50f1033c4cfc63fedcfeaa93ce9f498a50f4c571194f1fcc235d842ad",
+      "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+      "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+      "summary": "35 points · 8 comments on Hacker News",
+      "publishedAt": "2026-12-02T18:33:38+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "3dcb6ae8df635177e9864ae05997d2a42bea82dcda0d321713785fd943d56be9",
-      "title": "AI Adoption Is an Org Design Problem",
+      "title": "AI adoption is an org design problem",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "summary": "49 points · 27 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-02T18:22:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +78,7 @@
       "id": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
       "title": "The end of freelance web development",
       "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "summary": "190 points · 164 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-02T18:00:41+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -68,7 +88,7 @@
       "id": "8914fd3ef0b5b92c874419157f705bb1424db4245a5b2a98d18db9763039e5a6",
       "title": "Gemini 4 Live and Gemini 4 Live Translate",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-      "summary": "107 points · 17 comments on Hacker News",
+      "summary": "115 points · 19 comments on Hacker News",
       "publishedAt": "2026-12-02T17:13:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,28 +118,8 @@
       "id": "c696bb3104ceae1918c06797f76e2fa1164e6718b14933017dad3ede6a129c72",
       "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
       "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-      "summary": "45 points · 3 comments on Hacker News",
+      "summary": "47 points · 3 comments on Hacker News",
       "publishedAt": "2026-12-02T16:23:29+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a37000d98b4a5629804409082e23cb818ea6692b823212f22ee82e3db2ae3355",
-      "title": "SubQSavant: 4M Context Window LLM",
-      "url": "https://subq.ai/",
-      "summary": "37 points · 9 comments on Hacker News",
-      "publishedAt": "2026-12-02T16:21:27+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "62473773bf6914bccd6f003c891a05295835770b31590c9526ef524f79bc7a45",
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "summary": "137 points · 164 comments on Hacker News",
-      "publishedAt": "2026-12-02T16:04:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -165,6 +165,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "publishedAt": "2026-12-02T01:05:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -172,6 +182,16 @@
       "publishedAt": "2026-12-02T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "summary": "",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -425,16 +445,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "summary": "",
-      "publishedAt": "2026-11-30T16:17:39+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
@@ -463,21 +473,11 @@
       "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
-    },
-    {
-      "id": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T10:22:07.436589+00:00",
+    "generatedAt": "2026-12-02T22:37:56.486645+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1604,12 +1604,16 @@
           {
             "date": "2026-12-01",
             "value": 6.0606
+          },
+          {
+            "date": "2026-12-02",
+            "value": 6.0715
           }
         ],
-        "value": 6.0606,
-        "period": "2026-12-01",
-        "retrievedAt": "2026-12-01T16:21:46.388381+00:00",
-        "stale": true
+        "value": 6.0715,
+        "period": "2026-12-02",
+        "retrievedAt": "2026-12-02T22:37:56.486609+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2736,12 +2740,16 @@
           {
             "date": "2026-12-01",
             "value": 11.196
+          },
+          {
+            "date": "2026-12-02",
+            "value": 11.228
           }
         ],
-        "value": 11.196,
-        "period": "2026-12-01",
-        "retrievedAt": "2026-12-01T16:21:46.388401+00:00",
-        "stale": true
+        "value": 11.228,
+        "period": "2026-12-02",
+        "retrievedAt": "2026-12-02T22:37:56.486638+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -3868,12 +3876,16 @@
           {
             "date": "2026-12-01",
             "value": 1.0907
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.0856
           }
         ],
-        "value": 1.0907,
-        "period": "2026-12-01",
-        "retrievedAt": "2026-12-01T16:21:46.388403+00:00",
-        "stale": true
+        "value": 1.0856,
+        "period": "2026-12-02",
+        "retrievedAt": "2026-12-02T22:37:56.486645+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
