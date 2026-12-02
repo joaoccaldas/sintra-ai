@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:54:10.057727+00:00",
+  "generatedAt": "2026-12-02T21:01:32.267514+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,26 @@
   "itemCount": 46,
   "items": [
     {
+      "id": "200523ad9b3342c1341a7868d154b5b7f1228983c4e96086d76f837cf3a670d1",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "publishedAt": "2026-12-02T20:46:53+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "d93486b9c69741251e2377aa25f425cf0058df3059b73ac60d32c0a418b838e6",
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
@@ -25,10 +45,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "3dcb6ae8df635177e9864ae05997d2a42bea82dcda0d321713785fd943d56be9",
+      "title": "AI Adoption Is an Org Design Problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "49 points · 27 comments on Hacker News",
+      "publishedAt": "2026-12-02T18:22:32+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
       "title": "The end of freelance web development",
       "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "summary": "Comments",
+      "summary": "190 points · 164 comments on Hacker News",
       "publishedAt": "2026-12-02T18:00:41+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -38,7 +68,7 @@
       "id": "8914fd3ef0b5b92c874419157f705bb1424db4245a5b2a98d18db9763039e5a6",
       "title": "Gemini 4 Live and Gemini 4 Live Translate",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-      "summary": "Comments",
+      "summary": "107 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-02T17:13:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -75,10 +105,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "a37000d98b4a5629804409082e23cb818ea6692b823212f22ee82e3db2ae3355",
+      "title": "SubQSavant: 4M Context Window LLM",
+      "url": "https://subq.ai/",
+      "summary": "37 points · 9 comments on Hacker News",
+      "publishedAt": "2026-12-02T16:21:27+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "62473773bf6914bccd6f003c891a05295835770b31590c9526ef524f79bc7a45",
       "title": "AI 'prepping' for the medium term",
       "url": "https://anil.recoil.org/notes/ai-prepping",
-      "summary": "Comments",
+      "summary": "137 points · 164 comments on Hacker News",
       "publishedAt": "2026-12-02T16:04:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -115,41 +155,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "9a9ec8024826b4f18f493049c8f1cd704e507cb07573554bf95f83bbdba73654",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "summary": "173 points · 161 comments on Hacker News",
-      "publishedAt": "2026-12-02T14:48:05+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "d0f803352d4b5c46ae6ab5543419ea35a9cb66b5eed50db9ad0405c778a9689b",
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
       "publishedAt": "2026-12-02T14:35:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
-      "summary": "439 points · 623 comments on Hacker News",
-      "publishedAt": "2026-12-02T14:34:39+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9c24255ea816555a17917e9c9ed747883289b4c4e4658acd101beb0029d7043d",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "publishedAt": "2026-12-02T14:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -461,16 +471,6 @@
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "publishedAt": "2026-11-30T00:00:00+00:00",
       "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a7a0adf7d6c734e350c9ea11283c0fe8c513cc2bb1d3bcd56555bd53c3f8d9a6",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "publishedAt": "2026-11-24T16:00:00+00:00",
-      "source": "Google AI",
       "category": "Labs",
       "color": "#5B48D9"
     }
