@@ -7,16 +7,133 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 01:19:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:24:55 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[Google expands its tools for publishers as search traffic dries up]]></title>
-    <description><![CDATA[Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.]]></description>
-    <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up</guid>
+    <title><![CDATA[Large CSV imports in Datasette (Datasette Advent Day 1)]]></title>
+    <description><![CDATA[Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: ev]]></description>
+    <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[The unfolding Jensen Huang scandal: a timeline]]></title>
+    <description><![CDATA[Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.]]></description>
+    <link>https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[You can now use Claude by talking to your Apple Watch]]></title>
+    <description><![CDATA[A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.]]></description>
+    <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette 1.0a46]]></title>
+    <description><![CDATA[Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one]]></description>
+    <link>https://simonwillison.net/2026/Dec/1/datasette-2</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/datasette-2</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[ty 1.0]]></title>
+    <description><![CDATA[ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for production use". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migra]]></description>
+    <link>https://simonwillison.net/2026/Dec/1/ty</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/ty</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[SpaceX is planning to launch $19 billion of chips into space every year]]></title>
+    <description><![CDATA[SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.]]></description>
+    <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder]]></title>
+    <description><![CDATA[Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.]]></description>
+    <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[There’s a lot of open-source robotics data all of a sudden]]></title>
+    <description><![CDATA[One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.]]></description>
+    <link>https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AT Protocol: The Spaces Public Beta is Now Live]]></title>
+    <description><![CDATA[AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). T]]></description>
+    <link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/at-protocol-spaces</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[SpaceX wants to power Starmind data center by skirting major source air pollution regulations]]></title>
+    <description><![CDATA[SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.]]></description>
+    <link>https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[CellGemma: Predicting cell responses to help accelerate cancer research]]></title>
+    <description><![CDATA[Google DeepMind — Labs]]></description>
+    <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Accurate scientific data curation and citation verification with Google Antigravity]]></title>
+    <description><![CDATA[New Scientific Literature customizations to turn papers into datasets and verified manuscripts.]]></description>
+    <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI and AWS expand partnership at re:Invent]]></title>
+    <description><![CDATA[OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.]]></description>
+    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+    <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Quoting Josh Dunsterville]]></title>
+    <description><![CDATA[Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding t]]></description>
+    <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/josh-dunsterville</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
   </item>
 
   <item>
@@ -38,15 +155,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Huang defends China chip strategy, denies national security violations]]></title>
-    <description><![CDATA[Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.]]></description>
-    <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Building the next cognitive network]]></title>
     <description><![CDATA[For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads]]></description>
     <link>https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network</link>
@@ -56,120 +164,12 @@
   </item>
 
   <item>
-    <title><![CDATA[FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome]]></title>
-    <description><![CDATA[The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.]]></description>
-    <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AWS is making Anthropic Claude available on-premises for the first time]]></title>
-    <description><![CDATA[By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.]]></description>
-    <link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Securing the enterprise with AI detection and response]]></title>
     <description><![CDATA[A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one]]></description>
     <link>https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response</link>
     <guid isPermaLink="true">https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Raising the stakes for enterprise networks with AI modernization]]></title>
-    <description><![CDATA[Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an es]]></description>
-    <link>https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Anthropic’s bombshell cryptography breakthrough is kind of fine, actually]]></title>
-    <description><![CDATA[Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researche]]></description>
-    <link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[India leads Soket’s $27M round after VCs balked at its AI model ambitions]]></title>
-    <description><![CDATA[Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.]]></description>
-    <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst]]></title>
-    <description><![CDATA[Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.]]></description>
-    <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[State of Open Source on Hugging Face: Fall 2026]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Week Progress]]></title>
-    <description><![CDATA[Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I buil]]></description>
-    <link>https://simonwillison.net/2026/Nov/30/week-progress</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Nov/30/week-progress</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI has helped crack the No. 1 problem in math. What now?]]></title>
-    <description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge]]></description>
-    <link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How agents are reshaping software engineering]]></title>
-    <description><![CDATA[Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.]]></description>
-    <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Here’s what you need to know about AI’s potential threat to encryption]]></title>
-    <description><![CDATA[MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthroug]]></description>
-    <link>https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing Olmicro: Small, efficient hybrid models built in the open]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/allenai/olmicro</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
   </item>
 
   <item>
