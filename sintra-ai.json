@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:45:48.459518+00:00",
+  "generatedAt": "2026-12-02T19:54:10.057727+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,38 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 48,
+  "itemCount": 46,
   "items": [
+    {
+      "id": "d93486b9c69741251e2377aa25f425cf0058df3059b73ac60d32c0a418b838e6",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "publishedAt": "2026-12-02T19:29:16+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "summary": "Comments",
+      "publishedAt": "2026-12-02T18:00:41+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8914fd3ef0b5b92c874419157f705bb1424db4245a5b2a98d18db9763039e5a6",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "summary": "Comments",
+      "publishedAt": "2026-12-02T17:13:01+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "fe060be6bd696d06fde6002fa2f8054a12216be56a92856537a1896348fc1ac1",
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -28,15 +58,25 @@
       "id": "53967b6ffc13e489aea343f62a8de28aec4d245a9e1125c035901527647616b4",
       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
       "publishedAt": "2026-12-02T16:55:23+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
     },
     {
+      "id": "c696bb3104ceae1918c06797f76e2fa1164e6718b14933017dad3ede6a129c72",
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+      "summary": "45 points · 3 comments on Hacker News",
+      "publishedAt": "2026-12-02T16:23:29+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "62473773bf6914bccd6f003c891a05295835770b31590c9526ef524f79bc7a45",
-      "title": "AI 'Prepping' for the Medium Term",
+      "title": "AI 'prepping' for the medium term",
       "url": "https://anil.recoil.org/notes/ai-prepping",
       "summary": "Comments",
       "publishedAt": "2026-12-02T16:04:33+00:00",
@@ -78,7 +118,7 @@
       "id": "9a9ec8024826b4f18f493049c8f1cd704e507cb07573554bf95f83bbdba73654",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "summary": "Comments",
+      "summary": "173 points · 161 comments on Hacker News",
       "publishedAt": "2026-12-02T14:48:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +138,7 @@
       "id": "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
       "title": "Objections to \"AI\"",
       "url": "https://eugenrochko.com/robots",
-      "summary": "Comments",
+      "summary": "439 points · 623 comments on Hacker News",
       "publishedAt": "2026-12-02T14:34:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -112,36 +152,6 @@
       "publishedAt": "2026-12-02T14:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8d3ef52e32eb442e59e82dbc834a61f855365695277984ec80b991026c04bf46",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "publishedAt": "2026-12-02T13:01:50+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7741a74a0ba64348aa6e27f4ddffd95c30cf8bf03518cb569c8d0f2f6a59fe57",
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-      "summary": "Comments",
-      "publishedAt": "2026-12-02T11:52:13+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "summary": "Comments",
-      "publishedAt": "2026-12-02T01:56:11+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -182,16 +192,6 @@
       "publishedAt": "2026-12-01T21:53:09+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "14608c7b8cfaf2ca60f29395dc9b918e9158841dc28f21d6d3a0bed95e655590",
-      "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general",
-      "summary": "48 points · 5 comments on Hacker News",
-      "publishedAt": "2026-12-01T21:20:50+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -471,26 +471,6 @@
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "publishedAt": "2026-11-24T16:00:00+00:00",
       "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "616293296550946fa78f0e19ab2c464c501f2e1f6e0b1ba1716bfe4b1f96cb5a",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "publishedAt": "2026-11-24T13:07:53+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ac2f786b30f6d45772c42167559dc1dfd027b2c713b30efaaeedeee5585de3fa",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "publishedAt": "2026-11-24T13:00:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     }
