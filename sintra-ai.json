@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:50:36.141090+00:00",
+  "generatedAt": "2026-12-03T20:46:47.590709+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,28 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 47,
+  "itemCount": 48,
   "items": [
+    {
+      "id": "954a5cab6888cd47b95a830c3222c1b7a6fac3a08d7e98ce76133224a03dfc2e",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "publishedAt": "2026-12-03T19:59:55+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "29eed7593d93fa8426fab5aec1f450021c137606c70b137165377537fe904c97",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "publishedAt": "2026-12-03T19:52:11+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -22,6 +42,16 @@
       "publishedAt": "2026-12-03T18:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "summary": "80 points · 61 comments on Hacker News",
+      "publishedAt": "2026-12-03T17:59:50+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -85,33 +115,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "27c75adeb8cb300222765be9144b6166f97fbe8227eb59427c7388b58777b968",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "publishedAt": "2026-12-03T15:17:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "e0229bb7031348db897dae02ab180efc261f5a8d3b22df8e77ce15d420a7b769",
       "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
       "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669",
-      "summary": "34 points · 13 comments on Hacker News",
+      "summary": "38 points · 15 comments on Hacker News",
       "publishedAt": "2026-12-03T14:56:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "368912ce04ef6d830d7c10b21aedf9fef90800608b9924cd12009117802a7a40",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "publishedAt": "2026-12-03T14:20:33+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -145,6 +155,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "f72d1d409366001528230d6164e7e9f0bd3e202e04acb7ebe55cb5486d906bc1",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "fa27759fa4a0de698da6fc3261dd4be59c168e0febae49ef3bfacc790ff5494c",
       "title": "Rethinking governance for AI at scale",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
@@ -175,6 +195,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "2f13771013b3b2cb4311bd0b6273b7c212c9f768cc378abdc7bbfadd2efc2d76",
       "title": "Quoting Matthew Prince",
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
@@ -198,18 +228,8 @@
       "id": "69c4beb7bea169e7daaf89139b185420e6d4605ea379df8c1e8903ca9fd9b63a",
       "title": "Sanders Declares a National Emergency on AI",
       "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
-      "summary": "55 points · 45 comments on Hacker News",
+      "summary": "56 points · 45 comments on Hacker News",
       "publishedAt": "2026-12-03T01:34:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8a890e0dc2ba0dcea592465ebcbf6f8af2082488d7b7d1f08c00feec13c3c099",
-      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-      "summary": "48 points · 22 comments on Hacker News",
-      "publishedAt": "2026-12-03T00:23:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -280,16 +300,6 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "publishedAt": "2026-12-02T08:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "publishedAt": "2026-12-02T01:05:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
