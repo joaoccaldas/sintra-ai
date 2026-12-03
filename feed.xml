@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 19:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:47:36 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[The most important indicator in AI hasn’t turned red yet]]></title>
+    <description><![CDATA[Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.]]></description>
+    <link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling]]></title>
+    <description><![CDATA[Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.]]></description>
+    <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Introducing mid-conversation instructions in the Gemini API]]></title>
@@ -65,24 +83,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Dew’s new web browser is an Arc alternative with AI agents]]></title>
-    <description><![CDATA[Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.]]></description>
-    <link>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Amid reorganization, Automattic buys an AI design tool for WordPress]]></title>
-    <description><![CDATA[Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.]]></description>
-    <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Intuit and OpenAI build NightFalcon to secure complex workflows]]></title>
     <description><![CDATA[NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.]]></description>
     <link>https://openai.com/business/customer-stories/intuit</link>
@@ -101,6 +101,15 @@
   </item>
 
   <item>
+    <title><![CDATA[3 Gemini holiday trends — and prompts to try]]></title>
+    <description><![CDATA[See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.]]></description>
+    <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
+  </item>
+
+  <item>
     <title><![CDATA[Rethinking governance for AI at scale]]></title>
     <description><![CDATA[The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational con]]></description>
     <link>https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale</link>
@@ -114,6 +123,15 @@
     <description><![CDATA[We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.]]></description>
     <link>https://openai.com/index/how-we-measure-alignment</link>
     <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Pillsbury is rethinking access to its collective legal knowledge]]></title>
+    <description><![CDATA[Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.]]></description>
+    <link>https://openai.com/business/customer-stories/pillsbury</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/pillsbury</guid>
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
   </item>
@@ -152,24 +170,6 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[The demand for frontier intelligence]]></title>
-    <description><![CDATA[OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.]]></description>
-    <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-    <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How Leave a Nest’s CIO caught an outdated slide with his dot]]></title>
-    <description><![CDATA[The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.]]></description>
-    <link>https://openai.com/business/customer-stories/leave-a-nest</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/leave-a-nest</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
   </item>
 
   <item>
