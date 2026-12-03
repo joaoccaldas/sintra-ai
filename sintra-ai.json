@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:06:22.564307+00:00",
+  "generatedAt": "2026-12-03T17:19:46.985578+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,26 @@
   "itemCount": 46,
   "items": [
     {
+      "id": "47c21b4c33ee9ca78e1e8a942e957c697efd6c077d0704fc729815e4cfa8bf1e",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "publishedAt": "2026-12-03T16:40:08+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c16eeda0ca66cec8a294ceaf90fec3d44e11ca24940b96ef89ebf1708c387e6c",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "publishedAt": "2026-12-03T16:27:49+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -22,6 +42,16 @@
       "publishedAt": "2026-12-03T15:55:32+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
+      "title": "Introducing MiniMax M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "Comments",
+      "publishedAt": "2026-12-03T15:52:34+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -128,7 +158,7 @@
       "id": "69c4beb7bea169e7daaf89139b185420e6d4605ea379df8c1e8903ca9fd9b63a",
       "title": "Sanders Declares a National Emergency on AI",
       "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
-      "summary": "53 points · 42 comments on Hacker News",
+      "summary": "53 points · 45 comments on Hacker News",
       "publishedAt": "2026-12-03T01:34:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -138,7 +168,7 @@
       "id": "8a890e0dc2ba0dcea592465ebcbf6f8af2082488d7b7d1f08c00feec13c3c099",
       "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-      "summary": "46 points · 21 comments on Hacker News",
+      "summary": "48 points · 21 comments on Hacker News",
       "publishedAt": "2026-12-03T00:23:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -168,20 +198,10 @@
       "id": "906ce61358865197f98a47b133e25792cebd83cffe3e5667465f350f5d9c7703",
       "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
       "url": "https://therightsmonster.org/",
-      "summary": "42 points · 46 comments on Hacker News",
+      "summary": "44 points · 47 comments on Hacker News",
       "publishedAt": "2026-12-02T20:55:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "200523ad9b3342c1341a7868d154b5b7f1228983c4e96086d76f837cf3a670d1",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "publishedAt": "2026-12-02T20:46:53+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -212,26 +232,6 @@
       "publishedAt": "2026-12-02T20:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d93486b9c69741251e2377aa25f425cf0058df3059b73ac60d32c0a418b838e6",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "publishedAt": "2026-12-02T19:29:16+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a106ffe50f1033c4cfc63fedcfeaa93ce9f498a50f4c571194f1fcc235d842ad",
-      "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-      "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-      "summary": "46 points · 15 comments on Hacker News",
-      "publishedAt": "2026-12-02T18:33:38+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -477,7 +477,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T22:37:56.486645+00:00",
+    "generatedAt": "2026-12-03T18:08:32.961261+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1608,12 +1608,16 @@
           {
             "date": "2026-12-02",
             "value": 6.0715
+          },
+          {
+            "date": "2026-12-03",
+            "value": 6.0878
           }
         ],
-        "value": 6.0715,
-        "period": "2026-12-02",
-        "retrievedAt": "2026-12-02T22:37:56.486609+00:00",
-        "stale": true
+        "value": 6.0878,
+        "period": "2026-12-03",
+        "retrievedAt": "2026-12-03T18:08:32.961224+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2744,12 +2748,16 @@
           {
             "date": "2026-12-02",
             "value": 11.228
+          },
+          {
+            "date": "2026-12-03",
+            "value": 11.2225
           }
         ],
-        "value": 11.228,
-        "period": "2026-12-02",
-        "retrievedAt": "2026-12-02T22:37:56.486638+00:00",
-        "stale": true
+        "value": 11.2225,
+        "period": "2026-12-03",
+        "retrievedAt": "2026-12-03T18:08:32.961253+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -3880,12 +3888,16 @@
           {
             "date": "2026-12-02",
             "value": 1.0856
+          },
+          {
+            "date": "2026-12-03",
+            "value": 1.0827
           }
         ],
-        "value": 1.0856,
-        "period": "2026-12-02",
-        "retrievedAt": "2026-12-02T22:37:56.486645+00:00",
-        "stale": true
+        "value": 1.0827,
+        "period": "2026-12-03",
+        "retrievedAt": "2026-12-03T18:08:32.961261+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
