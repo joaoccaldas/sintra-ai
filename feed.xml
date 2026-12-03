@@ -7,8 +7,44 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 06:21:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:57:24 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Amid reorganization, Automattic buys an AI design tool for WordPress]]></title>
+    <description><![CDATA[Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.]]></description>
+    <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Intuit and OpenAI build NightFalcon to secure complex workflows]]></title>
+    <description><![CDATA[NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.]]></description>
+    <link>https://openai.com/business/customer-stories/intuit</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Building for two complementary modes of AI work]]></title>
+    <description><![CDATA[To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where t]]></description>
+    <link>https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Rethinking governance for AI at scale]]></title>
+    <description><![CDATA[The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational con]]></description>
+    <link>https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
 
   <item>
     <title><![CDATA[Quoting Matthew Prince]]></title>
@@ -110,15 +146,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Instagram cracks down on undisclosed realistic AI-generated content]]></title>
-    <description><![CDATA[AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.]]></description>
-    <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/allenai/molmoweb2</link>
@@ -141,33 +168,6 @@
     <description><![CDATA[Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.]]></description>
     <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
     <guid isPermaLink="true">https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots]]></title>
-    <description><![CDATA[OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.]]></description>
-    <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-    <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Bringing dots to more people in ChatGPT]]></title>
-    <description><![CDATA[Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.]]></description>
-    <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-    <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How GoDaddy brings OpenAI Daybreak into everyday security work]]></title>
-    <description><![CDATA[GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.]]></description>
-    <link>https://openai.com/business/customer-stories/godaddy</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/godaddy</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
   </item>
