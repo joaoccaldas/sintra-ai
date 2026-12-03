@@ -7,12 +7,84 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 19:54:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:21:14 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
+    <title><![CDATA[Quoting Matthew Prince]]></title>
+    <description><![CDATA[Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — M]]></description>
+    <link>https://simonwillison.net/2026/Dec/3/matthew-prince</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI reverses Cursor cutoff after new deal with SpaceX]]></title>
+    <description><![CDATA[Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.]]></description>
+    <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Datasette Charts: Datasette Advent Day 2]]></title>
+    <description><![CDATA[Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore the]]></description>
+    <link>https://simonwillison.net/2026/Dec/2/datasette-charts</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette-charts</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’]]></title>
+    <description><![CDATA[The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.]]></description>
+    <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette 1.0a47]]></title>
+    <description><![CDATA[Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are show]]></description>
+    <link>https://simonwillison.net/2026/Dec/2/datasette</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[The demand for frontier intelligence]]></title>
+    <description><![CDATA[OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.]]></description>
+    <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+    <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[How Leave a Nest’s CIO caught an outdated slide with his dot]]></title>
+    <description><![CDATA[The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.]]></description>
+    <link>https://openai.com/business/customer-stories/leave-a-nest</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/leave-a-nest</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
     <title><![CDATA[Perplexity caught an autonomous AI hacker trying to steal tokens]]></title>
-    <description><![CDATA[The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.]]></description>
+    <description><![CDATA[The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.]]></description>
     <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
@@ -65,21 +137,21 @@
   </item>
 
   <item>
-    <title><![CDATA[OpenAI rolls out Dots agent to ChatGPT Plus]]></title>
-    <description><![CDATA[OpenAI is also updating ChatGPT mobile app's design with a tab for dots]]></description>
-    <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus</guid>
+    <title><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
+    <description><![CDATA[Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.]]></description>
+    <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
+    <guid isPermaLink="true">https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
+    <category>OpenAI</category>
   </item>
 
   <item>
-    <title><![CDATA[AWS is making Anthropic Claude available on-premises for the first time]]></title>
-    <description><![CDATA[By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.]]></description>
-    <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</guid>
+    <title><![CDATA[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots]]></title>
+    <description><![CDATA[OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.]]></description>
+    <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+    <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -92,84 +164,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Large CSV imports in Datasette (Datasette Advent Day 1)]]></title>
-    <description><![CDATA[Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: ev]]></description>
-    <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette 1.0a46]]></title>
-    <description><![CDATA[Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one]]></description>
-    <link>https://simonwillison.net/2026/Dec/1/datasette-2</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/datasette-2</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[ty 1.0]]></title>
-    <description><![CDATA[ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for production use". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migra]]></description>
-    <link>https://simonwillison.net/2026/Dec/1/ty</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/ty</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AT Protocol: The Spaces Public Beta is Now Live]]></title>
-    <description><![CDATA[AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). T]]></description>
-    <link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/at-protocol-spaces</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[CellGemma: Predicting cell responses to help accelerate cancer research]]></title>
-    <description><![CDATA[Google DeepMind — Labs]]></description>
-    <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</link>
-    <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google DeepMind</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Accurate scientific data curation and citation verification with Google Antigravity]]></title>
-    <description><![CDATA[New Scientific Literature customizations to turn papers into datasets and verified manuscripts.]]></description>
-    <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</link>
-    <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google DeepMind</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI and AWS expand partnership at re:Invent]]></title>
-    <description><![CDATA[OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.]]></description>
-    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-    <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[How GoDaddy brings OpenAI Daybreak into everyday security work]]></title>
+    <description><![CDATA[GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.]]></description>
+    <link>https://openai.com/business/customer-stories/godaddy</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/godaddy</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Josh Dunsterville]]></title>
-    <description><![CDATA[Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding t]]></description>
-    <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/josh-dunsterville</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
   </item>
 
   <item>
