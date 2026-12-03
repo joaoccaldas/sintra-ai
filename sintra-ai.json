@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:56:32.594393+00:00",
+  "generatedAt": "2026-12-03T16:06:22.564307+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,36 @@
   ],
   "itemCount": 46,
   "items": [
+    {
+      "id": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:55:32+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b40d859905b8dd26f79213c68eeb6ee761bfc5cdb15cac10b498f37cdf4e8eca",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "publishedAt": "2026-12-03T15:48:02+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "27c75adeb8cb300222765be9144b6166f97fbe8227eb59427c7388b58777b968",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "publishedAt": "2026-12-03T15:17:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "368912ce04ef6d830d7c10b21aedf9fef90800608b9924cd12009117802a7a40",
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -205,26 +235,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "fe060be6bd696d06fde6002fa2f8054a12216be56a92856537a1896348fc1ac1",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "publishedAt": "2026-12-02T17:02:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "53967b6ffc13e489aea343f62a8de28aec4d245a9e1125c035901527647616b4",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "publishedAt": "2026-12-02T16:55:23+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
@@ -340,16 +350,6 @@
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "summary": "",
       "publishedAt": "2026-12-01T15:56:55+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:50:26+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
       "color": "#5B48D9"
