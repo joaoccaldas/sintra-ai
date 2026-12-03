@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:19:46.985578+00:00",
+  "generatedAt": "2026-12-03T18:50:36.141090+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,28 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 46,
+  "itemCount": 47,
   "items": [
+    {
+      "id": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "991d19fe20c17a4341309969c07e91bf653d912c545275bed4da508059ad1dd4",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "publishedAt": "2026-12-03T17:36:34+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "47c21b4c33ee9ca78e1e8a942e957c697efd6c077d0704fc729815e4cfa8bf1e",
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
@@ -75,6 +95,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "e0229bb7031348db897dae02ab180efc261f5a8d3b22df8e77ce15d420a7b769",
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669",
+      "summary": "34 points · 13 comments on Hacker News",
+      "publishedAt": "2026-12-03T14:56:10+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "368912ce04ef6d830d7c10b21aedf9fef90800608b9924cd12009117802a7a40",
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
@@ -82,6 +112,16 @@
       "publishedAt": "2026-12-03T14:20:33+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1ccb733e36ad74d305461c25ebeba9ad4f631a3b42bd1c93b268d2f49c2c7044",
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "summary": "Comments",
+      "publishedAt": "2026-12-03T14:02:25+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -115,6 +155,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "publishedAt": "2026-12-03T12:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "b4caaa5207b305ad955ed5df55eb7952542ce4f1bb22e480dfb816d4379b698f",
       "title": "Anatomy of an AI Kill Chain",
       "url": "https://ai-killchain.airwars.org/",
@@ -145,20 +195,10 @@
       "color": "#5B48D9"
     },
     {
-      "id": "60a845487ad36ce453e4f364213b6176f391728876ba61390f28592d4cb60c0c",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "publishedAt": "2026-12-03T02:10:36+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "69c4beb7bea169e7daaf89139b185420e6d4605ea379df8c1e8903ca9fd9b63a",
       "title": "Sanders Declares a National Emergency on AI",
       "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
-      "summary": "53 points · 45 comments on Hacker News",
+      "summary": "55 points · 45 comments on Hacker News",
       "publishedAt": "2026-12-03T01:34:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -168,7 +208,7 @@
       "id": "8a890e0dc2ba0dcea592465ebcbf6f8af2082488d7b7d1f08c00feec13c3c099",
       "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-      "summary": "48 points · 21 comments on Hacker News",
+      "summary": "48 points · 22 comments on Hacker News",
       "publishedAt": "2026-12-03T00:23:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -182,26 +222,6 @@
       "publishedAt": "2026-12-02T23:59:03+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e7398d2446d88f07c83bc277d526ecb80e4b5c233c2d94247bbd8d2c82174077",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "summary": "Comments",
-      "publishedAt": "2026-12-02T21:26:00+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "906ce61358865197f98a47b133e25792cebd83cffe3e5667465f350f5d9c7703",
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "url": "https://therightsmonster.org/",
-      "summary": "44 points · 47 comments on Hacker News",
-      "publishedAt": "2026-12-02T20:55:39+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -270,16 +290,6 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "publishedAt": "2026-12-02T01:05:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
