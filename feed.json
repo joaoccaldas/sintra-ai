@@ -7,6 +7,46 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "content_text": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "tags": [
+        "Google AI",
+        "Google AI",
+        "Labs",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "content_text": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
       "id": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
@@ -187,6 +227,26 @@
       ]
     },
     {
+      "id": "https://openai.com/index/how-we-measure-alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "content_text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-03T00:00:00.000Z",
+      "tags": [
+        "OpenAI",
+        "OpenAI",
+        "Labs",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/3/matthew-prince",
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
       "title": "Quoting Matthew Prince",
@@ -223,26 +283,6 @@
         "Hugging Face",
         "Hugging Face",
         "Open Source",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "content_text": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-03T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
         "Live"
       ]
     },
@@ -323,46 +363,6 @@
         "OpenAI",
         "OpenAI",
         "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/molmoweb2",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "content_text": "Hugging Face — Open Source",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-02T00:00:00.000Z",
-      "tags": [
-        "Hugging Face",
-        "Hugging Face",
-        "Open Source",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "content_text": "Hugging Face — Open Source",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-02T00:00:00.000Z",
-      "tags": [
-        "Hugging Face",
-        "Hugging Face",
-        "Open Source",
         "Live"
       ]
     },

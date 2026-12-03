@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 18:24:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:39:04 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Introducing mid-conversation instructions in the Gemini API]]></title>
+    <description><![CDATA[Update system instructions and tools mid-conversation while preserving your prompt cache.]]></description>
+    <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[‘The board did not ask me to leave,’ Jensen Huang says]]></title>
+    <description><![CDATA[Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.]]></description>
+    <link>https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Huang explains why Nvidia banned Megaspeed in June 2025]]></title>
@@ -92,6 +110,15 @@
   </item>
 
   <item>
+    <title><![CDATA[How we measure alignment]]></title>
+    <description><![CDATA[We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.]]></description>
+    <link>https://openai.com/index/how-we-measure-alignment</link>
+    <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
     <title><![CDATA[Quoting Matthew Prince]]></title>
     <description><![CDATA[Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — M]]></description>
     <link>https://simonwillison.net/2026/Dec/3/matthew-prince</link>
@@ -107,15 +134,6 @@
     <guid isPermaLink="true">https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI reverses Cursor cutoff after new deal with SpaceX]]></title>
-    <description><![CDATA[Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.]]></description>
-    <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
   </item>
 
   <item>
@@ -152,24 +170,6 @@
     <guid isPermaLink="true">https://openai.com/business/customer-stories/leave-a-nest</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmoweb2</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[EVA-Bench Goes Multilingual: What English Scores Don't Tell You]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
   </item>
 
   <item>
