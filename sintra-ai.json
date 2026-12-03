@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:26:00.795602+00:00",
+  "generatedAt": "2026-12-03T06:20:24.395892+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,66 @@
   "itemCount": 46,
   "items": [
     {
+      "id": "2f13771013b3b2cb4311bd0b6273b7c212c9f768cc378abdc7bbfadd2efc2d76",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — M",
+      "publishedAt": "2026-12-03T05:06:41+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:01:31+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "60a845487ad36ce453e4f364213b6176f391728876ba61390f28592d4cb60c0c",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "publishedAt": "2026-12-03T02:10:36+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "69c4beb7bea169e7daaf89139b185420e6d4605ea379df8c1e8903ca9fd9b63a",
+      "title": "Sanders Declares a National Emergency on AI",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
+      "summary": "43 points · 30 comments on Hacker News",
+      "publishedAt": "2026-12-03T01:34:12+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8a890e0dc2ba0dcea592465ebcbf6f8af2082488d7b7d1f08c00feec13c3c099",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "summary": "33 points · 15 comments on Hacker News",
+      "publishedAt": "2026-12-03T00:23:12+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "675c26ded30521bf3dd332812c6444902b1b97d29dbd02f4a25ddb28505675da",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore the",
+      "publishedAt": "2026-12-02T23:59:03+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "e7398d2446d88f07c83bc277d526ecb80e4b5c233c2d94247bbd8d2c82174077",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -25,13 +85,33 @@
       "color": "#5B48D9"
     },
     {
+      "id": "906ce61358865197f98a47b133e25792cebd83cffe3e5667465f350f5d9c7703",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "summary": "37 points · 42 comments on Hacker News",
+      "publishedAt": "2026-12-02T20:55:39+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "200523ad9b3342c1341a7868d154b5b7f1228983c4e96086d76f837cf3a670d1",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "publishedAt": "2026-12-02T20:46:53+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9fcc5748ec26c1b3bba2513b6625c7eac7243fa156cd87591d912a60cc5ba2b3",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are show",
+      "publishedAt": "2026-12-02T20:09:05+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -45,10 +125,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "d93486b9c69741251e2377aa25f425cf0058df3059b73ac60d32c0a418b838e6",
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       "publishedAt": "2026-12-02T19:29:16+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -58,7 +148,7 @@
       "id": "a106ffe50f1033c4cfc63fedcfeaa93ce9f498a50f4c571194f1fcc235d842ad",
       "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
       "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-      "summary": "35 points · 8 comments on Hacker News",
+      "summary": "42 points · 13 comments on Hacker News",
       "publishedAt": "2026-12-02T18:33:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -68,28 +158,8 @@
       "id": "3dcb6ae8df635177e9864ae05997d2a42bea82dcda0d321713785fd943d56be9",
       "title": "AI adoption is an org design problem",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "summary": "Comments",
+      "summary": "146 points · 121 comments on Hacker News",
       "publishedAt": "2026-12-02T18:22:32+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "summary": "Comments",
-      "publishedAt": "2026-12-02T18:00:41+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8914fd3ef0b5b92c874419157f705bb1424db4245a5b2a98d18db9763039e5a6",
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-      "summary": "115 points · 19 comments on Hacker News",
-      "publishedAt": "2026-12-02T17:13:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -112,16 +182,6 @@
       "publishedAt": "2026-12-02T16:55:23+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c696bb3104ceae1918c06797f76e2fa1164e6718b14933017dad3ede6a129c72",
-      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-      "summary": "47 points · 3 comments on Hacker News",
-      "publishedAt": "2026-12-02T16:23:29+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -155,13 +215,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "d0f803352d4b5c46ae6ab5543419ea35a9cb66b5eed50db9ad0405c778a9689b",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "publishedAt": "2026-12-02T14:35:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -179,6 +239,16 @@
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "29451cfad35c65c6713a33b409421b06941857224277c024a75bdcf8b6cb0593",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "publishedAt": "2026-12-02T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
@@ -225,16 +295,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "0d7d2ed84f91dc41f3362493e163b59c29239b75beb7385431387e5f3c2a4d07",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). T",
-      "publishedAt": "2026-12-01T20:48:54+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
@@ -252,26 +312,6 @@
       "publishedAt": "2026-12-01T16:58:29+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-01T16:30:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "40767f2242060206ad4db80486644705d7f22f3978b7b0f8b363f3366668c33a",
-      "title": "Quoting Josh Dunsterville",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
-      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding t",
-      "publishedAt": "2026-12-01T16:10:18+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -395,26 +435,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "237a347245eb66050799fd91123dd2cfce03d788a82ba0140c763627fa2e9126",
-      "title": "datasette 1.0a45",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette",
-      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . He",
-      "publishedAt": "2026-12-01T00:04:32+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "summary": "",
-      "publishedAt": "2026-11-30T22:15:02+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7c1321a2c59ac1a5299becb3ec0212ca9bf60af3d06985995ed57174f2f5ac5c",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
@@ -451,26 +471,6 @@
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "publishedAt": "2026-11-30T15:00:00+00:00",
       "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     }
@@ -1613,7 +1613,7 @@
         "value": 6.0715,
         "period": "2026-12-02",
         "retrievedAt": "2026-12-02T22:37:56.486609+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2749,7 +2749,7 @@
         "value": 11.228,
         "period": "2026-12-02",
         "retrievedAt": "2026-12-02T22:37:56.486638+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -3885,7 +3885,7 @@
         "value": 1.0856,
         "period": "2026-12-02",
         "retrievedAt": "2026-12-02T22:37:56.486645+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
