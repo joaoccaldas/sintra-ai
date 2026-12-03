@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:46:47.590709+00:00",
+  "generatedAt": "2026-12-03T21:53:53.805462+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 48,
   "items": [
+    {
+      "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+      "summary": "Comments",
+      "publishedAt": "2026-12-03T20:58:47+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "954a5cab6888cd47b95a830c3222c1b7a6fac3a08d7e98ce76133224a03dfc2e",
       "title": "The most important indicator in AI hasn’t turned red yet",
@@ -35,6 +45,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "797f46c0549979bcee108675f05e59082a48b88eae38a13b8e3807a4c0da2040",
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "summary": "Comments",
+      "publishedAt": "2026-12-03T18:30:20+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -48,7 +68,7 @@
       "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "summary": "80 points · 61 comments on Hacker News",
+      "summary": "91 points · 74 comments on Hacker News",
       "publishedAt": "2026-12-03T17:59:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -96,7 +116,7 @@
     },
     {
       "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
-      "title": "Introducing MiniMax M4",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "summary": "Comments",
       "publishedAt": "2026-12-03T15:52:34+00:00",
@@ -118,7 +138,7 @@
       "id": "e0229bb7031348db897dae02ab180efc261f5a8d3b22df8e77ce15d420a7b769",
       "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
       "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669",
-      "summary": "38 points · 15 comments on Hacker News",
+      "summary": "39 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-03T14:56:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -185,16 +205,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b4caaa5207b305ad955ed5df55eb7952542ce4f1bb22e480dfb816d4379b698f",
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org/",
-      "summary": "Comments",
-      "publishedAt": "2026-12-03T08:18:38+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "url": "https://openai.com/business/customer-stories/pillsbury",
@@ -225,13 +235,63 @@
       "color": "#5B48D9"
     },
     {
-      "id": "69c4beb7bea169e7daaf89139b185420e6d4605ea379df8c1e8903ca9fd9b63a",
-      "title": "Sanders Declares a National Emergency on AI",
-      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
-      "summary": "56 points · 45 comments on Hacker News",
-      "publishedAt": "2026-12-03T01:34:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "0030578772637f40e178c6c12b5aa0089311d6c2a2f20648d82c619f8fb878f3",
+      "title": "Additive write-time verification corrects early-committed visual errors",
+      "url": "https://arxiv.org/abs/2612.04227",
+      "summary": "Authors: Chenxi He, Pietro Li\\`o · arXiv:2612.04227v1 Announce Type: new Abstract: An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or tex",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "073cb9f5b5a11f2d8aa1f461a7a1a389bbde10d72394b1fa06d5cb36f11d3d12",
+      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "url": "https://arxiv.org/abs/2612.02850",
+      "summary": "Authors: Yauhen Babakhin, Jiarui Cai, Ronay Ak, Gabriel Moreira, Vinay Raman, Oliver Holworthy, Radek Osmulski, Bo Liu, Even Oldridge · arXiv:2612.02850v1 Announce Type: new Abstract: We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of o",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "07a782914e130292221409b24732a3e5a88fb566fa52293180eab00c48272194",
+      "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+      "url": "https://arxiv.org/abs/2612.02844",
+      "summary": "Authors: Roya Pakzad, Daniel Nissani, Lauren Mushro, Claudia Flores-Saviaga, Tanas Kazlas · arXiv:2612.02844v1 Announce Type: cross Abstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. ",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "08e8e9abcc2d426962b0adb5b15e4d46ad3fd7ca7d78d863a4915b346e54c17b",
+      "title": "Scaling Past Memorization",
+      "url": "https://arxiv.org/abs/2612.03106",
+      "summary": "Authors: Bradford Levy, Humzah Merchant · arXiv:2612.03106v1 Announce Type: new Abstract: A burgeoning literature highlights that AI models exhibit look-ahead bias when evaluated on tasks involving information prior to their knowledge cutoffs. However, this li",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0dc77e5e720cf996177a655d7c2ba34a63143b8074b31dd77fdb664d1bedcc52",
+      "title": "Normative Learning with Mechanical Conscience against Emergent Risk in Distributed Collaborative Intelligence",
+      "url": "https://arxiv.org/abs/2612.03487",
+      "summary": "Authors: Munkhdegerekh Batzorig, Purevbaatar Ganbold, Kyungbin Park, Pilkong Jeong, Kangbin Yim · arXiv:2612.03487v1 Announce Type: new Abstract: Emergent properties, system-level behaviours that no component was designed to produce, arise in learning machines",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0ebc61e33958e28f140b5cdc6a2b26466b002fdc9e555566b9e6a6ca09e04498",
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "summary": "Authors: Yugesh Sarikonda · arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 sta",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -412,66 +472,6 @@
       "publishedAt": "2026-12-01T10:25:16+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "00e191709717d0356d4106081eaa347859b72e984cd98e9d850ee647d52d73d0",
-      "title": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
-      "url": "https://arxiv.org/abs/2611.36508",
-      "summary": "Authors: Arjun Sharma, Rahul Patel · arXiv:2611.36508v1 Announce Type: new Abstract: Image-quality improvements after sparse-view computed tomography (CT) reconstruction do not necessarily preserve clinically relevant pulmonary nodule measurements.We assessed ",
-      "publishedAt": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "018c0e048315c82d22debb8d11c27e93abeeba7f386c6ea456e6f8ac809bcb90",
-      "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
-      "url": "https://arxiv.org/abs/2611.36621",
-      "summary": "Authors: Megha Thukral, Yusuf Ali, Harish Haresamudram, Shruthi K. Hiremath, Katrin H\\\"ansel, Zsolt Kira, Thomas Pl\\\"otz · arXiv:2611.36621v1 Announce Type: new Abstract: Multimodal Medical Large Language Models (MedLLMs) are increasingly being explored in var",
-      "publishedAt": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "028949f0d9814bea26fe4f22378901c2d49d10a89573f55f8bfe7ffe56758115",
-      "title": "TIMA: Test-Time Internalization for Agentic Memory",
-      "url": "https://arxiv.org/abs/2611.35707",
-      "summary": "Authors: Xiaohang Sui, Yongjian Fu, Yizhe Zhao, Sheng Yue, Ju Ren · arXiv:2611.35707v1 Announce Type: new Abstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While laten",
-      "publishedAt": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "036b7d94b2040cebf3c44713dbe7a0fd48b128ef5d1535289e411b386690b232",
-      "title": "RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization",
-      "url": "https://arxiv.org/abs/2611.36162",
-      "summary": "Authors: Shuang Jin, Jinbiao Chen, Guoyun Zhang, Yue Zhao, Junyu Zhang, Guanyi Wang, Hanzhang Qin · arXiv:2611.36162v1 Announce Type: new Abstract: Robust optimization (RO) and distributionally robust optimization (DRO) help decision makers manage uncertainty,",
-      "publishedAt": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "060b4c0bc959101421bfafc1ab230f0556e60536e526e21eb8e3042acae1ae5e",
-      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
-      "url": "https://arxiv.org/abs/2611.35886",
-      "summary": "Authors: Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang · arXiv:2611.35886v1 Announce Type: new Abstract: LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction ",
-      "publishedAt": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "09127e58b4ae8fae1eff46e2c4037c40f4d1e69b94e9cb5dbddbcec4bd2adb03",
-      "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
-      "url": "https://arxiv.org/abs/2611.36690",
-      "summary": "Authors: Simon Hegelich, Habiba Sarhan, Morteza Shahrezaye, Kolja Hegelich, Ralf Schneider · arXiv:2611.36690v1 Announce Type: new Abstract: Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and s",
-      "publishedAt": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
