@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:04:43.406445+00:00",
+  "generatedAt": "2026-12-04T13:09:05.380832+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -22,6 +22,66 @@
       "publishedAt": "2026-12-04T07:24:44+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "05d33d34507b22a46ba8853f1c8e7d614e78c0ca97fa0d60afb0acc3bc1c8677",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://arxiv.org/abs/2612.05675",
+      "summary": "Authors: Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, Meiqi Guo, Huiwen Bao, Rui Liu, Yisi Liu, Hance Su, Kelin Yu, Mingtian Tan, Tianxin Wei, Guannan Qu, Xinwu Cheng, Heng Huang · arXiv:2612.05675v1 Announce Type: new Abstract: Over the past",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "087df1c4a874ab49fb675d08ba3895542310ffab42ce836e753953a2f930b6c1",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "summary": "Authors: Xiaokai Zhou, Qihang He, Keyao Ding, Zhongtao He, Yiwu Ren, Xirui Li, Yang Li, Peng Chen, James Cheng, Xiao Yan, Jiawei Jiang · arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluati",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0ecf7493c66e247e5ebd1ca0ae237e01c032524176771bf6e6e92ea3cd119abc",
+      "title": "Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play",
+      "url": "https://arxiv.org/abs/2612.05882",
+      "summary": "Authors: Mingyu Zhang, Yan Li, Yanjie Chen, Siyuan Chen, Tianxi Tan, Yuxiang Wu, Mohan Chen, Tianhao Cai, Bowen Ma, Youbin He, Kexuan Zhou, Jiaxin Li, Cewu Lu, Yong-Lu Li · arXiv:2612.05882v1 Announce Type: new Abstract: As frontier models become increasingly ",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0f9206c88c5663a5a481cd8be328ca1953e83bf6db362f4f4378b0fe01051419",
+      "title": "Qure-VL: Long-Tail Automated Radiology Report Generation",
+      "url": "https://arxiv.org/abs/2612.04873",
+      "summary": "Authors: Sahil Sahil, Janhavi Prabhu, Manoj Tadepalli · arXiv:2612.04873v1 Announce Type: new Abstract: Automated chest radiograph reporting requires broad finding coverage and control over missed and unsupported abnormalities. We present Qure-VL, a compact vi",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "10b5ed7a528e9a488f6db5364cf1b264054ffa8d2188df5df8ffab16e86b9f16",
+      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+      "url": "https://arxiv.org/abs/2612.04866",
+      "summary": "Authors: Yuze Gao, Yu Yuan · arXiv:2612.04866v1 Announce Type: new Abstract: Small ($\\leq$8B) language-model agents are cheap enough to run as the execution layer of data pipelines, calling SQL engines, table readers, and calculators. What happens when a tool ",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "120269c26b835b41221cad2258c33e7c4f4be6ef517bae210c108a955a885975",
+      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.05065",
+      "summary": "Authors: Ruiyi Yang, Du Yin, Lihuan Li, Hao Xue, Flora D. Salim · arXiv:2612.05065v1 Announce Type: new Abstract: LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires decid",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -108,7 +168,7 @@
       "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-      "summary": "248 points · 228 comments on Hacker News",
+      "summary": "252 points · 229 comments on Hacker News",
       "publishedAt": "2026-12-03T20:58:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -262,66 +322,6 @@
       "publishedAt": "2026-12-03T05:01:31+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0030578772637f40e178c6c12b5aa0089311d6c2a2f20648d82c619f8fb878f3",
-      "title": "Additive write-time verification corrects early-committed visual errors",
-      "url": "https://arxiv.org/abs/2612.04227",
-      "summary": "Authors: Chenxi He, Pietro Li\\`o · arXiv:2612.04227v1 Announce Type: new Abstract: An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or tex",
-      "publishedAt": "2026-12-03T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "073cb9f5b5a11f2d8aa1f461a7a1a389bbde10d72394b1fa06d5cb36f11d3d12",
-      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
-      "url": "https://arxiv.org/abs/2612.02850",
-      "summary": "Authors: Yauhen Babakhin, Jiarui Cai, Ronay Ak, Gabriel Moreira, Vinay Raman, Oliver Holworthy, Radek Osmulski, Bo Liu, Even Oldridge · arXiv:2612.02850v1 Announce Type: new Abstract: We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of o",
-      "publishedAt": "2026-12-03T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "07a782914e130292221409b24732a3e5a88fb566fa52293180eab00c48272194",
-      "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-      "url": "https://arxiv.org/abs/2612.02844",
-      "summary": "Authors: Roya Pakzad, Daniel Nissani, Lauren Mushro, Claudia Flores-Saviaga, Tanas Kazlas · arXiv:2612.02844v1 Announce Type: cross Abstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. ",
-      "publishedAt": "2026-12-03T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "08e8e9abcc2d426962b0adb5b15e4d46ad3fd7ca7d78d863a4915b346e54c17b",
-      "title": "Scaling Past Memorization",
-      "url": "https://arxiv.org/abs/2612.03106",
-      "summary": "Authors: Bradford Levy, Humzah Merchant · arXiv:2612.03106v1 Announce Type: new Abstract: A burgeoning literature highlights that AI models exhibit look-ahead bias when evaluated on tasks involving information prior to their knowledge cutoffs. However, this li",
-      "publishedAt": "2026-12-03T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0dc77e5e720cf996177a655d7c2ba34a63143b8074b31dd77fdb664d1bedcc52",
-      "title": "Normative Learning with Mechanical Conscience against Emergent Risk in Distributed Collaborative Intelligence",
-      "url": "https://arxiv.org/abs/2612.03487",
-      "summary": "Authors: Munkhdegerekh Batzorig, Purevbaatar Ganbold, Kyungbin Park, Pilkong Jeong, Kangbin Yim · arXiv:2612.03487v1 Announce Type: new Abstract: Emergent properties, system-level behaviours that no component was designed to produce, arise in learning machines",
-      "publishedAt": "2026-12-03T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0ebc61e33958e28f140b5cdc6a2b26466b002fdc9e555566b9e6a6ca09e04498",
-      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "url": "https://arxiv.org/abs/2612.02471",
-      "summary": "Authors: Yugesh Sarikonda · arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 sta",
-      "publishedAt": "2026-12-03T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -507,7 +507,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T01:08:53.049403+00:00",
+    "generatedAt": "2026-12-04T10:37:11.476943+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -3990,8 +3990,8 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.436568+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.476913+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4054,8 +4054,8 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.436585+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.476931+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4118,8 +4118,8 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.436587+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.476937+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4182,8 +4182,8 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.436589+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.476943+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4246,8 +4246,8 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.313316+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.473314+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4310,8 +4310,8 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.313368+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.473338+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4374,8 +4374,8 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.313374+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.473345+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4438,8 +4438,8 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.313377+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.473350+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4502,8 +4502,8 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.292187+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.383162+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4566,8 +4566,8 @@
         ],
         "value": 6.28355946264135,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.292208+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.383189+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4630,8 +4630,8 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.292211+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.383192+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4694,8 +4694,8 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-02T10:22:07.292214+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T10:37:11.383194+00:00",
+        "stale": false
       }
     ]
   }
