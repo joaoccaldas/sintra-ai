@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:10:58.057186+00:00",
+  "generatedAt": "2026-12-04T23:25:34.936933+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,16 @@
   "itemCount": 49,
   "items": [
     {
+      "id": "8f8f6c91d5e9bb951bc560a20753d61300b04f94fc5ea6cc6e603784347bdad3",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "publishedAt": "2026-12-04T22:07:35+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "650adfef360907d5cf761c757438e4eae52bb88252f6ecb8edec382fa16ed07f",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
@@ -22,6 +32,16 @@
       "publishedAt": "2026-12-04T21:02:42+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "184e3a77cd7afd23b2d425cf72f0ac8437392fb13326b1582b73b78e60ef1d9c",
+      "title": "Who Is Accountable for the Acts of AI Systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "summary": "35 points · 47 comments on Hacker News",
+      "publishedAt": "2026-12-04T19:20:57+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -45,10 +65,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "52c0207bf5d343d2b8ebfcf4f02b310487b2c921e022b49bc2e58980fb7c89f3",
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "summary": "33 points · 22 comments on Hacker News",
+      "publishedAt": "2026-12-04T18:44:07+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
       "title": "AI Victory Conditions",
       "url": "https://cottageindustry.ai/p/victory-conditions",
-      "summary": "32 points · 79 comments on Hacker News",
+      "summary": "34 points · 92 comments on Hacker News",
       "publishedAt": "2026-12-04T16:42:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +128,7 @@
       "id": "41ebb7fa404bc10c9cf68a3fb9589adbf1ae2f6883a03196d3baba66955d7359",
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "summary": "Comments",
+      "summary": "550 points · 312 comments on Hacker News",
       "publishedAt": "2026-12-04T13:35:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -112,16 +142,6 @@
       "publishedAt": "2026-12-04T13:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9142a8f6b9d8e5137e4a08c591a88ff4481d988fa06307349666d5e16cf70132",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-      "summary": "Comments",
-      "publishedAt": "2026-12-04T07:24:44+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -185,16 +205,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "350 points · 317 comments on Hacker News",
-      "publishedAt": "2026-12-04T04:14:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "cc2b04bff32fdacedc46ca81c1cf51dcc567957f8249c40c5680c91fdfa5b056",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
@@ -225,6 +235,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "46277a20dae0ff0aad7cd0f0a642e0b7c0e0b8fcebd1791ab033d68e2a8a88a4",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
@@ -232,16 +252,6 @@
       "publishedAt": "2026-12-03T23:59:21+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "adf2b8351cf17f13e3d8ca46289d9495339c78ea5dc27e18c6528ec6e0ea708b",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "publishedAt": "2026-12-03T22:22:38+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -389,16 +399,6 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "publishedAt": "2026-12-02T20:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "publishedAt": "2026-12-02T20:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
