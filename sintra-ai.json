@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:09:05.380832+00:00",
+  "generatedAt": "2026-12-04T16:11:54.742691+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,36 @@
   ],
   "itemCount": 49,
   "items": [
+    {
+      "id": "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:30:06+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "41ebb7fa404bc10c9cf68a3fb9589adbf1ae2f6883a03196d3baba66955d7359",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "summary": "Comments",
+      "publishedAt": "2026-12-04T13:35:38+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "01048bd8d003bebf80b543a366e806d13c551a14308952d62a46d948eb4e9f58",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "publishedAt": "2026-12-04T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "9142a8f6b9d8e5137e4a08c591a88ff4481d988fa06307349666d5e16cf70132",
       "title": "Intellectual Debt After Generative AI",
@@ -88,8 +118,18 @@
       "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "Comments",
+      "summary": "322 points · 289 comments on Hacker News",
       "publishedAt": "2026-12-04T04:14:12+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "de470b700e72e70d6310e4459504da936eeae3d09fc71b067077526dfdec0816",
+      "title": "Qwen4 35B A3B – Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "summary": "31 points · 1 comments on Hacker News",
+      "publishedAt": "2026-12-04T02:55:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -165,16 +205,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-      "summary": "252 points · 229 comments on Hacker News",
-      "publishedAt": "2026-12-03T20:58:47+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "954a5cab6888cd47b95a830c3222c1b7a6fac3a08d7e98ce76133224a03dfc2e",
       "title": "The most important indicator in AI hasn’t turned red yet",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
@@ -195,16 +225,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "797f46c0549979bcee108675f05e59082a48b88eae38a13b8e3807a4c0da2040",
-      "title": "Flux 3.1 Image",
-      "url": "https://bfl.ai/blog/flux-3-1",
-      "summary": "Comments",
-      "publishedAt": "2026-12-03T18:30:20+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -212,16 +232,6 @@
       "publishedAt": "2026-12-03T18:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "991d19fe20c17a4341309969c07e91bf653d912c545275bed4da508059ad1dd4",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "publishedAt": "2026-12-03T17:36:34+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -395,16 +405,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "summary": "",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e",
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
@@ -507,7 +507,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T10:37:11.476943+00:00",
+    "generatedAt": "2026-12-04T14:26:20.022892+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1646,8 +1646,8 @@
         ],
         "value": 6.0878,
         "period": "2026-12-03",
-        "retrievedAt": "2026-12-04T01:08:53.049371+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T14:26:20.022858+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2786,8 +2786,8 @@
         ],
         "value": 11.2225,
         "period": "2026-12-03",
-        "retrievedAt": "2026-12-04T01:08:53.049395+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T14:26:20.022888+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -3926,8 +3926,8 @@
         ],
         "value": 1.0827,
         "period": "2026-12-03",
-        "retrievedAt": "2026-12-04T01:08:53.049403+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-04T14:26:20.022892+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
