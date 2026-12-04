@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:06:32.291563+00:00",
+  "generatedAt": "2026-12-04T01:08:51.822697+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,26 @@
   ],
   "itemCount": 49,
   "items": [
+    {
+      "id": "cc2b04bff32fdacedc46ca81c1cf51dcc567957f8249c40c5680c91fdfa5b056",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "publishedAt": "2026-12-04T00:35:52+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7d90f4cce3eee6f5aa96bf2d5b8440fe5ad04d7b96c66654ee2e03560db33483",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "publishedAt": "2026-12-04T00:14:12+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "46277a20dae0ff0aad7cd0f0a642e0b7c0e0b8fcebd1791ab033d68e2a8a88a4",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
@@ -38,7 +58,7 @@
       "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-      "summary": "Comments",
+      "summary": "218 points · 201 comments on Hacker News",
       "publishedAt": "2026-12-03T20:58:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -88,7 +108,7 @@
       "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "summary": "101 points · 86 comments on Hacker News",
+      "summary": "103 points · 89 comments on Hacker News",
       "publishedAt": "2026-12-03T17:59:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -112,26 +132,6 @@
       "publishedAt": "2026-12-03T17:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "47c21b4c33ee9ca78e1e8a942e957c697efd6c077d0704fc729815e4cfa8bf1e",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "publishedAt": "2026-12-03T16:40:08+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c16eeda0ca66cec8a294ceaf90fec3d44e11ca24940b96ef89ebf1708c387e6c",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "publishedAt": "2026-12-03T16:27:49+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -507,7 +507,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T18:08:32.961261+00:00",
+    "generatedAt": "2026-12-04T01:08:53.049403+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1646,7 +1646,7 @@
         ],
         "value": 6.0878,
         "period": "2026-12-03",
-        "retrievedAt": "2026-12-03T18:08:32.961224+00:00",
+        "retrievedAt": "2026-12-04T01:08:53.049371+00:00",
         "stale": false
       },
       {
@@ -2786,7 +2786,7 @@
         ],
         "value": 11.2225,
         "period": "2026-12-03",
-        "retrievedAt": "2026-12-03T18:08:32.961253+00:00",
+        "retrievedAt": "2026-12-04T01:08:53.049395+00:00",
         "stale": false
       },
       {
@@ -3926,7 +3926,7 @@
         ],
         "value": 1.0827,
         "period": "2026-12-03",
-        "retrievedAt": "2026-12-03T18:08:32.961261+00:00",
+        "retrievedAt": "2026-12-04T01:08:53.049403+00:00",
         "stale": false
       },
       {
