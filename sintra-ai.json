@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:53:53.805462+00:00",
+  "generatedAt": "2026-12-04T00:06:32.291563+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,28 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 48,
+  "itemCount": 49,
   "items": [
+    {
+      "id": "46277a20dae0ff0aad7cd0f0a642e0b7c0e0b8fcebd1791ab033d68e2a8a88a4",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to",
+      "publishedAt": "2026-12-03T23:59:21+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "adf2b8351cf17f13e3d8ca46289d9495339c78ea5dc27e18c6528ec6e0ea708b",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "publishedAt": "2026-12-03T22:22:38+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
@@ -68,7 +88,7 @@
       "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "summary": "91 points · 74 comments on Hacker News",
+      "summary": "101 points · 86 comments on Hacker News",
       "publishedAt": "2026-12-03T17:59:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -82,6 +102,16 @@
       "publishedAt": "2026-12-03T17:36:34+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b609acd62fea23332e1abb6e9b3f7b6103af7879d858d7cfcab28486c4fc9ef6",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -116,7 +146,7 @@
     },
     {
       "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "summary": "Comments",
       "publishedAt": "2026-12-03T15:52:34+00:00",
@@ -125,20 +155,10 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b40d859905b8dd26f79213c68eeb6ee761bfc5cdb15cac10b498f37cdf4e8eca",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "publishedAt": "2026-12-03T15:48:02+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "e0229bb7031348db897dae02ab180efc261f5a8d3b22df8e77ce15d420a7b769",
       "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
       "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669",
-      "summary": "39 points · 17 comments on Hacker News",
+      "summary": "44 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-03T14:56:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -390,16 +410,6 @@
       "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
       "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one",
       "publishedAt": "2026-12-01T23:08:10+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d55d33eb3a8140974d12253209fbc1fa36825ac9e7e09e2e35668a2bc58112c8",
-      "title": "ty 1.0",
-      "url": "https://simonwillison.net/2026/Dec/1/ty",
-      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migra",
-      "publishedAt": "2026-12-01T21:53:09+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
