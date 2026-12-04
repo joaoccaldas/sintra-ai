@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:12:03.704925+00:00",
+  "generatedAt": "2026-12-04T21:10:58.057186+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,10 +15,20 @@
   "itemCount": 49,
   "items": [
     {
+      "id": "650adfef360907d5cf761c757438e4eae52bb88252f6ecb8edec382fa16ed07f",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "publishedAt": "2026-12-04T21:02:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "0924b22abc76a465bdcc9765360cfa5f91db1d207412cc084eb32b1f4a13fc26",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
       "publishedAt": "2026-12-04T18:52:15+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -32,6 +42,26 @@
       "publishedAt": "2026-12-04T18:48:52+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
+      "title": "AI Victory Conditions",
+      "url": "https://cottageindustry.ai/p/victory-conditions",
+      "summary": "32 points · 79 comments on Hacker News",
+      "publishedAt": "2026-12-04T16:42:32+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4511ddf7ad702aacde60a960fd07a031b9b51383ccb19cd9f621ce99885050ec",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "summary": "Comments",
+      "publishedAt": "2026-12-04T16:33:53+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -158,28 +188,8 @@
       "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "331 points · 309 comments on Hacker News",
+      "summary": "350 points · 317 comments on Hacker News",
       "publishedAt": "2026-12-04T04:14:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "de470b700e72e70d6310e4459504da936eeae3d09fc71b067077526dfdec0816",
-      "title": "Qwen4 35B A3B – Artificial Analysis",
-      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-      "summary": "31 points · 1 comments on Hacker News",
-      "publishedAt": "2026-12-04T02:55:06+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "910 points · 221 comments on Hacker News",
-      "publishedAt": "2026-12-04T02:12:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -230,16 +240,6 @@
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
       "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
       "publishedAt": "2026-12-03T22:22:38+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "954a5cab6888cd47b95a830c3222c1b7a6fac3a08d7e98ce76133224a03dfc2e",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "publishedAt": "2026-12-03T19:59:55+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -507,7 +507,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T14:26:20.022892+00:00",
+    "generatedAt": "2026-12-04T21:10:59.006660+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1642,11 +1642,15 @@
           {
             "date": "2026-12-03",
             "value": 6.0878
+          },
+          {
+            "date": "2026-12-04",
+            "value": 6.1604
           }
         ],
-        "value": 6.0878,
-        "period": "2026-12-03",
-        "retrievedAt": "2026-12-04T14:26:20.022858+00:00",
+        "value": 6.1604,
+        "period": "2026-12-04",
+        "retrievedAt": "2026-12-04T21:10:59.006621+00:00",
         "stale": false
       },
       {
@@ -2782,11 +2786,15 @@
           {
             "date": "2026-12-03",
             "value": 11.2225
+          },
+          {
+            "date": "2026-12-04",
+            "value": 11.236
           }
         ],
-        "value": 11.2225,
-        "period": "2026-12-03",
-        "retrievedAt": "2026-12-04T14:26:20.022888+00:00",
+        "value": 11.236,
+        "period": "2026-12-04",
+        "retrievedAt": "2026-12-04T21:10:59.006653+00:00",
         "stale": false
       },
       {
@@ -3922,11 +3930,15 @@
           {
             "date": "2026-12-03",
             "value": 1.0827
+          },
+          {
+            "date": "2026-12-04",
+            "value": 1.0801
           }
         ],
-        "value": 1.0827,
-        "period": "2026-12-03",
-        "retrievedAt": "2026-12-04T14:26:20.022892+00:00",
+        "value": 1.0801,
+        "period": "2026-12-04",
+        "retrievedAt": "2026-12-04T21:10:59.006660+00:00",
         "stale": false
       },
       {
