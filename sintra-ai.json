@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:11:54.742691+00:00",
+  "generatedAt": "2026-12-04T17:36:31.727046+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,26 @@
   ],
   "itemCount": 49,
   "items": [
+    {
+      "id": "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "Comments",
+      "publishedAt": "2026-12-04T16:00:11+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
     {
       "id": "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -58,7 +78,7 @@
       "id": "05d33d34507b22a46ba8853f1c8e7d614e78c0ca97fa0d60afb0acc3bc1c8677",
       "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
       "url": "https://arxiv.org/abs/2612.05675",
-      "summary": "Authors: Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, Meiqi Guo, Huiwen Bao, Rui Liu, Yisi Liu, Hance Su, Kelin Yu, Mingtian Tan, Tianxin Wei, Guannan Qu, Xinwu Cheng, Heng Huang · arXiv:2612.05675v1 Announce Type: new Abstract: Over the past",
+      "summary": "Authors: Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, Meiqi Guo, Huiwen Bao, Rui Liu, Yisi Liu, Hance Su, Kelin Yu, Mingtian Tan, Tianxin Wei, Guannan Qu, Xinwu Cheng, Heng Huang · arXiv:2612.05675v1 Announce Type: cross Abstract: Over the pa",
       "publishedAt": "2026-12-04T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -118,7 +138,7 @@
       "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "322 points · 289 comments on Hacker News",
+      "summary": "331 points · 309 comments on Hacker News",
       "publishedAt": "2026-12-04T04:14:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -138,18 +158,8 @@
       "id": "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4",
       "title": "Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "Comments",
+      "summary": "910 points · 221 comments on Hacker News",
       "publishedAt": "2026-12-04T02:12:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "Comments",
-      "publishedAt": "2026-12-04T00:55:48+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -392,16 +402,6 @@
       "publishedAt": "2026-12-02T15:06:47+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
