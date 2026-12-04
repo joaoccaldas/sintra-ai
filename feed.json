@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://openai.com/index/expanding-ai-access-california-government",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "content_text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "tags": [
+        "OpenAI",
+        "OpenAI",
+        "Labs",
+        "Live"
+      ]
+    },
+    {
       "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -331,26 +351,6 @@
       "url": "https://openai.com/index/how-we-measure-alignment",
       "title": "How we measure alignment",
       "content_text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-03T00:00:00.000Z",
-      "tags": [
-        "OpenAI",
-        "OpenAI",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/pillsbury",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "content_text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
