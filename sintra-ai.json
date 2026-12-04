@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:37:04.782590+00:00",
+  "generatedAt": "2026-12-04T09:04:35.585094+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 49,
   "items": [
+    {
+      "id": "9142a8f6b9d8e5137e4a08c591a88ff4481d988fa06307349666d5e16cf70132",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "summary": "Comments",
+      "publishedAt": "2026-12-04T07:24:44+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
@@ -98,7 +108,7 @@
       "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-      "summary": "243 points · 227 comments on Hacker News",
+      "summary": "248 points · 227 comments on Hacker News",
       "publishedAt": "2026-12-03T20:58:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -142,16 +152,6 @@
       "publishedAt": "2026-12-03T18:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "summary": "110 points · 93 comments on Hacker News",
-      "publishedAt": "2026-12-03T17:59:50+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -1647,7 +1647,7 @@
         "value": 6.0878,
         "period": "2026-12-03",
         "retrievedAt": "2026-12-04T01:08:53.049371+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2787,7 +2787,7 @@
         "value": 11.2225,
         "period": "2026-12-03",
         "retrievedAt": "2026-12-04T01:08:53.049395+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -3927,7 +3927,7 @@
         "value": 1.0827,
         "period": "2026-12-03",
         "retrievedAt": "2026-12-04T01:08:53.049403+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
