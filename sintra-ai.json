@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:08:51.822697+00:00",
+  "generatedAt": "2026-12-04T02:16:56.717054+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 49,
   "items": [
+    {
+      "id": "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
+      "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Comments",
+      "publishedAt": "2026-12-04T00:55:48+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "cc2b04bff32fdacedc46ca81c1cf51dcc567957f8249c40c5680c91fdfa5b056",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -32,6 +42,16 @@
       "publishedAt": "2026-12-04T00:14:12+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -58,7 +78,7 @@
       "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-      "summary": "218 points · 201 comments on Hacker News",
+      "summary": "227 points · 218 comments on Hacker News",
       "publishedAt": "2026-12-03T20:58:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +128,7 @@
       "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "summary": "103 points · 89 comments on Hacker News",
+      "summary": "105 points · 93 comments on Hacker News",
       "publishedAt": "2026-12-03T17:59:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -160,16 +180,6 @@
       "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669",
       "summary": "44 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-03T14:56:10+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1ccb733e36ad74d305461c25ebeba9ad4f631a3b42bd1c93b268d2f49c2c7044",
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics",
-      "summary": "Comments",
-      "publishedAt": "2026-12-03T14:02:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -432,16 +442,6 @@
       "publishedAt": "2026-12-01T16:58:29+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:56:55+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
