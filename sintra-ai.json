@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:24:35.382968+00:00",
+  "generatedAt": "2026-12-05T17:27:24.801995+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,26 @@
   ],
   "itemCount": 53,
   "items": [
+    {
+      "id": "6006ed602d69be6e71376a57dc2b706ae493a04a3656fa31eae923bcbafdeb1a",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "publishedAt": "2026-12-05T16:45:11+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "682b2091cc3c2f334dc3e9facb2910b49426a50fbe447efe6450222b3e473f36",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "summary": "32 points · 6 comments on Hacker News",
+      "publishedAt": "2026-12-05T15:34:07+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "d2d724b1555b69f3706468d2cea072ea9aceee595b04be170533872b61292fb8",
       "title": "Fantastic ML Discoveries and Where to Find Them",
@@ -49,7 +69,7 @@
       "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "Comments",
+      "summary": "225 points · 156 comments on Hacker News",
       "publishedAt": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,7 +129,7 @@
       "id": "582131a7fe8952fe2401a80a48417235cd87dbb103a309d7f456435ee3977580",
       "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
       "url": "https://offlaneai.com/",
-      "summary": "34 points · 17 comments on Hacker News",
+      "summary": "34 points · 18 comments on Hacker News",
       "publishedAt": "2026-12-04T20:58:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -119,7 +139,7 @@
       "id": "b48e79ea5894210cdffbd1b776b074b9d195316c0fdf4bec2e1cad8afeb371bc",
       "title": "Minimax M4 Benchmarks on Artificial Analysis",
       "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "summary": "63 points · 31 comments on Hacker News",
+      "summary": "73 points · 33 comments on Hacker News",
       "publishedAt": "2026-12-04T20:35:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -129,7 +149,7 @@
       "id": "184e3a77cd7afd23b2d425cf72f0ac8437392fb13326b1582b73b78e60ef1d9c",
       "title": "Who is accountable for the acts of AI systems?",
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "summary": "54 points · 69 comments on Hacker News",
+      "summary": "55 points · 70 comments on Hacker News",
       "publishedAt": "2026-12-04T19:20:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -159,18 +179,8 @@
       "id": "52c0207bf5d343d2b8ebfcf4f02b310487b2c921e022b49bc2e58980fb7c89f3",
       "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "summary": "52 points · 31 comments on Hacker News",
+      "summary": "52 points · 33 comments on Hacker News",
       "publishedAt": "2026-12-04T18:44:07+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
-      "title": "AI Victory Conditions",
-      "url": "https://cottageindustry.ai/p/victory-conditions",
-      "summary": "35 points · 110 comments on Hacker News",
-      "publishedAt": "2026-12-04T16:42:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -193,16 +203,6 @@
       "publishedAt": "2026-12-04T15:30:06+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "01048bd8d003bebf80b543a366e806d13c551a14308952d62a46d948eb4e9f58",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "publishedAt": "2026-12-04T13:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
