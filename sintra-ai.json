@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-05T07:18:57.799201+00:00",
-  "sourceCount": 9,
+  "generatedAt": "2026-12-05T08:34:05.199124+00:00",
+  "sourceCount": 10,
   "sources": [
+    "BAIR Berkeley",
     "Google AI",
     "Google DeepMind",
     "Hacker News · AI",
@@ -12,8 +13,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 49,
+  "itemCount": 53,
   "items": [
+    {
+      "id": "d2d724b1555b69f3706468d2cea072ea9aceee595b04be170533872b61292fb8",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
     {
       "id": "d213939f5ce16c78ae700094bc1f4508e491c1666c156aa39f8914def3446af5",
       "title": "Quoting Lawrence Lessig",
@@ -38,7 +49,7 @@
       "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "Comments",
+      "summary": "86 points · 58 comments on Hacker News",
       "publishedAt": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +109,7 @@
       "id": "582131a7fe8952fe2401a80a48417235cd87dbb103a309d7f456435ee3977580",
       "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
       "url": "https://offlaneai.com/",
-      "summary": "33 points · 12 comments on Hacker News",
+      "summary": "33 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-04T20:58:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +119,7 @@
       "id": "b48e79ea5894210cdffbd1b776b074b9d195316c0fdf4bec2e1cad8afeb371bc",
       "title": "Minimax M4 Benchmarks on Artificial Analysis",
       "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "summary": "58 points · 29 comments on Hacker News",
+      "summary": "60 points · 29 comments on Hacker News",
       "publishedAt": "2026-12-04T20:35:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -118,7 +129,7 @@
       "id": "184e3a77cd7afd23b2d425cf72f0ac8437392fb13326b1582b73b78e60ef1d9c",
       "title": "Who is accountable for the acts of AI systems?",
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "summary": "49 points · 65 comments on Hacker News",
+      "summary": "52 points · 66 comments on Hacker News",
       "publishedAt": "2026-12-04T19:20:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -148,7 +159,7 @@
       "id": "52c0207bf5d343d2b8ebfcf4f02b310487b2c921e022b49bc2e58980fb7c89f3",
       "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "summary": "48 points · 30 comments on Hacker News",
+      "summary": "50 points · 30 comments on Hacker News",
       "publishedAt": "2026-12-04T18:44:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -158,7 +169,7 @@
       "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
       "title": "AI Victory Conditions",
       "url": "https://cottageindustry.ai/p/victory-conditions",
-      "summary": "34 points · 101 comments on Hacker News",
+      "summary": "34 points · 102 comments on Hacker News",
       "publishedAt": "2026-12-04T16:42:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -192,6 +203,16 @@
       "publishedAt": "2026-12-04T13:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "21986c139bb0c10589339bf42074f51735c2adf06949012627e91475c2f38661",
+      "title": "BAIR at NeurIPS 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026",
+      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at var",
+      "publishedAt": "2026-12-04T09:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -375,6 +396,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "a7614362c95d0d79efff55421ed9866933941d07464bf4135ce0d5c159a17cfb",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
+      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution fro",
+      "publishedAt": "2026-12-03T09:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
       "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "url": "https://openai.com/business/customer-stories/pillsbury",
@@ -422,6 +453,16 @@
       "publishedAt": "2026-12-02T15:06:47+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f5f3ffba82bdbcd339f865aaeabfebbf9e28e14af69a04202ad6f62a155c772a",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel",
+      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success ",
+      "publishedAt": "2026-12-02T09:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
