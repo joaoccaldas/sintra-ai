@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:34:05.199124+00:00",
+  "generatedAt": "2026-12-05T09:34:17.556186+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -49,7 +49,7 @@
       "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "86 points · 58 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -119,7 +119,7 @@
       "id": "b48e79ea5894210cdffbd1b776b074b9d195316c0fdf4bec2e1cad8afeb371bc",
       "title": "Minimax M4 Benchmarks on Artificial Analysis",
       "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "summary": "60 points · 29 comments on Hacker News",
+      "summary": "61 points · 29 comments on Hacker News",
       "publishedAt": "2026-12-04T20:35:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -169,7 +169,7 @@
       "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
       "title": "AI Victory Conditions",
       "url": "https://cottageindustry.ai/p/victory-conditions",
-      "summary": "34 points · 102 comments on Hacker News",
+      "summary": "35 points · 107 comments on Hacker News",
       "publishedAt": "2026-12-04T16:42:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -548,7 +548,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T21:10:59.006660+00:00",
+    "generatedAt": "2026-12-05T09:25:06.116220+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1691,8 +1691,8 @@
         ],
         "value": 6.1604,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-04T21:10:59.006621+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-05T09:25:06.116177+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2835,8 +2835,8 @@
         ],
         "value": 11.236,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-04T21:10:59.006653+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-05T09:25:06.116206+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -3979,8 +3979,8 @@
         ],
         "value": 1.0801,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-04T21:10:59.006660+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-05T09:25:06.116220+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
