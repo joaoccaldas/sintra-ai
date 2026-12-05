@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:25:34.936933+00:00",
+  "generatedAt": "2026-12-05T05:59:39.928620+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,56 @@
   ],
   "itemCount": 49,
   "items": [
+    {
+      "id": "db164f27165d3f6f2d7e9981bcc6a2fca0eeb75170f483a11d44ea5848e313ae",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "publishedAt": "2026-12-05T01:29:08+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "45 points · 32 comments on Hacker News",
+      "publishedAt": "2026-12-05T01:02:50+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d60c96e50bc4918675ea47e87ff6f62bf47492315fc4ac7708e0b2280a25d7da",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "publishedAt": "2026-12-05T00:14:47+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "88329a5d803f1a974292f9db8e068a9f7a5dff786886946644018d13be099c0a",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I ca",
+      "publishedAt": "2026-12-04T23:54:46+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "36e2399f9cd89ad6721186ccef29b91c9b56e9eb25be7834163bef409710804d",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that c",
+      "publishedAt": "2026-12-04T23:34:10+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "8f8f6c91d5e9bb951bc560a20753d61300b04f94fc5ea6cc6e603784347bdad3",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -35,10 +85,30 @@
       "color": "#5B48D9"
     },
     {
+      "id": "582131a7fe8952fe2401a80a48417235cd87dbb103a309d7f456435ee3977580",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "summary": "31 points · 11 comments on Hacker News",
+      "publishedAt": "2026-12-04T20:58:12+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b48e79ea5894210cdffbd1b776b074b9d195316c0fdf4bec2e1cad8afeb371bc",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "summary": "57 points · 29 comments on Hacker News",
+      "publishedAt": "2026-12-04T20:35:27+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "184e3a77cd7afd23b2d425cf72f0ac8437392fb13326b1582b73b78e60ef1d9c",
-      "title": "Who Is Accountable for the Acts of AI Systems?",
+      "title": "Who is accountable for the acts of AI systems?",
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "summary": "35 points · 47 comments on Hacker News",
+      "summary": "49 points · 64 comments on Hacker News",
       "publishedAt": "2026-12-04T19:20:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -68,7 +138,7 @@
       "id": "52c0207bf5d343d2b8ebfcf4f02b310487b2c921e022b49bc2e58980fb7c89f3",
       "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "summary": "33 points · 22 comments on Hacker News",
+      "summary": "47 points · 30 comments on Hacker News",
       "publishedAt": "2026-12-04T18:44:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -78,28 +148,8 @@
       "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
       "title": "AI Victory Conditions",
       "url": "https://cottageindustry.ai/p/victory-conditions",
-      "summary": "34 points · 92 comments on Hacker News",
+      "summary": "34 points · 100 comments on Hacker News",
       "publishedAt": "2026-12-04T16:42:32+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4511ddf7ad702aacde60a960fd07a031b9b51383ccb19cd9f621ce99885050ec",
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "summary": "Comments",
-      "publishedAt": "2026-12-04T16:33:53+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "summary": "Comments",
-      "publishedAt": "2026-12-04T16:00:11+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -122,16 +172,6 @@
       "publishedAt": "2026-12-04T15:30:06+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "41ebb7fa404bc10c9cf68a3fb9589adbf1ae2f6883a03196d3baba66955d7359",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "summary": "550 points · 312 comments on Hacker News",
-      "publishedAt": "2026-12-04T13:35:38+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -202,26 +242,6 @@
       "publishedAt": "2026-12-04T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "cc2b04bff32fdacedc46ca81c1cf51dcc567957f8249c40c5680c91fdfa5b056",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "publishedAt": "2026-12-04T00:35:52+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7d90f4cce3eee6f5aa96bf2d5b8440fe5ad04d7b96c66654ee2e03560db33483",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "publishedAt": "2026-12-04T00:14:12+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -372,26 +392,6 @@
       "publishedAt": "2026-12-03T05:01:31+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "675c26ded30521bf3dd332812c6444902b1b97d29dbd02f4a25ddb28505675da",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
-      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore the",
-      "publishedAt": "2026-12-02T23:59:03+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9fcc5748ec26c1b3bba2513b6625c7eac7243fa156cd87591d912a60cc5ba2b3",
-      "title": "datasette 1.0a47",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette",
-      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are show",
-      "publishedAt": "2026-12-02T20:09:05+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -1651,7 +1651,7 @@
         "value": 6.1604,
         "period": "2026-12-04",
         "retrievedAt": "2026-12-04T21:10:59.006621+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2795,7 +2795,7 @@
         "value": 11.236,
         "period": "2026-12-04",
         "retrievedAt": "2026-12-04T21:10:59.006653+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -3939,7 +3939,7 @@
         "value": 1.0801,
         "period": "2026-12-04",
         "retrievedAt": "2026-12-04T21:10:59.006660+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
