@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:27:24.801995+00:00",
+  "generatedAt": "2026-12-05T22:02:35.607017+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,46 @@
   "itemCount": 53,
   "items": [
     {
+      "id": "c8965f9fc3a845c3f397c473b17e4577fd06e07c3b34de6c4686fe927848f24c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a1f1ba25014fd4f538a8e4aac239398142fbc16159b6a7d705e883e1681083c4",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "publishedAt": "2026-12-05T18:51:03+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ef9424ed817adb68637d125456a00cf941329c700f63e6f308f77e46ee27fbf6",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings ",
+      "publishedAt": "2026-12-05T18:13:53+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "92eb47c98bbdb4f8db2cd4d8123fa2ad6ff37b3fc2d630da4b25db5613772da1",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+      "summary": "43 points · 4 comments on Hacker News",
+      "publishedAt": "2026-12-05T17:04:27+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "6006ed602d69be6e71376a57dc2b706ae493a04a3656fa31eae923bcbafdeb1a",
       "title": "Jensen Huang does not recall",
       "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
@@ -26,13 +66,43 @@
       "color": "#5B48D9"
     },
     {
+      "id": "415333925118b1a867be8e22a18acd073978a243aff40a61f9a6d9ec8f6d93bf",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe",
+      "summary": "Comments",
+      "publishedAt": "2026-12-05T15:38:36+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "682b2091cc3c2f334dc3e9facb2910b49426a50fbe447efe6450222b3e473f36",
       "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
       "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-      "summary": "32 points · 6 comments on Hacker News",
+      "summary": "72 points · 11 comments on Hacker News",
       "publishedAt": "2026-12-05T15:34:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6f826dc815f6f02715a610254c8bd7206fd8e2b63bbabb5d643dc20723c800be",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "summary": "Comments",
+      "publishedAt": "2026-12-05T14:23:49+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -69,7 +139,7 @@
       "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "225 points · 156 comments on Hacker News",
+      "summary": "258 points · 179 comments on Hacker News",
       "publishedAt": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +169,7 @@
       "id": "36e2399f9cd89ad6721186ccef29b91c9b56e9eb25be7834163bef409710804d",
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that c",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can ",
       "publishedAt": "2026-12-04T23:34:10+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
@@ -116,53 +186,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "650adfef360907d5cf761c757438e4eae52bb88252f6ecb8edec382fa16ed07f",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "publishedAt": "2026-12-04T21:02:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "582131a7fe8952fe2401a80a48417235cd87dbb103a309d7f456435ee3977580",
       "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
       "url": "https://offlaneai.com/",
-      "summary": "34 points · 18 comments on Hacker News",
+      "summary": "35 points · 18 comments on Hacker News",
       "publishedAt": "2026-12-04T20:58:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b48e79ea5894210cdffbd1b776b074b9d195316c0fdf4bec2e1cad8afeb371bc",
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "summary": "73 points · 33 comments on Hacker News",
-      "publishedAt": "2026-12-04T20:35:27+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "184e3a77cd7afd23b2d425cf72f0ac8437392fb13326b1582b73b78e60ef1d9c",
-      "title": "Who is accountable for the acts of AI systems?",
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "summary": "55 points · 70 comments on Hacker News",
-      "publishedAt": "2026-12-04T19:20:57+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0924b22abc76a465bdcc9765360cfa5f91db1d207412cc084eb32b1f4a13fc26",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "publishedAt": "2026-12-04T18:52:15+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -173,16 +203,6 @@
       "publishedAt": "2026-12-04T18:48:52+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "52c0207bf5d343d2b8ebfcf4f02b310487b2c921e022b49bc2e58980fb7c89f3",
-      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "summary": "52 points · 33 comments on Hacker News",
-      "publishedAt": "2026-12-04T18:44:07+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -306,16 +326,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "656acef1de1c10b2b79542be18dcd8df10bbddbaf83e397ba3cb3da38189c84a",
-      "title": "datasette-graphql 3.1a0",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
-      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signe",
-      "publishedAt": "2026-12-03T19:04:57+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -423,16 +433,6 @@
       "publishedAt": "2026-12-03T05:01:31+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "publishedAt": "2026-12-02T20:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -548,7 +548,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T15:39:59.535642+00:00",
+    "generatedAt": "2026-12-05T22:02:36.282301+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1691,7 +1691,7 @@
         ],
         "value": 6.1604,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-05T15:39:59.535604+00:00",
+        "retrievedAt": "2026-12-05T22:02:36.282266+00:00",
         "stale": false
       },
       {
@@ -2835,7 +2835,7 @@
         ],
         "value": 11.236,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-05T15:39:59.535634+00:00",
+        "retrievedAt": "2026-12-05T22:02:36.282294+00:00",
         "stale": false
       },
       {
@@ -3979,7 +3979,7 @@
         ],
         "value": 1.0801,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-05T15:39:59.535642+00:00",
+        "retrievedAt": "2026-12-05T22:02:36.282301+00:00",
         "stale": false
       },
       {
