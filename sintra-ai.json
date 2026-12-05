@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:59:39.928620+00:00",
+  "generatedAt": "2026-12-05T07:18:57.799201+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,16 @@
   "itemCount": 49,
   "items": [
     {
+      "id": "d213939f5ce16c78ae700094bc1f4508e491c1666c156aa39f8914def3446af5",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively",
+      "publishedAt": "2026-12-05T06:14:18+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "db164f27165d3f6f2d7e9981bcc6a2fca0eeb75170f483a11d44ea5848e313ae",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
@@ -28,7 +38,7 @@
       "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "45 points · 32 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -88,7 +98,7 @@
       "id": "582131a7fe8952fe2401a80a48417235cd87dbb103a309d7f456435ee3977580",
       "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
       "url": "https://offlaneai.com/",
-      "summary": "31 points · 11 comments on Hacker News",
+      "summary": "33 points · 12 comments on Hacker News",
       "publishedAt": "2026-12-04T20:58:12+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +108,7 @@
       "id": "b48e79ea5894210cdffbd1b776b074b9d195316c0fdf4bec2e1cad8afeb371bc",
       "title": "Minimax M4 Benchmarks on Artificial Analysis",
       "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "summary": "57 points · 29 comments on Hacker News",
+      "summary": "58 points · 29 comments on Hacker News",
       "publishedAt": "2026-12-04T20:35:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +118,7 @@
       "id": "184e3a77cd7afd23b2d425cf72f0ac8437392fb13326b1582b73b78e60ef1d9c",
       "title": "Who is accountable for the acts of AI systems?",
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "summary": "49 points · 64 comments on Hacker News",
+      "summary": "49 points · 65 comments on Hacker News",
       "publishedAt": "2026-12-04T19:20:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -138,7 +148,7 @@
       "id": "52c0207bf5d343d2b8ebfcf4f02b310487b2c921e022b49bc2e58980fb7c89f3",
       "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "summary": "47 points · 30 comments on Hacker News",
+      "summary": "48 points · 30 comments on Hacker News",
       "publishedAt": "2026-12-04T18:44:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -148,7 +158,7 @@
       "id": "05fba5f553ede4fa8e0caff7af006d950798ac417c3bc6080323e0440d48c561",
       "title": "AI Victory Conditions",
       "url": "https://cottageindustry.ai/p/victory-conditions",
-      "summary": "34 points · 100 comments on Hacker News",
+      "summary": "34 points · 101 comments on Hacker News",
       "publishedAt": "2026-12-04T16:42:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -372,16 +382,6 @@
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2f13771013b3b2cb4311bd0b6273b7c212c9f768cc378abdc7bbfadd2efc2d76",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
-      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — M",
-      "publishedAt": "2026-12-03T05:06:41+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
