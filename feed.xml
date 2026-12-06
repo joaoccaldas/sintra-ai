@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 22:20:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:51:39 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)]]></title>
+    <description><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag]]></description>
+    <link>https://simonwillison.net/2026/Dec/5/datasette-agent</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’]]></title>
@@ -152,15 +161,6 @@
     <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Creating tables and data entry in Datasette (Datasette Advent Day 3)]]></title>
-    <description><![CDATA[Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to]]></description>
-    <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
