@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:02:35.607017+00:00",
+  "generatedAt": "2026-12-06T00:15:56.286231+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,26 @@
   ],
   "itemCount": 53,
   "items": [
+    {
+      "id": "bca1cbf98923deb087f79e90787cd54a6dc4aa6cee5490a41255312cb2af175f",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag",
+      "publishedAt": "2026-12-05T23:57:34+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e2b0e5e39def02297bf01221d796583cae264c9ce83e16bbceefceaf4f2273dd",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "summary": "Comments",
+      "publishedAt": "2026-12-05T21:20:56+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "c8965f9fc3a845c3f397c473b17e4577fd06e07c3b34de6c4686fe927848f24c",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -49,7 +69,7 @@
       "id": "92eb47c98bbdb4f8db2cd4d8123fa2ad6ff37b3fc2d630da4b25db5613772da1",
       "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
       "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
-      "summary": "43 points · 4 comments on Hacker News",
+      "summary": "55 points · 5 comments on Hacker News",
       "publishedAt": "2026-12-05T17:04:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +99,7 @@
       "id": "682b2091cc3c2f334dc3e9facb2910b49426a50fbe447efe6450222b3e473f36",
       "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
       "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-      "summary": "72 points · 11 comments on Hacker News",
+      "summary": "77 points · 11 comments on Hacker News",
       "publishedAt": "2026-12-05T15:34:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -139,7 +159,7 @@
       "id": "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "258 points · 179 comments on Hacker News",
+      "summary": "265 points · 184 comments on Hacker News",
       "publishedAt": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -183,16 +203,6 @@
       "publishedAt": "2026-12-04T22:07:35+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "582131a7fe8952fe2401a80a48417235cd87dbb103a309d7f456435ee3977580",
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com/",
-      "summary": "35 points · 18 comments on Hacker News",
-      "publishedAt": "2026-12-04T20:58:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -313,16 +323,6 @@
       "publishedAt": "2026-12-04T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "46277a20dae0ff0aad7cd0f0a642e0b7c0e0b8fcebd1791ab033d68e2a8a88a4",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to",
-      "publishedAt": "2026-12-03T23:59:21+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
