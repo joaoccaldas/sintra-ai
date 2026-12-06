@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:13:35.403341+00:00",
+  "generatedAt": "2026-12-06T22:58:45.112344+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,56 @@
   "itemCount": 53,
   "items": [
     {
+      "id": "ada9c56cad5a09a248aaec0e36c4fc262ca4613fc46892abafd4598d0cdb0afe",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "publishedAt": "2026-12-06T21:42:49+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "24c259f4c9d09747ff745db560e0a295ac8316b41edd5adca138ac968a267dac",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attach",
+      "publishedAt": "2026-12-06T21:40:29+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a8642312561aa06311d270ba21adf49b8908443d6aa43c4b59c2f1a6e62421b1",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "summary": "This was probably inevitable.",
+      "publishedAt": "2026-12-06T21:03:40+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d9f3aba65c6551ebcbfe5a4b8d4835b3fe4bfa94ddeadaeb78c7ad51a7407d7a",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "summary": "101 points · 0 comments on Hacker News",
+      "publishedAt": "2026-12-06T20:59:31+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "506897dade422ccdb2eef219fd385777b3978c7220c144574ccfc667c6a07834",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "publishedAt": "2026-12-06T20:29:22+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "4a2e47593504bf011e4ece11e179a7d297504ec406d84d45d2efe6c0397246b9",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
@@ -23,6 +73,16 @@
       "publishedAt": "2026-12-06T16:32:36+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "Comments",
+      "publishedAt": "2026-12-06T16:04:41+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -39,7 +99,7 @@
       "id": "75aead91692b9f3b6918383766a90af5c8235e4f4fce08301fb216302f199ae8",
       "title": "Time to Replace the Managers with AI?",
       "url": "https://openexecutive.ai/",
-      "summary": "42 points · 57 comments on Hacker News",
+      "summary": "48 points · 63 comments on Hacker News",
       "publishedAt": "2026-12-06T03:58:28+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -47,10 +107,20 @@
     },
     {
       "id": "bca1cbf98923deb087f79e90787cd54a6dc4aa6cee5490a41255312cb2af175f",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag",
       "publishedAt": "2026-12-05T23:57:34+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "09824f11674c20af2708a66cd6b1e91e07308f9cc5dfe6cee0d02f7240d91de3",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means",
+      "publishedAt": "2026-12-05T23:12:52+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -59,7 +129,7 @@
       "id": "be74cb2044710826ba93d69c292ad3df6d55e10447475d9f3a508fd80f9dda7b",
       "title": "“I know better than you”: Evaluating silent instruction overrides",
       "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "summary": "69 points · 52 comments on Hacker News",
+      "summary": "71 points · 54 comments on Hacker News",
       "publishedAt": "2026-12-05T22:28:18+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +139,7 @@
       "id": "e2b0e5e39def02297bf01221d796583cae264c9ce83e16bbceefceaf4f2273dd",
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "summary": "193 points · 79 comments on Hacker News",
+      "summary": "197 points · 89 comments on Hacker News",
       "publishedAt": "2026-12-05T21:20:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -106,36 +176,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "92eb47c98bbdb4f8db2cd4d8123fa2ad6ff37b3fc2d630da4b25db5613772da1",
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
-      "summary": "60 points · 6 comments on Hacker News",
-      "publishedAt": "2026-12-05T17:04:27+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6006ed602d69be6e71376a57dc2b706ae493a04a3656fa31eae923bcbafdeb1a",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "publishedAt": "2026-12-05T16:45:11+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "415333925118b1a867be8e22a18acd073978a243aff40a61f9a6d9ec8f6d93bf",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe",
-      "summary": "Comments",
-      "publishedAt": "2026-12-05T15:38:36+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -166,51 +206,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "db164f27165d3f6f2d7e9981bcc6a2fca0eeb75170f483a11d44ea5848e313ae",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "publishedAt": "2026-12-05T01:29:08+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d60c96e50bc4918675ea47e87ff6f62bf47492315fc4ac7708e0b2280a25d7da",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "publishedAt": "2026-12-05T00:14:47+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "88329a5d803f1a974292f9db8e068a9f7a5dff786886946644018d13be099c0a",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
       "url": "https://simonwillison.net/2026/Dec/4/talk-python",
       "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I ca",
       "publishedAt": "2026-12-04T23:54:46+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "36e2399f9cd89ad6721186ccef29b91c9b56e9eb25be7834163bef409710804d",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can ",
-      "publishedAt": "2026-12-04T23:34:10+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4044c23321c899e4a26916cec74c7f2be28e84b1a478cbb51416aed12e7cbba8",
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of ",
-      "publishedAt": "2026-12-04T18:48:52+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -548,7 +548,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-06T16:58:02.774475+00:00",
+    "generatedAt": "2026-12-06T22:58:45.713725+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1691,7 +1691,7 @@
         ],
         "value": 6.1604,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T16:58:02.774449+00:00",
+        "retrievedAt": "2026-12-06T22:58:45.713704+00:00",
         "stale": false
       },
       {
@@ -2835,7 +2835,7 @@
         ],
         "value": 11.236,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T16:58:02.774472+00:00",
+        "retrievedAt": "2026-12-06T22:58:45.713720+00:00",
         "stale": false
       },
       {
@@ -3979,7 +3979,7 @@
         ],
         "value": 1.0801,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T16:58:02.774475+00:00",
+        "retrievedAt": "2026-12-06T22:58:45.713725+00:00",
         "stale": false
       },
       {
