@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:21:13.104057+00:00",
+  "generatedAt": "2026-12-06T19:13:35.403341+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 53,
   "items": [
     {
+      "id": "4a2e47593504bf011e4ece11e179a7d297504ec406d84d45d2efe6c0397246b9",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "publishedAt": "2026-12-06T16:32:36+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "d54e10d2ce1b1b31033a59fd5236956451cd1f9e8c66d1f0e4c22ed84ca4428a",
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5",
@@ -29,7 +39,7 @@
       "id": "75aead91692b9f3b6918383766a90af5c8235e4f4fce08301fb216302f199ae8",
       "title": "Time to Replace the Managers with AI?",
       "url": "https://openexecutive.ai/",
-      "summary": "32 points · 45 comments on Hacker News",
+      "summary": "42 points · 57 comments on Hacker News",
       "publishedAt": "2026-12-06T03:58:28+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +59,7 @@
       "id": "be74cb2044710826ba93d69c292ad3df6d55e10447475d9f3a508fd80f9dda7b",
       "title": "“I know better than you”: Evaluating silent instruction overrides",
       "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "summary": "60 points · 42 comments on Hacker News",
+      "summary": "69 points · 52 comments on Hacker News",
       "publishedAt": "2026-12-05T22:28:18+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +69,7 @@
       "id": "e2b0e5e39def02297bf01221d796583cae264c9ce83e16bbceefceaf4f2273dd",
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "summary": "181 points · 72 comments on Hacker News",
+      "summary": "193 points · 79 comments on Hacker News",
       "publishedAt": "2026-12-05T21:20:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +109,7 @@
       "id": "92eb47c98bbdb4f8db2cd4d8123fa2ad6ff37b3fc2d630da4b25db5613772da1",
       "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
       "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
-      "summary": "57 points · 6 comments on Hacker News",
+      "summary": "60 points · 6 comments on Hacker News",
       "publishedAt": "2026-12-05T17:04:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -193,16 +203,6 @@
       "publishedAt": "2026-12-04T23:34:10+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8f8f6c91d5e9bb951bc560a20753d61300b04f94fc5ea6cc6e603784347bdad3",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "publishedAt": "2026-12-04T22:07:35+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -548,7 +548,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-06T10:21:13.576657+00:00",
+    "generatedAt": "2026-12-06T16:58:02.774475+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1691,7 +1691,7 @@
         ],
         "value": 6.1604,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T10:21:13.576620+00:00",
+        "retrievedAt": "2026-12-06T16:58:02.774449+00:00",
         "stale": false
       },
       {
@@ -2835,7 +2835,7 @@
         ],
         "value": 11.236,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T10:21:13.576650+00:00",
+        "retrievedAt": "2026-12-06T16:58:02.774472+00:00",
         "stale": false
       },
       {
@@ -3979,7 +3979,7 @@
         ],
         "value": 1.0801,
         "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T10:21:13.576657+00:00",
+        "retrievedAt": "2026-12-06T16:58:02.774475+00:00",
         "stale": false
       },
       {
@@ -4043,7 +4043,7 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.157517+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.911912+00:00",
         "stale": false
       },
       {
@@ -4107,7 +4107,7 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.157541+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.911944+00:00",
         "stale": false
       },
       {
@@ -4171,7 +4171,7 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.157548+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.911951+00:00",
         "stale": false
       },
       {
@@ -4235,7 +4235,7 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.157554+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.911957+00:00",
         "stale": false
       },
       {
@@ -4299,7 +4299,7 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.165368+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.928076+00:00",
         "stale": false
       },
       {
@@ -4363,7 +4363,7 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.165385+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.928101+00:00",
         "stale": false
       },
       {
@@ -4427,7 +4427,7 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.165392+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.928108+00:00",
         "stale": false
       },
       {
@@ -4491,7 +4491,7 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.165398+00:00",
+        "retrievedAt": "2026-12-06T12:05:12.928114+00:00",
         "stale": false
       },
       {
@@ -4555,7 +4555,7 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.163626+00:00",
+        "retrievedAt": "2026-12-06T12:05:13.138606+00:00",
         "stale": false
       },
       {
@@ -4619,7 +4619,7 @@
         ],
         "value": 6.28355946264135,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.163646+00:00",
+        "retrievedAt": "2026-12-06T12:05:13.138638+00:00",
         "stale": false
       },
       {
@@ -4683,7 +4683,7 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.163654+00:00",
+        "retrievedAt": "2026-12-06T12:05:13.138646+00:00",
         "stale": false
       },
       {
@@ -4747,7 +4747,7 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-05T11:38:11.163660+00:00",
+        "retrievedAt": "2026-12-06T12:05:13.138651+00:00",
         "stale": false
       }
     ]
