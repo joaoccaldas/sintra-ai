@@ -7,14 +7,68 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 06:12:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:18:20 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)]]></title>
-    <description><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag]]></description>
+    <title><![CDATA[Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation]]></title>
+    <description><![CDATA[Anything is recommending that its app-building customers migrate to rival Replit.]]></description>
+    <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)]]></title>
+    <description><![CDATA[Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attach]]></description>
+    <link>https://simonwillison.net/2026/Dec/6/datasette-apps</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/6/datasette-apps</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing]]></title>
+    <description><![CDATA[This was probably inevitable.]]></description>
+    <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Attorney General Todd Blanche doesn’t think Nvidia committed any crimes]]></title>
+    <description><![CDATA[The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.]]></description>
+    <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’]]></title>
+    <description><![CDATA[Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”]]></description>
+    <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)]]></title>
+    <description><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag]]></description>
     <link>https://simonwillison.net/2026/Dec/5/datasette-agent</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-llm 0.2a0]]></title>
+    <description><![CDATA[Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means]]></description>
+    <link>https://simonwillison.net/2026/Dec/5/datasette-llm</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
@@ -47,15 +101,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Jensen Huang does not recall]]></title>
-    <description><![CDATA[Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.]]></description>
-    <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Joint statement from OpenAI and Anthropic on recent advances in cryptography]]></title>
     <description><![CDATA[OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.]]></description>
     <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
@@ -74,55 +119,10 @@
   </item>
 
   <item>
-    <title><![CDATA[In new SEC filing, Nvidia faults its own bosses as Huang probe continues]]></title>
-    <description><![CDATA[Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."]]></description>
-    <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI’s annualized revenue reportedly hovers at $50B]]></title>
-    <description><![CDATA[Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.]]></description>
-    <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Talk Python: Hello Python 3.15, now we can use 3.11]]></title>
     <description><![CDATA[Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I ca]]></description>
     <link>https://simonwillison.net/2026/Dec/4/talk-python</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/talk-python</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)]]></title>
-    <description><![CDATA[Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can ]]></description>
-    <link>https://simonwillison.net/2026/Dec/4/datasette-lite</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/datasette-lite</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[TSMC adds $100B to Arizona factory because everyone is thirsty for chips]]></title>
-    <description><![CDATA[You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.]]></description>
-    <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[November sponsors-only newsletter]]></title>
-    <description><![CDATA[I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of ]]></description>
-    <link>https://simonwillison.net/2026/Dec/4/november</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/november</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
