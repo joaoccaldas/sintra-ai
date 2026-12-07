@@ -7,11 +7,56 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 16:01:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:52:14 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations]]></title>
+    <title><![CDATA[A web app for running live transcription through Cohere Transcribe 2]]></title>
+    <description><![CDATA[Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them]]></description>
+    <link>https://simonwillison.net/2026/Dec/7/transcribe-2</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up]]></title>
+    <description><![CDATA[DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.]]></description>
+    <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Suno wants to redefine what counts as AI-generated music with new label]]></title>
+    <description><![CDATA[The new label doesn't indicate that there was no or minimal use of AI in the creation process.]]></description>
+    <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AI’s cryptography scare exposed a communication problem that isn’t going away]]></title>
+    <description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is somet]]></description>
+    <link>https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Join Google and Kaggle’s new AI Evaluation Intensive]]></title>
+    <description><![CDATA[Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.]]></description>
+    <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations]]></title>
     <description><![CDATA[OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.]]></description>
     <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</guid>
@@ -29,8 +74,8 @@
   </item>
 
   <item>
-    <title><![CDATA[Cohere updates its open-source transcription model, launches a nano version]]></title>
-    <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation]]></description>
+    <title><![CDATA[Cohere updates its open source transcription model, launches a nano version]]></title>
+    <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.]]></description>
     <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
@@ -38,7 +83,7 @@
   </item>
 
   <item>
-    <title><![CDATA[QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety]]></title>
+    <title><![CDATA[QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety]]></title>
     <description><![CDATA[QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.]]></description>
     <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety</guid>
@@ -74,30 +119,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation]]></title>
-    <description><![CDATA[Anything is recommending that its app-building customers migrate to rival Replit.]]></description>
-    <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)]]></title>
     <description><![CDATA[Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attach]]></description>
     <link>https://simonwillison.net/2026/Dec/6/datasette-apps</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/6/datasette-apps</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing]]></title>
-    <description><![CDATA[This was probably inevitable.]]></description>
-    <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
   </item>
 
   <item>
@@ -137,39 +164,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Quoting Lawrence Lessig]]></title>
-    <description><![CDATA[The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively]]></description>
-    <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[Expanding AI access for California’s public servants]]></title>
     <description><![CDATA[Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.]]></description>
     <link>https://openai.com/index/expanding-ai-access-california-government</link>
     <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Ash: a leading Physical AI model built for the edge]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Welcome Qwen 4: Cutting-edge intelligence on-device]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/qwen4</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
   </item>
 
   <item>
