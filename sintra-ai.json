@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:56:59.649547+00:00",
+  "generatedAt": "2026-12-07T19:54:07.389734+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 51,
   "items": [
+    {
+      "id": "ffdd8e8a2656d06b2da527366dd1cba97b055962c2953c48531d9b37f9b8087a",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is somet",
+      "publishedAt": "2026-12-07T18:28:21+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "82cf5b14455a2aed91ff387efab7b51efd83ede3cc189b1ebdb4706c1412a1c8",
       "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
@@ -37,9 +47,9 @@
     },
     {
       "id": "6f52ac64f0c728aceafda9a120a992d6acaca099cad07c057e95ebbc85f1ab64",
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -57,7 +67,7 @@
     },
     {
       "id": "4a87cae74290aa363abb501e98fb129f1e21e04a2ee737448b6f017f84d43a43",
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
       "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
       "publishedAt": "2026-12-07T13:00:00+00:00",
@@ -139,7 +149,7 @@
       "id": "0451506cb14144d4e5061e25066e4d1ee8c2236d4fccf090c6dd65bfa4a906d1",
       "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
       "url": "https://arxiv.org/abs/2612.06945",
-      "summary": "Authors: Jasper Burns, Batu El, Mete Erdogan, Fan Nie, Mykel J. Kochenderfer, James Zou, Aneesh Pappu · arXiv:2612.06945v1 Announce Type: new Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two suc",
+      "summary": "Authors: Jasper Burns, Batu El, Mete Erdogan, Fan Nie, Mykel J. Kochenderfer, James Zou, Aneesh Pappu · arXiv:2612.06945v1 Announce Type: cross Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two s",
       "publishedAt": "2026-12-07T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -514,21 +524,11 @@
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
-    },
-    {
-      "id": "10d091ae75cc53d7b230793bdda855f49b1313856bcf53c585b4971d5fe56330",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an es",
-      "publishedAt": "2026-12-01T12:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-06T22:58:45.713725+00:00",
+    "generatedAt": "2026-12-07T17:27:37.110514+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1667,12 +1667,16 @@
           {
             "date": "2026-12-04",
             "value": 6.1604
+          },
+          {
+            "date": "2026-12-07",
+            "value": 6.1798
           }
         ],
-        "value": 6.1604,
-        "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T22:58:45.713704+00:00",
-        "stale": true
+        "value": 6.1798,
+        "period": "2026-12-07",
+        "retrievedAt": "2026-12-07T17:27:37.110485+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2811,12 +2815,16 @@
           {
             "date": "2026-12-04",
             "value": 11.236
+          },
+          {
+            "date": "2026-12-07",
+            "value": 11.214
           }
         ],
-        "value": 11.236,
-        "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T22:58:45.713720+00:00",
-        "stale": true
+        "value": 11.214,
+        "period": "2026-12-07",
+        "retrievedAt": "2026-12-07T17:27:37.110507+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -3955,12 +3963,16 @@
           {
             "date": "2026-12-04",
             "value": 1.0801
+          },
+          {
+            "date": "2026-12-07",
+            "value": 1.0865
           }
         ],
-        "value": 1.0801,
-        "period": "2026-12-04",
-        "retrievedAt": "2026-12-06T22:58:45.713725+00:00",
-        "stale": true
+        "value": 1.0865,
+        "period": "2026-12-07",
+        "retrievedAt": "2026-12-07T17:27:37.110514+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
