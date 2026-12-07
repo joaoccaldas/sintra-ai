@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:21:53.384594+00:00",
+  "generatedAt": "2026-12-07T15:56:59.649547+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 51,
   "items": [
+    {
+      "id": "82cf5b14455a2aed91ff387efab7b51efd83ede3cc189b1ebdb4706c1412a1c8",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "publishedAt": "2026-12-07T15:47:33+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "72eab7241cc3a7bd66e761ca7692f0fc35ee0d644ebfbbad7518cff3b5a6938c",
       "title": "Tesla, SpaceX call off merger over disagreements on valuation",
@@ -33,6 +43,16 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b07d66e8d05287c59400b521d77e47ce9d10a1a5a5413a00520a39db8abfe63b",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "summary": "Comments",
+      "publishedAt": "2026-12-07T13:37:15+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -59,7 +79,7 @@
       "id": "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "summary": "133 points · 34 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-07T07:08:03+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -139,17 +159,27 @@
       "id": "7fb347ad25256384409110362719f548c0d6165b31af4fcbcc6bd84bfb3df875",
       "title": "Data centers in space don't work",
       "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
-      "summary": "119 points · 192 comments on Hacker News",
+      "summary": "122 points · 198 comments on Hacker News",
       "publishedAt": "2026-12-07T00:02:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
+      "id": "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "summary": "",
+      "publishedAt": "2026-12-07T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
       "id": "53080591980250c10462e277c40c669ef371e8f98528f7b9836c5b697742645e",
       "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
       "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "summary": "278 points · 106 comments on Hacker News",
+      "summary": "285 points · 110 comments on Hacker News",
       "publishedAt": "2026-12-06T22:32:45+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -196,31 +226,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "506897dade422ccdb2eef219fd385777b3978c7220c144574ccfc667c6a07834",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "publishedAt": "2026-12-06T20:29:22+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7f1bf5dc9e1fb48ed829b53ae0f6a1d66eda56247bce3ef9b101b66190103389",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "summary": "401 points · 402 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-06T20:29:13+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "acdc81f6f3f933678bdd9be928ab6d963383df967b0b3b3d09434c7962ab4c3b",
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "url": "https://opsh.dev/",
-      "summary": "31 points · 18 comments on Hacker News",
-      "publishedAt": "2026-12-06T17:20:26+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -451,16 +461,6 @@
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "summary": "",
       "publishedAt": "2026-12-02T15:59:23+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "summary": "",
-      "publishedAt": "2026-12-02T15:06:47+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
       "color": "#5B48D9"
