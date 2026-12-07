@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:58:45.112344+00:00",
+  "generatedAt": "2026-12-07T15:21:53.384594+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,148 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 53,
+  "itemCount": 51,
   "items": [
+    {
+      "id": "72eab7241cc3a7bd66e761ca7692f0fc35ee0d644ebfbbad7518cff3b5a6938c",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "publishedAt": "2026-12-07T14:09:15+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6f52ac64f0c728aceafda9a120a992d6acaca099cad07c057e95ebbc85f1ab64",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4a87cae74290aa363abb501e98fb129f1e21e04a2ee737448b6f017f84d43a43",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "publishedAt": "2026-12-07T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "89f391908513374ad248b1e210fc3aab6111cfc51e8d78884c984cbc5886fd13",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that un",
+      "publishedAt": "2026-12-07T11:21:08+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "summary": "133 points · 34 comments on Hacker News",
+      "publishedAt": "2026-12-07T07:08:03+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "28c43d2154a2bcc2de1c995b54a37b3ffbd9c67df8637fe497682415a5fc4387",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells th",
+      "publishedAt": "2026-12-07T05:33:18+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "00a659e05951c1042cfb9b8cd8bb10cc0954f451ec903942d77d857e96106d31",
+      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06827",
+      "summary": "Authors: Xuewen Wang, Ziao Chen, Jiaying Lei, Zhengyang Lu, Qianhong Wen, Junhao Chen, Qiang Huang, Rui Qian, Sizhu Wu · arXiv:2612.06827v1 Announce Type: new Abstract: Large language model agents rely on external memory to sustain tasks across interactions. C",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "00c24884b557decc34ac77479e1a613773acc0ffacc5ff878ac7c9788a663963",
+      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+      "url": "https://arxiv.org/abs/2612.06650",
+      "summary": "Authors: Martin Schr\\\"oder · arXiv:2612.06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0296b119a9373b376bc4bec72a3d7d7b7705c2d572c3bde77953789267b100bf",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "summary": "Authors: Afshin Sadeghi, Sebastian Schmidt, Sujan Sai Gannamaneni, Michael Mock · arXiv:2612.06456v1 Announce Type: cross Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retriev",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "03d8d58a2748950f85a9e162b41e139f57a05cc66d0d8e35e4166cd383fdecc1",
+      "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+      "url": "https://arxiv.org/abs/2612.07498",
+      "summary": "Authors: Xunlan Zhou, Chang Xu, Kaixin Wang, Xianliang Yang, Ling Zhang, Li Zhao · arXiv:2612.07498v1 Announce Type: new Abstract: Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0451506cb14144d4e5061e25066e4d1ee8c2236d4fccf090c6dd65bfa4a906d1",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://arxiv.org/abs/2612.06945",
+      "summary": "Authors: Jasper Burns, Batu El, Mete Erdogan, Fan Nie, Mykel J. Kochenderfer, James Zou, Aneesh Pappu · arXiv:2612.06945v1 Announce Type: new Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two suc",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "048148e135ef28fe2075e0b8da16536c1ee7052f422758655ceee13ece23102d",
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "url": "https://arxiv.org/abs/2612.06477",
+      "summary": "Authors: Pranav Azad, Eren Bilen · arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network sy",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7fb347ad25256384409110362719f548c0d6165b31af4fcbcc6bd84bfb3df875",
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+      "summary": "119 points · 192 comments on Hacker News",
+      "publishedAt": "2026-12-07T00:02:37+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "53080591980250c10462e277c40c669ef371e8f98528f7b9836c5b697742645e",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "summary": "278 points · 106 comments on Hacker News",
+      "publishedAt": "2026-12-06T22:32:45+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "ada9c56cad5a09a248aaec0e36c4fc262ca4613fc46892abafd4598d0cdb0afe",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -49,7 +189,7 @@
       "id": "d9f3aba65c6551ebcbfe5a4b8d4835b3fe4bfa94ddeadaeb78c7ad51a7407d7a",
       "title": "StudyBolt – Every AI study tool combined into one platform",
       "url": "https://studybolt.ai/",
-      "summary": "101 points · 0 comments on Hacker News",
+      "summary": "103 points · 0 comments on Hacker News",
       "publishedAt": "2026-12-06T20:59:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -66,41 +206,21 @@
       "color": "#5B48D9"
     },
     {
-      "id": "4a2e47593504bf011e4ece11e179a7d297504ec406d84d45d2efe6c0397246b9",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "publishedAt": "2026-12-06T16:32:36+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "summary": "Comments",
-      "publishedAt": "2026-12-06T16:04:41+00:00",
+      "id": "7f1bf5dc9e1fb48ed829b53ae0f6a1d66eda56247bce3ef9b101b66190103389",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "summary": "401 points · 402 comments on Hacker News",
+      "publishedAt": "2026-12-06T20:29:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "d54e10d2ce1b1b31033a59fd5236956451cd1f9e8c66d1f0e4c22ed84ca4428a",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-      "summary": "Comments",
-      "publishedAt": "2026-12-06T04:03:56+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "75aead91692b9f3b6918383766a90af5c8235e4f4fce08301fb216302f199ae8",
-      "title": "Time to Replace the Managers with AI?",
-      "url": "https://openexecutive.ai/",
-      "summary": "48 points · 63 comments on Hacker News",
-      "publishedAt": "2026-12-06T03:58:28+00:00",
+      "id": "acdc81f6f3f933678bdd9be928ab6d963383df967b0b3b3d09434c7962ab4c3b",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://opsh.dev/",
+      "summary": "31 points · 18 comments on Hacker News",
+      "publishedAt": "2026-12-06T17:20:26+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -123,46 +243,6 @@
       "publishedAt": "2026-12-05T23:12:52+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "be74cb2044710826ba93d69c292ad3df6d55e10447475d9f3a508fd80f9dda7b",
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "summary": "71 points · 54 comments on Hacker News",
-      "publishedAt": "2026-12-05T22:28:18+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e2b0e5e39def02297bf01221d796583cae264c9ce83e16bbceefceaf4f2273dd",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "summary": "197 points · 89 comments on Hacker News",
-      "publishedAt": "2026-12-05T21:20:56+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c8965f9fc3a845c3f397c473b17e4577fd06e07c3b34de6c4686fe927848f24c",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "publishedAt": "2026-12-05T20:22:40+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a1f1ba25014fd4f538a8e4aac239398142fbc16159b6a7d705e883e1681083c4",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "publishedAt": "2026-12-05T18:51:03+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -206,16 +286,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "88329a5d803f1a974292f9db8e068a9f7a5dff786886946644018d13be099c0a",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I ca",
-      "publishedAt": "2026-12-04T23:54:46+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -242,66 +312,6 @@
       "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at var",
       "publishedAt": "2026-12-04T09:00:00+00:00",
       "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "05d33d34507b22a46ba8853f1c8e7d614e78c0ca97fa0d60afb0acc3bc1c8677",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-      "url": "https://arxiv.org/abs/2612.05675",
-      "summary": "Authors: Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, Meiqi Guo, Huiwen Bao, Rui Liu, Yisi Liu, Hance Su, Kelin Yu, Mingtian Tan, Tianxin Wei, Guannan Qu, Xinwu Cheng, Heng Huang · arXiv:2612.05675v1 Announce Type: cross Abstract: Over the pa",
-      "publishedAt": "2026-12-04T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "087df1c4a874ab49fb675d08ba3895542310ffab42ce836e753953a2f930b6c1",
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "url": "https://arxiv.org/abs/2612.04441",
-      "summary": "Authors: Xiaokai Zhou, Qihang He, Keyao Ding, Zhongtao He, Yiwu Ren, Xirui Li, Yang Li, Peng Chen, James Cheng, Xiao Yan, Jiawei Jiang · arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluati",
-      "publishedAt": "2026-12-04T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0ecf7493c66e247e5ebd1ca0ae237e01c032524176771bf6e6e92ea3cd119abc",
-      "title": "Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play",
-      "url": "https://arxiv.org/abs/2612.05882",
-      "summary": "Authors: Mingyu Zhang, Yan Li, Yanjie Chen, Siyuan Chen, Tianxi Tan, Yuxiang Wu, Mohan Chen, Tianhao Cai, Bowen Ma, Youbin He, Kexuan Zhou, Jiaxin Li, Cewu Lu, Yong-Lu Li · arXiv:2612.05882v1 Announce Type: new Abstract: As frontier models become increasingly ",
-      "publishedAt": "2026-12-04T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0f9206c88c5663a5a481cd8be328ca1953e83bf6db362f4f4378b0fe01051419",
-      "title": "Qure-VL: Long-Tail Automated Radiology Report Generation",
-      "url": "https://arxiv.org/abs/2612.04873",
-      "summary": "Authors: Sahil Sahil, Janhavi Prabhu, Manoj Tadepalli · arXiv:2612.04873v1 Announce Type: new Abstract: Automated chest radiograph reporting requires broad finding coverage and control over missed and unsupported abnormalities. We present Qure-VL, a compact vi",
-      "publishedAt": "2026-12-04T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "10b5ed7a528e9a488f6db5364cf1b264054ffa8d2188df5df8ffab16e86b9f16",
-      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
-      "url": "https://arxiv.org/abs/2612.04866",
-      "summary": "Authors: Yuze Gao, Yu Yuan · arXiv:2612.04866v1 Announce Type: new Abstract: Small ($\\leq$8B) language-model agents are cheap enough to run as the execution layer of data pipelines, calling SQL engines, table readers, and calculators. What happens when a tool ",
-      "publishedAt": "2026-12-04T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "120269c26b835b41221cad2258c33e7c4f4be6ef517bae210c108a955a885975",
-      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
-      "url": "https://arxiv.org/abs/2612.05065",
-      "summary": "Authors: Ruiyi Yang, Du Yin, Lihuan Li, Hao Xue, Flora D. Salim · arXiv:2612.05065v1 Announce Type: new Abstract: LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires decid",
-      "publishedAt": "2026-12-04T05:00:00+00:00",
-      "source": "arXiv cs.AI",
       "category": "Research",
       "color": "#5B48D9"
     },
@@ -513,36 +523,6 @@
       "publishedAt": "2026-12-01T12:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bed660c75f46d5cd3502835576ef858b2736d31309e9c9594e37a8584b5dea90",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researche",
-      "publishedAt": "2026-12-01T10:25:16+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "publishedAt": "2026-11-30T17:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "publishedAt": "2026-11-30T15:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
       "color": "#5B48D9"
     }
   ],
@@ -1692,7 +1672,7 @@
         "value": 6.1604,
         "period": "2026-12-04",
         "retrievedAt": "2026-12-06T22:58:45.713704+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2836,7 +2816,7 @@
         "value": 11.236,
         "period": "2026-12-04",
         "retrievedAt": "2026-12-06T22:58:45.713720+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -3980,7 +3960,7 @@
         "value": 1.0801,
         "period": "2026-12-04",
         "retrievedAt": "2026-12-06T22:58:45.713725+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
@@ -4044,7 +4024,7 @@
         "value": 2.2857464902475,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.911912+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4108,7 +4088,7 @@
         "value": 1.4110724231835,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.911944+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4172,7 +4152,7 @@
         "value": 1.54316373266217,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.911951+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4236,7 +4216,7 @@
         "value": 2.16138195623856,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.911957+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4300,7 +4280,7 @@
         "value": 5.01675279604836,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.928076+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4364,7 +4344,7 @@
         "value": 2.46605755272817,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.928101+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4428,7 +4408,7 @@
         "value": 0.679015259300199,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:12.928108+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4492,7 +4472,7 @@
         "value": 2.94952520485207,
         "period": "2024-01-01",
         "retrievedAt": "2026-12-06T12:05:12.928114+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4556,7 +4536,7 @@
         "value": 5.97,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:13.138606+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4620,7 +4600,7 @@
         "value": 6.28355946264135,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:13.138638+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4684,7 +4664,7 @@
         "value": 8.694,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:13.138646+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4748,7 +4728,7 @@
         "value": 4.198,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-06T12:05:13.138651+00:00",
-        "stale": false
+        "stale": true
       }
     ]
   }
