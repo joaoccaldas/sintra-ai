@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:54:07.389734+00:00",
+  "generatedAt": "2026-12-07T22:46:26.769028+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,48 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 51,
+  "itemCount": 52,
   "items": [
+    {
+      "id": "6a8fb3d375a1a5028528c588f6da98ab9ae68b9dd996a67b4ff6492434a2ee8a",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them",
+      "publishedAt": "2026-12-07T21:46:56+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "833f21d04afa9e5baafa6bc5e7bfba96ef086d72e1466d0e7887510033f67444",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "publishedAt": "2026-12-07T21:23:35+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "98e1ae5b267fe23151e5b97689c2dacfd049b5fe7a088ad94298e8ee7160ec87",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "publishedAt": "2026-12-07T20:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "164d5225bb569c4d0071dc14f63265ce44f8628442e56843a0dd8a41e27a6483",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
+      "summary": "107 points · 69 comments on Hacker News",
+      "publishedAt": "2026-12-07T18:47:02+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "ffdd8e8a2656d06b2da527366dd1cba97b055962c2953c48531d9b37f9b8087a",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -26,8 +66,18 @@
       "color": "#5B48D9"
     },
     {
+      "id": "cc0676b033594f75df681dc0125908dd81d7d7e9648d8181b2292dda571cfa99",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "82cf5b14455a2aed91ff387efab7b51efd83ede3cc189b1ebdb4706c1412a1c8",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
       "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "publishedAt": "2026-12-07T15:47:33+00:00",
@@ -59,7 +109,7 @@
       "id": "b07d66e8d05287c59400b521d77e47ce9d10a1a5a5413a00520a39db8abfe63b",
       "title": "The Flattening of Culture Enters the A.I. Era",
       "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "summary": "Comments",
+      "summary": "147 points · 119 comments on Hacker News",
       "publishedAt": "2026-12-07T13:37:15+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -86,10 +136,40 @@
       "color": "#5B48D9"
     },
     {
+      "id": "e18de900ce6677d3e8822422c6a3f909b4947d8f660c31e0e46d1ed5b29578d0",
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "summary": "46 points · 3 comments on Hacker News",
+      "publishedAt": "2026-12-07T10:15:31+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1b7e48529f6bdccace6c3df64fa0ef1d0ff2586e26fbf0f4c28f58a840cdef65",
+      "title": "Sparse attention offload to SSD from MiniMax",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "summary": "31 points · 0 comments on Hacker News",
+      "publishedAt": "2026-12-07T09:07:25+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f26efe0539251f99ab7e55efae0350d71acfb6ca889a87cf32c1a998ac7392fa",
+      "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+      "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs",
+      "summary": "35 points · 2 comments on Hacker News",
+      "publishedAt": "2026-12-07T08:45:33+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "summary": "Comments",
+      "summary": "232 points · 94 comments on Hacker News",
       "publishedAt": "2026-12-07T07:08:03+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -129,7 +209,7 @@
       "id": "0296b119a9373b376bc4bec72a3d7d7b7705c2d572c3bde77953789267b100bf",
       "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
       "url": "https://arxiv.org/abs/2612.06456",
-      "summary": "Authors: Afshin Sadeghi, Sebastian Schmidt, Sujan Sai Gannamaneni, Michael Mock · arXiv:2612.06456v1 Announce Type: cross Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retriev",
+      "summary": "Authors: Afshin Sadeghi, Sebastian Schmidt, Sujan Sai Gannamaneni, Michael Mock · arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved",
       "publishedAt": "2026-12-07T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -166,16 +246,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "7fb347ad25256384409110362719f548c0d6165b31af4fcbcc6bd84bfb3df875",
-      "title": "Data centers in space don't work",
-      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
-      "summary": "122 points · 198 comments on Hacker News",
-      "publishedAt": "2026-12-07T00:02:37+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
       "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -186,26 +256,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "53080591980250c10462e277c40c669ef371e8f98528f7b9836c5b697742645e",
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "summary": "285 points · 110 comments on Hacker News",
-      "publishedAt": "2026-12-06T22:32:45+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ada9c56cad5a09a248aaec0e36c4fc262ca4613fc46892abafd4598d0cdb0afe",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "publishedAt": "2026-12-06T21:42:49+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "24c259f4c9d09747ff745db560e0a295ac8316b41edd5adca138ac968a267dac",
       "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
       "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
@@ -213,36 +263,6 @@
       "publishedAt": "2026-12-06T21:40:29+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a8642312561aa06311d270ba21adf49b8908443d6aa43c4b59c2f1a6e62421b1",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
-      "summary": "This was probably inevitable.",
-      "publishedAt": "2026-12-06T21:03:40+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d9f3aba65c6551ebcbfe5a4b8d4835b3fe4bfa94ddeadaeb78c7ad51a7407d7a",
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "url": "https://studybolt.ai/",
-      "summary": "103 points · 0 comments on Hacker News",
-      "publishedAt": "2026-12-06T20:59:31+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7f1bf5dc9e1fb48ed829b53ae0f6a1d66eda56247bce3ef9b101b66190103389",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "summary": "Comments",
-      "publishedAt": "2026-12-06T20:29:13+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -293,16 +313,6 @@
       "publishedAt": "2026-12-05T09:00:00+00:00",
       "source": "BAIR Berkeley",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d213939f5ce16c78ae700094bc1f4508e491c1666c156aa39f8914def3446af5",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively",
-      "publishedAt": "2026-12-05T06:14:18+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -528,7 +538,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-07T17:27:37.110514+00:00",
+    "generatedAt": "2026-12-07T23:51:36.461361+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1675,7 +1685,7 @@
         ],
         "value": 6.1798,
         "period": "2026-12-07",
-        "retrievedAt": "2026-12-07T17:27:37.110485+00:00",
+        "retrievedAt": "2026-12-07T23:51:36.461298+00:00",
         "stale": false
       },
       {
@@ -2823,7 +2833,7 @@
         ],
         "value": 11.214,
         "period": "2026-12-07",
-        "retrievedAt": "2026-12-07T17:27:37.110507+00:00",
+        "retrievedAt": "2026-12-07T23:51:36.461356+00:00",
         "stale": false
       },
       {
@@ -3971,7 +3981,7 @@
         ],
         "value": 1.0865,
         "period": "2026-12-07",
-        "retrievedAt": "2026-12-07T17:27:37.110514+00:00",
+        "retrievedAt": "2026-12-07T23:51:36.461361+00:00",
         "stale": false
       },
       {
