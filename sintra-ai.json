@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:46:26.769028+00:00",
+  "generatedAt": "2026-12-08T03:16:53.859457+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,46 @@
   ],
   "itemCount": 52,
   "items": [
+    {
+      "id": "184dd1ce795ada1535f26a373d9ca246f8cf2dd35a8590a44d588c6e0452a96f",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "summary": "50 points · 66 comments on Hacker News",
+      "publishedAt": "2026-12-08T00:08:07+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7945d83fb147ec41f812a6475317d5dacc5d5066c25132aa08138a9299b2a427",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demons",
+      "publishedAt": "2026-12-07T23:57:32+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "505696335fa98c8c63f88da7a9e0a988ecfa86e5575df8d51452528ba2e98447",
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "summary": "Comments",
+      "publishedAt": "2026-12-07T23:56:19+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6459b2c09a4f7a6f92de0f73b22120403affe38941406df2af8fead81057d861",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "publishedAt": "2026-12-07T23:21:34+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "6a8fb3d375a1a5028528c588f6da98ab9ae68b9dd996a67b4ff6492434a2ee8a",
       "title": "A web app for running live transcription through Cohere Transcribe 2",
@@ -49,7 +89,7 @@
       "id": "164d5225bb569c4d0071dc14f63265ce44f8628442e56843a0dd8a41e27a6483",
       "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
       "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "summary": "107 points · 69 comments on Hacker News",
+      "summary": "114 points · 73 comments on Hacker News",
       "publishedAt": "2026-12-07T18:47:02+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,20 +149,10 @@
       "id": "b07d66e8d05287c59400b521d77e47ce9d10a1a5a5413a00520a39db8abfe63b",
       "title": "The Flattening of Culture Enters the A.I. Era",
       "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "summary": "147 points · 119 comments on Hacker News",
+      "summary": "155 points · 126 comments on Hacker News",
       "publishedAt": "2026-12-07T13:37:15+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4a87cae74290aa363abb501e98fb129f1e21e04a2ee737448b6f017f84d43a43",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "publishedAt": "2026-12-07T13:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -139,7 +169,7 @@
       "id": "e18de900ce6677d3e8822422c6a3f909b4947d8f660c31e0e46d1ed5b29578d0",
       "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
       "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-      "summary": "46 points · 3 comments on Hacker News",
+      "summary": "70 points · 4 comments on Hacker News",
       "publishedAt": "2026-12-07T10:15:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -149,30 +179,20 @@
       "id": "1b7e48529f6bdccace6c3df64fa0ef1d0ff2586e26fbf0f4c28f58a840cdef65",
       "title": "Sparse attention offload to SSD from MiniMax",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "summary": "31 points · 0 comments on Hacker News",
+      "summary": "32 points · 0 comments on Hacker News",
       "publishedAt": "2026-12-07T09:07:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "f26efe0539251f99ab7e55efae0350d71acfb6ca889a87cf32c1a998ac7392fa",
-      "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
-      "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs",
-      "summary": "35 points · 2 comments on Hacker News",
-      "publishedAt": "2026-12-07T08:45:33+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "summary": "232 points · 94 comments on Hacker News",
-      "publishedAt": "2026-12-07T07:08:03+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "d21e7b97af18e764c9bd727917b1afd7e5508263373a1d608456d2f28b3e1274",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's interna",
+      "publishedAt": "2026-12-07T07:03:41+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -271,26 +291,6 @@
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
       "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag",
       "publishedAt": "2026-12-05T23:57:34+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "09824f11674c20af2708a66cd6b1e91e07308f9cc5dfe6cee0d02f7240d91de3",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means",
-      "publishedAt": "2026-12-05T23:12:52+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ef9424ed817adb68637d125456a00cf941329c700f63e6f308f77e46ee27fbf6",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings ",
-      "publishedAt": "2026-12-05T18:13:53+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
