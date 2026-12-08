@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:17:10.577076+00:00",
+  "generatedAt": "2026-12-08T05:17:40.219970+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -19,7 +19,7 @@
       "id": "184dd1ce795ada1535f26a373d9ca246f8cf2dd35a8590a44d588c6e0452a96f",
       "title": "AI circular financing, mapped: is there an AI bubble?",
       "url": "https://ai-circular-economy.com/",
-      "summary": "50 points · 69 comments on Hacker News",
+      "summary": "51 points · 72 comments on Hacker News",
       "publishedAt": "2026-12-08T00:08:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -39,7 +39,7 @@
       "id": "505696335fa98c8c63f88da7a9e0a988ecfa86e5575df8d51452528ba2e98447",
       "title": "Beyond the Theorem Economy",
       "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-      "summary": "66 points · 15 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-07T23:56:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -53,6 +53,16 @@
       "publishedAt": "2026-12-07T23:21:34+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c8eef3eb0d0023392529b4e325d1ce97232650cacdfbf8f3c36b24730bb0e459",
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai",
+      "summary": "32 points · 7 comments on Hacker News",
+      "publishedAt": "2026-12-07T22:04:30+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -169,18 +179,8 @@
       "id": "e18de900ce6677d3e8822422c6a3f909b4947d8f660c31e0e46d1ed5b29578d0",
       "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
       "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-      "summary": "72 points · 4 comments on Hacker News",
+      "summary": "74 points · 4 comments on Hacker News",
       "publishedAt": "2026-12-07T10:15:31+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1b7e48529f6bdccace6c3df64fa0ef1d0ff2586e26fbf0f4c28f58a840cdef65",
-      "title": "Sparse attention offload to SSD from MiniMax",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "summary": "32 points · 0 comments on Hacker News",
-      "publishedAt": "2026-12-07T09:07:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
