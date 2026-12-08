@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 23:52:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:38:33 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)]]></title>
+    <description><![CDATA[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demons]]></description>
+    <link>https://simonwillison.net/2026/Dec/7/llm</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Instinct and DoorDash team up for agent-led deliveries]]></title>
+    <description><![CDATA[Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.]]></description>
+    <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[A web app for running live transcription through Cohere Transcribe 2]]></title>
@@ -83,21 +101,21 @@
   </item>
 
   <item>
-    <title><![CDATA[QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety]]></title>
-    <description><![CDATA[QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.]]></description>
-    <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[OpenAI’s chief scientist: “We must establish a stopping point”]]></title>
     <description><![CDATA[Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that un]]></description>
     <link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point</link>
     <guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-llm 0.3a0]]></title>
+    <description><![CDATA[Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's interna]]></description>
+    <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
   </item>
 
   <item>
@@ -132,24 +150,6 @@
     <description><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag]]></description>
     <link>https://simonwillison.net/2026/Dec/5/datasette-agent</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-llm 0.2a0]]></title>
-    <description><![CDATA[Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means]]></description>
-    <link>https://simonwillison.net/2026/Dec/5/datasette-llm</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Joint statement from OpenAI and Anthropic]]></title>
-    <description><![CDATA[In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings ]]></description>
-    <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
