@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "resolvedAt": "2026-12-09T06:15:31.596Z",
+  "resolvedAt": "2026-12-09T17:19:05.549Z",
   "rows": [
     {
       "id": "EUR-USD",
@@ -1143,11 +1143,19 @@
         {
           "date": "2026-12-07",
           "value": 1.0865
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1.0846
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1.088
         }
       ],
-      "value": 1.0865,
-      "period": "2026-12-07",
-      "retrievedAt": "2026-12-07T23:51:36.461361+00:00",
+      "value": 1.088,
+      "period": "2026-12-09",
+      "retrievedAt": "2026-12-09T17:02:20.169095+00:00",
       "stale": false,
       "delivery": "ondai-feeds"
     },
@@ -2292,11 +2300,19 @@
         {
           "date": "2026-12-07",
           "value": 11.214
+        },
+        {
+          "date": "2026-12-08",
+          "value": 11.2315
+        },
+        {
+          "date": "2026-12-09",
+          "value": 11.243
         }
       ],
-      "value": 11.214,
-      "period": "2026-12-07",
-      "retrievedAt": "2026-12-07T23:51:36.461356+00:00",
+      "value": 11.243,
+      "period": "2026-12-09",
+      "retrievedAt": "2026-12-09T17:02:20.169087+00:00",
       "stale": false,
       "delivery": "ondai-feeds"
     },
@@ -3441,11 +3457,19 @@
         {
           "date": "2026-12-07",
           "value": 6.1798
+        },
+        {
+          "date": "2026-12-08",
+          "value": 6.2513
+        },
+        {
+          "date": "2026-12-09",
+          "value": 6.1893
         }
       ],
-      "value": 6.1798,
-      "period": "2026-12-07",
-      "retrievedAt": "2026-12-07T23:51:36.461298+00:00",
+      "value": 6.1893,
+      "period": "2026-12-09",
+      "retrievedAt": "2026-12-09T17:02:20.169058+00:00",
       "stale": false,
       "delivery": "ondai-feeds"
     },
@@ -3510,7 +3534,7 @@
       ],
       "value": 1.54316373266217,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3575,7 +3599,7 @@
       ],
       "value": 2.2857464902475,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3640,7 +3664,7 @@
       ],
       "value": 2.16138195623856,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3705,7 +3729,7 @@
       ],
       "value": 1.4110724231835,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3770,7 +3794,7 @@
       ],
       "value": 0.679015259300199,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3835,7 +3859,7 @@
       ],
       "value": 5.01675279604836,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3900,7 +3924,7 @@
       ],
       "value": 2.94952520485207,
       "period": "2024-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -3965,7 +3989,7 @@
       ],
       "value": 2.46605755272817,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -4030,7 +4054,7 @@
       ],
       "value": 8.694,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -4095,7 +4119,7 @@
       ],
       "value": 5.97,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -4160,7 +4184,7 @@
       ],
       "value": 4.198,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     },
@@ -4225,7 +4249,7 @@
       ],
       "value": 6.28355946264135,
       "period": "2025-01-01",
-      "retrievedAt": "2026-12-09T06:15:31.596Z",
+      "retrievedAt": "2026-12-09T17:19:05.549Z",
       "stale": false,
       "delivery": "public-provider"
     }
