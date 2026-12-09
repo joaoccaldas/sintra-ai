@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:17:40.219970+00:00",
+  "generatedAt": "2026-12-09T16:44:55.158578+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,93 +16,383 @@
   "itemCount": 52,
   "items": [
     {
-      "id": "184dd1ce795ada1535f26a373d9ca246f8cf2dd35a8590a44d588c6e0452a96f",
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "url": "https://ai-circular-economy.com/",
-      "summary": "51 points · 72 comments on Hacker News",
-      "publishedAt": "2026-12-08T00:08:07+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "ab54aee8fed58cfbedbc06778f1cdf2b5785d3f9a2f185765bb6dae9ffdb6b2d",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
-      "id": "7945d83fb147ec41f812a6475317d5dacc5d5066c25132aa08138a9299b2a427",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demons",
-      "publishedAt": "2026-12-07T23:57:32+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
+      "id": "f7f304ddc43b4d55fe70e35d93fc7370683ae13ed4599c9ebc992de6f7c1161a",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "publishedAt": "2026-12-09T16:30:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
       "color": "#5B48D9"
     },
     {
-      "id": "505696335fa98c8c63f88da7a9e0a988ecfa86e5575df8d51452528ba2e98447",
-      "title": "Beyond the Theorem Economy",
-      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "id": "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "publishedAt": "2026-12-09T16:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "27effc56dbe5387df8fc7ff58998e2bb1028103ce21b02639b5bff4d9149d4f7",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "publishedAt": "2026-12-09T15:25:26+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b5c656f20056f3c178e8e856b0e92a3291eeb53d85d1e7269b883233e592d4d0",
+      "title": "Theta. The first foundation model of neural networks",
+      "url": "https://weightspacelabs.ai/theta",
       "summary": "Comments",
-      "publishedAt": "2026-12-07T23:56:19+00:00",
+      "publishedAt": "2026-12-09T14:59:58+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "6459b2c09a4f7a6f92de0f73b22120403affe38941406df2af8fead81057d861",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "publishedAt": "2026-12-07T23:21:34+00:00",
+      "id": "497d41928df5ae758d2ad3290172950f94706e506c58f704a747314d8c229d6f",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kok",
+      "publishedAt": "2026-12-09T14:54:05+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "07e4160356fedc438592a2e5cdd843abf035a0447547c29ea1948b02c2b6cc11",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
+      "summary": "92 points · 118 comments on Hacker News",
+      "publishedAt": "2026-12-09T14:33:33+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "bebdd84b1ca09adeee3440db255b96fbca63a890c6c3b5ed0467641465baac46",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
     },
     {
-      "id": "c8eef3eb0d0023392529b4e325d1ce97232650cacdfbf8f3c36b24730bb0e459",
-      "title": "Is Amazon's writing culture collapsing because of AI?",
-      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai",
-      "summary": "32 points · 7 comments on Hacker News",
-      "publishedAt": "2026-12-07T22:04:30+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "91729c473959e560c168f496c49a1c8cf62a1aee67b0ad0520bea46d5dd340df",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a ",
+      "publishedAt": "2026-12-09T14:22:13+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
       "color": "#5B48D9"
     },
     {
-      "id": "6a8fb3d375a1a5028528c588f6da98ab9ae68b9dd996a67b4ff6492434a2ee8a",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them",
-      "publishedAt": "2026-12-07T21:46:56+00:00",
+      "id": "54f50de4e961676100a29a4d4843f2f8eae47e42a12b97ccf52426d2dbed36ca",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "27439c66a271f66539cf7349eb4e0e51815ed3ddc657aec99389d53137dc6b57",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "10a8066c7528079ccf492403ff2c5e12233de5ee0b9c44e964af4afc74222b67",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creati",
+      "publishedAt": "2026-12-09T05:52:48+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
-      "id": "833f21d04afa9e5baafa6bc5e7bfba96ef086d72e1466d0e7887510033f67444",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "publishedAt": "2026-12-07T21:23:35+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "0195dccbc5c7320d3e34152771b200c4f317609eea0144a4230567b940ebe23a",
+      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.11792",
+      "summary": "Authors: Song Jin, Jinmin Li, Chenglei Shen, Sai Wang, Haozhe Chi, Guangting Wang, Fengyun Rao, Yong Liu, Rui Yan · arXiv:2612.11792v1 Announce Type: cross Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the ",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
-      "id": "98e1ae5b267fe23151e5b97689c2dacfd049b5fe7a088ad94298e8ee7160ec87",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "publishedAt": "2026-12-07T20:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "02302a678a981fe55045f362d97f908bdc7ce8dd703dce62acf7d686cea7b9eb",
+      "title": "Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention",
+      "url": "https://arxiv.org/abs/2612.11848",
+      "summary": "Authors: Qiang Huang, Jin Tian · arXiv:2612.11848v1 Announce Type: cross Abstract: Stochastic interventions provide a flexible framework for causal effect estimation when deterministic treatment assignment is infeasible or scientifically undesirable. In many m",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
-      "id": "164d5225bb569c4d0071dc14f63265ce44f8628442e56843a0dd8a41e27a6483",
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "summary": "115 points · 73 comments on Hacker News",
-      "publishedAt": "2026-12-07T18:47:02+00:00",
+      "id": "0363b991dd55255e82416b10faed8b86da63b6166934500fd0473da29f46301d",
+      "title": "Actionable Meta-Requirements for AI Robustness Auditing",
+      "url": "https://arxiv.org/abs/2610.14356",
+      "summary": "Authors: Joshua Owotogbe, Roya Nasiri, Indika Kumara, Damian Andrew Tamburri, Willem-Jan van den Heuvel · arXiv:2610.14356v2 Announce Type: replace Abstract: AI-enabled systems must remain dependable under changing conditions (e.g., input perturbations, distri",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "069c6ee9934e7a7a935744db1949360bc92817604dfa835a9a89ab0e9bde270b",
+      "title": "A Survey on Multimodal Benchmarks: In the Era of Large AI Models",
+      "url": "https://arxiv.org/abs/2409.18142",
+      "summary": "Authors: Lin Li, Yihan Shao, Guikun Chen, Haochen Shi, Jiaming Lei, Hanrong Shi, Jun Xiao, Long Chen · arXiv:2409.18142v3 Announce Type: replace Abstract: The rapid evolution of Multimodal Large Language Models (MLLMs) has brought substantial advancements in a",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0f24df051b04a4303fe428daa73191eeb414e01d52d07147a3259cfab72a4aa9",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "summary": "Authors: Tim Frey, Christian Schmitt · arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the ",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0f9b89e6c71644d7492d0e6d07cc579b3014aae2098fb5ca86f32f40ce6ddf9a",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926",
+      "summary": "Authors: Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen · arXiv:2612.07926v2 Announce Type: replace Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "243e51f0e7b2817f85a0d180ee9391c817fd6aa244ebe8859f68f5975448b13c",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mec",
+      "publishedAt": "2026-12-09T04:01:29+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "db3a4a5865a2388bcbfc69dcc55a7b5eeffb2a152a032940f6cf52316327617b",
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say",
+      "summary": "36 points · 9 comments on Hacker News",
+      "publishedAt": "2026-12-09T00:45:55+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1a9b2a6c5f815a8079eea2f69e43bbbb854e8a30d8f0088ebb56a51efa1147ae",
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+      "summary": "99 points · 116 comments on Hacker News",
+      "publishedAt": "2026-12-09T00:33:18+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "39b148bd8d8c41677030d35ee1f19239e2dd747b4f37d5a87b3181467bed1466",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "summary": "",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a5f4f3db4ff7b76ef49abf82eeaf06a1294ac323e8ef2afddd4f6ee7478f2282",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action",
+      "publishedAt": "2026-12-08T23:58:28+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a6d090f141b07b5c0f11cfcd7587cbe144454520175ae84e0983db10ec1a2763",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "publishedAt": "2026-12-08T23:54:44+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "68e237af4f7af05aba02a40164c3b0270c616692fe712fcd21814dd0041eed13",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a ",
+      "publishedAt": "2026-12-08T22:38:00+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "summary": "",
+      "publishedAt": "2026-12-08T20:06:21+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0b9d43594c10279178afd2032d70ec7533a7474731ff49679bb85abccbe4db3a",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for",
+      "publishedAt": "2026-12-08T19:17:25+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "12f0d5a58b985acc348a88a6ee93e3cccbc2b8ddf4e9a89e0f70ecf18cd8c7b8",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "summary": "59 points · 83 comments on Hacker News",
+      "publishedAt": "2026-12-08T19:15:16+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "92e6144a804c8abd6e75265339fa4bbd4d0ed6198b308f8eb6f09cb3909c5cda",
+      "title": "A.I. may threaten vital tool for digital security, NSA fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "summary": "56 points · 79 comments on Hacker News",
+      "publishedAt": "2026-12-08T18:55:56+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "publishedAt": "2026-12-08T18:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "65949432abcb606cdc9b2665bf24ce55abaf5948fc40f3aaeb1c88039eb9338f",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "dd8cfd0a4d0efedb24b39632e582c75c0696a5b9bedef200d467bcd8e7722f00",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d8b919d25b6982d045125666ca6560d1b31fea2f207596e68a58bc8e61c87271",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3fee02d1aa9e0915afbf1cd02de911488c8ae2f0196c924b2eecbba44f7ab0fc",
+      "title": "datasette 0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette",
+      "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "publishedAt": "2026-12-08T03:34:43+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "summary": "",
+      "publishedAt": "2026-12-08T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -126,46 +416,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "82cf5b14455a2aed91ff387efab7b51efd83ede3cc189b1ebdb4706c1412a1c8",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "publishedAt": "2026-12-07T15:47:33+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "72eab7241cc3a7bd66e761ca7692f0fc35ee0d644ebfbbad7518cff3b5a6938c",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "publishedAt": "2026-12-07T14:09:15+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6f52ac64f0c728aceafda9a120a992d6acaca099cad07c057e95ebbc85f1ab64",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b07d66e8d05287c59400b521d77e47ce9d10a1a5a5413a00520a39db8abfe63b",
-      "title": "The Flattening of Culture Enters the A.I. Era",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "summary": "156 points · 128 comments on Hacker News",
-      "publishedAt": "2026-12-07T13:37:15+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "89f391908513374ad248b1e210fc3aab6111cfc51e8d78884c984cbc5886fd13",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
@@ -176,96 +426,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "e18de900ce6677d3e8822422c6a3f909b4947d8f660c31e0e46d1ed5b29578d0",
-      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
-      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-      "summary": "74 points · 4 comments on Hacker News",
-      "publishedAt": "2026-12-07T10:15:31+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d21e7b97af18e764c9bd727917b1afd7e5508263373a1d608456d2f28b3e1274",
-      "title": "datasette-llm 0.3a0",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
-      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's interna",
-      "publishedAt": "2026-12-07T07:03:41+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "28c43d2154a2bcc2de1c995b54a37b3ffbd9c67df8637fe497682415a5fc4387",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells th",
-      "publishedAt": "2026-12-07T05:33:18+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "00a659e05951c1042cfb9b8cd8bb10cc0954f451ec903942d77d857e96106d31",
-      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06827",
-      "summary": "Authors: Xuewen Wang, Ziao Chen, Jiaying Lei, Zhengyang Lu, Qianhong Wen, Junhao Chen, Qiang Huang, Rui Qian, Sizhu Wu · arXiv:2612.06827v1 Announce Type: new Abstract: Large language model agents rely on external memory to sustain tasks across interactions. C",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "00c24884b557decc34ac77479e1a613773acc0ffacc5ff878ac7c9788a663963",
-      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
-      "url": "https://arxiv.org/abs/2612.06650",
-      "summary": "Authors: Martin Schr\\\"oder · arXiv:2612.06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0296b119a9373b376bc4bec72a3d7d7b7705c2d572c3bde77953789267b100bf",
-      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-      "url": "https://arxiv.org/abs/2612.06456",
-      "summary": "Authors: Afshin Sadeghi, Sebastian Schmidt, Sujan Sai Gannamaneni, Michael Mock · arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "03d8d58a2748950f85a9e162b41e139f57a05cc66d0d8e35e4166cd383fdecc1",
-      "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
-      "url": "https://arxiv.org/abs/2612.07498",
-      "summary": "Authors: Xunlan Zhou, Chang Xu, Kaixin Wang, Xianliang Yang, Ling Zhang, Li Zhao · arXiv:2612.07498v1 Announce Type: new Abstract: Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0451506cb14144d4e5061e25066e4d1ee8c2236d4fccf090c6dd65bfa4a906d1",
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "url": "https://arxiv.org/abs/2612.06945",
-      "summary": "Authors: Jasper Burns, Batu El, Mete Erdogan, Fan Nie, Mykel J. Kochenderfer, James Zou, Aneesh Pappu · arXiv:2612.06945v1 Announce Type: cross Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two s",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "048148e135ef28fe2075e0b8da16536c1ee7052f422758655ceee13ece23102d",
-      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
-      "url": "https://arxiv.org/abs/2612.06477",
-      "summary": "Authors: Pranav Azad, Eren Bilen · arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network sy",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
       "id": "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
       "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -273,26 +433,6 @@
       "publishedAt": "2026-12-07T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "24c259f4c9d09747ff745db560e0a295ac8316b41edd5adca138ac968a267dac",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
-      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attach",
-      "publishedAt": "2026-12-06T21:40:29+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bca1cbf98923deb087f79e90787cd54a6dc4aa6cee5490a41255312cb2af175f",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag",
-      "publishedAt": "2026-12-05T23:57:34+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -356,16 +496,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "publishedAt": "2026-12-04T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -386,26 +516,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "summary": "",
-      "publishedAt": "2026-12-03T15:55:32+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7a799ca8f4754927a6fc4c909f0c396e2fb2d3b307ff8387cad798e9abed45e1",
       "title": "Building for two complementary modes of AI work",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
@@ -413,36 +523,6 @@
       "publishedAt": "2026-12-03T14:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f72d1d409366001528230d6164e7e9f0bd3e202e04acb7ebe55cb5486d906bc1",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "fa27759fa4a0de698da6fc3261dd4be59c168e0febae49ef3bfacc790ff5494c",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational con",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "publishedAt": "2026-12-03T12:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -454,91 +534,11 @@
       "source": "BAIR Berkeley",
       "category": "Research",
       "color": "#5B48D9"
-    },
-    {
-      "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "publishedAt": "2026-12-03T08:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "summary": "",
-      "publishedAt": "2026-12-03T05:01:31+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "summary": "",
-      "publishedAt": "2026-12-02T15:59:23+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f5f3ffba82bdbcd339f865aaeabfebbf9e28e14af69a04202ad6f62a155c772a",
-      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel",
-      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success ",
-      "publishedAt": "2026-12-02T09:00:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "summary": "",
-      "publishedAt": "2026-12-01T17:01:46+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "47039b6f15b882948630823ce328bbd2645045cb22b1d19be957937e11747f20",
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads",
-      "publishedAt": "2026-12-01T15:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "24020cfb18c1da36461636bf81e7e294f056f23def72ff31e9a471a2eb9d38b5",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one",
-      "publishedAt": "2026-12-01T13:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-07T23:51:36.461361+00:00",
+    "generatedAt": "2026-12-09T17:02:20.169095+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1681,11 +1681,19 @@
           {
             "date": "2026-12-07",
             "value": 6.1798
+          },
+          {
+            "date": "2026-12-08",
+            "value": 6.2513
+          },
+          {
+            "date": "2026-12-09",
+            "value": 6.1893
           }
         ],
-        "value": 6.1798,
-        "period": "2026-12-07",
-        "retrievedAt": "2026-12-07T23:51:36.461298+00:00",
+        "value": 6.1893,
+        "period": "2026-12-09",
+        "retrievedAt": "2026-12-09T17:02:20.169058+00:00",
         "stale": false
       },
       {
@@ -2829,11 +2837,19 @@
           {
             "date": "2026-12-07",
             "value": 11.214
+          },
+          {
+            "date": "2026-12-08",
+            "value": 11.2315
+          },
+          {
+            "date": "2026-12-09",
+            "value": 11.243
           }
         ],
-        "value": 11.214,
-        "period": "2026-12-07",
-        "retrievedAt": "2026-12-07T23:51:36.461356+00:00",
+        "value": 11.243,
+        "period": "2026-12-09",
+        "retrievedAt": "2026-12-09T17:02:20.169087+00:00",
         "stale": false
       },
       {
@@ -3977,11 +3993,19 @@
           {
             "date": "2026-12-07",
             "value": 1.0865
+          },
+          {
+            "date": "2026-12-08",
+            "value": 1.0846
+          },
+          {
+            "date": "2026-12-09",
+            "value": 1.088
           }
         ],
-        "value": 1.0865,
-        "period": "2026-12-07",
-        "retrievedAt": "2026-12-07T23:51:36.461361+00:00",
+        "value": 1.088,
+        "period": "2026-12-09",
+        "retrievedAt": "2026-12-09T17:02:20.169095+00:00",
         "stale": false
       },
       {
