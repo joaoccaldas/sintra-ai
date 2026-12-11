@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-11T05:50:07.991050+00:00",
-  "sourceCount": 10,
+  "generatedAt": "2026-12-11T12:13:42.820161+00:00",
+  "sourceCount": 9,
   "sources": [
-    "BAIR Berkeley",
     "Google AI",
     "Google DeepMind",
     "Hacker News · AI",
@@ -13,11 +12,121 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 52,
+  "itemCount": 50,
   "items": [
     {
+      "id": "662f458f4b052a7a39884fe75280b668e6aec00a32fc5292705b7a0675285e4b",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a ve",
+      "publishedAt": "2026-12-11T08:30:19+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f2fe3f5e68f9af74e8bc1826bb39edafb7fa72b210f47266429aa51ab31cf4c8",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "publishedAt": "2026-12-11T07:41:20+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "610a1ab6131342ac85d2a320b443aabd91b20cf709e8d34cc27f04c71face35f",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "summary": "Comments",
+      "publishedAt": "2026-12-11T06:19:26+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "Comments",
+      "publishedAt": "2026-12-11T05:00:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0198cb09b7696d6cb3a86a1ea0c9f40d907f485f3f2907857bec476134d5db67",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "summary": "Authors: Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu · arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, an",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0874dc87caa83308d5f62e6b1370fdb710fab7d4f17f2f4791f9325e46e3b319",
+      "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
+      "url": "https://arxiv.org/abs/2612.17076",
+      "summary": "Authors: Amira Bellali, Mamadou Keita, Abdessamad AitElCadi, Mohamed Amine Boudia, Smail Niar, Hamza Ouarnoughi · arXiv:2612.17076v1 Announce Type: new Abstract: Lithium-ion batteries are central to the electrification of transportation, making reliable State-",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0cdad1a84973d516779c23dac058d039618d5359350ffafb74e4af4b2bb7b9a7",
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "url": "https://arxiv.org/abs/2612.16576",
+      "summary": "Authors: Ziqi Chen, Mohamed Hammad · arXiv:2612.16576v1 Announce Type: new Abstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM researc",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0d5d538bdf2c7ecd38aac26ea468e61a8ca1b70b0a86caf38853273e2f332479",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.15592",
+      "summary": "Authors: Geonwoo Kim, Taehyeon Yun, Dongho Kim, Yuji Lim, Moohong Min · arXiv:2612.15592v1 Announce Type: cross Abstract: Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misu",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1709f7cdd58c68e12f8239ac6476fadc7defaca70f3ae12038104a403004d969",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "summary": "Authors: Michael Wooldridge, Peter Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, Gina Neff, Peter Norvig, Raymond Perrault, Iyad Rahwan, Samantha Shorey, Toby Walsh, Luke Zettlemoyer · arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"On",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1727aa58b0b9b1bf7cdb0eff25ca17b41bf7955e880b265154904e51a4e96fb0",
+      "title": "A General Framework for Premise-Centric Evaluation of Argument Strength",
+      "url": "https://arxiv.org/abs/2612.16678",
+      "summary": "Authors: Leila Amgoud · arXiv:2612.16678v1 Announce Type: new Abstract: Existing semantics for weighted argumentation aggregate premise weights into a single argument weight and translate premise-level attacks into attacks between arguments. Consequently, atta",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "05cc5248a1205be26cd96442557d685d24d8f08db765813aceaf0e0a5d7ff007",
+      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "summary": "44 points · 5 comments on Hacker News",
+      "publishedAt": "2026-12-11T03:02:37+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "summary": "Comments",
       "publishedAt": "2026-12-11T02:39:54+00:00",
@@ -43,6 +152,16 @@
       "publishedAt": "2026-12-11T00:31:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -99,18 +218,8 @@
       "id": "20fc6456c4f7302da2a432f94d832139b83a002f3d979f033a26c98108857863",
       "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "summary": "192 points · 183 comments on Hacker News",
+      "summary": "204 points · 189 comments on Hacker News",
       "publishedAt": "2026-12-10T18:59:11+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3ac8f88bde22e1ac95ce7556d200c84945c5e1bf2dd0ff27216455b1a915e69b",
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "summary": "90 points · 20 comments on Hacker News",
-      "publishedAt": "2026-12-10T18:55:46+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -123,26 +232,6 @@
       "publishedAt": "2026-12-10T18:49:39+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "fce18f3b363b3f8cf6fe736615d54ff6479aa1452b783b20557f9a2c4749fdb6",
-      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-      "summary": "120 points · 86 comments on Hacker News",
-      "publishedAt": "2026-12-10T18:03:56+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-      "summary": "Comments",
-      "publishedAt": "2026-12-10T17:17:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -191,16 +280,6 @@
       "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
       "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "publishedAt": "2026-12-10T16:39:55+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3ddf36b44b35d0a5f260bb1d4ad6bbe4b46c20e1572f6b9ad9c4c3a3a913fae6",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "publishedAt": "2026-12-10T16:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -296,66 +375,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "00e58f5a1a881a9e44bceccf168ae6792cfe80f4078ff6fd67324a9f36ad7fa2",
-      "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
-      "url": "https://arxiv.org/abs/2612.14382",
-      "summary": "Authors: Jie Wang, Honghua Huang, Xi Ge, Jianhui Su, Wen Liu, Shiguo Lian · arXiv:2612.14382v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "015863b95e39dd71daed0a0dcbd764f76623fbaf0f68c6afb758f9c0ab6d4ad8",
-      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
-      "url": "https://arxiv.org/abs/2612.15333",
-      "summary": "Authors: Peter S. Eldridge, Mateusz Faltyn, Minh Nguyen · arXiv:2612.15333v1 Announce Type: new Abstract: LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lo",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "081671e702d8f8bde734b0c2e150262799b2fae5fe3f0c5e4975652db14f302e",
-      "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
-      "url": "https://arxiv.org/abs/2612.14003",
-      "summary": "Authors: Shweta Bhardwaj, Ankit Khedia, Shikha Kumari, Syed Shakeel Imdad, Navaneeth Bodla, Tianyi Zhou · arXiv:2612.14003v1 Announce Type: new Abstract: Generation instructions describe what an image or video should depict, but often leave implicit how faithf",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0874437a4db276cc83d309084982033b48a4217b801f9588dac4ca0484a13036",
-      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-      "url": "https://arxiv.org/abs/2612.15466",
-      "summary": "Authors: Hongzhou Lin, Mikhail Belkin · arXiv:2612.15466v1 Announce Type: new Abstract: AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticat",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "088843a0beeb0cd7c9cb1b24d2c4659124fdd0ab73a548c3abd56d9424016508",
-      "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.15110",
-      "summary": "Authors: Yuheng Lu, Zeming Liu, Zeyang Lei, Yunhong Wang, Haifeng Wang · arXiv:2612.15110v1 Announce Type: new Abstract: Jev represents an emerging class of System-1 decision models that produce probability distributions over a fixed set of options in a single",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0b17a41dda79432205b5816b425356504c66ec1423469ef6735310ee5d1b4ece",
-      "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
-      "url": "https://arxiv.org/abs/2612.14282",
-      "summary": "Authors: Haiyang Yan, Jianxin Sun, Yuhan Wu, Libin Wang, Zhiwei Li, Man Zhang, Jingdong Chen, DanDan Zheng · arXiv:2612.14282v1 Announce Type: new Abstract: Human motion change is currently hindered by the lack of large-scale datasets, comprehensive benchmarks",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
       "id": "349341b279e81783a98ed7e9f647857a4cdbe628ee8a679d6761e50c9d5985e6",
       "title": "PSF Fundraiser campaign for 2026",
       "url": "https://simonwillison.net/2026/Dec/10/donate",
@@ -386,31 +405,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "e139230d88f71be26c8c3aa1274fd5d13a42ac4739073f7c48b6ca0a2e7e876d",
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f85627619834ce689027e3d3949700454c509e977c76af3b739b0c237ffaf512",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
       "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted ",
       "publishedAt": "2026-12-09T23:56:27+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "05efa4d4d0c6aa960a1901c5ad96db5d7b7b9346bbf3acf9bea47c97c6eecf35",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datase",
-      "publishedAt": "2026-12-09T22:58:54+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -514,31 +513,11 @@
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
-    },
-    {
-      "id": "d2d724b1555b69f3706468d2cea072ea9aceee595b04be170533872b61292fb8",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
-      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does",
-      "publishedAt": "2026-12-05T09:00:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "21986c139bb0c10589339bf42074f51735c2adf06949012627e91475c2f38661",
-      "title": "BAIR at NeurIPS 2026",
-      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026",
-      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at var",
-      "publishedAt": "2026-12-04T09:00:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-11T03:07:04.048620+00:00",
+    "generatedAt": "2026-12-11T09:13:12.893703+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1697,7 +1676,7 @@
         ],
         "value": 6.2003,
         "period": "2026-12-10",
-        "retrievedAt": "2026-12-11T03:07:04.048580+00:00",
+        "retrievedAt": "2026-12-11T09:13:12.893669+00:00",
         "stale": false
       },
       {
@@ -2857,7 +2836,7 @@
         ],
         "value": 11.2745,
         "period": "2026-12-10",
-        "retrievedAt": "2026-12-11T03:07:04.048612+00:00",
+        "retrievedAt": "2026-12-11T09:13:12.893696+00:00",
         "stale": false
       },
       {
@@ -4017,7 +3996,7 @@
         ],
         "value": 1.0855,
         "period": "2026-12-10",
-        "retrievedAt": "2026-12-11T03:07:04.048620+00:00",
+        "retrievedAt": "2026-12-11T09:13:12.893703+00:00",
         "stale": false
       },
       {
