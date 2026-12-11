@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:13:42.820161+00:00",
+  "generatedAt": "2026-12-11T21:51:43.468884+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,118 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 50,
+  "itemCount": 52,
   "items": [
+    {
+      "id": "0981bf5b168793eff7359b4e989a428a1e677c895cf306e87a903d79baeb2ccb",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "publishedAt": "2026-12-11T20:57:05+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "publishedAt": "2026-12-11T19:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fb5d9aea37053c8c60b6f1269fe2981ba7803f332b426bd3a56a4d75f039b82b",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, L",
+      "publishedAt": "2026-12-11T18:23:07+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e07f65f3a4356402e21d8a00cd7b891fb856dee63533467893cbec779634de8e",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "publishedAt": "2026-12-11T16:10:27+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9dbc0fd0b014748eccc33132216e3278dc9426ab6bc37f45e4b82e0296975398",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "publishedAt": "2026-12-11T16:05:06+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8f9b0b042c589703c0291c5d09d941b6924e384993309c4202edc0c0d5e0460d",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "publishedAt": "2026-12-11T15:59:27+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "38933a5d29294780342db465f54c0fe13b6325dbdf35bb0f4b914cbf19579b2d",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai/",
+      "summary": "251 points · 64 comments on Hacker News",
+      "publishedAt": "2026-12-11T13:13:34+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "1601 points · 779 comments on Hacker News",
+      "publishedAt": "2026-12-11T12:28:05+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "88ab0d834e140996004aa71005ddaa60d767962807d7db211f9ef937edffc6c2",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "119 points · 103 comments on Hacker News",
+      "publishedAt": "2026-12-11T09:13:04+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "766 points · 156 comments on Hacker News",
+      "publishedAt": "2026-12-11T08:57:01+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "662f458f4b052a7a39884fe75280b668e6aec00a32fc5292705b7a0675285e4b",
       "title": "Unpatched critical vulnerabilities in orjson",
@@ -38,7 +148,7 @@
       "id": "610a1ab6131342ac85d2a320b443aabd91b20cf709e8d34cc27f04c71face35f",
       "title": "How to Make Real Pixel Art Games with AI",
       "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "summary": "Comments",
+      "summary": "239 points · 160 comments on Hacker News",
       "publishedAt": "2026-12-11T06:19:26+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +158,7 @@
       "id": "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "summary": "Comments",
+      "summary": "1049 points · 181 comments on Hacker News",
       "publishedAt": "2026-12-11T05:00:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -115,43 +225,23 @@
       "color": "#5B48D9"
     },
     {
-      "id": "05cc5248a1205be26cd96442557d685d24d8f08db765813aceaf0e0a5d7ff007",
-      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
-      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
-      "summary": "44 points · 5 comments on Hacker News",
-      "publishedAt": "2026-12-11T03:02:37+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "summary": "Comments",
-      "publishedAt": "2026-12-11T02:39:54+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "5bdecc29ce311baaca82166754a30a09a18527583403480da36957f056a9ab4a",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "publishedAt": "2026-12-11T00:55:42+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
     },
     {
-      "id": "d613713582a82efc6b15e938b7ec3e57c878bd6a79c2b07fc6876371d88cc3c7",
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "summary": "Comments",
-      "publishedAt": "2026-12-11T00:31:36+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -162,6 +252,16 @@
       "publishedAt": "2026-12-11T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -185,26 +285,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "7918e14c7f3aec75773112bf5ffb87587444df5fe16ba1d7feaca2633adedeff",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "publishedAt": "2026-12-10T21:20:03+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "46bdec8276a7df424f3dbf2e2efd8e255b4560f49306418c7d6aae4f5879f28f",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "publishedAt": "2026-12-10T21:14:59+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990",
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -212,26 +292,6 @@
       "publishedAt": "2026-12-10T19:15:09+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "20fc6456c4f7302da2a432f94d832139b83a002f3d979f033a26c98108857863",
-      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "summary": "204 points · 189 comments on Hacker News",
-      "publishedAt": "2026-12-10T18:59:11+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e8b10d63d39d46ec2462281452480cc5997dc682bdff7943c200fae8a675dc8c",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "publishedAt": "2026-12-10T18:49:39+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -272,16 +332,6 @@
       "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "944250dbde8e603217c37392749f4206eb9b8af0eb5abd86f25fb202c7a0d10d",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "publishedAt": "2026-12-10T16:39:55+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -395,16 +445,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad",
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f85627619834ce689027e3d3949700454c509e977c76af3b739b0c237ffaf512",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
@@ -425,32 +465,12 @@
       "color": "#5B48D9"
     },
     {
-      "id": "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "publishedAt": "2026-12-09T18:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "ab54aee8fed58cfbedbc06778f1cdf2b5785d3f9a2f185765bb6dae9ffdb6b2d",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
       "publishedAt": "2026-12-09T17:00:00+00:00",
       "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "publishedAt": "2026-12-09T16:00:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     },
@@ -517,7 +537,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-11T09:13:12.893703+00:00",
+    "generatedAt": "2026-12-11T17:41:10.674043+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1672,11 +1692,15 @@
           {
             "date": "2026-12-10",
             "value": 6.2003
+          },
+          {
+            "date": "2026-12-11",
+            "value": 6.2078
           }
         ],
-        "value": 6.2003,
-        "period": "2026-12-10",
-        "retrievedAt": "2026-12-11T09:13:12.893669+00:00",
+        "value": 6.2078,
+        "period": "2026-12-11",
+        "retrievedAt": "2026-12-11T16:35:53.862471+00:00",
         "stale": false
       },
       {
@@ -2832,11 +2856,15 @@
           {
             "date": "2026-12-10",
             "value": 11.2745
+          },
+          {
+            "date": "2026-12-11",
+            "value": 11.2785
           }
         ],
-        "value": 11.2745,
-        "period": "2026-12-10",
-        "retrievedAt": "2026-12-11T09:13:12.893696+00:00",
+        "value": 11.2785,
+        "period": "2026-12-11",
+        "retrievedAt": "2026-12-11T16:35:53.862502+00:00",
         "stale": false
       },
       {
@@ -3992,11 +4020,15 @@
           {
             "date": "2026-12-10",
             "value": 1.0855
+          },
+          {
+            "date": "2026-12-11",
+            "value": 1.082
           }
         ],
-        "value": 1.0855,
-        "period": "2026-12-10",
-        "retrievedAt": "2026-12-11T09:13:12.893703+00:00",
+        "value": 1.082,
+        "period": "2026-12-11",
+        "retrievedAt": "2026-12-11T16:35:53.862509+00:00",
         "stale": false
       },
       {
@@ -4060,8 +4092,8 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.911912+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.669308+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4124,8 +4156,8 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.911944+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.669333+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4188,8 +4220,8 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.911951+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.669339+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4252,8 +4284,8 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.911957+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.669345+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4316,8 +4348,8 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.928076+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.674011+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4380,8 +4412,8 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.928101+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.674030+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4444,8 +4476,8 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.928108+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.674037+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4508,8 +4540,8 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-06T12:05:12.928114+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:41:10.674043+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4572,8 +4604,8 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:13.138606+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:08:35.461923+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4636,8 +4668,8 @@
         ],
         "value": 6.28355946264135,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:13.138638+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:08:35.461953+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4700,8 +4732,8 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:13.138646+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:08:35.461960+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4764,8 +4796,8 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-06T12:05:13.138651+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-11T17:08:35.461966+00:00",
+        "stale": false
       }
     ]
   }
