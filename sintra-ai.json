@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:00:02.346895+00:00",
+  "generatedAt": "2026-12-11T02:33:45.045626+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,66 @@
   "itemCount": 52,
   "items": [
     {
+      "id": "5bdecc29ce311baaca82166754a30a09a18527583403480da36957f056a9ab4a",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "publishedAt": "2026-12-11T00:55:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d613713582a82efc6b15e938b7ec3e57c878bd6a79c2b07fc6876371d88cc3c7",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "summary": "Comments",
+      "publishedAt": "2026-12-11T00:31:36+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e435c0fed7478319e099cfec26176997e9dafb06dc5b3223e5259edb6c43841b",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . T",
+      "publishedAt": "2026-12-10T23:29:13+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "781227bf65710768c4dfb4d370b7add0e0e65af772d932580da52c58da13770d",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-util",
+      "publishedAt": "2026-12-10T23:17:18+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7918e14c7f3aec75773112bf5ffb87587444df5fe16ba1d7feaca2633adedeff",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "publishedAt": "2026-12-10T21:20:03+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "46bdec8276a7df424f3dbf2e2efd8e255b4560f49306418c7d6aae4f5879f28f",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "publishedAt": "2026-12-10T21:14:59+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990",
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -26,6 +86,56 @@
       "color": "#5B48D9"
     },
     {
+      "id": "20fc6456c4f7302da2a432f94d832139b83a002f3d979f033a26c98108857863",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "summary": "178 points · 163 comments on Hacker News",
+      "publishedAt": "2026-12-10T18:59:11+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3ac8f88bde22e1ac95ce7556d200c84945c5e1bf2dd0ff27216455b1a915e69b",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "summary": "88 points · 19 comments on Hacker News",
+      "publishedAt": "2026-12-10T18:55:46+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e8b10d63d39d46ec2462281452480cc5997dc682bdff7943c200fae8a675dc8c",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "publishedAt": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fce18f3b363b3f8cf6fe736615d54ff6479aa1452b783b20557f9a2c4749fdb6",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "summary": "118 points · 85 comments on Hacker News",
+      "publishedAt": "2026-12-10T18:03:56+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "summary": "Comments",
+      "publishedAt": "2026-12-10T17:17:34+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "a66c1182f9780ed0e404e200455271e7774cbde2925ff6d58cee5676cdca56ee",
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
@@ -33,6 +143,16 @@
       "publishedAt": "2026-12-10T17:06:40+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fa18a197ceedd8ab7306d709988e98ab6b414239a26b3c5e83c76ba56ec737c1",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "summary": "88 points · 137 comments on Hacker News",
+      "publishedAt": "2026-12-10T17:04:23+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -66,6 +186,26 @@
       "color": "#5B48D9"
     },
     {
+      "id": "944250dbde8e603217c37392749f4206eb9b8af0eb5abd86f25fb202c7a0d10d",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "publishedAt": "2026-12-10T16:39:55+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3ddf36b44b35d0a5f260bb1d4ad6bbe4b46c20e1572f6b9ad9c4c3a3a913fae6",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "8b61f33c514458c8625b589910a784f2b161ba6dbe6594f785d0e8d2b4ec3925",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
@@ -73,16 +213,6 @@
       "publishedAt": "2026-12-10T16:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ae9b4a814837c9934d3a49326813ac7bbe7902709dfa2168552ffbedd6976360",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "publishedAt": "2026-12-10T15:20:13+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -106,16 +236,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b5f58e271363ceb17d8c0587825694301fcf5e1941f09d699b5c95705c752cf0",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "publishedAt": "2026-12-10T14:58:02+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
       "title": "Honoring human rights defenders",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
@@ -136,13 +256,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "338c4c1d8c84edade84d2fc52197b6166a6e696d49e25d9cb01cf147dd771b2d",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "publishedAt": "2026-12-10T13:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "publishedAt": "2026-12-10T12:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -156,6 +276,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "34fee8e29b83bd3d0a3b8cf066f873e4c87a0922bbe8a386396e97de81b6865b",
       "title": "Quoting Claude Model 4",
       "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
@@ -163,16 +293,6 @@
       "publishedAt": "2026-12-10T07:35:15+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "49dac87288ed5897cd4b7afd808ef3ef47c4333390007cea88c9577069a76e39",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
-      "summary": "Comments",
-      "publishedAt": "2026-12-10T06:20:01+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -236,26 +356,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "summary": "390 points · 299 comments on Hacker News",
-      "publishedAt": "2026-12-10T04:24:35+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9e655c04bfdaf78b97c327835b5cacf07c26f9b055e84bd9b7b3ba30b842f38a",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "publishedAt": "2026-12-10T02:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "349341b279e81783a98ed7e9f647857a4cdbe628ee8a679d6761e50c9d5985e6",
       "title": "PSF Fundraiser campaign for 2026",
       "url": "https://simonwillison.net/2026/Dec/10/donate",
@@ -263,16 +363,6 @@
       "publishedAt": "2026-12-10T01:39:20+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "89f3a849866f862a13bb560f5d88ac695e55dee185298f8be2af7c29d4869457",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "publishedAt": "2026-12-10T00:38:14+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -326,16 +416,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "630bf434011006ccbf00baf70b1cece8419fd51c8f0966f08f0bb5d28633dff4",
-      "title": "datasette-llama-server 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. Th",
-      "publishedAt": "2026-12-09T22:49:53+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
@@ -343,56 +423,6 @@
       "publishedAt": "2026-12-09T22:30:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f48466bfe411d04bdbeb783bf806a599384004ce07a7fa26afe2573be6f489d8",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "publishedAt": "2026-12-09T22:26:39+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5dc09b126d192553ea85f215e25347be80f2aea536429b1473ae6c67c14b051f",
-      "title": "The Last Boring Slide",
-      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-      "summary": "86 points · 83 comments on Hacker News",
-      "publishedAt": "2026-12-09T22:02:28+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9d85ca0bf83958d465717fb80e652f7d18fef7bf0a89bbf2e61bc1263cfe74aa",
-      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
-      "url": "https://nearauth.ai/continuous-authentication",
-      "summary": "37 points · 47 comments on Hacker News",
-      "publishedAt": "2026-12-09T21:57:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e42280f801bd704cf056cd78d0acf143c14b792eee24e5223ceae0747ad485a1",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
-      "summary": "688 points · 321 comments on Hacker News",
-      "publishedAt": "2026-12-09T21:16:45+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "20c6a17d423e5e3121d350ae16de1f4240ede5316e87ef4996bcb708ba97361c",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "summary": "Comments",
-      "publishedAt": "2026-12-09T18:43:50+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -446,26 +476,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "10a8066c7528079ccf492403ff2c5e12233de5ee0b9c44e964af4afc74222b67",
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette",
-      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creati",
-      "publishedAt": "2026-12-09T05:52:48+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "publishedAt": "2026-12-08T18:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
@@ -482,16 +492,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T14:20:38+00:00",
       "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     },
@@ -538,7 +538,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-09T23:04:30.359718+00:00",
+    "generatedAt": "2026-12-11T03:07:04.048620+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1689,12 +1689,16 @@
           {
             "date": "2026-12-09",
             "value": 6.1893
+          },
+          {
+            "date": "2026-12-10",
+            "value": 6.2003
           }
         ],
-        "value": 6.1893,
-        "period": "2026-12-09",
-        "retrievedAt": "2026-12-09T23:04:30.359696+00:00",
-        "stale": true
+        "value": 6.2003,
+        "period": "2026-12-10",
+        "retrievedAt": "2026-12-11T03:07:04.048580+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2845,12 +2849,16 @@
           {
             "date": "2026-12-09",
             "value": 11.243
+          },
+          {
+            "date": "2026-12-10",
+            "value": 11.2745
           }
         ],
-        "value": 11.243,
-        "period": "2026-12-09",
-        "retrievedAt": "2026-12-09T23:04:30.359715+00:00",
-        "stale": true
+        "value": 11.2745,
+        "period": "2026-12-10",
+        "retrievedAt": "2026-12-11T03:07:04.048612+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -4001,12 +4009,16 @@
           {
             "date": "2026-12-09",
             "value": 1.088
+          },
+          {
+            "date": "2026-12-10",
+            "value": 1.0855
           }
         ],
-        "value": 1.088,
-        "period": "2026-12-09",
-        "retrievedAt": "2026-12-09T23:04:30.359718+00:00",
-        "stale": true
+        "value": 1.0855,
+        "period": "2026-12-10",
+        "retrievedAt": "2026-12-11T03:07:04.048620+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
