@@ -7,169 +7,169 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 08:21:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:15:44 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z]]></title>
-    <description><![CDATA[Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.]]></description>
-    <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[Nvidia’s stock gives back its Huang bump entirely]]></title>
+    <description><![CDATA[Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.]]></description>
+    <link>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[Nvidia has reduced CEO Jensen Huang’s salary to $1]]></title>
-    <description><![CDATA[n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.]]></description>
-    <link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)]]></title>
+    <description><![CDATA[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . T]]></description>
+    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[sqlite-utils 4.3]]></title>
+    <description><![CDATA[Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-util]]></description>
+    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Here is Jensen Huang’s plan to stop Nvidia chip diversion]]></title>
+    <description><![CDATA[The embattled Nvidia CEO testified in Congress for the third time this month.]]></description>
+    <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[World Mechanics launches with $30 million to peer inside the AI that powers robots]]></title>
-    <description><![CDATA[A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.]]></description>
-    <link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[Google engineer resigns over ‘reckless pace of AI development’]]></title>
+    <description><![CDATA[After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."]]></description>
+    <link>https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[Senator Hawley introduces a data center moratorium bill, the first from a Republican]]></title>
-    <description><![CDATA[Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.]]></description>
-    <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI’s Jevons paradox may be losing steam]]></title>
-    <description><![CDATA[New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.]]></description>
-    <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)]]></title>
+    <title><![CDATA[The Open Data Behind Nemotron Models]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
   </item>
 
   <item>
-    <title><![CDATA[Claude’s new explore page will let you find artifacts created by your colleagues]]></title>
-    <description><![CDATA[Anthropic is also releasing a curated page of public artifacts.]]></description>
-    <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[Gemini in Chrome can now automatically apply saved AI skills]]></title>
+    <description><![CDATA[You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.]]></description>
+    <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]]></title>
-    <description><![CDATA[Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.]]></description>
-    <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-    <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
+    <title><![CDATA[Accurate, robust transcription for real-world audio]]></title>
+    <description><![CDATA[Google DeepMind — Labs]]></description>
+    <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
   </item>
 
   <item>
-    <title><![CDATA[Agents That Wake Up: How CUGA Listens, Acts and Reports Back]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[We’re co-designing an AI research assistant for policymakers.]]></title>
-    <description><![CDATA[Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.]]></description>
-    <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[New updates to SynthID Detector]]></title>
+    <description><![CDATA[Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.]]></description>
+    <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Google AI</category>
   </item>
 
   <item>
-    <title><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
-    <description><![CDATA[Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.]]></description>
-    <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-    <guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
+    <title><![CDATA[Search Live adds new visual responses for your voice conversations.]]></title>
+    <description><![CDATA[Google Search Live now delivers visual responses to support voice conversations. Get the details.]]></description>
+    <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</link>
+    <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
   </item>
 
   <item>
-    <title><![CDATA[A landmark report forecast AI doom by 2030. We checked if it’s on track]]></title>
-    <description><![CDATA[In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kok]]></description>
-    <link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
+    <title><![CDATA[Playground is expanding to more countries and languages around the world.]]></title>
+    <description><![CDATA[Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.]]></description>
+    <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
   </item>
 
   <item>
-    <title><![CDATA[Fraud prevention as a catalyst for growth]]></title>
-    <description><![CDATA[At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a ]]></description>
-    <link>https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
+    <title><![CDATA[Instinct brings its AI agent to Google Messages with RCS support]]></title>
+    <description><![CDATA[The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.]]></description>
+    <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[datasette 1.0a48]]></title>
-    <description><![CDATA[Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creati]]></description>
-    <link>https://simonwillison.net/2026/Dec/9/datasette</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
+    <title><![CDATA[Muse now integrates with Adobe, HubSpot, and more business platforms]]></title>
+    <description><![CDATA[Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.]]></description>
+    <link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[dbshare.town publishes SQLite databases via AT Protocol and Bluesky]]></title>
-    <description><![CDATA[dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mec]]></description>
-    <link>https://simonwillison.net/2026/Dec/9/dbshare-town</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
+    <title><![CDATA[Our work with the Farm Bureau to support U.S. farmers]]></title>
+    <description><![CDATA[We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.]]></description>
+    <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
   </item>
 
   <item>
-    <title><![CDATA[Can Your Agent's Memory Find the Answer? Introducing recall-eval]]></title>
+    <title><![CDATA[Training the next Olmo with Google Cloud TPUs]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/recall-eval</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/recall-eval</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
   </item>
 
   <item>
-    <title><![CDATA[The Datasette JSON API (Datasette Advent Day 8)]]></title>
-    <description><![CDATA[The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action]]></description>
-    <link>https://simonwillison.net/2026/Dec/8/the-datasette-json-api</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/the-datasette-json-api</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
+    <title><![CDATA[Investing in San Francisco]]></title>
+    <description><![CDATA[OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.]]></description>
+    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+    <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
-    <title><![CDATA[Earshot: speech to text that stays on your device]]></title>
-    <description><![CDATA[Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a ]]></description>
-    <link>https://simonwillison.net/2026/Dec/8/earshot</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/earshot</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
+    <title><![CDATA[Honoring human rights defenders]]></title>
+    <description><![CDATA[On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.]]></description>
+    <link>https://openai.com/index/honoring-human-rights-defenders</link>
+    <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AlphaFold Kinome: Mapping the internal wiring of the cell]]></title>
+    <description><![CDATA[AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.]]></description>
+    <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
   </item>
 
   <item>
