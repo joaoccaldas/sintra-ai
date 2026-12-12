@@ -7,16 +7,151 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 06:15:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:13:52 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[Nvidia’s stock gives back its Huang bump entirely]]></title>
-    <description><![CDATA[Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.]]></description>
-    <link>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely</guid>
+    <title><![CDATA[Zoox co-founder’s newest project is a shape-shifting delivery robot]]></title>
+    <description><![CDATA[Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.]]></description>
+    <link>https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)]]></title>
+    <description><![CDATA[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin ad]]></description>
+    <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[GPT-6.3 Astra]]></title>
+    <description><![CDATA[GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of ]]></description>
+    <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/gpt-63-astra</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-graphql 3.2a0]]></title>
+    <description><![CDATA[Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: dataset]]></description>
+    <link>https://simonwillison.net/2026/Dec/11/datasette-graphql</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/datasette-graphql</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[SpaceX is building a 64-foot wall around its data center. Will it stop complaints?]]></title>
+    <description><![CDATA[SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?]]></description>
+    <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Introducing GPT‑6.3 Astra]]></title>
+    <description><![CDATA[We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.]]></description>
+    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Why dim software factories are the way forward]]></title>
+    <description><![CDATA[In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, L]]></description>
+    <link>https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[SpaceX-inspired heat pump startup raises $320M to cool data centers]]></title>
+    <description><![CDATA[Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.]]></description>
+    <link>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Sex, drugs, and security clearances: The trouble with nationalizing AI]]></title>
+    <description><![CDATA[U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.]]></description>
+    <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Jensen Huang had another bad day in Congress]]></title>
+    <description><![CDATA["I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."]]></description>
+    <link>https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Easing power grid congestion]]></title>
+    <description><![CDATA[CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.]]></description>
+    <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Unpatched critical vulnerabilities in orjson]]></title>
+    <description><![CDATA[Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a ve]]></description>
+    <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AI agent Instinct rolls out its own app ahead of WhatsApp removal]]></title>
+    <description><![CDATA[Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.]]></description>
+    <link>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/training-swarms-part-2</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/hf-s3ream</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]></title>
+    <description><![CDATA[Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.]]></description>
+    <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -35,141 +170,6 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Here is Jensen Huang’s plan to stop Nvidia chip diversion]]></title>
-    <description><![CDATA[The embattled Nvidia CEO testified in Congress for the third time this month.]]></description>
-    <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Google engineer resigns over ‘reckless pace of AI development’]]></title>
-    <description><![CDATA[After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."]]></description>
-    <link>https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[The Open Data Behind Nemotron Models]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Gemini in Chrome can now automatically apply saved AI skills]]></title>
-    <description><![CDATA[You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.]]></description>
-    <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Accurate, robust transcription for real-world audio]]></title>
-    <description><![CDATA[Google DeepMind — Labs]]></description>
-    <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</link>
-    <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google DeepMind</category>
-  </item>
-
-  <item>
-    <title><![CDATA[New updates to SynthID Detector]]></title>
-    <description><![CDATA[Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.]]></description>
-    <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Search Live adds new visual responses for your voice conversations.]]></title>
-    <description><![CDATA[Google Search Live now delivers visual responses to support voice conversations. Get the details.]]></description>
-    <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</link>
-    <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Playground is expanding to more countries and languages around the world.]]></title>
-    <description><![CDATA[Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.]]></description>
-    <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Instinct brings its AI agent to Google Messages with RCS support]]></title>
-    <description><![CDATA[The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.]]></description>
-    <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Muse now integrates with Adobe, HubSpot, and more business platforms]]></title>
-    <description><![CDATA[Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.]]></description>
-    <link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Our work with the Farm Bureau to support U.S. farmers]]></title>
-    <description><![CDATA[We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.]]></description>
-    <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Training the next Olmo with Google Cloud TPUs]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Investing in San Francisco]]></title>
-    <description><![CDATA[OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.]]></description>
-    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
-    <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Honoring human rights defenders]]></title>
-    <description><![CDATA[On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.]]></description>
-    <link>https://openai.com/index/honoring-human-rights-defenders</link>
-    <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AlphaFold Kinome: Mapping the internal wiring of the cell]]></title>
-    <description><![CDATA[AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.]]></description>
-    <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
-    <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google DeepMind</category>
   </item>
 
   <item>
