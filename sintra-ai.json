@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:35:50.127619+00:00",
+  "generatedAt": "2026-12-12T07:37:46.849336+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,16 @@
   ],
   "itemCount": 52,
   "items": [
+    {
+      "id": "2260d27773aedc98b8fcb79c8536f22495dc45d0b72f98da56ac2b21ac95579b",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "summary": "Comments",
+      "publishedAt": "2026-12-12T01:34:36+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "491ca8157d3b32635963a603f5022ceffe394f29b9c8e91d61acfc6cb8e04a1f",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -32,6 +42,16 @@
       "publishedAt": "2026-12-11T23:52:35+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c5300015b48337336ab39f54efda4871a24ccdea6fda4d1f81d98bbf4e770163",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "summary": "56 points · 25 comments on Hacker News",
+      "publishedAt": "2026-12-11T22:36:40+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -78,7 +98,7 @@
       "id": "8c4408d9cd533abd8fd30e0d848ca80eb06443f013fb618167914783dfa99efc",
       "title": "Google raises Gemini 4 prices by 25%",
       "url": "https://aistudio.google.com/docs/changelog",
-      "summary": "35 points · 7 comments on Hacker News",
+      "summary": "38 points · 8 comments on Hacker News",
       "publishedAt": "2026-12-11T19:42:24+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -160,26 +180,6 @@
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "summary": "Comments",
       "publishedAt": "2026-12-11T12:28:05+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "88ab0d834e140996004aa71005ddaa60d767962807d7db211f9ef937edffc6c2",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "summary": "120 points · 105 comments on Hacker News",
-      "publishedAt": "2026-12-11T09:13:04+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "summary": "Comments",
-      "publishedAt": "2026-12-11T08:57:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
