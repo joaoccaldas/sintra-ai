@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:51:43.468884+00:00",
+  "generatedAt": "2026-12-12T05:35:50.127619+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,56 @@
   "itemCount": 52,
   "items": [
     {
+      "id": "491ca8157d3b32635963a603f5022ceffe394f29b9c8e91d61acfc6cb8e04a1f",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3767ebdca3f4fd606b15f9fd739b05b6b3b9a80b575edc2bf6668282f8cc4304",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin ad",
+      "publishedAt": "2026-12-11T23:52:35+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7ffe01c610ece69a8581b23f8f6ef9b98bec00be8a3df43690d08c3e4b674e42",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of ",
+      "publishedAt": "2026-12-11T22:30:41+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "da23a289cd1123f4c878a5b776a38ac829647f7ce2cdf76b607a59588cae9d5f",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: dataset",
+      "publishedAt": "2026-12-11T21:16:05+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "summary": "Comments",
+      "publishedAt": "2026-12-11T21:12:51+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "0981bf5b168793eff7359b4e989a428a1e677c895cf306e87a903d79baeb2ccb",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
@@ -22,6 +72,16 @@
       "publishedAt": "2026-12-11T20:57:05+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8c4408d9cd533abd8fd30e0d848ca80eb06443f013fb618167914783dfa99efc",
+      "title": "Google raises Gemini 4 prices by 25%",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "summary": "35 points · 7 comments on Hacker News",
+      "publishedAt": "2026-12-11T19:42:24+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -68,7 +128,7 @@
       "id": "8f9b0b042c589703c0291c5d09d941b6924e384993309c4202edc0c0d5e0460d",
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "publishedAt": "2026-12-11T15:59:27+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -88,7 +148,7 @@
       "id": "38933a5d29294780342db465f54c0fe13b6325dbdf35bb0f4b914cbf19579b2d",
       "title": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai/",
-      "summary": "251 points · 64 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-11T13:13:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +158,7 @@
       "id": "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "summary": "1601 points · 779 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-11T12:28:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +168,7 @@
       "id": "88ab0d834e140996004aa71005ddaa60d767962807d7db211f9ef937edffc6c2",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "summary": "119 points · 103 comments on Hacker News",
+      "summary": "120 points · 105 comments on Hacker News",
       "publishedAt": "2026-12-11T09:13:04+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -118,7 +178,7 @@
       "id": "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
-      "summary": "766 points · 156 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-11T08:57:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -142,26 +202,6 @@
       "publishedAt": "2026-12-11T07:41:20+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "610a1ab6131342ac85d2a320b443aabd91b20cf709e8d34cc27f04c71face35f",
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "summary": "239 points · 160 comments on Hacker News",
-      "publishedAt": "2026-12-11T06:19:26+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "summary": "1049 points · 181 comments on Hacker News",
-      "publishedAt": "2026-12-11T05:00:21+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -222,16 +262,6 @@
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5bdecc29ce311baaca82166754a30a09a18527583403480da36957f056a9ab4a",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "publishedAt": "2026-12-11T00:55:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -415,26 +445,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "34fee8e29b83bd3d0a3b8cf066f873e4c87a0922bbe8a386396e97de81b6865b",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobod",
-      "publishedAt": "2026-12-10T07:35:15+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "349341b279e81783a98ed7e9f647857a4cdbe628ee8a679d6761e50c9d5985e6",
-      "title": "PSF Fundraiser campaign for 2026",
-      "url": "https://simonwillison.net/2026/Dec/10/donate",
-      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin",
-      "publishedAt": "2026-12-10T01:39:20+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1",
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
       "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
@@ -442,16 +452,6 @@
       "publishedAt": "2026-12-10T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f85627619834ce689027e3d3949700454c509e977c76af3b739b0c237ffaf512",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted ",
-      "publishedAt": "2026-12-09T23:56:27+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -537,7 +537,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-11T17:41:10.674043+00:00",
+    "generatedAt": "2026-12-12T01:48:50.753258+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1700,7 +1700,7 @@
         ],
         "value": 6.2078,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-11T16:35:53.862471+00:00",
+        "retrievedAt": "2026-12-12T01:48:50.753219+00:00",
         "stale": false
       },
       {
@@ -2864,7 +2864,7 @@
         ],
         "value": 11.2785,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-11T16:35:53.862502+00:00",
+        "retrievedAt": "2026-12-12T01:48:50.753250+00:00",
         "stale": false
       },
       {
@@ -4028,7 +4028,7 @@
         ],
         "value": 1.082,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-11T16:35:53.862509+00:00",
+        "retrievedAt": "2026-12-12T01:48:50.753258+00:00",
         "stale": false
       },
       {
