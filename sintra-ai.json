@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:37:46.849336+00:00",
+  "generatedAt": "2026-12-12T09:01:50.626499+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,10 +15,20 @@
   "itemCount": 52,
   "items": [
     {
+      "id": "bfdcafdc453db8405ac358474b917be41884915426ca7ce4b561a68496c4dff9",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "summary": "57 points · 14 comments on Hacker News",
+      "publishedAt": "2026-12-12T06:09:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "2260d27773aedc98b8fcb79c8536f22495dc45d0b72f98da56ac2b21ac95579b",
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "url": "https://eraofai.org/",
-      "summary": "Comments",
+      "summary": "58 points · 20 comments on Hacker News",
       "publishedAt": "2026-12-12T01:34:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +58,7 @@
       "id": "c5300015b48337336ab39f54efda4871a24ccdea6fda4d1f81d98bbf4e770163",
       "title": "AI is about to bestow income inequality we've never seen before",
       "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "summary": "56 points · 25 comments on Hacker News",
+      "summary": "58 points · 28 comments on Hacker News",
       "publishedAt": "2026-12-11T22:36:40+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -78,7 +88,7 @@
       "id": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "summary": "Comments",
+      "summary": "396 points · 172 comments on Hacker News",
       "publishedAt": "2026-12-11T21:12:51+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -168,18 +178,8 @@
       "id": "38933a5d29294780342db465f54c0fe13b6325dbdf35bb0f4b914cbf19579b2d",
       "title": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai/",
-      "summary": "Comments",
+      "summary": "430 points · 129 comments on Hacker News",
       "publishedAt": "2026-12-11T13:13:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "summary": "Comments",
-      "publishedAt": "2026-12-11T12:28:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -537,7 +537,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-12T01:48:50.753258+00:00",
+    "generatedAt": "2026-12-12T09:01:51.301052+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1700,7 +1700,7 @@
         ],
         "value": 6.2078,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-12T01:48:50.753219+00:00",
+        "retrievedAt": "2026-12-12T09:01:51.301015+00:00",
         "stale": false
       },
       {
@@ -2864,7 +2864,7 @@
         ],
         "value": 11.2785,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-12T01:48:50.753250+00:00",
+        "retrievedAt": "2026-12-12T09:01:51.301044+00:00",
         "stale": false
       },
       {
@@ -4028,7 +4028,7 @@
         ],
         "value": 1.082,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-12T01:48:50.753258+00:00",
+        "retrievedAt": "2026-12-12T09:01:51.301052+00:00",
         "stale": false
       },
       {
