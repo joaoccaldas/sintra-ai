@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:33:10.019458+00:00",
+  "generatedAt": "2026-12-12T21:42:57.359485+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,10 +15,50 @@
   "itemCount": 52,
   "items": [
     {
+      "id": "1fdd10391b26468c115696362fd589a4531cfca93c951b4acaeca374de89d377",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "publishedAt": "2026-12-12T20:50:56+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3c0dfe4adc743ad6f4f727fe2d596beff9f841b3964130fdfd3eb2aab6f59ce1",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "90ea77f72bdc46b94a1e2769a25eac979896e76ef1a157d60fb74c5471f2f7ae",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedAt": "2026-12-12T17:27:55+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "50222d37d081c85f3bf8e6d4515ec9b99c9e6b2ae957be91732d5274133815ee",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "summary": "35 points · 12 comments on Hacker News",
+      "publishedAt": "2026-12-12T12:34:40+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "bfdcafdc453db8405ac358474b917be41884915426ca7ce4b561a68496c4dff9",
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "summary": "Comments",
+      "summary": "641 points · 185 comments on Hacker News",
       "publishedAt": "2026-12-12T06:09:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -28,7 +68,7 @@
       "id": "2260d27773aedc98b8fcb79c8536f22495dc45d0b72f98da56ac2b21ac95579b",
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "url": "https://eraofai.org/",
-      "summary": "Comments",
+      "summary": "95 points · 38 comments on Hacker News",
       "publishedAt": "2026-12-12T01:34:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +98,7 @@
       "id": "c5300015b48337336ab39f54efda4871a24ccdea6fda4d1f81d98bbf4e770163",
       "title": "AI is about to bestow income inequality we've never seen before",
       "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "summary": "64 points · 33 comments on Hacker News",
+      "summary": "66 points · 39 comments on Hacker News",
       "publishedAt": "2026-12-11T22:36:40+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -88,7 +128,7 @@
       "id": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "summary": "Comments",
+      "summary": "490 points · 225 comments on Hacker News",
       "publishedAt": "2026-12-11T21:12:51+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -145,26 +185,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "9dbc0fd0b014748eccc33132216e3278dc9426ab6bc37f45e4b82e0296975398",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "publishedAt": "2026-12-11T16:05:06+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8f9b0b042c589703c0291c5d09d941b6924e384993309c4202edc0c0d5e0460d",
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "publishedAt": "2026-12-11T15:59:27+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d",
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
@@ -175,16 +195,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "38933a5d29294780342db465f54c0fe13b6325dbdf35bb0f4b914cbf19579b2d",
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai/",
-      "summary": "Comments",
-      "publishedAt": "2026-12-11T13:13:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "662f458f4b052a7a39884fe75280b668e6aec00a32fc5292705b7a0675285e4b",
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
@@ -192,16 +202,6 @@
       "publishedAt": "2026-12-11T08:30:19+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f2fe3f5e68f9af74e8bc1826bb39edafb7fa72b210f47266429aa51ab31cf4c8",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "publishedAt": "2026-12-11T07:41:20+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -537,7 +537,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-12T17:14:30.219267+00:00",
+    "generatedAt": "2026-12-12T22:32:42.755202+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1700,7 +1700,7 @@
         ],
         "value": 6.2078,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-12T16:08:13.531676+00:00",
+        "retrievedAt": "2026-12-12T22:32:42.755170+00:00",
         "stale": false
       },
       {
@@ -2864,7 +2864,7 @@
         ],
         "value": 11.2785,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-12T16:08:13.531707+00:00",
+        "retrievedAt": "2026-12-12T22:32:42.755197+00:00",
         "stale": false
       },
       {
@@ -4028,7 +4028,7 @@
         ],
         "value": 1.082,
         "period": "2026-12-11",
-        "retrievedAt": "2026-12-12T16:08:13.531715+00:00",
+        "retrievedAt": "2026-12-12T22:32:42.755202+00:00",
         "stale": false
       },
       {
@@ -4092,7 +4092,7 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.669308+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.322138+00:00",
         "stale": false
       },
       {
@@ -4156,7 +4156,7 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.669333+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.322160+00:00",
         "stale": false
       },
       {
@@ -4220,7 +4220,7 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.669339+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.322166+00:00",
         "stale": false
       },
       {
@@ -4284,7 +4284,7 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.669345+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.322172+00:00",
         "stale": false
       },
       {
@@ -4348,7 +4348,7 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.674011+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.304378+00:00",
         "stale": false
       },
       {
@@ -4412,7 +4412,7 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.674030+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.304409+00:00",
         "stale": false
       },
       {
@@ -4476,7 +4476,7 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.674037+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.304416+00:00",
         "stale": false
       },
       {
@@ -4540,7 +4540,7 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-11T17:41:10.674043+00:00",
+        "retrievedAt": "2026-12-12T19:47:09.304422+00:00",
         "stale": false
       },
       {
