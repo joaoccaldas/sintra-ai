@@ -7,8 +7,53 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 17:15:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:14:29 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)]]></title>
+    <description><![CDATA[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identi]]></description>
+    <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-auth-atproto 0.1]]></title>
+    <description><![CDATA[Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lo]]></description>
+    <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/datasette-auth-atproto</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Google may have paused its work with data labeling startup Mercor]]></title>
+    <description><![CDATA[The news is ostensibly unrelated to accusations about Mercor's business in China.]]></description>
+    <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers]]></title>
+    <description><![CDATA[Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.]]></description>
+    <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI reportedly sees major revenue slowdown]]></title>
+    <description><![CDATA[OpenAI reportedly missed most of its revenue targets in November.]]></description>
+    <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Zoox co-founder’s newest project is a shape-shifting delivery robot]]></title>
@@ -83,24 +128,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Sex, drugs, and security clearances: The trouble with nationalizing AI]]></title>
-    <description><![CDATA[U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.]]></description>
-    <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Jensen Huang had another bad day in Congress]]></title>
-    <description><![CDATA["I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."]]></description>
-    <link>https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Easing power grid congestion]]></title>
     <description><![CDATA[CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.]]></description>
     <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
@@ -116,15 +143,6 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI agent Instinct rolls out its own app ahead of WhatsApp removal]]></title>
-    <description><![CDATA[Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.]]></description>
-    <link>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
   </item>
 
   <item>
@@ -152,24 +170,6 @@
     <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)]]></title>
-    <description><![CDATA[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . T]]></description>
-    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[sqlite-utils 4.3]]></title>
-    <description><![CDATA[Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-util]]></description>
-    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
