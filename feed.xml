@@ -7,11 +7,38 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 06:21:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:56:01 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[Next year, Apple could launch smart glasses and so many iPhones]]></title>
+    <title><![CDATA[Doctors are getting paid $500 an hour to create AI clones of themselves]]></title>
+    <description><![CDATA[Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those d]]></description>
+    <link>https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)]]></title>
+    <description><![CDATA[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper vi]]></description>
+    <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
+    <description><![CDATA[It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and d]]></description>
+    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[In 2027, Apple could launch smart glasses and so many iPhones]]></title>
     <description><![CDATA[Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.]]></description>
     <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones</guid>
@@ -101,15 +128,6 @@
   </item>
 
   <item>
-    <title><![CDATA[datasette-graphql 3.2a0]]></title>
-    <description><![CDATA[Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: dataset]]></description>
-    <link>https://simonwillison.net/2026/Dec/11/datasette-graphql</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/datasette-graphql</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[Introducing GPT‑6.3 Astra]]></title>
     <description><![CDATA[We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.]]></description>
     <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
@@ -137,15 +155,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Unpatched critical vulnerabilities in orjson]]></title>
-    <description><![CDATA[Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a ve]]></description>
-    <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/training-swarms-part-2</link>
@@ -161,15 +170,6 @@
     <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]></title>
-    <description><![CDATA[Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.]]></description>
-    <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
   </item>
 
   <item>
