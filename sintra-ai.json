@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:01:29.428318+00:00",
+  "generatedAt": "2026-12-14T07:44:44.445522+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,11 +12,111 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 52,
+  "itemCount": 48,
   "items": [
     {
+      "id": "005f32992df9029c0db86f7c3899153c6759170d9872f81e366c7e8f24ed184c",
+      "title": "A Meta Framework for Passive Learning",
+      "url": "https://arxiv.org/abs/2612.18617",
+      "summary": "Authors: Jan Corazza, Daniil Kaminskyi, Martin Zimmermann, Daniel Neider · arXiv:2612.18617v1 Announce Type: new Abstract: Passive learning, a type of grammatical inference, plays a prominent role in artificial intelligence, with applications ranging from synt",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "01db41fa58a239a8b52506ebde56368944dac1cca3fbc43aebbbdb3738235e0d",
+      "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17799",
+      "summary": "Authors: Tianhao Wang, Yuzhe Ou, Lance M. Kaplan, Audun J{\\o}sang, Dong Hyun Jeong, Jin-Hee Cho, Feng Chen · arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning ",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0585dfb8322ae86f86201f159246ac88d6877a133cfba348b104347ed7178e42",
+      "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
+      "url": "https://arxiv.org/abs/2612.18589",
+      "summary": "Authors: Jinghan Yu, Renlong Cheng, Jiachen Mao, Mengzhou Wu, Dezhi Ran, Zihe Song, Wei Yang, Tao Xie · arXiv:2612.18589v1 Announce Type: new Abstract: Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable first",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "06722e5d58c3de387d4af0d81fbcebbac85c5404b5887018f35f0ebee850c478",
+      "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
+      "url": "https://arxiv.org/abs/2612.18198",
+      "summary": "Authors: Leikun Yin, Xiang Li, Haoze Yang, Yue Xu, Sitao Luan · arXiv:2612.18198v1 Announce Type: new Abstract: Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agricu",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0a34781ae8f17707f4d659fec6d2bf9331da4aba7b522fbe8080d414b78a85b6",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "summary": "Authors: Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng, Xinyi Bai, Yitong Li, Xinyang Han, Yuetai Li, Cara Li, Yiyou Sun, Sunan Xiang, Weichen Zhang, Zhuofeng Li, Bart{\\l}omiej Czech, Xiaoyan Fan, Huanhai Zhou, Uday Singh, Huta Banjade, Somnath Das, ",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0a82e11a2fd60be1abf3e7a1f62b96f2aa9da169e1a55bb6f40b025604545a22",
+      "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+      "url": "https://arxiv.org/abs/2612.17669",
+      "summary": "Authors: Mohammad Azizmalayeri, Bob van de Loo, Dietrich Rothenbacher, Dhayana Dallmeier, Marielle Emmelot-Vonk, Natasja M. van Schoor, Nathalie van der Velde, Ameen Abu-Hanna, Giovanni Cin\\`a · arXiv:2612.17669v1 Announce Type: new Abstract: Purpose: To demon",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "summary": "Comments",
+      "publishedAt": "2026-12-14T01:37:28+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c080168af43115891d8f07f613ff0f8c8e89599cd76646af4bba55368a2da15c",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper vi",
+      "publishedAt": "2026-12-13T23:45:15+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "acc2cd0349a6e98ade13fb621fe9554ad22e117270a5eac799c081a5019c35e4",
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai",
+      "summary": "45 points · 28 comments on Hacker News",
+      "publishedAt": "2026-12-13T22:58:35+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and d",
+      "publishedAt": "2026-12-13T22:16:51+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "19160af9e800082fcf8d945d2b0d0ecffb179fee01fd05904d19bf6861afa172",
-      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "publishedAt": "2026-12-13T21:51:05+00:00",
@@ -38,7 +138,7 @@
       "id": "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
       "title": "AI is writing the equivalent of the public internet every 15 days",
       "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "summary": "209 points · 172 comments on Hacker News",
+      "summary": "399 points · 254 comments on Hacker News",
       "publishedAt": "2026-12-13T19:06:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +148,7 @@
       "id": "d5827ccf0e7b05c35956f070f92e792cd0d6059f7609e30440d94aaf4278bd01",
       "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "url": "https://www.air.security/blog-posts/ai-hulud",
-      "summary": "80 points · 40 comments on Hacker News",
+      "summary": "97 points · 62 comments on Hacker News",
       "publishedAt": "2026-12-13T18:47:49+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -95,31 +195,21 @@
       "color": "#5B48D9"
     },
     {
+      "id": "02c96f58f133a1801376e6d82cd2ebaaa00d69dc4e5dffe240db696141e082a3",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "summary": "31 points · 13 comments on Hacker News",
+      "publishedAt": "2026-12-12T22:03:58+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "7b9eec91640a987a6aef8c4801d55ea35eac87e1819de62778fca60d29169a38",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
-      "summary": "188 points · 43 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-12T21:18:38+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8954d4e45862300a272a535b22f83da0ce60ec478bd322c33f42fdb0fdf229e2",
-      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-      "url": "https://100toolkit.com/blog/uvb-76",
-      "summary": "58 points · 21 comments on Hacker News",
-      "publishedAt": "2026-12-12T21:12:56+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "09e210714a0cd22ae6bd0c8601cf11fb1bed8c1de364515f705fe5f19fab6fa8",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "summary": "203 points · 164 comments on Hacker News",
-      "publishedAt": "2026-12-12T21:00:02+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -132,16 +222,6 @@
       "publishedAt": "2026-12-12T20:50:56+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3b4a005225e619d85552eeb0b3661556d7bc310ec45583a3035de4e6f07f8c02",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "summary": "120 points · 47 comments on Hacker News",
-      "publishedAt": "2026-12-12T18:35:46+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -175,16 +255,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "da23a289cd1123f4c878a5b776a38ac829647f7ce2cdf76b607a59588cae9d5f",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: dataset",
-      "publishedAt": "2026-12-11T21:16:05+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -212,76 +282,6 @@
       "publishedAt": "2026-12-11T14:59:34+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "662f458f4b052a7a39884fe75280b668e6aec00a32fc5292705b7a0675285e4b",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a ve",
-      "publishedAt": "2026-12-11T08:30:19+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0198cb09b7696d6cb3a86a1ea0c9f40d907f485f3f2907857bec476134d5db67",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "summary": "Authors: Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu · arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, an",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0874dc87caa83308d5f62e6b1370fdb710fab7d4f17f2f4791f9325e46e3b319",
-      "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
-      "url": "https://arxiv.org/abs/2612.17076",
-      "summary": "Authors: Amira Bellali, Mamadou Keita, Abdessamad AitElCadi, Mohamed Amine Boudia, Smail Niar, Hamza Ouarnoughi · arXiv:2612.17076v1 Announce Type: new Abstract: Lithium-ion batteries are central to the electrification of transportation, making reliable State-",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0cdad1a84973d516779c23dac058d039618d5359350ffafb74e4af4b2bb7b9a7",
-      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
-      "url": "https://arxiv.org/abs/2612.16576",
-      "summary": "Authors: Ziqi Chen, Mohamed Hammad · arXiv:2612.16576v1 Announce Type: new Abstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM researc",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0d5d538bdf2c7ecd38aac26ea468e61a8ca1b70b0a86caf38853273e2f332479",
-      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
-      "url": "https://arxiv.org/abs/2612.15592",
-      "summary": "Authors: Geonwoo Kim, Taehyeon Yun, Dongho Kim, Yuji Lim, Moohong Min · arXiv:2612.15592v1 Announce Type: cross Abstract: Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misu",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1709f7cdd58c68e12f8239ac6476fadc7defaca70f3ae12038104a403004d969",
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "url": "https://arxiv.org/abs/2612.15820",
-      "summary": "Authors: Michael Wooldridge, Peter Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, Gina Neff, Peter Norvig, Raymond Perrault, Iyad Rahwan, Samantha Shorey, Toby Walsh, Luke Zettlemoyer · arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"On",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1727aa58b0b9b1bf7cdb0eff25ca17b41bf7955e880b265154904e51a4e96fb0",
-      "title": "A General Framework for Premise-Centric Evaluation of Argument Strength",
-      "url": "https://arxiv.org/abs/2612.16678",
-      "summary": "Authors: Leila Amgoud · arXiv:2612.16678v1 Announce Type: new Abstract: Existing semantics for weighted argumentation aggregate premise weights into a single argument weight and translate premise-level attacks into attacks between arguments. Consequently, atta",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -490,46 +490,6 @@
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a ",
       "publishedAt": "2026-12-09T14:22:13+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d8b919d25b6982d045125666ca6560d1b31fea2f207596e68a58bc8e61c87271",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ffdd8e8a2656d06b2da527366dd1cba97b055962c2953c48531d9b37f9b8087a",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is somet",
-      "publishedAt": "2026-12-07T18:28:21+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "89f391908513374ad248b1e210fc3aab6111cfc51e8d78884c984cbc5886fd13",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that un",
-      "publishedAt": "2026-12-07T11:21:08+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
@@ -1701,7 +1661,7 @@
         "value": 6.2078,
         "period": "2026-12-11",
         "retrievedAt": "2026-12-13T19:51:16.775472+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2865,7 +2825,7 @@
         "value": 11.2785,
         "period": "2026-12-11",
         "retrievedAt": "2026-12-13T19:51:16.775507+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -4029,7 +3989,7 @@
         "value": 1.082,
         "period": "2026-12-11",
         "retrievedAt": "2026-12-13T19:51:16.775514+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
