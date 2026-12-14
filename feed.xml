@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 20:57:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:02:59 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Programmatic Inference: Compiling Requests into Self-Verifying Programs]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
 
   <item>
     <title><![CDATA[Perplexity raises at $35 billion valuation with participation from Nvidia]]></title>
@@ -53,6 +62,15 @@
     <guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Is insurance the answer?]]></title>
+    <description><![CDATA[Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.]]></description>
+    <link>https://openai.com/index/is-insurance-the-answer</link>
+    <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -152,24 +170,6 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[GPT-6.3 Astra]]></title>
-    <description><![CDATA[GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of ]]></description>
-    <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/gpt-63-astra</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing GPT‑6.3 Astra]]></title>
-    <description><![CDATA[We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.]]></description>
-    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
   </item>
 
   <item>
