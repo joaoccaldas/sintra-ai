@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:52:08.805243+00:00",
+  "generatedAt": "2026-12-14T20:56:37.756290+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,16 @@
   "itemCount": 50,
   "items": [
     {
+      "id": "3d2aa9220e1a9c062738eeb65d0afad134b7524d6311ec36b02e97cbc634aea1",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "publishedAt": "2026-12-14T20:41:52+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -28,7 +38,7 @@
       "id": "2ee69351b67c683479d9b9849053a82d50d310462b7fa96f8b43bce6cc34394f",
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "publishedAt": "2026-12-14T19:38:11+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -42,6 +52,16 @@
       "publishedAt": "2026-12-14T19:32:28+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "summary": "36 points · 61 comments on Hacker News",
+      "publishedAt": "2026-12-14T18:25:33+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -68,7 +88,7 @@
       "id": "6c2e4ad3655e2c296a0a9f33ef74efb4b65eea210718a8bc96fa0ca7bef4b7d3",
       "title": "Show HN: Grad – open-source post-training stack for developers",
       "url": "https://github.com/gradiated/grad",
-      "summary": "62 points · 8 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T17:25:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -88,7 +108,7 @@
       "id": "fc0cc86ccfe94c77abc40dbf74f6627a598e45215b51e0a7f57ceabbd7712b5d",
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://agentjam.com/",
-      "summary": "34 points · 19 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T15:50:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +118,7 @@
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
       "title": "Algorithmic Wage Experiments Destabilize Nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "151 points · 147 comments on Hacker News",
+      "summary": "155 points · 163 comments on Hacker News",
       "publishedAt": "2026-12-14T15:22:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +128,7 @@
       "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
       "url": "https://bbodi.github.io/pomarlang",
-      "summary": "33 points · 48 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T15:18:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -118,18 +138,8 @@
       "id": "b226f23f9be6d9219fe20c737e11e097e273eef7a88950086213eed908663728",
       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "summary": "109 points · 36 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T13:59:18+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "47591f5dc35774dffc290980dafe5adbdea0322148d645b2064e446d97196387",
-      "title": "AI Wealth Is Transforming Philanthropy",
-      "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-      "summary": "34 points · 65 comments on Hacker News",
-      "publishedAt": "2026-12-14T13:32:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -250,16 +260,6 @@
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
       "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "publishedAt": "2026-12-13T19:33:17+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3c4c934e0c3de8edc6a44a36d3d7514a8281b3bfd9f374baf5449814d381d6b6",
-      "title": "There’s more to the AI viking slop that’s circulating on the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "publishedAt": "2026-12-13T16:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -517,7 +517,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-14T17:42:14.936145+00:00",
+    "generatedAt": "2026-12-14T20:56:38.984389+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -4084,7 +4084,7 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.285919+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.630425+00:00",
         "stale": false
       },
       {
@@ -4148,7 +4148,7 @@
         ],
         "value": 1.4110724231835,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.285947+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.630454+00:00",
         "stale": false
       },
       {
@@ -4212,7 +4212,7 @@
         ],
         "value": 1.54316373266217,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.285954+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.630461+00:00",
         "stale": false
       },
       {
@@ -4276,7 +4276,7 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.285960+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.630466+00:00",
         "stale": false
       },
       {
@@ -4340,7 +4340,7 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.377404+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.940549+00:00",
         "stale": false
       },
       {
@@ -4404,7 +4404,7 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.377436+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.940584+00:00",
         "stale": false
       },
       {
@@ -4468,7 +4468,7 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.377442+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.940591+00:00",
         "stale": false
       },
       {
@@ -4532,7 +4532,7 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.377448+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.940597+00:00",
         "stale": false
       },
       {
@@ -4596,7 +4596,7 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.931443+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.984351+00:00",
         "stale": false
       },
       {
@@ -4660,7 +4660,7 @@
         ],
         "value": 6.28355946264135,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.931473+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.984378+00:00",
         "stale": false
       },
       {
@@ -4724,7 +4724,7 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.931480+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.984384+00:00",
         "stale": false
       },
       {
@@ -4788,7 +4788,7 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-13T20:06:20.931485+00:00",
+        "retrievedAt": "2026-12-14T20:56:38.984389+00:00",
         "stale": false
       }
     ]
