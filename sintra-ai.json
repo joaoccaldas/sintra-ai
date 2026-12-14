@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-14T20:56:37.756290+00:00",
-  "sourceCount": 9,
+  "generatedAt": "2026-12-14T22:02:28.946376+00:00",
+  "sourceCount": 10,
   "sources": [
+    "BAIR Berkeley",
     "Google AI",
     "Google DeepMind",
     "Hacker News · AI",
@@ -12,8 +13,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 50,
+  "itemCount": 53,
   "items": [
+    {
+      "id": "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "",
+      "publishedAt": "2026-12-14T21:49:44+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
     {
       "id": "3d2aa9220e1a9c062738eeb65d0afad134b7524d6311ec36b02e97cbc634aea1",
       "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
@@ -58,7 +69,7 @@
       "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "summary": "36 points · 61 comments on Hacker News",
+      "summary": "39 points · 64 comments on Hacker News",
       "publishedAt": "2026-12-14T18:25:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -72,6 +83,16 @@
       "publishedAt": "2026-12-14T18:07:49+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -115,10 +136,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "8a20ce81ae6f3178609e6e64d40d7a413746bc849a2634e28c5fc73308f84139",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+      "summary": "31 points · 16 comments on Hacker News",
+      "publishedAt": "2026-12-14T15:29:52+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
       "title": "Algorithmic Wage Experiments Destabilize Nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "155 points · 163 comments on Hacker News",
+      "summary": "160 points · 170 comments on Hacker News",
       "publishedAt": "2026-12-14T15:22:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -128,18 +159,8 @@
       "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
       "url": "https://bbodi.github.io/pomarlang",
-      "summary": "Comments",
+      "summary": "51 points · 58 comments on Hacker News",
       "publishedAt": "2026-12-14T15:18:16+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b226f23f9be6d9219fe20c737e11e097e273eef7a88950086213eed908663728",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "summary": "Comments",
-      "publishedAt": "2026-12-14T13:59:18+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -152,6 +173,26 @@
       "publishedAt": "2026-12-14T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9b80275cf74f03613525b2a5aafb38c38505020e78c69182f8426027b835bbef",
+      "title": "BAIR at CDC 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026",
+      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning,",
+      "publishedAt": "2026-12-14T09:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "39df299fe79737b8334d678adb502c68ce387a21f068c21b7b62e3d9e7893c8a",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
+      "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -178,7 +219,7 @@
       "id": "0585dfb8322ae86f86201f159246ac88d6877a133cfba348b104347ed7178e42",
       "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
       "url": "https://arxiv.org/abs/2612.18589",
-      "summary": "Authors: Jinghan Yu, Renlong Cheng, Jiachen Mao, Mengzhou Wu, Dezhi Ran, Zihe Song, Wei Yang, Tao Xie · arXiv:2612.18589v1 Announce Type: new Abstract: Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable first",
+      "summary": "Authors: Jinghan Yu, Renlong Cheng, Jiachen Mao, Mengzhou Wu, Dezhi Ran, Zihe Song, Wei Yang, Tao Xie · arXiv:2612.18589v1 Announce Type: cross Abstract: Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable fir",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -188,7 +229,7 @@
       "id": "06722e5d58c3de387d4af0d81fbcebbac85c5404b5887018f35f0ebee850c478",
       "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
       "url": "https://arxiv.org/abs/2612.18198",
-      "summary": "Authors: Leikun Yin, Xiang Li, Haoze Yang, Yue Xu, Sitao Luan · arXiv:2612.18198v1 Announce Type: new Abstract: Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agricu",
+      "summary": "Authors: Leikun Yin, Xiang Li, Haoze Yang, Yue Xu, Sitao Luan · arXiv:2612.18198v1 Announce Type: cross Abstract: Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agri",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -262,6 +303,16 @@
       "publishedAt": "2026-12-13T19:33:17+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1a7ce56f4522138671f51de50545be9638551f4993f2a16b734cb6d27364d644",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
+      "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure o",
+      "publishedAt": "2026-12-13T09:00:00+00:00",
+      "source": "BAIR Berkeley",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -435,16 +486,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "publishedAt": "2026-12-10T15:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f3b98ebd5cc3efb04e7a2538e5843efe08994cbaba4b80a4d1aacd590ec0aad6",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
@@ -460,16 +501,6 @@
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "summary": "",
       "publishedAt": "2026-12-10T09:18:08+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
       "color": "#5B48D9"
