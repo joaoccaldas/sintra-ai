@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:42:11.145838+00:00",
+  "generatedAt": "2026-12-14T19:52:08.805243+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,16 +12,66 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 49,
+  "itemCount": 50,
   "items": [
     {
       "id": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "publishedAt": "2026-12-14T20:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2ee69351b67c683479d9b9849053a82d50d310462b7fa96f8b43bce6cc34394f",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+      "publishedAt": "2026-12-14T19:38:11+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9828bdc533d4108b0a46f6e0544efd7908fc3e6e38951dbb313339ae134d028a",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "publishedAt": "2026-12-14T19:32:28+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fa0d3ef09ce9df110f0c85383c0c3ad5fac54bd84f4ed1c5682e284d1fb0afd7",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who",
+      "publishedAt": "2026-12-14T18:07:49+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6c2e4ad3655e2c296a0a9f33ef74efb4b65eea210718a8bc96fa0ca7bef4b7d3",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "summary": "62 points · 8 comments on Hacker News",
+      "publishedAt": "2026-12-14T17:25:06+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -35,11 +85,31 @@
       "color": "#5B48D9"
     },
     {
+      "id": "fc0cc86ccfe94c77abc40dbf74f6627a598e45215b51e0a7f57ceabbd7712b5d",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com/",
+      "summary": "34 points · 19 comments on Hacker News",
+      "publishedAt": "2026-12-14T15:50:47+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
       "title": "Algorithmic Wage Experiments Destabilize Nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "Comments",
+      "summary": "151 points · 147 comments on Hacker News",
       "publishedAt": "2026-12-14T15:22:01+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "url": "https://bbodi.github.io/pomarlang",
+      "summary": "33 points · 48 comments on Hacker News",
+      "publishedAt": "2026-12-14T15:18:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -48,7 +118,7 @@
       "id": "b226f23f9be6d9219fe20c737e11e097e273eef7a88950086213eed908663728",
       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "summary": "Comments",
+      "summary": "109 points · 36 comments on Hacker News",
       "publishedAt": "2026-12-14T13:59:18+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,28 +128,8 @@
       "id": "47591f5dc35774dffc290980dafe5adbdea0322148d645b2064e446d97196387",
       "title": "AI Wealth Is Transforming Philanthropy",
       "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-      "summary": "33 points · 57 comments on Hacker News",
+      "summary": "34 points · 65 comments on Hacker News",
       "publishedAt": "2026-12-14T13:32:39+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b62cac9c89a2ed2094ab7c6c41563fcc4a52bd64369eb75ed439dff24cdf5bac",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-      "summary": "Comments",
-      "publishedAt": "2026-12-14T12:20:10+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0",
-      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "70 points · 14 comments on Hacker News",
-      "publishedAt": "2026-12-14T12:06:02+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -155,13 +205,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "summary": "557 points · 737 comments on Hacker News",
-      "publishedAt": "2026-12-14T01:37:28+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -205,21 +255,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "be0d035cc46cc8586382fd5ac9fe52a2f59eefe9d9a0d2ee16a6f98427a1dff8",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "id": "3c4c934e0c3de8edc6a44a36d3d7514a8281b3bfd9f374baf5449814d381d6b6",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "publishedAt": "2026-12-13T16:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3651c963154d2b1618d8bc2e0972c3ee7037f0fcd3af4187a7e9c6f412f808a5",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "publishedAt": "2026-12-13T15:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -242,16 +282,6 @@
       "publishedAt": "2026-12-12T23:35:39+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1fdd10391b26468c115696362fd589a4531cfca93c951b4acaeca374de89d377",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "publishedAt": "2026-12-12T20:50:56+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -415,32 +445,12 @@
       "color": "#5B48D9"
     },
     {
-      "id": "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "publishedAt": "2026-12-10T14:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f3b98ebd5cc3efb04e7a2538e5843efe08994cbaba4b80a4d1aacd590ec0aad6",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "publishedAt": "2026-12-10T13:59:25+00:00",
       "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "publishedAt": "2026-12-10T12:00:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     },
