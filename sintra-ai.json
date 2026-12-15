@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:26:05.912907+00:00",
+  "generatedAt": "2026-12-15T01:26:57.889748+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,11 +16,41 @@
   "itemCount": 53,
   "items": [
     {
+      "id": "76639dc6ff45076177cc5fb8b5a781cfec49dbd3c214e4086b14a04e654d8777",
+      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "publishedAt": "2026-12-15T00:46:47+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "46472ac689c155d96089636ec9d231c6c4db8eef98ee5b0e58e836c1a2b51b32",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized tab",
+      "publishedAt": "2026-12-14T23:52:55+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "23c056fae31477055314a07589f3bd7caf359bc4dd5f42c61070df70c9695cbf",
       "title": "Quoting Sarah Drasner",
       "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
       "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If y",
       "publishedAt": "2026-12-14T23:01:10+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a40257016a325c78c67da3bcee95d0fcccb51dbb9c8b9b41ac1361cdc76c421c",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That featur",
+      "publishedAt": "2026-12-14T22:41:58+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -37,7 +67,7 @@
     },
     {
       "id": "3d2aa9220e1a9c062738eeb65d0afad134b7524d6311ec36b02e97cbc634aea1",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
       "summary": "Perplexity's pivot to enterprise AI is working.",
       "publishedAt": "2026-12-14T20:41:52+00:00",
@@ -79,7 +109,7 @@
       "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "summary": "40 points · 66 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T18:25:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -119,7 +149,7 @@
       "id": "6c2e4ad3655e2c296a0a9f33ef74efb4b65eea210718a8bc96fa0ca7bef4b7d3",
       "title": "Show HN: Grad – open-source post-training stack for developers",
       "url": "https://github.com/gradiated/grad",
-      "summary": "132 points · 14 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T17:25:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -149,7 +179,7 @@
       "id": "fc0cc86ccfe94c77abc40dbf74f6627a598e45215b51e0a7f57ceabbd7712b5d",
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://agentjam.com/",
-      "summary": "53 points · 32 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T15:50:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -167,9 +197,9 @@
     },
     {
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
-      "title": "Algorithmic Wage Experiments Destabilize Nursing",
+      "title": "Algorithmic wage experiments destabilize nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "161 points · 173 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-14T15:22:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -179,7 +209,7 @@
       "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
       "url": "https://bbodi.github.io/pomarlang",
-      "summary": "52 points · 60 comments on Hacker News",
+      "summary": "54 points · 61 comments on Hacker News",
       "publishedAt": "2026-12-14T15:18:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -296,6 +326,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "c080168af43115891d8f07f613ff0f8c8e89599cd76646af4bba55368a2da15c",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
@@ -316,16 +356,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "19160af9e800082fcf8d945d2b0d0ecffb179fee01fd05904d19bf6861afa172",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "publishedAt": "2026-12-13T21:51:05+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1a7ce56f4522138671f51de50545be9638551f4993f2a16b734cb6d27364d644",
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
@@ -343,36 +373,6 @@
       "publishedAt": "2026-12-12T23:54:53+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "24a6f104746736215ad3776d88148f433273d2fcf0f7114c2dd43c1abcdfcce7",
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lo",
-      "publishedAt": "2026-12-12T23:35:39+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3767ebdca3f4fd606b15f9fd739b05b6b3b9a80b575edc2bf6668282f8cc4304",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin ad",
-      "publishedAt": "2026-12-11T23:52:35+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "publishedAt": "2026-12-11T19:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
