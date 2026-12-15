@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:02:28.946376+00:00",
+  "generatedAt": "2026-12-14T23:26:05.912907+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 53,
   "items": [
+    {
+      "id": "23c056fae31477055314a07589f3bd7caf359bc4dd5f42c61070df70c9695cbf",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If y",
+      "publishedAt": "2026-12-14T23:01:10+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -69,7 +79,7 @@
       "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "summary": "39 points · 64 comments on Hacker News",
+      "summary": "40 points · 66 comments on Hacker News",
       "publishedAt": "2026-12-14T18:25:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,7 +119,7 @@
       "id": "6c2e4ad3655e2c296a0a9f33ef74efb4b65eea210718a8bc96fa0ca7bef4b7d3",
       "title": "Show HN: Grad – open-source post-training stack for developers",
       "url": "https://github.com/gradiated/grad",
-      "summary": "Comments",
+      "summary": "132 points · 14 comments on Hacker News",
       "publishedAt": "2026-12-14T17:25:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -126,10 +136,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "efa3fc98fad32e3770efae0db591003fbbc539ffb75cdd06abeca365ba3af860",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "fc0cc86ccfe94c77abc40dbf74f6627a598e45215b51e0a7f57ceabbd7712b5d",
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://agentjam.com/",
-      "summary": "Comments",
+      "summary": "53 points · 32 comments on Hacker News",
       "publishedAt": "2026-12-14T15:50:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -149,7 +169,7 @@
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
       "title": "Algorithmic Wage Experiments Destabilize Nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "160 points · 170 comments on Hacker News",
+      "summary": "161 points · 173 comments on Hacker News",
       "publishedAt": "2026-12-14T15:22:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -159,10 +179,20 @@
       "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
       "url": "https://bbodi.github.io/pomarlang",
-      "summary": "51 points · 58 comments on Hacker News",
+      "summary": "52 points · 60 comments on Hacker News",
       "publishedAt": "2026-12-14T15:18:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "publishedAt": "2026-12-14T12:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -296,16 +326,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "caef79540627ec14a874f76ab9f0e97f43393054a20a80c63d823e880d947b87",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "publishedAt": "2026-12-13T19:33:17+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1a7ce56f4522138671f51de50545be9638551f4993f2a16b734cb6d27364d644",
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
@@ -341,16 +361,6 @@
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
       "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin ad",
       "publishedAt": "2026-12-11T23:52:35+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7ffe01c610ece69a8581b23f8f6ef9b98bec00be8a3df43690d08c3e4b674e42",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of ",
-      "publishedAt": "2026-12-11T22:30:41+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -403,16 +413,6 @@
       "publishedAt": "2026-12-11T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -548,7 +548,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-14T20:56:38.984389+00:00",
+    "generatedAt": "2026-12-15T00:16:59.259109+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1715,7 +1715,7 @@
         ],
         "value": 6.2002,
         "period": "2026-12-14",
-        "retrievedAt": "2026-12-14T17:42:14.936107+00:00",
+        "retrievedAt": "2026-12-15T00:16:59.259072+00:00",
         "stale": false
       },
       {
@@ -2883,7 +2883,7 @@
         ],
         "value": 11.2915,
         "period": "2026-12-14",
-        "retrievedAt": "2026-12-14T17:42:14.936138+00:00",
+        "retrievedAt": "2026-12-15T00:16:59.259102+00:00",
         "stale": false
       },
       {
@@ -4051,7 +4051,7 @@
         ],
         "value": 1.0754,
         "period": "2026-12-14",
-        "retrievedAt": "2026-12-14T17:42:14.936145+00:00",
+        "retrievedAt": "2026-12-15T00:16:59.259109+00:00",
         "stale": false
       },
       {
