@@ -1,4 +1,4 @@
-const BASE_PATH = "/sintra-ai";
+import { BASE_PATH } from "./constants";
 
 export interface GuideSection {
   heading: string;

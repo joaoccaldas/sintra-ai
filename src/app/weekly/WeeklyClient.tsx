@@ -250,7 +250,7 @@ export default function WeeklyClient() {
         <a href={`${BASE_PATH}/`}
           className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group mb-8 block">
           <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform inline" />
-          Back to Sintra
+          Back to Praça IA
         </a>
       </div>
 

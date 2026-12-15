@@ -5,14 +5,16 @@ import BackToTop from "@/components/BackToTop";
 import AutomationHubPage from "@/components/AutomationHubPage";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { AUTOMATION_WORKFLOWS } from "@/lib/automationData";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
-  title: "Automation Hub — AI Workflows, Agents & Operating Systems — Sintra AI",
+  title: "Automation Hub — AI Workflows, Agents & Operating Systems — Praça IA",
   description: `Practical AI automation patterns for research, finance, meetings, GitHub, agents and personal AI operating systems. ${AUTOMATION_WORKFLOWS.length} reusable workflow blueprints.`,
   openGraph: {
-    title: "Automation Hub — Sintra AI",
+    title: "Automation Hub — Praça IA",
     description: "Turn AI signal into controlled workflows with tools, models, memory and approval gates.",
     url: `${SITE_URL}/automate/`,
   },
@@ -26,7 +28,7 @@ function automationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Sintra AI Automation Hub",
+    name: "Praça IA Automation Hub",
     url: `${SITE_URL}/automate/`,
     description: "Reusable AI automation patterns for practical work.",
     hasPart: AUTOMATION_WORKFLOWS.map((workflow) => ({
@@ -43,7 +45,7 @@ export default function AutomatePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(automationJsonLd()) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(automationJsonLd()) }}
       />
       <Header total={USE_CASES_COUNT} />
       <main id="main-content">

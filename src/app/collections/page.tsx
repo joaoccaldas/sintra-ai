@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CollectionsClient from "./CollectionsClient";
 
 export const metadata: Metadata = {
-  title: "Curated AI Prompt Collections | Sintra Tesseract",
+  title: "Curated AI Prompt Collections | Praça IA",
   description:
     "Hand-picked AI prompt collections for common workflows — grab a full toolkit for writing, coding, finance, research, and more.",
   openGraph: {

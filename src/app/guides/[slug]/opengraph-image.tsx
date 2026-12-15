@@ -39,7 +39,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
       >
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 28 }}>
           <div style={{ display: "flex", fontSize: 22, color: "#8B8AA6", letterSpacing: "0.12em", textTransform: "uppercase" }}>
-            Sintra AI · Guide
+            Praça IA · Guide
           </div>
           <div
             style={{

@@ -3,11 +3,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { EDITION_URL } from "@/lib/constants";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
-  title: "Spatial AI: Turning Apartment Photos Into Immersive 3D Experiences — Sintra AI",
+  title: "Spatial AI: Turning Apartment Photos Into Immersive 3D Experiences — Praça IA",
   description:
     "Why apartment-to-immersive-3D tools matter: spatial AI, Gaussian splatting, virtual tours, home design, real estate and personal memory spaces.",
   alternates: {
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Spatial AI: Turning Apartment Photos Into Immersive 3D Experiences",
     description:
-      "A practical Sintra AI article on tools that convert homes, rooms and apartments into immersive 3D experiences.",
+      "A practical Praça IA article on tools that convert homes, rooms and apartments into immersive 3D experiences.",
     url: `${SITE_URL}/articles/immersive-apartment-3d/`,
   },
 };
@@ -71,7 +72,7 @@ export default function ImmersiveApartment3DArticle() {
           </p>
 
           <div className="rounded-3xl border border-violet/[0.16] bg-gradient-to-br from-violet/[0.08] to-transparent p-5 md:p-6 mb-12">
-            <p className="font-mono text-[10px] tracking-[0.14em] uppercase text-violet-bright mb-3">Sintra take</p>
+            <p className="font-mono text-[10px] tracking-[0.14em] uppercase text-violet-bright mb-3">Praça IA take</p>
             <p className="text-[15px] leading-relaxed text-fg-2">
               The important shift is not only that a room can look 3D. The shift is that the room becomes data: geometry, objects, surfaces, lighting, style, movement paths and context. Once a home is represented as a spatial scene, AI can help redesign it, explain it, stage it, sell it, teach inside it, or turn it into a memory world.
             </p>

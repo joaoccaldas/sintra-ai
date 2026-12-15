@@ -1,15 +1,15 @@
-import { BASE_PATH } from "@/lib/constants";
+import { BASE_PATH, EDITION_URL } from "@/lib/constants";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { TOPIC_HUBS } from "@/lib/topicHubs";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
-  title: "Sintra AI for Agents — Machine-Readable Interfaces",
-  description: "How to query Sintra AI programmatically: llms.txt, JSON endpoints, schema.org structured data, and topic playbooks — written for the agent reading this page.",
+  title: "Praça IA for Agents — Machine-Readable Interfaces",
+  description: "How to query Praça IA programmatically: llms.txt, JSON endpoints, schema.org structured data, and topic playbooks — written for the agent reading this page.",
   robots: { index: true, follow: true },
 };
 
@@ -27,7 +27,6 @@ const ENDPOINTS: { path: string; contains: string }[] = [
   { path: "/api/tools.json", contains: "Every tool: pricing tier, provider, category, and a direct URL." },
   { path: "/api/models.json", contains: "Every tracked model: provider, tier, release date." },
   { path: "/api/use-cases.json", contains: "All prompt-library items, including full prompt text, inputs, expected output and sample output. Exporting does not validate an example." },
-  { path: "/api/markets.json", contains: "Public ECB currency and World Bank macro histories, units, observation/retrieval dates, attribution and per-series fallback status. Proprietary quotes excluded." },
   { path: "/feed.xml", contains: "News, as RSS 2.0." },
   { path: "/feed.json", contains: "News, as JSON Feed 1.1." },
 ];
@@ -58,7 +57,7 @@ export default function AgentsPage() {
           </h1>
 
           <p className="text-[16px] leading-[1.7] text-fg-2 mb-10 max-w-2xl">
-            Sintra AI is built to be read by people and queried by agents. Use the manifest to find stable JSON resources, or read the full text index.
+            Praça IA is built to be read by people and queried by agents. Use the manifest to find stable JSON resources, or read the full text index.
             ChatGPT, Claude Code, Cowork, Office, finance and MCP briefs share the same source data as the human pages, with cited claims,
             dates, suggested procedures and limitations. Nothing here requires an API key or authentication;
             everything is a static file, generated at build time and re-generated on every deploy.
@@ -81,7 +80,7 @@ export default function AgentsPage() {
           <section className="mb-12 rounded-2xl border border-hairline p-5 sm:p-7">
             <h2 className="font-serif text-[26px] text-fg-1 mb-4">Use a replication skill</h2>
             <p className="text-sm leading-relaxed text-fg-3 mb-4">Choose a guide for the app you already use. Follow its inputs, setup, procedure and prompt, then compare your output with its acceptance checks. A portable instruction file does not add tools, permissions or a native Copilot feature.</p>
-            <p className="text-sm leading-relaxed text-fg-3">For Claude custom skills, review the downloaded SKILL.md, place it in a folder matching the guide’s ID, and package that folder as a ZIP. Where your account permits, use Customize → Skills → Create skill → Upload a skill. Review it before enabling, then try its small practice case. See the <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener noreferrer" className="text-violet-bright underline underline-offset-4">current Claude setup guide</a> for account-specific availability. For ChatGPT and Codex, use the <a href="https://learn.chatgpt.com/docs/build-skills" className="text-violet-bright underline">official skill guide</a>: local skills and plugin-distributed skills have different supported surfaces. Review an existing equivalent before installing. These Sintra-authored instructions have not been execution-tested in provider applications.</p>
+            <p className="text-sm leading-relaxed text-fg-3">For Claude custom skills, review the downloaded SKILL.md, place it in a folder matching the guide’s ID, and package that folder as a ZIP. Where your account permits, use Customize → Skills → Create skill → Upload a skill. Review it before enabling, then try its small practice case. See the <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener noreferrer" className="text-violet-bright underline underline-offset-4">current Claude setup guide</a> for account-specific availability. For ChatGPT and Codex, use the <a href="https://learn.chatgpt.com/docs/build-skills" className="text-violet-bright underline">official skill guide</a>: local skills and plugin-distributed skills have different supported surfaces. Review an existing equivalent before installing. These Praça IA-authored instructions have not been execution-tested in provider applications.</p>
           </section>
 
           <section className="mb-12 rounded-2xl border border-hairline p-5 sm:p-7">

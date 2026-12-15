@@ -78,7 +78,7 @@ function PathCard({ path, onOpen }: { path: LearningPath; onOpen: () => void }) 
       onClick={onOpen}
       whileHover={{ scale: 1.015 }}
       whileTap={{ scale: 0.99 }}
-      className="group text-left rounded-2xl border p-6 transition-all duration-200 bg-[#0d0a1c] w-full"
+      className="group text-left rounded-2xl border p-6 transition-all duration-200 bg-abyss w-full"
       style={{ borderColor: `${path.color}28` }}
       aria-label={`${path.title}, ${level.label}, ${path.totalDuration}, ${percent}% complete`}
     >
@@ -101,7 +101,7 @@ function PathCard({ path, onOpen }: { path: LearningPath; onOpen: () => void }) 
         </div>
       </div>
 
-      <h2 className="font-serif text-[22px] font-normal text-fg-1 leading-[1.15] mb-2 group-hover:text-white transition-colors">{path.title}</h2>
+      <h2 className="font-serif text-[22px] font-normal text-fg-1 leading-[1.15] mb-2 group-hover:text-fg-1 transition-colors">{path.title}</h2>
       <p className="font-sans text-[14px] text-fg-3 leading-[1.55] mb-5">{path.tagline}</p>
 
       <div className="flex items-center gap-3 text-fg-4">
@@ -168,7 +168,7 @@ function PathDetail({ path, onClose }: { path: LearningPath; onClose: () => void
         aria-hidden="true"
       />
       <motion.aside
-        className="fixed inset-y-0 right-0 z-[90] w-full max-w-[560px] overflow-y-auto bg-[#0d0a1c] border-l border-violet/15 shadow-2xl"
+        className="fixed inset-y-0 right-0 z-[90] w-full max-w-[560px] overflow-y-auto bg-abyss border-l border-violet/15 shadow-2xl"
         initial={{ x: "100%" }}
         animate={{ x: 0 }}
         exit={{ x: "100%" }}
@@ -289,7 +289,7 @@ export default function LearningPathsPage() {
         <div className="pt-10 pb-6">
           <a href={`${BASE_PATH}/`} className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group">
             <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-            Back to Sintra
+            Back to Praça IA
           </a>
         </div>
 
@@ -314,7 +314,7 @@ export default function LearningPathsPage() {
 
         <div className="pb-24 border-t border-violet/[0.08] pt-10">
           <p className="font-sans text-[14px] text-fg-4 text-center leading-[1.6] max-w-md mx-auto">
-            Each path links directly to Sintra concepts, use cases, labs, and tools. Progress is stored privately in this browser.
+            Each path links directly to Praça IA concepts, use cases, labs, and tools. Progress is stored privately in this browser.
           </p>
         </div>
       </div>

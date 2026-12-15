@@ -13,7 +13,7 @@ function VideoCard({ video }: { video: YouTubeVideo }) {
       href={video.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex flex-col rounded-xl overflow-hidden border border-white/[0.08] hover:border-violet/30 transition-all duration-200 hover:scale-[1.015] bg-[#0d0a1c]"
+      className="group flex flex-col rounded-xl overflow-hidden border border-white/[0.08] hover:border-violet/30 transition-all duration-200 hover:scale-[1.015] bg-abyss"
     >
       {/* Thumbnail */}
       <div className="relative overflow-hidden" style={{ aspectRatio: "16/9" }}>
@@ -41,7 +41,7 @@ function VideoCard({ video }: { video: YouTubeVideo }) {
       {/* Meta */}
       <div className="flex flex-col gap-2 p-3.5 flex-1">
         <div>
-          <h3 className="font-serif text-[14px] text-fg-1 leading-[1.3] group-hover:text-white transition-colors line-clamp-2">
+          <h3 className="font-serif text-[14px] text-fg-1 leading-[1.3] group-hover:text-fg-1 transition-colors line-clamp-2">
             {video.title}
           </h3>
           <p className="font-mono text-[10px] text-violet-bright/70 mt-1">{video.channel}</p>
@@ -68,13 +68,13 @@ function ResourceCard({ res }: { res: ResourceLink }) {
       href={res.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex flex-col gap-3 rounded-xl border p-4 transition-all duration-200 hover:scale-[1.015] bg-[#0d0a1c]"
+      className="group flex flex-col gap-3 rounded-xl border p-4 transition-all duration-200 hover:scale-[1.015] bg-abyss"
       style={{ borderColor: cat.color + "28" }}
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-0.5 flex-wrap">
-            <h3 className="font-serif text-[15px] text-fg-1 leading-none group-hover:text-white transition-colors">
+            <h3 className="font-serif text-[15px] text-fg-1 leading-none group-hover:text-fg-1 transition-colors">
               {res.name}
             </h3>
             {res.free && (
@@ -165,7 +165,7 @@ export default function ResourcesPage() {
           <a href={`${BASE_PATH}/`}
             className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group">
             <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-            Back to Sintra
+            Back to Praça IA
           </a>
         </div>
 

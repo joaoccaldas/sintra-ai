@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ConceptsClient from "./ConceptsClient";
 
 export const metadata: Metadata = {
-  title: "Core AI Concepts Explained | Sintra Tesseract",
+  title: "Core AI Concepts Explained | Praça IA",
   description:
     "Plain-English explanations of the most important AI concepts — from transformers and RAG to MCP, agents, fine-tuning, and prompt engineering. Filterable by difficulty.",
   keywords: [

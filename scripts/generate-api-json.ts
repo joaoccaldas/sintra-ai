@@ -1,6 +1,6 @@
 // Writes a stable, versioned, directly-fetchable JSON mirror of every content
 // type under /api/*.json — for agents and scripts that want structured data
-// without parsing rendered HTML. Sintra has no backend (static export), so
+// without parsing rendered HTML. Praça IA has no backend (static export), so
 // these are pre-built at compile time rather than served dynamically; that
 // means they're only as fresh as the last deploy, same as every other page.
 import { writeFileSync, mkdirSync } from "fs";
@@ -73,7 +73,7 @@ writeFileSync(join(outDir, "index.json"), JSON.stringify({
     "Fetch this manifest, then choose one resource. JSON endpoints are static files, not query APIs.",
     "Filter knowledge data by id, tags or kind locally; use resourceUrl for a smaller single-brief response.",
     "Keep sourceIds, review dates, evidenceLevel and limitations with retrieved claims.",
-    "For live tenant data, connect the documented provider MCP separately; Sintra contains public reference material only.",
+    "For live tenant data, connect the documented provider MCP separately; Praça IA contains public reference material only.",
   ],
   resources: [
     { id: "knowledge-index", url: `${SITE_URL}/api/knowledge-index.json`, contains: "Compact discovery: titles, audiences, tags, provenance, dates and links to individual full briefs. Start here, then retrieve only the relevant record.", count: knowledge.count },
@@ -83,7 +83,6 @@ writeFileSync(join(outDir, "index.json"), JSON.stringify({
     { id: "use-cases", url: `${SITE_URL}/api/use-cases.json`, contains: "Complete prompt library including inputs, prompt text and sample outputs; examples, not execution evidence" },
     { id: "models", url: `${SITE_URL}/api/models.json`, contains: "Model specifications with individual lastVerified dates; currentSnapshot identifies the newly checked Claude lineup" },
     ...["tools", "topics", "concepts", "guides"].map(id => ({ id, url: `${SITE_URL}/api/${id}.json`, contains: "Reference collection; review source dates before relying on volatile claims" })),
-    { id: "markets", url: `${SITE_URL}/api/markets.json`, contains: "Public ECB currency and World Bank macro histories with observation dates, units, attribution and per-series delivery status" },
     { id: "news", url: `${SITE_URL}/feed.json`, contains: "Recent news with _sintra provenance; feed publication does not imply verification" },
   ],
 }, null, 2));

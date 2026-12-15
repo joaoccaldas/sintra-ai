@@ -18,7 +18,7 @@ function GuideCard({ guide }: { guide: Guide }) {
       href={`${BASE_PATH}/guides/${guide.slug}/`}
       whileHover={{ scale: 1.012 }}
       whileTap={{ scale: 0.99 }}
-      className="group block text-left w-full rounded-2xl border p-6 bg-[#0d0a1c] transition-all duration-200 hover:bg-[#110e22]"
+      className="group block text-left w-full rounded-2xl border p-6 bg-abyss transition-all duration-200 hover:bg-[#110e22]"
       style={{ borderColor: guide.color + "28" }}
     >
       <div className="h-[2px] w-14 rounded-full mb-5" style={{ background: guide.color }} />
@@ -31,7 +31,7 @@ function GuideCard({ guide }: { guide: Guide }) {
         </span>
       </div>
 
-      <h3 className="font-serif text-[20px] font-normal text-fg-1 leading-[1.15] mb-2 group-hover:text-white transition-colors">
+      <h3 className="font-serif text-[20px] font-normal text-fg-1 leading-[1.15] mb-2 group-hover:text-fg-1 transition-colors">
         {guide.title}
       </h3>
       <p className="font-sans text-[13px] text-fg-3 leading-[1.5] mb-5">{guide.tagline}</p>
@@ -64,7 +64,7 @@ export default function GuidesClient() {
           <a href={`${BASE_PATH}/`}
             className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group">
             <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-            Back to Sintra
+            Back to Praça IA
           </a>
         </div>
 

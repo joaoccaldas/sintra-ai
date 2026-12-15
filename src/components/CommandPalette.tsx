@@ -119,7 +119,7 @@ export default function CommandPalette({ open, onClose }: Props) {
             transition={{ type: "spring", stiffness: 400, damping: 32 }}
             role="dialog"
             aria-modal="true"
-            aria-label="Search Sintra AI"
+            aria-label="Search Praça IA"
           >
             <div
               ref={dialogRef}

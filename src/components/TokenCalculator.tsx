@@ -52,7 +52,7 @@ export default function TokenCalculator() {
         href={`${BASE_PATH}/`}
         className="inline-flex items-center gap-2 font-mono text-[11px] text-fg-4 hover:text-violet-bright transition-colors mb-8"
       >
-        <ArrowLeft size={13} /> Back to Sintra
+        <ArrowLeft size={13} /> Back to Praça IA
       </a>
 
       <div className="flex items-center gap-3 mb-3">

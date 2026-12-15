@@ -62,7 +62,7 @@ export default function UseCaseCard({ item, onOpen, isFeatured = false, copyCoun
       <span className="card-shimmer" aria-hidden="true" />
 
       {/* Hover actions */}
-      <div className="absolute top-3 right-3 z-10 flex items-center gap-1 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-150">
+      <div className="card-actions absolute top-3 right-3 z-10 flex items-center gap-1 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-150">
         <button
           onClick={e => { e.stopPropagation(); toggle(item.id); }}
           aria-label={isSaved(item.id) ? "Remove" : "Save"}
@@ -79,8 +79,8 @@ export default function UseCaseCard({ item, onOpen, isFeatured = false, copyCoun
         </button>
       </div>
 
-      {/* Category */}
-      <div className="flex items-center gap-2">
+      {/* Category (right padding keeps it clear of the save/copy buttons) */}
+      <div className="flex items-center gap-2 pr-20">
         <span
           className="font-mono text-[9px] tracking-[0.14em] uppercase font-medium"
           style={{ color: catColor }}

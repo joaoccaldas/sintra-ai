@@ -7,8 +7,10 @@ import { USE_CASES, DIFF_COLOR, CAT_ACCENT, BASE_PATH } from "@/lib/data";
 import { CATEGORIES } from "@/lib/data";
 import { getLaunchUrl, getLaunchLabel } from "@/lib/launchInAI";
 import PromptPageClient from "./PromptPageClient";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export function generateStaticParams() {
   return USE_CASES.map(u => ({ slug: u.slug }));
@@ -23,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const desc = item.outcome || item.desc;
 
   return {
-    title: `${item.title} — ${catLabel} AI Prompt | Sintra Tesseract`,
+    title: `${item.title} — ${catLabel} AI Prompt | Praça IA`,
     description: `${desc} Best model: ${item.best_llm}. Difficulty: ${item.difficulty}. Est. time: ${item.est_time}.`,
     keywords: [...item.tags, item.category, item.difficulty, "AI prompt", "ChatGPT prompt", "Claude prompt"],
     openGraph: {
@@ -92,7 +94,7 @@ export default async function PromptPage({ params }: { params: Promise<{ slug: s
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
 
       <div className="min-h-screen bg-abyss text-fg-1">
@@ -110,7 +112,7 @@ export default async function PromptPage({ params }: { params: Promise<{ slug: s
               className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group"
             >
               <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-              Back to Sintra
+              Back to Praça IA
             </Link>
             <span className="text-fg-4">/</span>
             <span className="font-mono text-[11px] text-fg-4" style={{ color: catColor }}>{catLabel}</span>

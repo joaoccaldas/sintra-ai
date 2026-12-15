@@ -36,7 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const newsDate = latestNewsDate();
 
   const topLevel: MetadataRoute.Sitemap = [
-    { url: `${SITE_URL}/markets/`, changeFrequency: "daily", priority: 0.7 },
     { url: `${SITE_URL}/`,               lastModified: newsDate, changeFrequency: "daily",   priority: 1.0 },
     { url: `${SITE_URL}/tools/`,         changeFrequency: "weekly",  priority: 0.9 },
     { url: `${SITE_URL}/news/`,          lastModified: newsDate, changeFrequency: "daily",   priority: 0.9 },
@@ -47,12 +46,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...KNOWLEDGE.map(item => ({ url: `${SITE_URL}/knowledge/${item.id}/`, lastModified: new Date(item.reviewedAt), changeFrequency: "monthly" as const, priority: 0.75 })),
     { url: `${SITE_URL}/agents/`,        changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/learn/`,         changeFrequency: "weekly",  priority: 0.8 },
-    { url: `${SITE_URL}/claude/`,        changeFrequency: "weekly",  priority: 0.8 },
     { url: `${SITE_URL}/resources/`,     changeFrequency: "weekly",  priority: 0.7 },
     { url: `${SITE_URL}/concepts/`,      changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/ai-history/`,    changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/ai-labs/`,       changeFrequency: "monthly", priority: 0.6 },
-    { url: `${SITE_URL}/google-ai-tools/`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/models/`,          changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/weekly/`,          lastModified: newsDate, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/weekly/archive/`,  changeFrequency: "weekly", priority: 0.7 },
@@ -107,5 +104,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...topLevel, ...topicPages, ...promptPages, ...toolPages, ...guidePages, ...conceptPages, ...newsArchivePages];
+  const ptPages = [...topLevel, ...topicPages, ...promptPages, ...toolPages, ...guidePages, ...conceptPages, ...newsArchivePages];
+  // Every page exists in three language editions: pt-BR at the root, /en and
+  // /es. List each edition and declare all of them as hreflang alternates.
+  return ptPages.flatMap((entry) => {
+    const path = entry.url.slice(SITE_URL.length);
+    const languages = {
+      "pt-BR": `${SITE_URL}${path}`,
+      en: `${SITE_URL}/en${path}`,
+      es: `${SITE_URL}/es${path}`,
+      "x-default": `${SITE_URL}${path}`,
+    };
+    return [languages["pt-BR"], languages.en, languages.es].map((url) => ({ ...entry, url, alternates: { languages } }));
+  });
 }

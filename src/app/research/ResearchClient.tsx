@@ -35,7 +35,7 @@ function PaperCard({
     <motion.button
       whileHover={{ y: -2, scale: 1.01 }}
       onClick={onClick}
-      className="w-full text-left bg-[#1a1a2e]/60 border border-white/8 rounded-xl p-5 flex flex-col gap-3 hover:border-white/20 transition-colors"
+      className="w-full text-left bg-[#1a1a2e]/60 border border-hairline rounded-xl p-5 flex flex-col gap-3 hover:border-hairline transition-colors"
     >
       <div className="flex items-start gap-3">
         <span className="text-2xl leading-none mt-0.5">{paper.icon}</span>
@@ -56,24 +56,24 @@ function PaperCard({
               </span>
             )}
           </div>
-          <h3 className="font-semibold text-sm text-white/90 leading-snug line-clamp-2">
+          <h3 className="font-semibold text-sm text-fg-1 leading-snug line-clamp-2">
             {paper.shortTitle}
           </h3>
-          <p className="text-xs text-white/45 mt-0.5">
+          <p className="text-xs text-fg-3 mt-0.5">
             {paper.authors} · {paper.institution} · {paper.year}
           </p>
         </div>
       </div>
-      <p className="text-xs text-white/60 leading-relaxed line-clamp-3">{paper.tldr}</p>
-      <div className="flex items-center justify-between pt-1 border-t border-white/6">
+      <p className="text-xs text-fg-2 leading-relaxed line-clamp-3">{paper.tldr}</p>
+      <div className="flex items-center justify-between pt-1 border-t border-hairline">
         <div className="flex flex-wrap gap-1">
           {paper.tags.slice(0, 3).map((t) => (
-            <span key={t} className="text-[10px] bg-white/6 text-white/40 px-1.5 py-0.5 rounded">
+            <span key={t} className="text-[10px] bg-steel/50 text-fg-3 px-1.5 py-0.5 rounded">
               {t}
             </span>
           ))}
         </div>
-        <ChevronRight size={13} className="text-white/30 flex-shrink-0" />
+        <ChevronRight size={13} className="text-fg-4 flex-shrink-0" />
       </div>
     </motion.button>
   );
@@ -94,22 +94,22 @@ function PaperDetail({
       animate={{ opacity: 1, x: 0 }}
       exit={{ opacity: 0, x: "100%" }}
       transition={{ type: "spring", stiffness: 280, damping: 30 }}
-      className="fixed right-0 top-0 h-full w-full max-w-xl bg-[#0e0e1c] border-l border-white/10 shadow-2xl z-50 overflow-y-auto"
+      className="fixed right-0 top-0 h-full w-full max-w-xl bg-abyss border-l border-hairline shadow-2xl z-50 overflow-y-auto"
     >
-      <div className="sticky top-0 bg-[#0e0e1c]/95 backdrop-blur border-b border-white/8 px-6 py-4 flex items-center gap-3">
+      <div className="sticky top-0 bg-abyss/95 backdrop-blur border-b border-hairline px-6 py-4 flex items-center gap-3">
         <span className="text-2xl">{paper.icon}</span>
         <div className="flex-1 min-w-0">
-          <h2 className="font-bold text-white text-sm leading-snug line-clamp-2">
+          <h2 className="font-bold text-fg-1 text-sm leading-snug line-clamp-2">
             {paper.shortTitle}
           </h2>
-          <p className="text-xs text-white/40">
+          <p className="text-xs text-fg-3">
             {paper.authors} · {paper.institution} · {paper.year}
             {paper.dateAdded && <> · added {formatDateAdded(paper.dateAdded)}</>}
           </p>
         </div>
         <button
           onClick={onClose}
-          className="p-2 rounded-lg hover:bg-white/8 transition-colors text-white/50 hover:text-white flex-shrink-0"
+          className="p-2 rounded-lg hover:bg-steel/50 transition-colors text-fg-3 hover:text-fg-1 flex-shrink-0"
         >
           <X size={16} />
         </button>
@@ -123,7 +123,7 @@ function PaperDetail({
           >
             {meta.icon} {meta.label}
           </span>
-          <span className={`text-xs font-medium px-2.5 py-1 rounded-full bg-white/8 ${DIFFICULTY_COLOR[paper.difficulty]}`}>
+          <span className={`text-xs font-medium px-2.5 py-1 rounded-full bg-steel/50 ${DIFFICULTY_COLOR[paper.difficulty]}`}>
             {paper.difficulty}
           </span>
         </div>
@@ -132,23 +132,23 @@ function PaperDetail({
           <h3 className="text-xs font-semibold text-violet-300 uppercase tracking-wider mb-2">
             TL;DR
           </h3>
-          <p className="text-sm text-white/80 leading-relaxed">{paper.tldr}</p>
+          <p className="text-sm text-fg-1 leading-relaxed">{paper.tldr}</p>
         </div>
 
         <div>
-          <h3 className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-3">
+          <h3 className="text-xs font-semibold text-fg-3 uppercase tracking-wider mb-3">
             Why It Matters for Practitioners
           </h3>
-          <p className="text-sm text-white/70 leading-relaxed">{paper.whyItMatters}</p>
+          <p className="text-sm text-fg-2 leading-relaxed">{paper.whyItMatters}</p>
         </div>
 
         <div>
-          <h3 className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-3">
+          <h3 className="text-xs font-semibold text-fg-3 uppercase tracking-wider mb-3">
             Key Findings
           </h3>
           <ul className="space-y-2">
             {paper.keyFindings.map((f, i) => (
-              <li key={i} className="flex gap-2 text-sm text-white/65 leading-relaxed">
+              <li key={i} className="flex gap-2 text-sm text-fg-2 leading-relaxed">
                 <span className="text-violet-400 flex-shrink-0 font-bold mt-0.5">→</span>
                 <span>{f}</span>
               </li>
@@ -157,14 +157,14 @@ function PaperDetail({
         </div>
 
         <div>
-          <h3 className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-3">
+          <h3 className="text-xs font-semibold text-fg-3 uppercase tracking-wider mb-3">
             Tags
           </h3>
           <div className="flex flex-wrap gap-1.5">
             {paper.tags.map((t) => (
               <span
                 key={t}
-                className="text-xs bg-white/6 text-white/50 px-2 py-0.5 rounded-full border border-white/8"
+                className="text-xs bg-steel/50 text-fg-3 px-2 py-0.5 rounded-full border border-hairline"
               >
                 {t}
               </span>
@@ -215,17 +215,17 @@ export default function ResearchClient() {
   }, [activeCategory, query]);
 
   return (
-    <div className="min-h-screen bg-[#0a0a14] text-white">
+    <div className="min-h-screen bg-void text-fg-1">
       {/* Header */}
-      <div className="border-b border-white/8">
+      <div className="border-b border-hairline">
         <div className="max-w-6xl mx-auto px-6 py-12">
           <p className="text-xs font-semibold text-violet-400 uppercase tracking-widest mb-3">
             Research Digest
           </p>
-          <h1 className="text-3xl sm:text-4xl font-bold text-white mb-3">
+          <h1 className="text-3xl sm:text-4xl font-bold text-fg-1 mb-3">
             Key AI Papers, Plain English
           </h1>
-          <p className="text-base text-white/50 max-w-2xl">
+          <p className="text-base text-fg-3 max-w-2xl">
             The foundational and frontier research that shapes every model, benchmark, and technique you encounter — explained for practitioners, not academics.
           </p>
         </div>
@@ -236,10 +236,10 @@ export default function ResearchClient() {
         <div className="max-w-6xl mx-auto px-6 pt-10">
           <div className="flex items-center gap-2 mb-4">
             <span className="text-lg">🆕</span>
-            <h2 className="text-lg font-bold text-white">Latest research</h2>
-            <span className="text-xs text-white/40">— published in the last 2 months</span>
+            <h2 className="text-lg font-bold text-fg-1">Latest research</h2>
+            <span className="text-xs text-fg-3">— published in the last 2 months</span>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pb-10 border-b border-white/8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pb-10 border-b border-hairline">
             {LATEST_PAPERS.map((paper) => (
               <PaperCard key={paper.id} paper={paper} onClick={() => setActivePaper(paper)} />
             ))}
@@ -250,13 +250,13 @@ export default function ResearchClient() {
       <div className="max-w-6xl mx-auto px-6 py-8">
         {/* Search */}
         <div className="relative mb-6 max-w-sm">
-          <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-white/30" />
+          <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-fg-4" />
           <input
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search papers, topics…"
-            className="w-full bg-white/5 border border-white/10 rounded-lg pl-9 pr-4 py-2.5 text-sm text-white placeholder-white/30 focus:outline-none focus:border-violet-500/50 transition-colors"
+            className="w-full bg-steel/50 border border-hairline rounded-lg pl-9 pr-4 py-2.5 text-sm text-fg-1 placeholder-fg-4 focus:outline-none focus:border-violet-500/50 transition-colors"
           />
         </div>
 
@@ -267,7 +267,7 @@ export default function ResearchClient() {
             className={`text-xs px-3 py-1.5 rounded-full border transition-all ${
               activeCategory === "all"
                 ? "bg-violet-600 border-violet-500 text-white"
-                : "border-white/10 text-white/50 hover:border-white/20 hover:text-white/70"
+                : "border-hairline text-fg-3 hover:border-hairline hover:text-fg-2"
             }`}
           >
             All ({RESEARCH_PAPERS.length})
@@ -282,7 +282,7 @@ export default function ResearchClient() {
                 className={`text-xs px-3 py-1.5 rounded-full border transition-all ${
                   activeCategory === cat
                     ? "text-white border-transparent"
-                    : "border-white/10 text-white/50 hover:border-white/20 hover:text-white/70"
+                    : "border-hairline text-fg-3 hover:border-hairline hover:text-fg-2"
                 }`}
                 style={
                   activeCategory === cat
@@ -315,7 +315,7 @@ export default function ResearchClient() {
         </div>
 
         {filtered.length === 0 && (
-          <div className="text-center py-16 text-white/30 text-sm">
+          <div className="text-center py-16 text-fg-4 text-sm">
             No papers match &quot;{query}&quot;
           </div>
         )}

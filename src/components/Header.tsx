@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Menu, Search, Bookmark, Globe } from "lucide-react";
+import { Search, Bookmark, Globe } from "lucide-react";
 import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
-import TesseractMark from "./TesseractMark";
+import SintraBrandLockup from "./SintraBrandLockup";
+import MobileDock from "./MobileDock";
 import { useLanguage } from "@/context/LanguageContext";
 import { useSavedPrompts } from "@/context/SavedPromptsContext";
-import { useSidebar } from "@/context/SidebarContext";
 import { BASE_PATH } from "@/lib/constants";
 import type { Translations } from "@/lib/i18n";
 
@@ -27,13 +27,14 @@ const PATH_LABEL_KEY: Record<string, keyof Translations> = {
 
 function activeSegment(pathname: string): string {
   const segments = pathname.split("/").filter(Boolean);
-  return segments[0] === "sintra-ai" ? segments[1] ?? "" : segments[0] ?? "";
+  if (segments[0] === "sintra-ai") segments.shift();
+  if (segments[0] === "en" || segments[0] === "es") segments.shift();
+  return segments[0] ?? "";
 }
 
 export default function Header({ total: _total }: Props) {
-  const { locale, toggle, t } = useLanguage();
+  const { locale, switchTo, t } = useLanguage();
   const { saved } = useSavedPrompts();
-  const { setMobileOpen } = useSidebar();
   const pathname = usePathname();
 
   const [scrolled, setScrolled] = useState(false);
@@ -58,8 +59,14 @@ export default function Header({ total: _total }: Props) {
         setPaletteOpen(open => !open);
       }
     };
+    // Other components (e.g. the 404 page) can open search without a keyboard.
+    const onOpenSearch = () => setPaletteOpen(true);
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    window.addEventListener("praca:open-search", onOpenSearch);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("praca:open-search", onOpenSearch);
+    };
   }, []);
 
   return (
@@ -82,20 +89,8 @@ export default function Header({ total: _total }: Props) {
         style={{ transition: "left 240ms cubic-bezier(0.22,1,0.36,1), background 200ms" }}
       >
         <div className="w-full px-4 md:px-6 flex items-center gap-2 md:gap-3">
-          <button
-            type="button"
-            className="lg:hidden flex items-center justify-center w-9 h-9 shrink-0 text-fg-3 hover:text-fg-1 transition-colors"
-            onClick={() => setMobileOpen(true)}
-            aria-label={t.hdr_open_nav}
-          >
-            <Menu size={20} />
-          </button>
-
-          <a href={BASE_PATH + "/"} className="lg:hidden flex items-center gap-2 min-w-0 shrink-0">
-            <TesseractMark size={28} />
-            <span className="hidden sm:inline font-serif text-[18px] leading-none tracking-[-0.01em] text-fg-1">
-              Sintra <em className="italic text-violet-bright">AI</em>
-            </span>
+          <a href={BASE_PATH + "/"} aria-label="Praça IA, by ond.ai, início" className="lg:hidden flex items-center gap-2 min-w-0 shrink-0">
+            <SintraBrandLockup compact />
           </a>
 
           {crumb && (
@@ -134,20 +129,41 @@ export default function Header({ total: _total }: Props) {
             )}
           </button>
 
-          <button
-            type="button"
-            onClick={toggle}
-            className="sintra-runtime-language flex items-center gap-1.5 h-9 px-2.5 rounded-lg text-fg-4 hover:text-fg-2 hover:bg-white/[0.05] transition-colors"
-            aria-label={locale === "en" ? t.hdr_switch_to_pt : t.hdr_switch_to_en}
-          >
-            <Globe size={15} />
-            <span className="font-mono text-[11px] uppercase">{locale === "en" ? "PT" : "EN"}</span>
-          </button>
+          <label className="sm:hidden relative flex items-center h-11 rounded-lg text-fg-3">
+            <span className="sr-only">{t.hdr_language}</span>
+            <Globe size={15} className="absolute left-2 pointer-events-none" aria-hidden="true" />
+            <select
+              value={locale}
+              onChange={(e) => switchTo(e.target.value as "pt" | "en" | "es")}
+              className="appearance-none bg-transparent h-11 pl-7 pr-2 font-mono text-[12px] uppercase text-fg-2 rounded-lg"
+            >
+              <option value="pt" lang="pt-BR">PT</option>
+              <option value="en" lang="en">EN</option>
+              <option value="es" lang="es">ES</option>
+            </select>
+          </label>
+          <div className="sintra-runtime-language hidden sm:flex items-center h-9 rounded-lg text-fg-4" role="group" aria-label={t.hdr_language}>
+            <Globe size={15} className="mx-1.5" aria-hidden="true" />
+            {(["pt", "en", "es"] as const).map((l) => (
+              <button
+                key={l}
+                type="button"
+                onClick={() => l !== locale && switchTo(l)}
+                aria-current={l === locale ? "true" : undefined}
+                lang={l === "pt" ? "pt-BR" : l}
+                aria-label={l === "pt" ? t.hdr_switch_to_pt : l === "en" ? t.hdr_switch_to_en : t.hdr_switch_to_es}
+                className={`h-9 px-1.5 font-mono text-[11px] uppercase transition-colors ${l === locale ? "text-fg-1 font-semibold" : "hover:text-fg-2"}`}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
         </div>
       </header>
 
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
       <SavedPanel open={savedPanelOpen} onClose={() => setSavedPanelOpen(false)} />
+      <MobileDock />
     </>
   );
 }

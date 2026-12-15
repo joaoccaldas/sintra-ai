@@ -5,7 +5,7 @@ import PromptLibrarySection from "@/components/PromptLibrarySection";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: `Prompt Library — ${USE_CASES_COUNT} AI Use Cases — Sintra Tesseract`,
+  title: `Prompt Library — ${USE_CASES_COUNT} AI Use Cases — Praça IA`,
   description: `Search and filter ${USE_CASES_COUNT} copy-ready AI prompts across writing, coding, finance, research, and more. Every prompt includes a sample output and recommended model.`,
   openGraph: {
     title: `Prompt Library — ${USE_CASES_COUNT} AI Use Cases`,

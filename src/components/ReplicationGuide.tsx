@@ -22,7 +22,7 @@ export default function ReplicationGuide({ record }: { record: KnowledgeRecord }
         <p className="text-sm leading-relaxed text-fg-2 mb-3">{guide.practice.task}</p>
         {guide.practice.resourceUrl && <a href={`${BASE_PATH}${guide.practice.resourceUrl}`} download className="inline-block text-sm text-violet-bright underline underline-offset-4 mb-3">Download the existing sample data ↓</a>}
         <p className="text-sm leading-relaxed text-fg-3"><span className="font-medium text-fg-1">Expected result: </span>{guide.practice.expected}</p>
-        <p className="text-xs leading-relaxed text-fg-4 mt-3">This is a suggested acceptance case. It has not been run in {guide.environment} by Sintra.</p>
+        <p className="text-xs leading-relaxed text-fg-4 mt-3">This is a suggested acceptance case. It has not been run in {guide.environment} by Praça IA.</p>
       </div>
       <details className="border-y border-hairline py-4 mb-5">
         <summary className="cursor-pointer text-sm text-fg-1">Test the difficult cases</summary>

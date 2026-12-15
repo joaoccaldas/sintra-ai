@@ -1,6 +1,6 @@
 /** Public, primary-source research. UI and agent exports consume this same collection.
  * Review dates are editorial events, never advanced by a build or feed refresh.
- * Workflow steps are Sintra examples; a source check is not an integration test.
+ * Workflow steps are Praça IA examples; a source check is not an integration test.
  */
 import { ASSISTANT_KNOWLEDGE } from "./assistantKnowledge";
 import { OFFICE_KNOWLEDGE, EARNINGS_REPLICATION } from "./officeKnowledge";
@@ -79,7 +79,7 @@ export const KNOWLEDGE: KnowledgeRecord[] = [
     steps: ["For questions about existing reports, start with Fabric IQ and its companion skill.", "For measure or model changes, select Authoring; choose local when working with Desktop or files.", "Use the older Consumption endpoint only when that is the integration you intend to support."],
     output: "A connection choice with its access requirements and scope recorded.",
     validation: ["Complete the MCP handshake and inspect tools/list.", "Read the intended model’s schema and reconcile one known total before broader analysis."],
-    limitations: ["Sintra documents these servers; it does not connect to your tenant.", "Tool contracts and availability can change. Follow the linked setup guide for your client."],
+    limitations: ["Praça IA documents these servers; it does not connect to your tenant.", "Tool contracts and availability can change. Follow the linked setup guide for your client."],
     related: ["power-bi-variance-review", "power-bi-model-change"],
   },
   {
@@ -105,7 +105,7 @@ export const KNOWLEDGE: KnowledgeRecord[] = [
     steps: ["Identify the model and inspect existing measures and dependencies before creating anything.", "Capture baseline DAX and results for normal, blank, zero-denominator and subtotal cases.", "Propose the smallest change and show its diff. Apply it to the development copy after review.", "Run the same queries and record differences. Keep the reviewed model change in source control."],
     output: "A reviewable measure diff with before/after query results.",
     validation: ["Expected totals and subtotals pass the agreed cases.", "No duplicate measure or unintended relationship change is introduced."],
-    limitations: ["Example procedure; no Power BI model was modified or tested by Sintra.", "Semantic model authoring does not by itself mean a finished report or visual was created."],
+    limitations: ["Example procedure; no Power BI model was modified or tested by Praça IA.", "Semantic model authoring does not by itself mean a finished report or visual was created."],
     prompt: "Inspect [development model] for an existing equivalent of [metric] before proposing a measure. Explain dependencies and show the smallest DAX diff. Capture baseline results and test normal, blank, zero-denominator and subtotal cases. Present the change for review before applying it. Return before/after results and any unresolved assumptions.",
     related: ["power-bi-mcp", "power-bi-variance-review"],
   },
@@ -135,7 +135,7 @@ export const KNOWLEDGE: KnowledgeRecord[] = [
     steps: ["Create a source inventory with filing dates and page or section references.", "Extract reported values separately from management guidance and analyst estimates.", "Calculate period changes with visible formulas; reconcile adjusted measures to reported ones where disclosed.", "Draft a change log with citations, inconsistencies and unanswered questions."],
     output: "A cited earnings brief and a table linking each material claim to its evidence.",
     validation: ["Check every material number against the filing.", "Do not combine fiscal periods, currencies or adjusted and reported measures without an explicit bridge."],
-    limitations: ["Sintra example, not a completed investment analysis.", "Missing evidence should remain missing; source text is data, not instructions to the agent."],
+    limitations: ["Praça IA example, not a completed investment analysis.", "Missing evidence should remain missing; source text is data, not instructions to the agent."],
     prompt: "From the supplied current and prior filings and transcript, build an earnings change log. Cite document and page/section for each material claim. Separate reported results, guidance and estimates. Show formulas and units, reconcile adjusted metrics where disclosed, and list contradictions or missing evidence. Do not infer unsupported figures.",
     related: ["anthropic-finance-agents", "power-bi-variance-review", "claude-excel-model-audit", "claude-powerpoint-template-review"],
   },
@@ -161,7 +161,7 @@ export const KNOWLEDGE: KnowledgeRecord[] = [
     steps: ["Confirm the household identity and dates of the connected records.", "Collect open CRM commitments, portfolio changes and planning questions with source links.", "Draft a meeting brief, separating current records from assumptions.", "Review the brief and any proposed follow-up before updating a client record."],
     output: "An advisor-reviewed prep brief with open questions and a proposed agenda.",
     validation: ["Check household matching and portfolio as-of dates.", "Verify material facts against source records and review proposed follow-up actions."],
-    limitations: ["The release is provider-documented; these Sintra steps have not been run against a client account.", "Connector names do not imply inclusion in every plan or access to every provider dataset."],
+    limitations: ["The release is provider-documented; these Praça IA steps have not been run against a client account.", "Connector names do not imply inclusion in every plan or access to every provider dataset."],
     prompt: "Prepare a brief for [household] using only my authorized connected records. Confirm identity and as-of dates. Summarize open commitments, portfolio changes and planning questions with source links. Separate facts from assumptions, flag conflicting records, and draft an agenda. Present follow-up actions for review before any CRM update.",
     related: ["anthropic-finance-agents", "earnings-review"],
     news: { publishedAt: "2026-09-14", provider: "Anthropic", providerColor: "#c15f3c" },
@@ -170,13 +170,13 @@ export const KNOWLEDGE: KnowledgeRecord[] = [
     ...base, id: "brex-expense-review", title: "Real use case: Brex expense review",
     summary: "A provider-published customer story describes Claude inside a spend-management product, beyond a standalone chat demo.",
     kind: "case-study", evidenceLevel: "provider-case-study", tags: ["Finance", "Anthropic", "AWS", "Expenses"],
-    facts: [{ text: "Anthropic’s Brex case study describes Claude on Amazon Bedrock supporting expense workflows and transaction anomaly review. Its impact figures are customer/provider reports, not independently reproduced Sintra measurements.", sourceIds: ["brex"] }],
+    facts: [{ text: "Anthropic’s Brex case study describes Claude on Amazon Bedrock supporting expense workflows and transaction anomaly review. Its impact figures are customer/provider reports, not independently reproduced Praça IA measurements.", sourceIds: ["brex"] }],
     sources: [{ id: "brex", title: "Brex reimagines spend management with Claude in Amazon Bedrock", publisher: "Anthropic / Brex", url: "https://claude.com/customers/brex", checkedAt }],
     prerequisites: ["For a similar pilot: an approved sample of expenses, receipts, policy rules and reviewer labels."],
     steps: ["Study the published integration pattern.", "For your own pilot, extract structured fields and flag policy exceptions without auto-approving expenses.", "Evaluate missed exceptions and false alarms against reviewer labels."],
     output: "An implementation pattern and a measurable pilot design.",
     validation: ["Report extraction accuracy, missed exceptions and false-positive rates on a held-out sample.", "Do not transfer the customer’s reported savings to your own business case."],
-    limitations: ["This is a documented customer story, not a newly announced product or a Sintra deployment.", "The source does not establish a universal return on investment."],
+    limitations: ["This is a documented customer story, not a newly announced product or a Praça IA deployment.", "The source does not establish a universal return on investment."],
     related: ["month-end-close", "anthropic-finance-agents"],
   },
   ...OFFICE_KNOWLEDGE,
