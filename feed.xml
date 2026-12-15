@@ -7,14 +7,50 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 00:17:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:07:30 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out]]></title>
+    <description><![CDATA[Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.]]></description>
+    <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
+    <description><![CDATA[Comments]]></description>
+    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)]]></title>
+    <description><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" ( PR here ), which adds a UI to Datasette for refactoring a denormalized tab]]></description>
+    <link>https://simonwillison.net/2026/Dec/14/refactoring-tables</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/refactoring-tables</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[Quoting Sarah Drasner]]></title>
     <description><![CDATA[AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If y]]></description>
     <link>https://simonwillison.net/2026/Dec/14/sarah-drasner</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[sqlite-utils 4.4]]></title>
+    <description><![CDATA[Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That featur]]></description>
+    <link>https://simonwillison.net/2026/Dec/14/sqlite-utils</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sqlite-utils</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
@@ -29,7 +65,7 @@
   </item>
 
   <item>
-    <title><![CDATA[Perplexity raises at $35 billion valuation with participation from Nvidia]]></title>
+    <title><![CDATA[Perplexity raises at $35B valuation with participation from Nvidia]]></title>
     <description><![CDATA[Perplexity's pivot to enterprise AI is working.]]></description>
     <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia</guid>
@@ -134,42 +170,6 @@
     <guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)]]></title>
-    <description><![CDATA[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper vi]]></description>
-    <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
-    <description><![CDATA[It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and d]]></description>
-    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[In 2027, Apple could launch smart glasses and so many iPhones]]></title>
-    <description><![CDATA[Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.]]></description>
-    <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)]]></title>
-    <description><![CDATA[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identi]]></description>
-    <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
