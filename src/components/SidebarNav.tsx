@@ -8,7 +8,6 @@ import {
   BookOpen,
   Brain,
   Calculator,
-  LineChart,
   Calendar,
   ChevronLeft,
   ChevronRight,
@@ -24,7 +23,6 @@ import {
   Newspaper,
   Play,
   Radio,
-  Search as SearchIcon,
   Sparkles,
   Sun,
   Tag,
@@ -61,7 +59,6 @@ const NAV: NavGroup[] = [
     id: "discover",
     labelKey: "side_group_discover",
     items: [
-      { href: `${BASE_PATH}/markets/`, labelKey: "side_markets", Icon: LineChart, pathKey: "markets" },
       { href: `${BASE_PATH}/live/`, labelKey: "side_live", Icon: Radio, pathKey: "live" },
       { href: `${BASE_PATH}/knowledge/`, labelKey: "side_knowledge", Icon: BookOpen, pathKey: "knowledge" },
       { href: `${BASE_PATH}/automate/`, labelKey: "side_automate", Icon: Workflow, pathKey: "automate" },
@@ -91,8 +88,6 @@ const NAV: NavGroup[] = [
     items: [
       { href: `${BASE_PATH}/tools/`, labelKey: "side_tools", Icon: Wrench, pathKey: "tools" },
       { href: `${BASE_PATH}/models/`, labelKey: "side_models", Icon: Cpu, pathKey: "models" },
-      { href: `${BASE_PATH}/claude/`, labelKey: "side_claude", Icon: Brain, pathKey: "claude" },
-      { href: `${BASE_PATH}/google-ai-tools/`, labelKey: "side_google", Icon: SearchIcon, pathKey: "google-ai-tools" },
       { href: `${BASE_PATH}/agents/`, labelKey: "side_agents", Icon: FileText, pathKey: "agents" },
       { href: `${BASE_PATH}/token-calculator/`, labelKey: "side_costcalc", Icon: Calculator, pathKey: "token-calculator" },
     ],

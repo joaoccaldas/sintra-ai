@@ -27,11 +27,9 @@ const NAV_COLS: NavCol[] = [
     links: [
       ["side_knowledge", `${BASE_PATH}/knowledge/`],
       ["side_agents", `${BASE_PATH}/agents/`],
-      ["footer_link_claude", `${BASE_PATH}/claude/`],
       ["footer_link_concepts", `${BASE_PATH}/concepts/`],
       ["footer_link_history", `${BASE_PATH}/ai-history/`],
       ["footer_link_labs", `${BASE_PATH}/ai-labs/`],
-      ["footer_link_google", `${BASE_PATH}/google-ai-tools/`],
     ],
   },
   {
