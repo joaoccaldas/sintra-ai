@@ -335,7 +335,7 @@ button { font-family: inherit; cursor: pointer; }
   opacity: 1;
 }
 
-.card > *:not(.card-shimmer):not(.card-visual) {
+.card > *:not(.card-shimmer):not(.card-visual):not(.card-actions) {
   position: relative;
   z-index: 1;
 }

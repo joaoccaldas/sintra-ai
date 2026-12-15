@@ -82,7 +82,7 @@ function MilestoneModal({ m, era, onClose }: { m: Milestone; era: Era; onClose: 
           initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
           transition={{ duration: 0.22 }} onClick={onClose} />
         <motion.div key="panel"
-          className="fixed inset-x-0 bottom-0 z-[120] max-h-[88vh] overflow-y-auto rounded-t-2xl bg-[#0e0b1a] border-t border-violet/20 shadow-2xl"
+          className="fixed inset-x-0 bottom-0 z-[120] max-h-[88vh] overflow-y-auto rounded-t-2xl bg-abyss border-t border-violet/20 shadow-2xl"
           initial={{ y: "100%" }} animate={{ y: 0 }} exit={{ y: "100%" }}
           transition={{ type: "spring", stiffness: 290, damping: 33 }}>
           <div className="h-[3px] w-full rounded-t-[inherit]"
@@ -179,7 +179,7 @@ export default function AIHistoryTimeline() {
   };
 
   return (
-    <div className="relative min-h-dvh bg-[#060411] pb-24">
+    <div className="relative min-h-dvh bg-void pb-24">
       <StarField />
 
       {/* ── Hero header ─────────────────────────────────────── */}
@@ -196,7 +196,7 @@ export default function AIHistoryTimeline() {
       </div>
 
       {/* ── Era tab strip ───────────────────────────────────── */}
-      <div className="sticky top-16 z-40 bg-[#060411]/90 backdrop-blur-md border-b border-violet/[0.10]">
+      <div className="sticky top-16 z-40 bg-void/90 backdrop-blur-md border-b border-violet/[0.10]">
         <div
           ref={tabsRef}
           className="flex gap-1 overflow-x-auto scrollbar-none px-4 py-3 max-w-5xl mx-auto"
@@ -296,7 +296,7 @@ export default function AIHistoryTimeline() {
                         <div className="w-3 h-3 rounded-full"
                           style={{
                             background: activeEra.color,
-                            boxShadow: `0 0 0 3px #060411, 0 0 0 4px ${activeEra.color}88, 0 0 12px ${activeEra.color}66`
+                            boxShadow: `0 0 0 3px rgb(var(--void-rgb)), 0 0 0 4px ${activeEra.color}88, 0 0 12px ${activeEra.color}66`
                           }} />
                       </div>
 
@@ -316,7 +316,7 @@ export default function AIHistoryTimeline() {
                       <button
                         onClick={() => setMilestone(m)}
                         className="md:hidden w-full text-left flex items-start gap-3 rounded-xl border p-4 transition-all duration-200 hover:border-opacity-80 active:scale-[0.99]"
-                        style={{ background: "#0e0b1a", borderColor: activeEra.color + "30" }}
+                        style={{ background: "rgb(var(--abyss-rgb))", borderColor: activeEra.color + "30" }}
                       >
                         <span className="text-xl shrink-0 mt-0.5">{m.emoji}</span>
                         <div className="min-w-0">
@@ -430,13 +430,13 @@ function MilestoneCard({
     <button
       onClick={onClick}
       className="group w-full max-w-[320px] text-left rounded-xl border p-4 transition-all duration-200 hover:scale-[1.02] active:scale-[0.99]"
-      style={{ background: "#0e0b1a", borderColor: era.color + "30" }}
+      style={{ background: "rgb(var(--abyss-rgb))", borderColor: era.color + "30" }}
     >
       <div className={`flex items-start gap-3 ${align === "right" ? "flex-row-reverse text-right" : ""}`}>
         <span className="text-[20px] shrink-0 mt-0.5">{m.emoji}</span>
         <div className="min-w-0">
           <p className="font-mono text-[10px] tracking-[0.12em] uppercase mb-1" style={{ color: era.color }}>{m.year}</p>
-          <p className="font-serif text-[14px] leading-[1.3] text-fg-1 group-hover:text-white transition-colors">{m.title}</p>
+          <p className="font-serif text-[14px] leading-[1.3] text-fg-1 group-hover:text-fg-1 transition-colors">{m.title}</p>
           {m.by && <p className="font-mono text-[10px] text-fg-4 mt-1 truncate">{m.by}</p>}
         </div>
       </div>

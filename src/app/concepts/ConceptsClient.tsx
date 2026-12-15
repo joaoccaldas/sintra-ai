@@ -8,6 +8,7 @@ import {
   ConceptCategory, Concept,
 } from "@/lib/concepts";
 import { BASE_PATH } from "@/lib/constants";
+import { useLanguage } from "@/context/LanguageContext";
 
 const ALL_CATS = ["all", "fundamentals", "models", "tools", "protocols"] as const;
 type Filter = (typeof ALL_CATS)[number];
@@ -107,6 +108,7 @@ function ConceptCard({
 // ── Page ─────────────────────────────────────────────────────────────────────
 
 export default function ConceptsPage() {
+  const { t } = useLanguage();
   const [activeFilter, setActiveFilter] = useState<Filter>("all");
 
   const filtered = useMemo(() => {
@@ -132,7 +134,7 @@ export default function ConceptsPage() {
           href={`${BASE_PATH}/`}
           className="flex items-center gap-2 font-mono text-[11px] tracking-[0.1em] uppercase text-fg-3 hover:text-fg-1 transition-colors"
         >
-          <ArrowLeft size={14} /> librAIry
+          <ArrowLeft size={14} /> {t.side_home}
         </a>
         <div className="flex-1" />
         <span className="font-mono text-[11px] text-fg-4 tracking-[0.06em]">

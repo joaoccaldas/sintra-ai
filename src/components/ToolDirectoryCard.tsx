@@ -37,7 +37,7 @@ export default function ToolDirectoryCard({
 
   return (
     <article
-      className={`group relative rounded-xl border transition-all duration-200 hover:scale-[1.015] hover:shadow-lg bg-[#0d0a1c] ${
+      className={`group relative rounded-xl border transition-all duration-200 hover:scale-[1.015] hover:shadow-lg bg-abyss ${
         isComparing ? "border-violet/60" : "border-violet/[0.12] hover:border-violet/40"
       }`}
     >
@@ -51,7 +51,7 @@ export default function ToolDirectoryCard({
         className={`absolute top-3 right-3 z-10 flex items-center justify-center w-8 h-8 rounded-full border transition-all ${
           isComparing
             ? "bg-violet border-violet text-fg-on-violet"
-            : "bg-[#0d0a1c]/90 border-white/15 text-fg-4 hover:text-violet-bright hover:border-violet/40"
+            : "bg-abyss/90 border-hairline text-fg-4 hover:text-violet-bright hover:border-violet/40"
         } disabled:opacity-30 disabled:cursor-not-allowed`}
       >
         {isComparing ? <Check size={12} /> : <Scale size={12} />}

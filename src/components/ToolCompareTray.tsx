@@ -38,7 +38,7 @@ export function ToolCompareBar({ tools, onRemove, onClear, onOpenCompare }: Tray
           transition={{ type: "spring", stiffness: 320, damping: 30 }}
           className="fixed inset-x-0 bottom-0 z-[80] flex justify-center px-4 pb-4"
         >
-          <div className="flex items-center gap-3 max-w-xl w-full rounded-2xl border border-violet/25 bg-[#0C0A1A]/95 backdrop-blur-md shadow-2xl px-4 py-3">
+          <div className="flex items-center gap-3 max-w-xl w-full rounded-2xl border border-violet/25 bg-abyss/95 backdrop-blur-md shadow-2xl px-4 py-3">
             <Scale size={14} className="text-violet-bright shrink-0" />
             <div className="flex items-center gap-1.5 flex-1 overflow-x-auto scrollbar-none">
               {tools.map(t => (
@@ -124,7 +124,7 @@ export function ToolCompareModal({ tools, open, onClose }: ModalProps) {
             key="compare-panel"
             role="dialog"
             aria-modal="true"
-            className="fixed inset-x-0 bottom-0 z-[100] max-h-[88vh] overflow-y-auto rounded-t-2xl bg-[#0C0A1A] border-t border-violet/20 shadow-2xl"
+            className="fixed inset-x-0 bottom-0 z-[100] max-h-[88vh] overflow-y-auto rounded-t-2xl bg-abyss border-t border-violet/20 shadow-2xl"
             initial={{ y: "100%" }} animate={{ y: 0 }} exit={{ y: "100%" }}
             transition={{ type: "spring", stiffness: 280, damping: 32 }}
           >
@@ -135,18 +135,18 @@ export function ToolCompareModal({ tools, open, onClose }: ModalProps) {
                 <h2 className="font-serif text-[24px] leading-none text-fg-1">Compare tools</h2>
                 <button
                   onClick={onClose}
-                  className="w-8 h-8 flex items-center justify-center rounded-full border border-white/10 text-fg-3 hover:text-fg-1 hover:bg-white/8 transition-all shrink-0"
+                  className="w-8 h-8 flex items-center justify-center rounded-full border border-hairline text-fg-3 hover:text-fg-1 hover:bg-steel/50 transition-all shrink-0"
                   aria-label="Close"
                 >
                   <X size={16} />
                 </button>
               </div>
 
-              <div className="overflow-x-auto rounded-xl border border-white/[0.08]">
+              <div className="overflow-x-auto rounded-xl border border-hairline">
                 <table className="w-full text-left border-collapse min-w-[560px]">
                   <thead>
-                    <tr className="bg-white/[0.03] border-b border-white/[0.07]">
-                      <th className="px-4 py-3 w-32 sticky left-0 bg-[#0C0A1A]" />
+                    <tr className="bg-steel/50 border-b border-hairline">
+                      <th className="px-4 py-3 w-32 sticky left-0 bg-abyss" />
                       {tools.map(t => (
                         <th key={t.id} className="px-4 py-3 min-w-[180px]">
                           <p className="font-serif text-[15px] text-fg-1 leading-none mb-1">{t.name}</p>
@@ -160,8 +160,8 @@ export function ToolCompareModal({ tools, open, onClose }: ModalProps) {
                   </thead>
                   <tbody>
                     {ROWS.map(row => (
-                      <tr key={row.label} className="border-b border-white/[0.04] last:border-0">
-                        <td className="px-4 py-3 sticky left-0 bg-[#0C0A1A] font-mono text-[10px] tracking-[0.08em] uppercase text-fg-4 align-top">
+                      <tr key={row.label} className="border-b border-hairline last:border-0">
+                        <td className="px-4 py-3 sticky left-0 bg-abyss font-mono text-[10px] tracking-[0.08em] uppercase text-fg-4 align-top">
                           {row.label}
                         </td>
                         {tools.map(t => (

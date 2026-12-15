@@ -355,7 +355,7 @@ function LabPanel({ lab, onClose }: { lab: AILab; onClose: () => void }) {
           transition={{ duration: 0.22 }} onClick={onClose} />
 
         <motion.div key="panel"
-          className="fixed inset-y-0 right-0 z-[100] w-full max-w-[640px] overflow-y-auto bg-[#0d0a1c] border-l border-violet/15 shadow-2xl"
+          className="fixed inset-y-0 right-0 z-[100] w-full max-w-[640px] overflow-y-auto bg-abyss border-l border-violet/15 shadow-2xl"
           initial={{ x: "100%" }} animate={{ x: 0 }} exit={{ x: "100%" }}
           transition={{ type: "spring", stiffness: 260, damping: 32 }}>
 
@@ -410,7 +410,7 @@ function LabPanel({ lab, onClose }: { lab: AILab; onClose: () => void }) {
             {/* Models */}
             <div className="mb-7">
               <h3 className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 mb-3">Models & Pricing</h3>
-              <div className="rounded-xl border border-hairline overflow-hidden bg-[#0a0714]">
+              <div className="rounded-xl border border-hairline overflow-hidden bg-abyss">
                 <div className="px-4">
                   {lab.models.map(m => <ModelRow key={m.name} model={m} color={lab.color} />)}
                 </div>
@@ -485,7 +485,7 @@ function LabCard({ lab, onClick }: { lab: AILab; onClick: () => void }) {
   return (
     <button
       onClick={onClick}
-      className="group text-left rounded-2xl border p-5 transition-all duration-200 hover:scale-[1.02] hover:shadow-lg active:scale-[0.99] bg-[#0d0a1c]"
+      className="group text-left rounded-2xl border p-5 transition-all duration-200 hover:scale-[1.02] hover:shadow-lg active:scale-[0.99] bg-abyss"
       style={{ borderColor: lab.color + "28" }}
     >
       {/* Top row */}
