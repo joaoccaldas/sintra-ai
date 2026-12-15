@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:37:31.465140+00:00",
+  "generatedAt": "2026-12-15T03:41:01.400007+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -116,6 +116,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Comments",
+      "publishedAt": "2026-12-14T19:02:44+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
@@ -140,16 +150,6 @@
       "title": "Is insurance the answer?",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "publishedAt": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "publishedAt": "2026-12-14T18:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
@@ -209,7 +209,7 @@
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
       "title": "Algorithmic wage experiments destabilize nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "182 points · 192 comments on Hacker News",
+      "summary": "185 points · 195 comments on Hacker News",
       "publishedAt": "2026-12-14T15:22:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -219,7 +219,7 @@
       "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
       "url": "https://bbodi.github.io/pomarlang",
-      "summary": "55 points · 61 comments on Hacker News",
+      "summary": "55 points · 62 comments on Hacker News",
       "publishedAt": "2026-12-14T15:18:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
