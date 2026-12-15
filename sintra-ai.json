@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:03:39.151751+00:00",
+  "generatedAt": "2026-12-15T10:26:02.480120+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,11 +13,21 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 53,
+  "itemCount": 54,
   "items": [
     {
+      "id": "47d388dc203a71739a1d21d33dec8dd749863570e2f39611674c90cd311242a9",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be prac",
+      "publishedAt": "2026-12-15T08:24:23+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "76639dc6ff45076177cc5fb8b5a781cfec49dbd3c214e4086b14a04e654d8777",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "publishedAt": "2026-12-15T00:46:47+00:00",
@@ -116,16 +126,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "summary": "Comments",
-      "publishedAt": "2026-12-14T19:02:44+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
@@ -150,6 +150,16 @@
       "title": "Is insurance the answer?",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "publishedAt": "2026-12-14T18:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
