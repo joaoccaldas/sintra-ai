@@ -5,8 +5,10 @@ import BackToTop from "@/components/BackToTop";
 import LiveFeedPage from "@/components/LiveFeedPage";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { LIVE_FEED } from "@/lib/liveFeedData";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
   title: "Live AI Feed — The Frontier As It Ships — Praça IA",
@@ -49,7 +51,7 @@ export default function LivePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(liveJsonLd()) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(liveJsonLd()) }}
       />
       <Header total={USE_CASES_COUNT} />
       <main id="main-content">

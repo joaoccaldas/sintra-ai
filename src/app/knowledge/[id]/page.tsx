@@ -5,11 +5,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import VarianceExample from "@/components/VarianceExample";
 import ReplicationGuide from "@/components/ReplicationGuide";
-import { BASE_PATH } from "@/lib/constants";
+import { BASE_PATH, EDITION_URL } from "@/lib/constants";
 import { KNOWLEDGE, KNOWLEDGE_KIND_LABELS } from "@/lib/knowledgeData";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 export function generateStaticParams() { return KNOWLEDGE.map(item => ({ id: item.id })); }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
@@ -23,7 +24,7 @@ export default async function KnowledgeDetail({ params }: { params: Promise<{ id
   if (!item) notFound();
   const structured = { "@context": "https://schema.org", "@type": "TechArticle", headline: item.title, description: item.summary, dateModified: item.reviewedAt, url: `${SITE_URL}/knowledge/${id}/`, citation: item.sources.map(s => s.url), articleBody: item.facts.map(f => f.text).join("\n"), creativeWorkStatus: KNOWLEDGE_KIND_LABELS[item.kind] };
   return <><Header total={USE_CASES_COUNT} /><main id="main-content" className="pt-16 min-h-screen bg-void"><article className="[overflow-wrap:anywhere] max-w-3xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structured).replace(/</g, "\\u003c") }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(structured) }} />
     <Link href="/knowledge/" className="text-sm text-violet-bright">← All knowledge</Link>
     <header className="mt-8 mb-10"><p className="font-mono text-[11px] uppercase tracking-wider text-violet-bright mb-4">{KNOWLEDGE_KIND_LABELS[item.kind]}</p><h1 className="font-serif text-[clamp(34px,5vw,54px)] leading-[1.08] text-fg-1 mb-5">{item.title}</h1><p className="text-lg leading-relaxed text-fg-2 mb-5">{item.summary}</p><div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-fg-4"><span>Sources checked <time dateTime={item.reviewedAt}>{item.reviewedAt}</time></span><span>Review due <time dateTime={item.reviewDueAt}>{item.reviewDueAt}</time></span><span>{item.executionStatus === "synthetic-calculation-tested" ? "Synthetic calculation tested · tenant untested" : "No Praça IA execution test"}</span></div></header>
     {item.id === "power-bi-variance-review" && <VarianceExample />}

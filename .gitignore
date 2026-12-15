@@ -9,6 +9,8 @@ yarn-error.log*
 .next/
 out/
 dist/
+dist-en/
+dist-es/
 
 # Environment
 .env*.local

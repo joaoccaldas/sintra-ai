@@ -5,8 +5,10 @@ import { ArrowLeft } from "lucide-react";
 import { BASE_PATH, USE_CASES } from "@/lib/data";
 import { AI_TOOLS, TOOL_CATEGORIES } from "@/lib/toolsData";
 import ToolPageClient from "./ToolPageClient";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 const PRICING_LABEL: Record<string, string> = {
   free: "Free", freemium: "Freemium", paid: "Paid", enterprise: "Enterprise",
@@ -25,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const desc = `${tool.tagline} ${tool.highlight} — ${PRICING_LABEL[tool.pricing]} · ${tool.provider}`;
 
   return {
-    title: `${tool.name} — AI ${cat?.label ?? "Tool"} | Praça IA Tesseract`,
+    title: `${tool.name} — AI ${cat?.label ?? "Tool"} | Praça IA`,
     description: desc,
     keywords: [...tool.tags, tool.category, tool.provider, "AI tool", cat?.label ?? ""],
     openGraph: {
@@ -95,7 +97,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
 
       <div className="min-h-screen bg-abyss text-fg-1">

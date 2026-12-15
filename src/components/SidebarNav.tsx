@@ -111,7 +111,9 @@ const THEMES: { id: Theme; labelKey: keyof Translations; Icon: React.ElementType
 
 function activePathKey(pathname: string): string {
   const segments = pathname.split("/").filter(Boolean);
-  return segments[0] === "sintra-ai" ? segments[1] ?? "" : segments[0] ?? "";
+  if (segments[0] === "sintra-ai") segments.shift();
+  if (segments[0] === "en" || segments[0] === "es") segments.shift();
+  return segments[0] ?? "";
 }
 
 function Tip({ label, children }: { label: string; children: React.ReactNode }) {

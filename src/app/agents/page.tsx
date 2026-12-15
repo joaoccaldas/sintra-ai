@@ -1,11 +1,11 @@
-import { BASE_PATH } from "@/lib/constants";
+import { BASE_PATH, EDITION_URL } from "@/lib/constants";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { TOPIC_HUBS } from "@/lib/topicHubs";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
   title: "Praça IA for Agents — Machine-Readable Interfaces",

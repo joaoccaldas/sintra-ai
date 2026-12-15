@@ -108,10 +108,15 @@ test("homepage actually renders Brazil radar before the international feed", () 
 });
 
 test("Portuguese-first default remains reversible by explicitly switching language", () => {
+  // pt-BR is the root edition; /en and /es are separate exported editions.
+  const constants = readFileSync("src/lib/constants.ts", "utf8");
+  assert.match(constants, /: "pt";/);
+  assert.match(constants, /LOCALE_PREFIX[^=]*= \{ pt: "", en: "\/en", es: "\/es" \}/);
+  assert.match(constants, /HTML_LANG[^=]*= \{ pt: "pt-BR"/);
   const ctx = readFileSync("src/context/LanguageContext.tsx", "utf8");
-  assert.match(ctx, /useState<Locale>\("pt"\)/);
-  assert.match(ctx, /setLocale\(l => \(l === "en" \? "pt" : "en"\)\)/);
-  assert.match(readFileSync("src/app/layout.tsx", "utf8"), /lang="pt-BR"/);
+  assert.match(ctx, /switchTo/);
+  assert.match(ctx, /editionPath\(window\.location\.pathname, target\)/);
+  assert.match(readFileSync("src/app/layout.tsx", "utf8"), /lang=\{HTML_LANG\[BUILD_LOCALE\]\}/);
 });
 
 test("feed builder runs before pages and standalone collector writes only declared JSON", () => {

@@ -45,14 +45,15 @@ const NAV_COLS: NavCol[] = [
 function NewsletterComingSoon() {
   const { locale } = useLanguage();
   const pt = locale === "pt";
+  const es = locale === "es";
   return (
     <div className="border-b border-hairline py-7 mb-9 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <div className="max-w-xl">
         <p className="text-[11px] font-bold tracking-[0.11em] text-[#B65344] mb-1">
-          {pt ? "PRAÇA IA / BOLETIM BRASIL" : "PRAÇA IA / BRAZIL DIGEST"}
+          {(pt ? "PRAÇA IA / BOLETIM BRASIL" : es ? "PRAÇA IA / BOLETÍN BRASIL" : "PRAÇA IA / BRAZIL DIGEST")}
         </p>
         <h3 className="font-sans font-semibold text-xl tracking-[-0.035em] text-fg-1">
-          {pt ? "Uma boa leitura. Em preparação." : "A useful digest. Coming soon."}
+          {(pt ? "Uma boa leitura. Em preparação." : es ? "Una buena lectura. En preparación." : "A useful digest. Coming soon.")}
         </h3>
         <p className="font-sans text-[13px] text-fg-3 leading-relaxed mt-1">
           {pt
@@ -62,7 +63,7 @@ function NewsletterComingSoon() {
       </div>
       <a href="mailto:konamundo@gmail.com?subject=Pra%C3%A7a%20IA%20-%20sugest%C3%A3o%20editorial"
          className="inline-flex shrink-0 items-center justify-center min-h-[44px] px-4 border border-hairline rounded-xl bg-white text-[#172238] font-sans font-semibold text-[13px] hover:border-[#5B48D9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#5B48D9]">
-        {pt ? "Sugerir uma pauta" : "Suggest a story"} ↗
+        {(pt ? "Sugerir uma pauta" : es ? "Sugerir un tema" : "Suggest a story")} ↗
       </a>
     </div>
   );

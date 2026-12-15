@@ -5,7 +5,7 @@ import TokenCalculator from "@/components/TokenCalculator";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "AI Token & Cost Calculator — Praça IA Tesseract",
+  title: "AI Token & Cost Calculator — Praça IA",
   description:
     "Estimate token usage for any prompt and compare the cost of running it across Claude, GPT, Gemini, DeepSeek, and Llama. Project monthly API spend by volume.",
   keywords: [

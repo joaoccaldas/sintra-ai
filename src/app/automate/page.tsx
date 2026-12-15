@@ -5,8 +5,10 @@ import BackToTop from "@/components/BackToTop";
 import AutomationHubPage from "@/components/AutomationHubPage";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { AUTOMATION_WORKFLOWS } from "@/lib/automationData";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
   title: "Automation Hub — AI Workflows, Agents & Operating Systems — Praça IA",
@@ -43,7 +45,7 @@ export default function AutomatePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(automationJsonLd()) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(automationJsonLd()) }}
       />
       <Header total={USE_CASES_COUNT} />
       <main id="main-content">

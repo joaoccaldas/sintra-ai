@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import AIHistoryClient from "./AIHistoryClient";
 
 export const metadata: Metadata = {
-  title: "AI History Timeline — 70 Years of Milestones | Praça IA Tesseract",
+  title: "AI History Timeline — 70 Years of Milestones | Praça IA",
   description:
     "Explore the full history of artificial intelligence from 1950 to today — from Turing's test to GPT-5 and beyond. An interactive timeline of 70+ landmark moments.",
   openGraph: {

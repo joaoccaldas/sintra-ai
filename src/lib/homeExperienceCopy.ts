@@ -22,4 +22,15 @@ export const HOME_EXPERIENCE_COPY = {
     visualAccent: "More capability.",
     visualCaption: "Discover / Understand / Apply",
   },
+  es: {
+    eyebrow: "BRASIL / APRENDE · CREA · COMPARTE",
+    headline: "Entiende la IA.",
+    headlineAccent: "Ponla en práctica.",
+    intro: "Lo esencial de la inteligencia artificial para quien quiere aprender, crear y avanzar. Desde Brasil para el mundo, con fuentes y ejemplos reales.",
+    trust: "Fuentes originales · Datos con contexto · Pruebas y ejemplos identificados",
+    detail: "INTELIGENCIA QUE SE VUELVE ACCIÓN",
+    visualTitle: "El futuro de la IA",
+    visualAccent: "es de quien hace.",
+    visualCaption: "Lee / Prueba / Comparte",
+  },
 } as const;

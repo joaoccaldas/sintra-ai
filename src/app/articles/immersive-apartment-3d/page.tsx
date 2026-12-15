@@ -3,8 +3,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { EDITION_URL } from "@/lib/constants";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
   title: "Spatial AI: Turning Apartment Photos Into Immersive 3D Experiences — Praça IA",

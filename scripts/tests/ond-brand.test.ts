@@ -43,8 +43,8 @@ test("Sintra offers a mobile-first Portuguese promise with optional English", ()
   assert.match(copy, /Coloque em prática\./);
   assert.match(copy, /Understand AI/);
   assert.match(copy, /Fontes originais/);
-  const ctx = read("src/context/LanguageContext.tsx");
-  assert.match(ctx, /useState<Locale>\("pt"\)/);
+  assert.match(copy, /Entiende la IA/);
+  assert.match(read("src/lib/constants.ts"), /: "pt";/);
 });
 
 test("brand lives in shared header + navigation, not multiple competing product marks", () => {
@@ -93,7 +93,8 @@ test("every permanent Sintra touchpoint uses the ond.ai endorsed family instead 
   assert.match(layout, /sintra-mark\.svg/);
   assert.doesNotMatch(layout, /tesseract-mark\.svg/);
   assert.match(layout, /Praça IA, by ond\.ai/);
-  assert.match(layout, /locale: "pt_BR"/);
+  assert.match(layout, /locale: OG_LOCALE\[BUILD_LOCALE\]/);
+  assert.match(read("src/lib/constants.ts"), /OG_LOCALE[^=]*= \{ pt: "pt_BR"/);
   const og = read("src/app/opengraph-image.tsx");
   assert.match(og, /Entenda a IA/);
   assert.match(og, /Coloque em prática/);

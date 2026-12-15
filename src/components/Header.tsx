@@ -27,11 +27,13 @@ const PATH_LABEL_KEY: Record<string, keyof Translations> = {
 
 function activeSegment(pathname: string): string {
   const segments = pathname.split("/").filter(Boolean);
-  return segments[0] === "sintra-ai" ? segments[1] ?? "" : segments[0] ?? "";
+  if (segments[0] === "sintra-ai") segments.shift();
+  if (segments[0] === "en" || segments[0] === "es") segments.shift();
+  return segments[0] ?? "";
 }
 
 export default function Header({ total: _total }: Props) {
-  const { locale, toggle, t } = useLanguage();
+  const { locale, switchTo, t } = useLanguage();
   const { saved } = useSavedPrompts();
   const pathname = usePathname();
 
@@ -57,8 +59,14 @@ export default function Header({ total: _total }: Props) {
         setPaletteOpen(open => !open);
       }
     };
+    // Other components (e.g. the 404 page) can open search without a keyboard.
+    const onOpenSearch = () => setPaletteOpen(true);
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    window.addEventListener("praca:open-search", onOpenSearch);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("praca:open-search", onOpenSearch);
+    };
   }, []);
 
   return (
@@ -121,15 +129,35 @@ export default function Header({ total: _total }: Props) {
             )}
           </button>
 
-          <button
-            type="button"
-            onClick={toggle}
-            className="sintra-runtime-language flex items-center gap-1.5 h-9 px-2.5 rounded-lg text-fg-4 hover:text-fg-2 hover:bg-white/[0.05] transition-colors"
-            aria-label={locale === "en" ? t.hdr_switch_to_pt : t.hdr_switch_to_en}
-          >
-            <Globe size={15} />
-            <span className="font-mono text-[11px] uppercase">{locale === "en" ? "PT" : "EN"}</span>
-          </button>
+          <label className="sm:hidden relative flex items-center h-11 rounded-lg text-fg-3">
+            <span className="sr-only">{t.hdr_language}</span>
+            <Globe size={15} className="absolute left-2 pointer-events-none" aria-hidden="true" />
+            <select
+              value={locale}
+              onChange={(e) => switchTo(e.target.value as "pt" | "en" | "es")}
+              className="appearance-none bg-transparent h-11 pl-7 pr-2 font-mono text-[12px] uppercase text-fg-2 rounded-lg"
+            >
+              <option value="pt" lang="pt-BR">PT</option>
+              <option value="en" lang="en">EN</option>
+              <option value="es" lang="es">ES</option>
+            </select>
+          </label>
+          <div className="sintra-runtime-language hidden sm:flex items-center h-9 rounded-lg text-fg-4" role="group" aria-label={t.hdr_language}>
+            <Globe size={15} className="mx-1.5" aria-hidden="true" />
+            {(["pt", "en", "es"] as const).map((l) => (
+              <button
+                key={l}
+                type="button"
+                onClick={() => l !== locale && switchTo(l)}
+                aria-current={l === locale ? "true" : undefined}
+                lang={l === "pt" ? "pt-BR" : l}
+                aria-label={l === "pt" ? t.hdr_switch_to_pt : l === "en" ? t.hdr_switch_to_en : t.hdr_switch_to_es}
+                className={`h-9 px-1.5 font-mono text-[11px] uppercase transition-colors ${l === locale ? "text-fg-1 font-semibold" : "hover:text-fg-2"}`}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
         </div>
       </header>
 

@@ -11,6 +11,7 @@ import styles from "./ShareSintraButton.module.css";
 export default function ShareSintraButton() {
   const { locale } = useLanguage();
   const pt = locale === "pt";
+  const es = locale === "es";
 
   async function share() {
     const url = window.location.href.split("#")[0];
@@ -32,9 +33,9 @@ export default function ShareSintraButton() {
 
   return (
     <button className={styles.button} type="button" onClick={share}
-      aria-label={pt ? "Compartilhar Praça IA" : "Share Praça IA"}>
+      aria-label={(pt ? "Compartilhar Praça IA" : es ? "Compartir Praça IA" : "Share Praça IA")}>
       <Share2 size={16} aria-hidden="true" />
-      {pt ? "Compartilhar" : "Share"}
+      {(pt ? "Compartilhar" : es ? "Compartir" : "Share")}
     </button>
   );
 }

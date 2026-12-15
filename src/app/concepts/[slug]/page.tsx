@@ -8,8 +8,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { CONCEPTS, CAT_META, DIFF_LABEL, DIFF_HEX } from "@/lib/concepts";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export function generateStaticParams() {
   return CONCEPTS.map((c) => ({ slug: c.id }));
@@ -22,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const title = concept.shortTerm ? `${concept.term} (${concept.shortTerm})` : concept.term;
   return {
-    title: `${title} — AI Concept Explained | Praça IA Tesseract`,
+    title: `${title} — AI Concept Explained | Praça IA`,
     description: concept.tagline,
     keywords: [concept.term, concept.shortTerm ?? "", "AI concept", "definition", CAT_META[concept.category].label],
     openGraph: {
@@ -57,7 +59,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
         alternateName: concept.shortTerm,
         description: concept.tagline,
         url: `${SITE_URL}/concepts/${concept.id}/`,
-        inDefinedTermSet: { "@type": "DefinedTermSet", name: "Praça IA Tesseract AI Glossary", url: `${SITE_URL}/concepts/` },
+        inDefinedTermSet: { "@type": "DefinedTermSet", name: "Praça IA AI Glossary", url: `${SITE_URL}/concepts/` },
       },
       {
         "@type": "BreadcrumbList",
@@ -73,7 +75,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
   return (
     <>
       <Header total={USE_CASES_COUNT} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
 
       <main id="main-content" className="min-h-screen bg-abyss text-fg-1 pt-16">
         <div aria-hidden className="fixed inset-0 overflow-hidden pointer-events-none z-0">

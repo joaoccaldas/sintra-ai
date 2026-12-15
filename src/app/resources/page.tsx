@@ -5,10 +5,10 @@ import ResourcesPage from "@/components/ResourcesPage";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "Developer Resources — Praça IA Tesseract",
+  title: "Developer Resources — Praça IA",
   description: "Curated developer resources: AI APIs, SDKs, research papers, frameworks, evaluation tools, and MCP servers. Stay sharp in the AI ecosystem.",
   openGraph: {
-    title: "Developer Resources — Praça IA Tesseract",
+    title: "Developer Resources — Praça IA",
     description: "Curated AI developer resources — APIs, SDKs, papers, frameworks, and evals.",
   },
 };

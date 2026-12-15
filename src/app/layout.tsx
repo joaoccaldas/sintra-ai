@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { BASE_PATH } from "@/lib/constants";
+import { BASE_PATH, EDITION_URL, BUILD_LOCALE, HTML_LANG, OG_LOCALE } from "@/lib/constants";
 import "./font-fallback.css";
 import "./globals.css";
 import "./hardening.css";
@@ -13,8 +13,9 @@ import ScrollProgress from "@/components/ScrollProgress";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 import MotionProvider from "@/components/MotionProvider";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 // Beta: no network font requests during compilation. See font-fallback.css
 // and docs/RELEASE_20261024_INTEGRATION_AND_FONT_ADR.md for exact asset plan.
@@ -29,6 +30,41 @@ export const viewport: Viewport = {
   ],
 };
 
+
+const SITE_COPY = {
+  pt: {
+    title: "Praça IA — Notícias, aprendizado e IA na prática para o Brasil",
+    description: (n: number) => `IA no Brasil primeiro, notícias do mundo com fontes, trilhas de aprendizado e ${n} exemplos de aplicação no trabalho e no dia a dia.`,
+    ogTitle: "Praça IA, by ond.ai | Entenda a IA. Coloque em prática.",
+    ogDescription: "Brasil primeiro, depois o mundo. Notícias com fontes e aplicações práticas de inteligência artificial para aprender fazendo.",
+    ogAlt: "Praça IA, by ond.ai. Entenda a IA. Coloque em prática.",
+    twTitle: "Praça IA | Inteligência que vira ação",
+    twDescription: "Notícias de inteligência artificial e casos reais para aprender fazendo.",
+    siteDescription: "Radar brasileiro de inteligência artificial, notícias globais com fontes e aprendizado prático.",
+  },
+  en: {
+    title: "Praça IA — AI news, learning and practical AI from Brazil",
+    description: (n: number) => `Brazil-first AI: sourced world news, learning paths and ${n} practical examples for work and everyday life.`,
+    ogTitle: "Praça IA, by ond.ai | Understand AI. Put it to work.",
+    ogDescription: "Brazil first, then the world. Sourced AI news and practical applications to learn by doing.",
+    ogAlt: "Praça IA, by ond.ai. Understand AI. Put it to work.",
+    twTitle: "Praça IA | Intelligence that becomes action",
+    twDescription: "AI news and real examples to learn by doing.",
+    siteDescription: "Brazilian AI radar, sourced global news and practical learning.",
+  },
+  es: {
+    title: "Praça IA — Noticias, aprendizaje e IA práctica desde Brasil",
+    description: (n: number) => `IA desde Brasil: noticias del mundo con fuentes, rutas de aprendizaje y ${n} ejemplos prácticos para el trabajo y el día a día.`,
+    ogTitle: "Praça IA, by ond.ai | Entiende la IA. Ponla en práctica.",
+    ogDescription: "Primero Brasil, después el mundo. Noticias con fuentes y aplicaciones prácticas de IA para aprender haciendo.",
+    ogAlt: "Praça IA, by ond.ai. Entiende la IA. Ponla en práctica.",
+    twTitle: "Praça IA | Inteligencia que se vuelve acción",
+    twDescription: "Noticias de inteligencia artificial y casos reales para aprender haciendo.",
+    siteDescription: "Radar brasileño de inteligencia artificial, noticias globales con fuentes y aprendizaje práctico.",
+  },
+} as const;
+const C = SITE_COPY[BUILD_LOCALE];
+
 export const metadata: Metadata = {
   // Preview copies must not compete with canonical GitHub Pages content.
   ...(process.env.SINTRA_PREVIEW_BASE_PATH
@@ -38,8 +74,8 @@ export const metadata: Metadata = {
   applicationName: "Praça IA",
   // Temporary preview paths must not be installable as the live PWA.
   manifest: process.env.SINTRA_PREVIEW_BASE_PATH ? undefined : `${BASE_PATH}/manifest.json`,
-  title: "Praça IA — Notícias, aprendizado e IA na prática para o Brasil",
-  description: `IA no Brasil primeiro, notícias do mundo com fontes, trilhas de aprendizado e ${USE_CASES_COUNT} exemplos de aplicação no trabalho e no dia a dia.`,
+  title: C.title,
+  description: C.description(USE_CASES_COUNT),
   keywords: [
     "inteligência artificial no Brasil",
     "notícias de IA",
@@ -52,23 +88,24 @@ export const metadata: Metadata = {
     "AI news Brazil",
   ],
   openGraph: {
-    title: "Praça IA, by ond.ai | Entenda a IA. Coloque em prática.",
-    description: "Brasil primeiro, depois o mundo. Notícias com fontes e aplicações práticas de inteligência artificial para aprender fazendo.",
+    title: C.ogTitle,
+    description: C.ogDescription,
     url: SITE_URL,
-    locale: "pt_BR",
+    locale: OG_LOCALE[BUILD_LOCALE],
+    alternateLocale: (["pt", "en", "es"] as const).filter((l) => l !== BUILD_LOCALE).map((l) => OG_LOCALE[l]),
     siteName: "Praça IA",
     type: "website",
     images: [{
       url: `${SITE_URL}/opengraph-image`,
       width: 1200,
       height: 630,
-      alt: "Praça IA, by ond.ai. Entenda a IA. Coloque em prática.",
+      alt: C.ogAlt,
     }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Praça IA | Inteligência que vira ação",
-    description: "Notícias de inteligência artificial e casos reais para aprender fazendo.",
+    title: C.twTitle,
+    description: C.twDescription,
     images: [`${SITE_URL}/opengraph-image`],
   },
   alternates: {
@@ -93,9 +130,9 @@ const siteJsonLd = {
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
       name: "Praça IA",
-      description: "Radar brasileiro de inteligência artificial, notícias globais com fontes e aprendizado prático.",
+      description: C.siteDescription,
       publisher: { "@id": `${SITE_URL}/#organization` },
-      inLanguage: ["pt-BR"],
+      inLanguage: [HTML_LANG[BUILD_LOCALE]],
     },
   ],
 };
@@ -115,7 +152,7 @@ const themeBootScript = `
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
-      lang="pt-BR"
+      lang={HTML_LANG[BUILD_LOCALE]}
       suppressHydrationWarning
 
     >
@@ -132,7 +169,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="apple-touch-icon" href={`${BASE_PATH}/apple-touch-icon.png`} />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdHtml(siteJsonLd) }}
         />
       </head>
       <body className="antialiased">

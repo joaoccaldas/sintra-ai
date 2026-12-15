@@ -5,8 +5,10 @@ import Footer from "@/components/Footer";
 import TopicHubClient from "./TopicHubClient";
 import { TOPIC_HUBS, getTopicContent } from "@/lib/topicsData";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export function generateStaticParams() {
   return TOPIC_HUBS.map(t => ({ tag: t.slug }));
@@ -22,14 +24,14 @@ export async function generateMetadata({
   if (!topic) return {};
   const { prompts, news, tools, knowledge } = getTopicContent(topic);
   return {
-    title: `${topic.label} — AI Prompts, News & Tools | Praça IA Tesseract`,
+    title: `${topic.label} — AI Prompts, News & Tools | Praça IA`,
     description: `${topic.description} Browse ${knowledge.length} cited briefs, ${prompts.length} prompts, ${news.length} news items, and ${tools.length} tools on one page.`,
     openGraph: {
       title: `${topic.label} — AI Hub`,
       description: topic.description,
       type: "website",
     },
-    alternates: { canonical: `https://joaoccaldas.github.io/sintra-ai/topics/${topic.slug}/` },
+    alternates: { canonical: `${EDITION_URL}/topics/${topic.slug}/` },
   };
 }
 
@@ -109,7 +111,7 @@ export default async function TopicPage({
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
       <Header total={USE_CASES_COUNT} />
       <main id="main-content" className="pt-16 min-h-screen bg-void">
         <TopicHubClient topic={topic} content={content} />

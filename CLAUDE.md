@@ -1,4 +1,4 @@
-# Praça IA Tesseract — Claude Code Context
+# Praça IA — Claude Code Context
 
 ## Project overview
 

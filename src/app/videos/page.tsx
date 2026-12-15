@@ -5,15 +5,17 @@ import VideosClient from "./VideosClient";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { YOUTUBE_VIDEOS } from "@/lib/videoData";
 import { validExactIsoDate } from "@/lib/publicationDates";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 export const metadata: Metadata = {
-  title: `AI Video Library — ${YOUTUBE_VIDEOS.length} Curated Talks | Praça IA Tesseract`,
+  title: `AI Video Library — ${YOUTUBE_VIDEOS.length} Curated Talks | Praça IA`,
   description:
     "Curated AI video tutorials, keynotes, and lectures — from Karpathy's LLM intro to Google I/O. Structured by topic and skill level.",
   openGraph: {
-    title: "AI Video Library — Praça IA Tesseract",
+    title: "AI Video Library — Praça IA",
     description: "The best AI lectures, tutorials, and keynotes — curated and categorised.",
     type: "website",
   },
@@ -44,7 +46,7 @@ const videosJsonLd = {
 export default function VideosRoute() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videosJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(videosJsonLd) }} />
       <Header total={USE_CASES_COUNT} />
       <main id="main-content" className="pt-16 min-h-screen bg-void">
         <VideosClient />

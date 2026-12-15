@@ -1,3 +1,4 @@
+import type { Locale } from "./i18n";
 // Lightweight constants, types, and helpers shared across the app that do
 // NOT depend on the 8600+ line src/data/useCases.json dataset. Kept separate
 // from data.ts so that components which only need e.g. BASE_PATH (like
@@ -123,3 +124,31 @@ export function withBasePath(path: string, basePath = BASE_PATH): string {
   if (basePath && (path === basePath || path.startsWith(`${basePath}/`))) return path;
   return `${basePath}${path}`;
 }
+
+// ── Language editions ─────────────────────────────────────────────────────
+// The site is exported once per language (see scripts/build-all.mjs):
+// pt-BR at the site root, English under /en and Spanish under /es. Each
+// export sets NEXT_PUBLIC_LOCALE and a basePath that already contains the
+// language prefix, so every `${BASE_PATH}/…` link stays inside its edition.
+
+export const LOCALES = ["pt", "en", "es"] as const;
+export const BUILD_LOCALE: Locale =
+  (process.env.NEXT_PUBLIC_LOCALE as Locale) === "en" ? "en"
+  : (process.env.NEXT_PUBLIC_LOCALE as Locale) === "es" ? "es"
+  : "pt";
+/** Site root shared by all editions (no language prefix). */
+export const SITE_BASE = process.env.NEXT_PUBLIC_SITE_BASE ?? BASE_PATH;
+export const LOCALE_PREFIX: Record<Locale, string> = { pt: "", en: "/en", es: "/es" };
+export const HTML_LANG: Record<Locale, string> = { pt: "pt-BR", en: "en", es: "es" };
+export const OG_LOCALE: Record<Locale, string> = { pt: "pt_BR", en: "en_US", es: "es_419" };
+
+/** Same page in another edition, from a pathname of the current edition. */
+export function editionPath(pathname: string, target: Locale): string {
+  const here = SITE_BASE + LOCALE_PREFIX[BUILD_LOCALE];
+  const rest = pathname.startsWith(here) ? pathname.slice(here.length) : "/";
+  return SITE_BASE + LOCALE_PREFIX[target] + (rest || "/");
+}
+
+/** Public origin + path of the canonical site root and of this edition. */
+export const SITE_ROOT_URL = "https://joaoccaldas.github.io/sintra-ai";
+export const EDITION_URL = SITE_ROOT_URL + LOCALE_PREFIX[BUILD_LOCALE];

@@ -1,44 +1,42 @@
 "use client";
 
-import { createContext, useContext, useState, useCallback, useEffect, ReactNode } from "react";
+import { createContext, useContext, ReactNode } from "react";
 import translations, { type Locale, type Translations } from "@/lib/i18n";
+import { BUILD_LOCALE, editionPath } from "@/lib/constants";
 
-const LOCALE_KEY = "sintra_locale";
+const LOCALE_KEY = "sintra_locale"; // storage key kept for existing visitors
 
 interface LanguageCtx {
   locale: Locale;
   t:      Translations;
+  /** Navigate to the same page in another language edition. */
+  switchTo: (target: Locale) => void;
+  /** Back-compat: cycles pt → en → es. */
   toggle: () => void;
 }
 
+function go(target: Locale) {
+  try { localStorage.setItem(LOCALE_KEY, target); } catch { /* private mode */ }
+  window.location.assign(editionPath(window.location.pathname, target) + window.location.search + window.location.hash);
+}
+
 const Ctx = createContext<LanguageCtx>({
-  locale: "pt",
-  t:      translations.pt,
+  locale: BUILD_LOCALE,
+  t: translations[BUILD_LOCALE],
+  switchTo: () => {},
   toggle: () => {},
 });
 
+/**
+ * The language is fixed per exported edition (pt-BR at the root, /en, /es),
+ * so server HTML, <html lang> and links are already correct for crawlers.
+ * Switching language is a real navigation to the other edition's URL.
+ */
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  // Brazil-first static HTML begins in Portuguese; a stored explicit English
-  // preference applies after hydration. True /pt-br/ and /en/ routes are a
-  // subsequent migration and must not be claimed as complete here.
-  const [locale, setLocale] = useState<Locale>("pt");
-
-  // First mount: restore the visitor's explicit choice. Brazil is the
-  // default even when browser/device locale is English.
-  useEffect(() => {
-    const stored = localStorage.getItem(LOCALE_KEY) as Locale | null;
-    if (stored === "en" || stored === "pt") setLocale(stored);
-  }, []);
-
-  // Persist the active choice and keep <html lang> in sync for a11y/SEO.
-  useEffect(() => {
-    localStorage.setItem(LOCALE_KEY, locale);
-    document.documentElement.lang = locale === "pt" ? "pt-BR" : "en";
-  }, [locale]);
-
-  const toggle = useCallback(() => setLocale(l => (l === "en" ? "pt" : "en")), []);
+  const order: Locale[] = ["pt", "en", "es"];
+  const next = order[(order.indexOf(BUILD_LOCALE) + 1) % order.length];
   return (
-    <Ctx.Provider value={{ locale, t: translations[locale], toggle }}>
+    <Ctx.Provider value={{ locale: BUILD_LOCALE, t: translations[BUILD_LOCALE], switchTo: go, toggle: () => go(next) }}>
       {children}
     </Ctx.Provider>
   );

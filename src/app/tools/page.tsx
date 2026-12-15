@@ -6,10 +6,10 @@ import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { AI_TOOLS } from "@/lib/toolsData";
 
 export const metadata: Metadata = {
-  title: "AI Tools Directory — Praça IA Tesseract",
+  title: "AI Tools Directory — Praça IA",
   description: `Browse ${AI_TOOLS.length} curated AI tools across image generation, coding, audio, video, and more. Compare providers, pricing, and use cases.`,
   openGraph: {
-    title: "AI Tools Directory — Praça IA Tesseract",
+    title: "AI Tools Directory — Praça IA",
     description: `${AI_TOOLS.length} curated AI tools — compare models, providers, and use cases.`,
   },
 };

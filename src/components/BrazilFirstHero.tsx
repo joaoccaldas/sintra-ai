@@ -30,7 +30,7 @@ export default function BrazilFirstHero() {
             <p className={s.lead}>{c.intro}</p>
             <div className={s.heroActions}>
               <a href="#pratique" className={s.primaryCta}>
-                {locale === "pt" ? "Experimentar agora" : "Try a practical example"}
+                {locale === "pt" ? "Experimentar agora" : locale === "es" ? "Probar ahora" : "Try a practical example"}
                 <ArrowRight size={18} aria-hidden="true" />
               </a>
               <ShareSintraButton />

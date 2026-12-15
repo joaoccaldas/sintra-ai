@@ -104,5 +104,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...topLevel, ...topicPages, ...promptPages, ...toolPages, ...guidePages, ...conceptPages, ...newsArchivePages];
+  const ptPages = [...topLevel, ...topicPages, ...promptPages, ...toolPages, ...guidePages, ...conceptPages, ...newsArchivePages];
+  // Every page exists in three language editions: pt-BR at the root, /en and
+  // /es. List each edition and declare all of them as hreflang alternates.
+  return ptPages.flatMap((entry) => {
+    const path = entry.url.slice(SITE_URL.length);
+    const languages = {
+      "pt-BR": `${SITE_URL}${path}`,
+      en: `${SITE_URL}/en${path}`,
+      es: `${SITE_URL}/es${path}`,
+      "x-default": `${SITE_URL}${path}`,
+    };
+    return [languages["pt-BR"], languages.en, languages.es].map((url) => ({ ...entry, url, alternates: { languages } }));
+  });
 }

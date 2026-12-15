@@ -6,8 +6,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { GUIDES } from "@/lib/guidesData";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
+import { EDITION_URL } from "@/lib/constants";
+import { jsonLdHtml } from "@/lib/jsonLd";
 
-const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
+const SITE_URL = EDITION_URL;
 
 const LEVEL_STYLE = {
   beginner: { label: "Beginner", color: "#10b981" },
@@ -25,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!guide) return { title: "Not Found" };
 
   return {
-    title: `${guide.title} — AI Guide | Praça IA Tesseract`,
+    title: `${guide.title} — AI Guide | Praça IA`,
     description: guide.tagline,
     keywords: [guide.title, "AI guide", "AI playbook", guide.level, "how to"],
     openGraph: {
@@ -84,7 +86,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   return (
     <>
       <Header total={USE_CASES_COUNT} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
 
       <main id="main-content" className="min-h-screen bg-abyss text-fg-1 pt-16">
         <div aria-hidden className="fixed inset-0 overflow-hidden pointer-events-none z-0">
