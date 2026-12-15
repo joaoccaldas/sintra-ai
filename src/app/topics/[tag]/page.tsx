@@ -22,7 +22,7 @@ export async function generateMetadata({
   if (!topic) return {};
   const { prompts, news, tools, knowledge } = getTopicContent(topic);
   return {
-    title: `${topic.label} — AI Prompts, News & Tools | Sintra Tesseract`,
+    title: `${topic.label} — AI Prompts, News & Tools | Praça IA Tesseract`,
     description: `${topic.description} Browse ${knowledge.length} cited briefs, ${prompts.length} prompts, ${news.length} news items, and ${tools.length} tools on one page.`,
     openGraph: {
       title: `${topic.label} — AI Hub`,

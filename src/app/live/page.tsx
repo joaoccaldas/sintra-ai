@@ -9,10 +9,10 @@ import { LIVE_FEED } from "@/lib/liveFeedData";
 const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
 
 export const metadata: Metadata = {
-  title: "Live AI Feed — The Frontier As It Ships — Sintra AI",
+  title: "Live AI Feed — The Frontier As It Ships — Praça IA",
   description: `Every new post from ${LIVE_FEED.sourceCount} primary AI sources — labs, research, and high-signal press — aggregated fresh on every build. ${LIVE_FEED.itemCount} items right now.`,
   openGraph: {
-    title: "Live AI Feed — The Frontier As It Ships — Sintra AI",
+    title: "Live AI Feed — The Frontier As It Ships — Praça IA",
     description: `The raw pulse of AI: ${LIVE_FEED.itemCount} posts from ${LIVE_FEED.sourceCount} primary sources, no algorithm in the loop.`,
     url: `${SITE_URL}/live/`,
   },
@@ -27,7 +27,7 @@ function liveJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "DataFeed",
-    name: "Sintra AI — Live AI Feed",
+    name: "Praça IA — Live AI Feed",
     url: `${SITE_URL}/live/`,
     dateModified: LIVE_FEED.generatedAt,
     description: `Aggregated posts from ${LIVE_FEED.sourceCount} primary AI sources.`,

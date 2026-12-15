@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const desc = item.outcome || item.desc;
 
   return {
-    title: `${item.title} — ${catLabel} AI Prompt | Sintra Tesseract`,
+    title: `${item.title} — ${catLabel} AI Prompt | Praça IA Tesseract`,
     description: `${desc} Best model: ${item.best_llm}. Difficulty: ${item.difficulty}. Est. time: ${item.est_time}.`,
     keywords: [...item.tags, item.category, item.difficulty, "AI prompt", "ChatGPT prompt", "Claude prompt"],
     openGraph: {
@@ -110,7 +110,7 @@ export default async function PromptPage({ params }: { params: Promise<{ slug: s
               className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group"
             >
               <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-              Back to Sintra
+              Back to Praça IA
             </Link>
             <span className="text-fg-4">/</span>
             <span className="font-mono text-[11px] text-fg-4" style={{ color: catColor }}>{catLabel}</span>

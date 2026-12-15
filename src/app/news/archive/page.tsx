@@ -7,7 +7,7 @@ import { ARCHIVE_MONTHS, CURRENT_MONTH_LABEL } from "@/lib/newsDataCombined";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "AI News Archive — Sintra Tesseract",
+  title: "AI News Archive — Praça IA Tesseract",
   description: `Browse past months of AI news, organized by month. The current month (${CURRENT_MONTH_LABEL}) lives on the main AI News Timeline.`,
 };
 

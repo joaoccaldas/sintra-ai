@@ -35,10 +35,10 @@ export const metadata: Metadata = {
     ? { robots: { index: false, follow: false } }
     : {}),
   metadataBase: new URL("https://joaoccaldas.github.io"),
-  applicationName: "Sintra AI",
+  applicationName: "Praça IA",
   // Temporary preview paths must not be installable as the live PWA.
   manifest: process.env.SINTRA_PREVIEW_BASE_PATH ? undefined : `${BASE_PATH}/manifest.json`,
-  title: "Sintra AI — Notícias, aprendizado e IA na prática para o Brasil",
+  title: "Praça IA — Notícias, aprendizado e IA na prática para o Brasil",
   description: `IA no Brasil primeiro, notícias do mundo com fontes, trilhas de aprendizado e ${USE_CASES_COUNT} exemplos de aplicação no trabalho e no dia a dia.`,
   keywords: [
     "inteligência artificial no Brasil",
@@ -52,22 +52,22 @@ export const metadata: Metadata = {
     "AI news Brazil",
   ],
   openGraph: {
-    title: "Sintra Brasil, by ond.ai | Entenda a IA. Coloque em prática.",
+    title: "Praça IA, by ond.ai | Entenda a IA. Coloque em prática.",
     description: "Brasil primeiro, depois o mundo. Notícias com fontes e aplicações práticas de inteligência artificial para aprender fazendo.",
     url: SITE_URL,
     locale: "pt_BR",
-    siteName: "Sintra Brasil",
+    siteName: "Praça IA",
     type: "website",
     images: [{
       url: `${SITE_URL}/opengraph-image`,
       width: 1200,
       height: 630,
-      alt: "Sintra Brasil, by ond.ai. Entenda a IA. Coloque em prática.",
+      alt: "Praça IA, by ond.ai. Entenda a IA. Coloque em prática.",
     }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sintra Brasil | Inteligência que vira ação",
+    title: "Praça IA | Inteligência que vira ação",
     description: "Notícias de inteligência artificial e casos reais para aprender fazendo.",
     images: [`${SITE_URL}/opengraph-image`],
   },
@@ -84,7 +84,7 @@ const siteJsonLd = {
     {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      name: "Sintra AI",
+      name: "Praça IA",
       url: SITE_URL,
       logo: `${SITE_URL}/sintra-mark.svg`,
     },
@@ -92,7 +92,7 @@ const siteJsonLd = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: "Sintra AI",
+      name: "Praça IA",
       description: "Radar brasileiro de inteligência artificial, notícias globais com fontes e aprendizado prático.",
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: ["pt-BR"],

@@ -5,10 +5,10 @@ import ClaudePage from "@/components/ClaudePage";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "Claude Models & Products — Sintra Tesseract",
+  title: "Claude Models & Products — Praça IA Tesseract",
   description: "Comprehensive guide to Anthropic's Claude model family: Haiku, Sonnet, and Opus. Capabilities, pricing, context windows, and use case recommendations.",
   openGraph: {
-    title: "Claude Models & Products — Sintra Tesseract",
+    title: "Claude Models & Products — Praça IA Tesseract",
     description: "Claude Haiku, Sonnet, Opus — capabilities, pricing, and when to use each.",
   },
 };

@@ -6,7 +6,7 @@ export const contentType = "image/png";
 
 /**
  * Original generated social card: matching ond.ai porcelain / ink / violet
- * endorsed Sintra direction, without hotlinking or embedding concept mockups.
+ * endorsed Praça IA direction, without hotlinking or embedding concept mockups.
  * Brand assets remain working identity pending clearance.
  */
 export default function Image() {
@@ -23,7 +23,7 @@ export default function Image() {
             stroke="#5B48D9" strokeWidth="4.25" strokeLinecap="round"/>
         </svg>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 35, fontWeight: 700, letterSpacing: "-1.5px" }}>sintra.ai</div>
+          <div style={{ fontSize: 35, fontWeight: 700, letterSpacing: "-1.5px" }}>praça·ia</div>
           <div style={{ display: "flex", fontSize: 16, color: "#586376" }}>by ond.ai</div>
         </div>
       </div>
@@ -43,7 +43,7 @@ export default function Image() {
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", width: "100%", borderTop: "1px solid #DDE5EE", paddingTop: 23 }}>
         <div style={{ display: "flex", color: "#586376", fontSize: 17 }}>Inteligência que vira ação.</div>
-        <div style={{ display: "flex", color: "#5B48D9", fontSize: 17 }}>Sintra Brasil</div>
+        <div style={{ display: "flex", color: "#5B48D9", fontSize: 17 }}>Praça IA</div>
       </div>
     </div>, size);
 }

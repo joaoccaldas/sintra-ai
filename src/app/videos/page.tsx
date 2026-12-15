@@ -9,11 +9,11 @@ import { validExactIsoDate } from "@/lib/publicationDates";
 const SITE_URL = "https://joaoccaldas.github.io/sintra-ai";
 
 export const metadata: Metadata = {
-  title: `AI Video Library — ${YOUTUBE_VIDEOS.length} Curated Talks | Sintra Tesseract`,
+  title: `AI Video Library — ${YOUTUBE_VIDEOS.length} Curated Talks | Praça IA Tesseract`,
   description:
     "Curated AI video tutorials, keynotes, and lectures — from Karpathy's LLM intro to Google I/O. Structured by topic and skill level.",
   openGraph: {
-    title: "AI Video Library — Sintra Tesseract",
+    title: "AI Video Library — Praça IA Tesseract",
     description: "The best AI lectures, tutorials, and keynotes — curated and categorised.",
     type: "website",
   },

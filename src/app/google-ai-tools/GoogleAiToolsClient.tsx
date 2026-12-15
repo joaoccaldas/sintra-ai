@@ -549,7 +549,7 @@ export default function GoogleAiToolsPage() {
             className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group"
           >
             <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform duration-140" />
-            Back to Sintra
+            Back to Praça IA
           </a>
         </div>
 
@@ -624,7 +624,7 @@ export default function GoogleAiToolsPage() {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a href={`${BASE_PATH}/`} className="btn btn-ghost">
-              ← Back to Sintra
+              ← Back to Praça IA
             </a>
             <a
               href="https://blog.google/innovation-and-ai/sundar-pichai-io-2026/"

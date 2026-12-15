@@ -1,4 +1,4 @@
-/* Sintra: one thought, one action, one lightweight ond.ai open current. */
+/* Praça IA: one thought, one action, one lightweight ond.ai open current. */
 .hero { background:var(--ond-porcelain,#F7F8F5); color:var(--ond-ink,#172238); isolation:isolate; overflow:hidden; border-bottom:1px solid var(--ond-line,#DDE5EE); }
 .shell { width:min(100%,1240px); margin:auto; padding:clamp(108px,11vw,148px) clamp(24px,4vw,56px) 41px; }
 .mainGrid { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(320px,.82fr); gap:clamp(28px,4.2vw,64px); align-items:center; }

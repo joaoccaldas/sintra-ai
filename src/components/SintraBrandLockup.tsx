@@ -22,7 +22,7 @@ export default function SintraBrandLockup({
           stroke="currentColor" strokeWidth="4.25" strokeLinecap="round"/>
       </svg>
       <span className={styles.names}>
-        <span className={styles.product}>sintra<span className={styles.dot}>.</span>ai</span>
+        <span className={styles.product}>praça<span className={styles.dot}>·</span>ia</span>
         {showEndorsement && <span className={styles.parent}>by <strong>ond.ai</strong></span>}
       </span>
     </span>

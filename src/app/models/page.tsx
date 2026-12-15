@@ -16,7 +16,7 @@ const verificationLabel = new Intl.DateTimeFormat("en", {
 }).format(new Date(`${latestVerification}T00:00:00Z`));
 
 export const metadata: Metadata = {
-  title: "AI Model Comparison — Pricing, Benchmarks & Capabilities | Sintra AI",
+  title: "AI Model Comparison — Pricing, Benchmarks & Capabilities | Praça IA",
   description: `Compare ${AI_MODELS.length} AI models side by side: API pricing, context windows, benchmark scores, and capability flags. Data verified through ${verificationLabel}.`,
   keywords: [
     "AI model comparison",

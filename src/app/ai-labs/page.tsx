@@ -6,10 +6,10 @@ import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { AI_LABS } from "@/lib/aiLabsData";
 
 export const metadata: Metadata = {
-  title: "AI Labs & Providers — Sintra Tesseract",
+  title: "AI Labs & Providers — Praça IA Tesseract",
   description: `Profiles of ${AI_LABS.length} leading AI research labs and providers. Strengths, models, products, and use cases at a glance.`,
   openGraph: {
-    title: "AI Labs & Providers — Sintra Tesseract",
+    title: "AI Labs & Providers — Praça IA Tesseract",
     description: `${AI_LABS.length} AI lab profiles — models, products, and strengths.`,
   },
 };

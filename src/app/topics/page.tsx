@@ -7,11 +7,11 @@ import { BASE_PATH } from "@/lib/constants";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "AI Topic Hubs — Prompts, News & Tools by Theme | Sintra Tesseract",
+  title: "AI Topic Hubs — Prompts, News & Tools by Theme | Praça IA Tesseract",
   description:
     "Browse AI prompts, news, and tools organized by topic — Agents, Coding, Writing, Finance, Safety, Open Source, and more.",
   openGraph: {
-    title: "AI Topic Hubs | Sintra Tesseract",
+    title: "AI Topic Hubs | Praça IA Tesseract",
     description: "Source-backed workflows, prompts, news, tools and concepts across AI topics.",
     type: "website",
   },

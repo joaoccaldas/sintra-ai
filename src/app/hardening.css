@@ -31,7 +31,7 @@
   }
 }
 
-/* Shared material and control rhythm, adapted to Sintra's existing components. */
+/* Shared material and control rhythm, adapted to Praça IA's existing components. */
 .sintra-header {
   background: color-mix(in srgb, var(--abyss) 94%, transparent);
   backdrop-filter: blur(16px);

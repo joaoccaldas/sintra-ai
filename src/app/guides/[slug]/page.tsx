@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!guide) return { title: "Not Found" };
 
   return {
-    title: `${guide.title} — AI Guide | Sintra Tesseract`,
+    title: `${guide.title} — AI Guide | Praça IA Tesseract`,
     description: guide.tagline,
     keywords: [guide.title, "AI guide", "AI playbook", guide.level, "how to"],
     openGraph: {

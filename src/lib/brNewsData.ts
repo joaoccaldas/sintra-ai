@@ -23,7 +23,7 @@ export interface BrazilFeedSnapshot {
   items: BrazilianNewsSignal[];
 }
 
-/** Build-time RSS observations, NOT signed-off original Sintra articles. */
+/** Build-time RSS observations, NOT signed-off original Praça IA articles. */
 export const BRAZIL_FEED: BrazilFeedSnapshot = snapshot as BrazilFeedSnapshot;
 
 /** A source's location does not mean the event occurred in that location. */

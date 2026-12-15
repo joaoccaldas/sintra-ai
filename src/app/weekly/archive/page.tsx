@@ -136,7 +136,7 @@ export default function WeeklyArchivePage() {
           <span className="text-fg-4 font-mono text-[11px]">·</span>
           <a href={`${BASE_PATH}/`}
             className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-[0.08em] uppercase text-fg-3 hover:text-violet-bright transition-colors">
-            Back to Sintra <ArrowRight size={11} />
+            Back to Praça IA <ArrowRight size={11} />
           </a>
         </div>
       </div>

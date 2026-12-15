@@ -5,10 +5,10 @@ import GuidesClient from "./GuidesClient";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "AI Guides & Playbooks — Sintra Tesseract",
+  title: "AI Guides & Playbooks — Praça IA Tesseract",
   description: "Practical guides on building with AI: agents, RAG pipelines, model selection, fine-tuning, and cost optimization.",
   openGraph: {
-    title: "AI Guides & Playbooks — Sintra Tesseract",
+    title: "AI Guides & Playbooks — Praça IA Tesseract",
     description: "Practical how-to guides for AI practitioners.",
   },
   alternates: { canonical: "https://joaoccaldas.github.io/sintra-ai/guides/" },

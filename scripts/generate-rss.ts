@@ -30,7 +30,7 @@ const items = [...AI_NEWS]
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Sintra AI — AI News</title>
+    <title>Praça IA — AI News</title>
     <description>AI news with editorial records and aggregated source signals; review status differs by item.</description>
     <link>${SITE_URL}/news/</link>
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>
@@ -64,7 +64,7 @@ const jsonItems = [...AI_NEWS]
 
 const jsonFeed = {
   version: "https://jsonfeed.org/version/1.1",
-  title: "Sintra AI — AI News",
+  title: "Praça IA — AI News",
   home_page_url: `${SITE_URL}/news/`,
   feed_url: `${SITE_URL}/feed.json`,
   description: "Curated AI news: model releases, benchmarks, research breakthroughs, and industry events.",

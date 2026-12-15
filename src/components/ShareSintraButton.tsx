@@ -15,11 +15,11 @@ export default function ShareSintraButton() {
   async function share() {
     const url = window.location.href.split("#")[0];
     const text = pt
-      ? "Conheça o Sintra Brasil: entenda IA e coloque em prática."
-      : "Explore Sintra Brasil: understand AI and put it to work.";
+      ? "Conheça a Praça IA: entenda IA e coloque em prática."
+      : "Explore Praça IA: understand AI and put it to work.";
     if (typeof navigator.share === "function") {
       try {
-        await navigator.share({ title: "Sintra Brasil", text, url });
+        await navigator.share({ title: "Praça IA", text, url });
         return;
       } catch (error) {
         // Cancel is expected; never redirect someone who dismissed the share sheet.
@@ -32,7 +32,7 @@ export default function ShareSintraButton() {
 
   return (
     <button className={styles.button} type="button" onClick={share}
-      aria-label={pt ? "Compartilhar Sintra Brasil" : "Share Sintra Brasil"}>
+      aria-label={pt ? "Compartilhar Praça IA" : "Share Praça IA"}>
       <Share2 size={16} aria-hidden="true" />
       {pt ? "Compartilhar" : "Share"}
     </button>

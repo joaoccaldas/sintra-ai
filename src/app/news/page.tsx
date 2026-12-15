@@ -8,10 +8,10 @@ import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { AI_NEWS, CURRENT_MONTH_NEWS, CURRENT_MONTH_LABEL } from "@/lib/newsDataCombined";
 
 export const metadata: Metadata = {
-  title: `${CURRENT_MONTH_LABEL} AI News — Daily Digest — Sintra Tesseract`,
+  title: `${CURRENT_MONTH_LABEL} AI News — Daily Digest — Praça IA Tesseract`,
   description: `${CURRENT_MONTH_NEWS.length} AI news items for ${CURRENT_MONTH_LABEL}, updated daily — model releases, benchmark records, and industry events. Browse ${AI_NEWS.length - CURRENT_MONTH_NEWS.length} more in the archive.`,
   openGraph: {
-    title: `${CURRENT_MONTH_LABEL} AI News — Daily Digest — Sintra Tesseract`,
+    title: `${CURRENT_MONTH_LABEL} AI News — Daily Digest — Praça IA Tesseract`,
     description: `${CURRENT_MONTH_NEWS.length} AI news items for ${CURRENT_MONTH_LABEL} — model releases, benchmarks, and industry events, updated daily.`,
   },
   alternates: {

@@ -86,14 +86,14 @@ const primaryNews: NewsItem[] = [
     significance: "major" as const, origin: "primary-checked" as const };
 });
 
-// A Sintra lab publication, not a newly dated Microsoft announcement. Identity
+// A Praça IA lab publication, not a newly dated Microsoft announcement. Identity
 // stays stable across daily rebuilds and links to the existing variance brief.
 const [labYear, labMonth, labDay] = varianceReceipt.labResult.created_at.slice(0, 10).split("-").map(Number);
 const labNews: NewsItem = {
-  id: "lab-fpna-01-variance", title: "Sintra Lab: a reproducible Power BI variance example",
+  id: "lab-fpna-01-variance", title: "Praça IA Lab: a reproducible Power BI variance example",
   date: `${MONTH_ABBR[labMonth - 1]} ${labYear}`, dateNum: labYear * 100 + labMonth, dateDay: labDay,
   summary: `${VARIANCE_COMMENTARY[0].claim} Download the synthetic data, query and HoldingCo cross-check. Tenant and DAX execution remain untested.`,
-  tags: ["Power BI", "Finance", "Tested example"], provider: "Sintra Lab", providerColor: "#ae5a38",
+  tags: ["Power BI", "Finance", "Tested example"], provider: "Praça IA Lab", providerColor: "#ae5a38",
   significance: "notable", origin: "lab-tested", knowledgeId: "power-bi-variance-review",
   url: "https://joaoccaldas.github.io/sintra-ai/knowledge/power-bi-variance-review/",
 };

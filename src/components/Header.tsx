@@ -81,7 +81,7 @@ export default function Header({ total: _total }: Props) {
         style={{ transition: "left 240ms cubic-bezier(0.22,1,0.36,1), background 200ms" }}
       >
         <div className="w-full px-4 md:px-6 flex items-center gap-2 md:gap-3">
-          <a href={BASE_PATH + "/"} aria-label="Sintra AI, by ond.ai, início" className="lg:hidden flex items-center gap-2 min-w-0 shrink-0">
+          <a href={BASE_PATH + "/"} aria-label="Praça IA, by ond.ai, início" className="lg:hidden flex items-center gap-2 min-w-0 shrink-0">
             <SintraBrandLockup compact />
           </a>
 

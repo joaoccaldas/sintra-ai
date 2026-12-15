@@ -12,7 +12,7 @@
 @media (max-width: 360px) { .compact { gap: 5px; } .compact .wave { width: 28px; } .compact .product { font-size: 15px; } }
 
 /* The parent open-wave mark must also remain legible when a visitor
-   explicitly selects one of Sintra's older non-light theme variants. */
+   explicitly selects one of Praça IA's older non-light theme variants. */
 :global([data-theme="dark"]) .lockup,
 :global([data-theme="forest"]) .lockup,
 :global([data-theme="ocean"]) .lockup { color: var(--fg-1); }

@@ -7,7 +7,7 @@ import { KNOWLEDGE } from "@/lib/knowledgeData";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "Workflows, skills & evidence — Sintra AI",
+  title: "Workflows, skills & evidence — Praça IA",
   description: "A source-backed AI knowledge repository: ChatGPT, Claude Code, Claude Cowork, cloud tools, skills, workflows and real customer examples for personal and corporate use.",
   alternates: { canonical: "https://joaoccaldas.github.io/sintra-ai/knowledge/" },
 };

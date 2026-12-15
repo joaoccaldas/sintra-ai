@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 
 export const metadata: Metadata = {
-  title: "Page not found — Sintra Tesseract",
+  title: "Page not found — Praça IA Tesseract",
   robots: { index: false, follow: true },
 };
 

@@ -1,6 +1,6 @@
 // Writes a stable, versioned, directly-fetchable JSON mirror of every content
 // type under /api/*.json — for agents and scripts that want structured data
-// without parsing rendered HTML. Sintra has no backend (static export), so
+// without parsing rendered HTML. Praça IA has no backend (static export), so
 // these are pre-built at compile time rather than served dynamically; that
 // means they're only as fresh as the last deploy, same as every other page.
 import { writeFileSync, mkdirSync } from "fs";
@@ -73,7 +73,7 @@ writeFileSync(join(outDir, "index.json"), JSON.stringify({
     "Fetch this manifest, then choose one resource. JSON endpoints are static files, not query APIs.",
     "Filter knowledge data by id, tags or kind locally; use resourceUrl for a smaller single-brief response.",
     "Keep sourceIds, review dates, evidenceLevel and limitations with retrieved claims.",
-    "For live tenant data, connect the documented provider MCP separately; Sintra contains public reference material only.",
+    "For live tenant data, connect the documented provider MCP separately; Praça IA contains public reference material only.",
   ],
   resources: [
     { id: "knowledge-index", url: `${SITE_URL}/api/knowledge-index.json`, contains: "Compact discovery: titles, audiences, tags, provenance, dates and links to individual full briefs. Start here, then retrieve only the relevant record.", count: knowledge.count },

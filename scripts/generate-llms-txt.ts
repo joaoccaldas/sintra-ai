@@ -26,7 +26,7 @@ const withPlaybook = TOPIC_HUBS.filter(t => t.playbook);
 const withoutPlaybook = TOPIC_HUBS.filter(t => !t.playbook);
 
 /* ── llms.txt — curated index ────────────────────────────────────────────── */
-const llmsTxt = `# Sintra AI
+const llmsTxt = `# Praça IA
 
 > An AI learning reference: live signals, dated news, a ${USE_CASES_COUNT}-prompt library, tool and model comparisons, plain-English concepts, and topic playbooks. Built for people and for agents — every page below either has schema.org structured data or a matching JSON endpoint, and topics with a playbook include design principles, a recommended stack, best use cases, common pitfalls, and tips, not just a definition.
 
@@ -124,9 +124,9 @@ ${g.tagline}
 ${g.sections.map(s => `### ${s.heading}\n\n${s.body}${s.tip ? `\n\n**Tip:** ${s.tip}` : ""}`).join("\n\n")}
 `;
 
-const llmsFullTxt = `# Sintra AI — Full Reference
+const llmsFullTxt = `# Praça IA — Full Reference
 
-> Concatenated full text of knowledge briefs, topic playbooks, concepts, and guides on Sintra AI. Generated at build time from the same source data that powers the site — nothing here is summarized or truncated. For news, tools, models, and the prompt library, use the JSON endpoints linked in /llms.txt instead: those change too often to usefully freeze into a text dump.
+> Concatenated full text of knowledge briefs, topic playbooks, concepts, and guides on Praça IA. Generated at build time from the same source data that powers the site — nothing here is summarized or truncated. For news, tools, models, and the prompt library, use the JSON endpoints linked in /llms.txt instead: those change too often to usefully freeze into a text dump.
 
 # Workflows, skills and evidence
 

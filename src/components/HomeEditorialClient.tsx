@@ -109,7 +109,7 @@ export default function HomeEditorialClient({ world, exercises, refreshedAt }: P
             ? "Em breve, membros poderão publicar projetos e ajudar quem está começando. Cadastro e moderação estão em desenvolvimento."
             : "Members will be able to publish projects and support beginners. Registration and moderation are under development."}</p>
         </div>
-        <a href="mailto:konamundo@gmail.com?subject=Sintra%20Brasil%20-%20proposta%20de%20contribui%C3%A7%C3%A3o" className={styles.contact}>
+        <a href="mailto:konamundo@gmail.com?subject=Pra%C3%A7a%20IA%20-%20proposta%20de%20contribui%C3%A7%C3%A3o" className={styles.contact}>
           {pt ? "Fale com a equipe" : "Contact the team"} <ArrowUpRight size={16} aria-hidden="true" />
         </a>
       </div>

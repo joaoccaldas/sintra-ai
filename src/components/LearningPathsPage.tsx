@@ -289,7 +289,7 @@ export default function LearningPathsPage() {
         <div className="pt-10 pb-6">
           <a href={`${BASE_PATH}/`} className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group">
             <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-            Back to Sintra
+            Back to Praça IA
           </a>
         </div>
 
@@ -314,7 +314,7 @@ export default function LearningPathsPage() {
 
         <div className="pb-24 border-t border-violet/[0.08] pt-10">
           <p className="font-sans text-[14px] text-fg-4 text-center leading-[1.6] max-w-md mx-auto">
-            Each path links directly to Sintra concepts, use cases, labs, and tools. Progress is stored privately in this browser.
+            Each path links directly to Praça IA concepts, use cases, labs, and tools. Progress is stored privately in this browser.
           </p>
         </div>
       </div>

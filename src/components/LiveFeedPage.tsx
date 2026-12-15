@@ -160,7 +160,7 @@ export default function LiveFeedPage() {
 
         {/* footer note */}
         <p className="mt-10 font-mono text-[10px] tracking-[0.06em] text-fg-4 leading-relaxed">
-          Links open on the source&apos;s own site. Sintra does not host or rehost their content — this
+          Links open on the source&apos;s own site. Praça IA does not host or rehost their content — this
           is a reading list, refreshed automatically. Want the same in your reader?{" "}
           <a href="/sintra-ai/feed.xml" className="text-violet-bright hover:underline">
             Subscribe via RSS

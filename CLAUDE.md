@@ -1,4 +1,4 @@
-# Sintra Tesseract — Claude Code Context
+# Praça IA Tesseract — Claude Code Context
 
 ## Project overview
 
@@ -24,7 +24,7 @@ Check (validate + typecheck + build): `npm run check`.
 > The daily **GitHub Pages build** (`.github/workflows/deploy.yml`) refreshes
 > `src/data/liveFeed.generated.json` from RSS/Atom/Hacker News **at build
 > time**. It does NOT automatically run a Claude editorial writer. A build
-> feed item is a provider signal, not Sintra editorial verification.
+> feed item is a provider signal, not Praça IA editorial verification.
 >
 > `scripts/update-news.mjs` is now a **candidate generator only**. It returns
 > unverified JSON suggestions without changing files or deploying.
@@ -51,7 +51,7 @@ editor check time, and build generation time are separate.
 
 ## Machine-readable / agent-facing layer (added Jul 2026)
 
-Sintra is built to be queried by AI agents, not just read by people. Everything
+Praça IA is built to be queried by AI agents, not just read by people. Everything
 below is a **static file generated at build time** — there is no backend, so
 "API" here means a pre-built JSON file at a stable URL, not a live endpoint.
 

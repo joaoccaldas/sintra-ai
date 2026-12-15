@@ -92,7 +92,7 @@ test("every permanent Sintra touchpoint uses the ond.ai endorsed family instead 
   const layout = read("src/app/layout.tsx");
   assert.match(layout, /sintra-mark\.svg/);
   assert.doesNotMatch(layout, /tesseract-mark\.svg/);
-  assert.match(layout, /Sintra Brasil, by ond\.ai/);
+  assert.match(layout, /Praça IA, by ond\.ai/);
   assert.match(layout, /locale: "pt_BR"/);
   const og = read("src/app/opengraph-image.tsx");
   assert.match(og, /Entenda a IA/);
@@ -104,7 +104,7 @@ test("every permanent Sintra touchpoint uses the ond.ai endorsed family instead 
 test("PWA metadata is Brazil-first and preview builds cannot register production service workers", () => {
   const manifest = JSON.parse(read("public/manifest.json"));
   assert.equal(manifest.lang, "pt-BR");
-  assert.equal(manifest.name, "Sintra Brasil, by ond.ai");
+  assert.equal(manifest.name, "Praça IA, by ond.ai");
   assert.equal(manifest.background_color, "#F7F8F5");
   assert.equal(manifest.icons[0].src, "/sintra-ai/sintra-mark.svg");
   assert.equal(manifest.shortcuts[2].url, "/sintra-ai/library/");

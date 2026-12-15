@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const desc = `${tool.tagline} ${tool.highlight} — ${PRICING_LABEL[tool.pricing]} · ${tool.provider}`;
 
   return {
-    title: `${tool.name} — AI ${cat?.label ?? "Tool"} | Sintra Tesseract`,
+    title: `${tool.name} — AI ${cat?.label ?? "Tool"} | Praça IA Tesseract`,
     description: desc,
     keywords: [...tool.tags, tool.category, tool.provider, "AI tool", cat?.label ?? ""],
     openGraph: {

@@ -180,7 +180,7 @@ export default function AutomationHubPage() {
             Turn AI signal into <em className="italic text-violet-bright">systems that work</em>.
           </h1>
           <p className="max-w-2xl text-[16px] md:text-[18px] leading-relaxed text-fg-3 mb-8">
-            Sintra&apos;s automation layer connects live intelligence, prompts, models, tools, memory and approval gates into practical workflows for work, learning and building.
+            Praça IA&apos;s automation layer connects live intelligence, prompts, models, tools, memory and approval gates into practical workflows for work, learning and building.
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="#workflows" className="inline-flex items-center gap-2 rounded-xl border border-violet/40 bg-violet/[0.12] px-4 py-2.5 font-mono text-[11px] tracking-[0.10em] uppercase text-violet-bright hover:bg-violet/[0.18] transition-colors">
@@ -218,7 +218,7 @@ export default function AutomationHubPage() {
           <SectionHead
             label="Architecture"
             title="The stack behind useful AI automation."
-            copy="Sintra organizes automation from the human interface down to models, tools, memory and governance so builders can see where every piece belongs."
+            copy="Praça IA organizes automation from the human interface down to models, tools, memory and governance so builders can see where every piece belongs."
           />
           <StackMap />
         </section>

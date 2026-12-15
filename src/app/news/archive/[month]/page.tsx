@@ -21,7 +21,7 @@ export async function generateMetadata({
   const archiveMonth = ARCHIVE_MONTHS.find(m => m.slug === month);
   if (!archiveMonth) return {};
   return {
-    title: `${archiveMonth.label} AI News Archive — Sintra Tesseract`,
+    title: `${archiveMonth.label} AI News Archive — Praça IA Tesseract`,
     description: `${archiveMonth.count} AI news events from ${archiveMonth.label} — model releases, benchmarks, and industry events.`,
   };
 }

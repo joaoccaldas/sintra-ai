@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const title = concept.shortTerm ? `${concept.term} (${concept.shortTerm})` : concept.term;
   return {
-    title: `${title} — AI Concept Explained | Sintra Tesseract`,
+    title: `${title} — AI Concept Explained | Praça IA Tesseract`,
     description: concept.tagline,
     keywords: [concept.term, concept.shortTerm ?? "", "AI concept", "definition", CAT_META[concept.category].label],
     openGraph: {
@@ -57,7 +57,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
         alternateName: concept.shortTerm,
         description: concept.tagline,
         url: `${SITE_URL}/concepts/${concept.id}/`,
-        inDefinedTermSet: { "@type": "DefinedTermSet", name: "Sintra Tesseract AI Glossary", url: `${SITE_URL}/concepts/` },
+        inDefinedTermSet: { "@type": "DefinedTermSet", name: "Praça IA Tesseract AI Glossary", url: `${SITE_URL}/concepts/` },
       },
       {
         "@type": "BreadcrumbList",

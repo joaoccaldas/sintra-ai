@@ -96,7 +96,7 @@ function TesseractScene({ heroRef }: { heroRef: React.RefObject<HTMLElement | nu
     const tesseractVerts = new THREE.Points(vertGeo, vertMat);
     scene.add(tesseractVerts);
 
-    // ── Particle field: violet / cyan / amber, Sintra's own palette ──────
+    // ── Particle field: violet / cyan / amber, Praça IA's own palette ──────
     const count = 2400;
     const pPos = new Float32Array(count * 3);
     const pCol = new Float32Array(count * 3);
