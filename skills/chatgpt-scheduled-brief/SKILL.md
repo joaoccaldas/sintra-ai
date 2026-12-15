@@ -54,7 +54,7 @@ Expected: One announcement appears once; the older item keeps its original date.
 
 
 ## Limits
-- Sintra-authored procedure based on provider documentation or demonstrations; no execution in the named app was performed.
+- Praça IA-authored procedure based on provider documentation or demonstrations; no execution in the named app was performed.
 - No schedule was created or provider run executed. Reuse the existing /automate/#daily-ai-brief pattern; do not confuse a feed refresh with source verification.
 
 ## Starting prompt

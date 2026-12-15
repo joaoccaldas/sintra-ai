@@ -52,7 +52,7 @@ Expected: The brief cites both providers, separates subscriptions and identifies
 
 
 ## Limits
-- Researcher was not executed by Sintra. Citations and a polished report do not certify correctness.
+- Researcher was not executed by Praça IA. Citations and a polished report do not certify correctness.
 - Claude in Researcher is a tenant-controlled option; do not assume availability from a separate Claude subscription.
 
 ## Starting prompt

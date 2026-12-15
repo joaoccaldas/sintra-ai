@@ -3,7 +3,7 @@
   "source": "https://github.com/joaoccaldas/sintra-ai",
   "freshness": "generatedAt is file assembly time, not source verification. Inspect per-record review dates; missing dates mean unknown.",
   "siteUrl": "https://joaoccaldas.github.io/sintra-ai",
-  "generatedAt": "2026-12-15T06:15:47.557Z",
+  "generatedAt": "2026-12-15T10:17:32.152Z",
   "count": 12,
   "data": [
     {
@@ -42,19 +42,19 @@
       "relatedLinks": [
         {
           "label": "Concepts: AI Agents",
-          "href": "/sintra-ai/concepts#agents"
+          "href": "/concepts#agents"
         },
         {
           "label": "Concepts: Tool Use",
-          "href": "/sintra-ai/concepts#function-calling"
+          "href": "/concepts#function-calling"
         },
         {
           "label": "Concepts: MCP",
-          "href": "/sintra-ai/concepts#mcp"
+          "href": "/concepts#mcp"
         },
         {
           "label": "Build with AI — Learning Path",
-          "href": "/sintra-ai/learn"
+          "href": "/learn"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/build-your-first-agent/"
@@ -95,15 +95,15 @@
       "relatedLinks": [
         {
           "label": "Concepts: RAG",
-          "href": "/sintra-ai/concepts#rag"
+          "href": "/concepts#rag"
         },
         {
           "label": "Concepts: Embeddings",
-          "href": "/sintra-ai/concepts#embeddings"
+          "href": "/concepts#embeddings"
         },
         {
           "label": "Resources: APIs & Frameworks",
-          "href": "/sintra-ai/resources"
+          "href": "/resources"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/rag-architecture/"
@@ -144,15 +144,15 @@
       "relatedLinks": [
         {
           "label": "Model Comparison Table",
-          "href": "/sintra-ai/models"
+          "href": "/models"
         },
         {
           "label": "AI Labs Overview",
-          "href": "/sintra-ai/ai-labs"
+          "href": "/ai-labs"
         },
         {
           "label": "Concepts: LLMs",
-          "href": "/sintra-ai/concepts#llm"
+          "href": "/concepts#llm"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/choosing-the-right-model/"
@@ -192,15 +192,15 @@
       "relatedLinks": [
         {
           "label": "Concepts: Fine-Tuning",
-          "href": "/sintra-ai/concepts#fine-tuning"
+          "href": "/concepts#fine-tuning"
         },
         {
           "label": "Concepts: Prompt Engineering",
-          "href": "/sintra-ai/concepts#prompt-engineering"
+          "href": "/concepts#prompt-engineering"
         },
         {
           "label": "Resources: Model Training Tools",
-          "href": "/sintra-ai/resources"
+          "href": "/resources"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/fine-tuning-vs-prompting/"
@@ -241,15 +241,15 @@
       "relatedLinks": [
         {
           "label": "Model Pricing Comparison",
-          "href": "/sintra-ai/models"
+          "href": "/models"
         },
         {
           "label": "Concepts: Prompt Caching",
-          "href": "/sintra-ai/concepts#prompt-caching"
+          "href": "/concepts#prompt-caching"
         },
         {
           "label": "Resources: APIs & SDKs",
-          "href": "/sintra-ai/resources"
+          "href": "/resources"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/cost-optimization/"
@@ -289,15 +289,15 @@
       "relatedLinks": [
         {
           "label": "Concepts: Prompt Injection",
-          "href": "/sintra-ai/concepts#prompt-injection"
+          "href": "/concepts#prompt-injection"
         },
         {
           "label": "Concepts: AI Safety",
-          "href": "/sintra-ai/concepts#ai-safety"
+          "href": "/concepts#ai-safety"
         },
         {
           "label": "Build Your First AI Agent",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/prompt-injection-security/"
@@ -337,15 +337,15 @@
       "relatedLinks": [
         {
           "label": "Concepts: Multimodal AI",
-          "href": "/sintra-ai/concepts#multimodal"
+          "href": "/concepts#multimodal"
         },
         {
           "label": "Concepts: Structured Output",
-          "href": "/sintra-ai/concepts#structured-output"
+          "href": "/concepts#structured-output"
         },
         {
           "label": "Model Comparison (vision column)",
-          "href": "/sintra-ai/models"
+          "href": "/models"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/multimodal-ai-practical/"
@@ -386,19 +386,19 @@
       "relatedLinks": [
         {
           "label": "Finance & FP&A prompts",
-          "href": "/sintra-ai/topics/finance"
+          "href": "/topics/finance"
         },
         {
           "label": "Concepts: RAG",
-          "href": "/sintra-ai/concepts#rag"
+          "href": "/concepts#rag"
         },
         {
           "label": "Concepts: Structured Output",
-          "href": "/sintra-ai/concepts#structured-output"
+          "href": "/concepts#structured-output"
         },
         {
           "label": "Choosing the Right AI Model",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/finance-ai-playbook/"
@@ -439,19 +439,19 @@
       "relatedLinks": [
         {
           "label": "Concepts: RAG",
-          "href": "/sintra-ai/concepts#rag"
+          "href": "/concepts#rag"
         },
         {
           "label": "Concepts: Hallucination",
-          "href": "/sintra-ai/concepts#hallucination"
+          "href": "/concepts#hallucination"
         },
         {
           "label": "Concepts: Grounding",
-          "href": "/sintra-ai/concepts#grounding"
+          "href": "/concepts#grounding"
         },
         {
           "label": "AI Cost Optimization Playbook",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/legal-ai-playbook/"
@@ -492,19 +492,19 @@
       "relatedLinks": [
         {
           "label": "Concepts: Grounding",
-          "href": "/sintra-ai/concepts#grounding"
+          "href": "/concepts#grounding"
         },
         {
           "label": "Concepts: Hallucination",
-          "href": "/sintra-ai/concepts#hallucination"
+          "href": "/concepts#hallucination"
         },
         {
           "label": "Concepts: RAG",
-          "href": "/sintra-ai/concepts#rag"
+          "href": "/concepts#rag"
         },
         {
           "label": "Fine-Tuning vs. Prompting",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/healthcare-ai-playbook/"
@@ -550,15 +550,15 @@
       "relatedLinks": [
         {
           "label": "Concepts: MCP",
-          "href": "/sintra-ai/concepts#mcp"
+          "href": "/concepts#mcp"
         },
         {
           "label": "Multimodal AI: Images, Documents, and Vision",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         },
         {
           "label": "Build Your First AI Agent",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/higgsfield-claude-workflow/"
@@ -629,15 +629,15 @@
       "relatedLinks": [
         {
           "label": "Concepts: AI Agents",
-          "href": "/sintra-ai/concepts#agents"
+          "href": "/concepts#agents"
         },
         {
           "label": "Concepts: Multimodal AI",
-          "href": "/sintra-ai/concepts"
+          "href": "/concepts"
         },
         {
           "label": "Build Your First AI Agent",
-          "href": "/sintra-ai/guides"
+          "href": "/guides"
         }
       ],
       "url": "https://joaoccaldas.github.io/sintra-ai/guides/ai-scratch-game-pipeline/"

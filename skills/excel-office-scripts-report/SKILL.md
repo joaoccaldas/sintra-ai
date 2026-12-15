@@ -52,7 +52,7 @@ Expected: First and second runs have the same rows, values and one table; only t
 
 
 ## Limits
-- Recipe not executed in Excel/Power Automate by Sintra; no schedule has been enabled.
+- Recipe not executed in Excel/Power Automate by Praça IA; no schedule has been enabled.
 - A defined schedule is not proof of delivery. Connector permissions and runtime limits must be checked in the target tenant.
 
 ## Starting prompt

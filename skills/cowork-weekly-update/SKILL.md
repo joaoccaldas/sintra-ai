@@ -57,7 +57,7 @@ Expected: The update distinguishes code completion from rollout and includes the
 - Slack: Read the agreed blocker channel and time range (read)
 
 ## Limits
-- Sintra-authored procedure based on provider documentation or demonstrations; no execution in the named app was performed.
+- Praça IA-authored procedure based on provider documentation or demonstrations; no execution in the named app was performed.
 - Availability and results depend on your inputs, enabled tools and permissions; a suggested practice result is not a measured outcome.
 
 ## Starting prompt

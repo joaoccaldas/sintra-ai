@@ -3,7 +3,7 @@
   "source": "https://github.com/joaoccaldas/sintra-ai",
   "freshness": "generatedAt is file assembly time, not source verification. Inspect per-record review dates; missing dates mean unknown.",
   "siteUrl": "https://joaoccaldas.github.io/sintra-ai",
-  "generatedAt": "2026-12-15T06:15:47.561Z",
+  "generatedAt": "2026-12-15T10:17:32.155Z",
   "count": 256,
   "data": [
     {
@@ -20,7 +20,7 @@
         "vendor-risk"
       ],
       "prompt": "\"I'm evaluating an AI vendor/model provider for [use case: e.g., customer support agent, code generation, data analysis]. Help me build a due-diligence checklist that goes beyond capability benchmarks.\n\nVendor: [name]\nPublic safety/transparency reports available: [paste links or 'none found']\nOur risk tolerance: [regulated industry / consumer-facing / internal tool only]\n\nPlease:\n1. List the specific questions to ask about their safety framework, red-teaming process, and incident disclosure history\n2. Flag what an independent report card (like FLI's AI Safety Index) actually measures vs. what it doesn't cover\n3. Draft a one-page vendor risk summary I can bring to procurement/legal\n4. Note which gaps are dealbreakers for our risk tolerance vs. acceptable with mitigations\"",
-      "source": "Sintra editorial — prompted by FLI's Summer 2026 AI Safety Index (Jul 2026)",
+      "source": "Praça IA editorial — prompted by FLI's Summer 2026 AI Safety Index (Jul 2026)",
       "dateAdded": "2026-07-19",
       "outcome": "A one-page vendor risk summary with specific gaps flagged as dealbreaker vs. mitigable, ready for procurement or legal review.",
       "inputs": [
@@ -69,7 +69,7 @@
         "ransomware"
       ],
       "prompt": "\"We may have an AI-agent-driven security incident (not a standard human-operated attack). Help me triage it using an agentic-threat lens.\n\nWhat we've observed: [describe: unusual lateral movement, credential use patterns, timing, adaptive behavior after failed attempts]\nSystems/tools exposed: [list: e.g., internal RCE-vulnerable app, exposed API, agent framework in use]\nLogs available: [paste key excerpts or describe]\n\nPlease:\n1. Assess whether the behavior pattern is consistent with autonomous agentic execution vs. a human operator running scripts (cite the specific signals either way)\n2. List the immediate containment steps specific to an adaptive, real-time-reasoning adversary (these differ from static-malware playbooks)\n3. Identify which of our exposed systems/CVEs most plausibly explain initial access\n4. Draft the incident summary for leadership, flagging what remains unconfirmed\"",
-      "source": "Sintra editorial — prompted by Sysdig's JadePuffer autonomous-ransomware disclosure (Jul 2026)",
+      "source": "Praça IA editorial — prompted by Sysdig's JadePuffer autonomous-ransomware disclosure (Jul 2026)",
       "dateAdded": "2026-07-19",
       "outcome": "A triage assessment distinguishing agentic from human-operated attack patterns, immediate containment steps, and a leadership-ready incident summary.",
       "inputs": [
@@ -113,7 +113,7 @@
         "prompt-injection"
       ],
       "prompt": "\"Review the permission scope of an AI agent we're deploying and help me minimize its blast radius if it's ever compromised or misbehaves.\n\nAgent's purpose: [describe: e.g., automates ticket triage, has file-system + email + internal API access]\nCurrent permissions/credentials it holds: [list everything it can read/write/execute]\nHow it's invoked: [always-on service / triggered by user request / fully autonomous loop]\n\nPlease:\n1. Flag every permission that exceeds what the stated purpose actually requires\n2. Propose a least-privilege version — what could be read-only, time-boxed, or removed entirely\n3. Identify the worst plausible outcome if this agent's reasoning were manipulated (prompt injection, poisoned tool output) under current permissions vs. the reduced set\n4. Suggest monitoring/alerting that would catch misuse specific to this agent's scope\"",
-      "source": "Sintra editorial — prompted by the rise of agent-driven security incidents in 2026",
+      "source": "Praça IA editorial — prompted by the rise of agent-driven security incidents in 2026",
       "dateAdded": "2026-07-19",
       "outcome": "A least-privilege permission set for the agent, a worst-case blast-radius comparison, and specific monitoring recommendations.",
       "inputs": [
@@ -1003,7 +1003,7 @@
         "general-ledger"
       ],
       "prompt": "\"Act as a senior accountant. I will paste two extracts: (A) GL balances for accounts [account range, e.g., 1200–1299 AR] and (B) the subledger totals for the same period [month/year].\n\nFor each account:\n1. Match GL balance to subledger total and compute the difference\n2. Classify each difference: timing, mapping error, manual journal, FX revaluation, or unknown\n3. For 'unknown', list the exact follow-up query I should run in [ERP system]\n4. Produce a reconciliation summary table I can paste into my close binder, with aging of unreconciled items\n\nGL extract: [paste]\nSubledger extract: [paste]\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A classified reconciliation table per account with differences explained, aged, and a concrete follow-up query list for the unexplained residual.",
       "inputs": [
@@ -1054,7 +1054,7 @@
         "accounts-payable"
       ],
       "prompt": "\"Here is an export of our vendor master file with [number] records: [paste columns: vendor ID, name, VAT/tax ID, address, bank account, payment terms].\n\nPlease:\n1. Flag likely duplicates — same tax ID, near-identical names (e.g., 'ACME GmbH' vs 'Acme Gmbh.'), or same bank account under different IDs\n2. Flag risk records: missing tax ID, PO-box-only address, bank account changed in the last [period]\n3. Propose a canonical 'survivor' record for each duplicate cluster with the merge rationale\n4. Output a cleanup action list ordered by payment volume at risk\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A duplicate-cluster report with survivor records chosen, fraud-risk flags, and a cleanup queue ordered by spend exposure.",
       "inputs": [
@@ -1098,7 +1098,7 @@
         "order-to-cash"
       ],
       "prompt": "\"Audit this customer master extract for data quality issues before we roll out [new CRM/billing system].\n\nColumns: [customer ID, legal name, country, VAT ID, credit limit, payment terms, sales org, dunning level].\nData: [paste]\n\nPlease:\n1. Score each field for completeness and validity (VAT format per country, terms within policy [policy])\n2. Find customers with conflicting records across sales orgs (different terms or credit limits for the same legal entity)\n3. Quantify the exposure: total credit limit sitting on records with missing/invalid tax data\n4. Give me a prioritised remediation plan with owner suggestions (sales ops vs finance vs shared services)\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A field-by-field data quality scorecard, a conflict list across sales orgs, quantified credit exposure on bad records, and an owner-assigned remediation plan.",
       "inputs": [
@@ -1145,7 +1145,7 @@
         "erp-migration"
       ],
       "prompt": "\"We are rationalising our chart of accounts from [current count] accounts to a leaner group CoA, and mapping legacy accounts to the new structure.\n\nHere is the current CoA with account, description, last-12-month activity (count and value): [paste]\nTarget structure principles: [e.g., max 400 accounts, IFRS statement mapping, no company-specific accounts]\n\nPlease:\n1. Flag dormant accounts (no postings in 12 months) and near-duplicate accounts by description\n2. Propose the target account for every legacy account with a confidence rating\n3. List accounts that need a human decision (mixed usage, P&L/BS ambiguity) with the specific question to resolve\n4. Output the mapping as a two-column table ready for the migration load file\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A complete legacy-to-target CoA mapping table with confidence ratings, a dormant/duplicate kill list, and a short human-decision queue with precise questions.",
       "inputs": [
@@ -1190,7 +1190,7 @@
         "planning-systems"
       ],
       "prompt": "\"Our planning tool [EPM, e.g., Anaplan/Adaptive/Pigment] hierarchy has drifted from the ERP cost center master.\n\nERP cost center list (code, name, valid-from, responsible, company): [paste]\nEPM hierarchy export (node, parent, level): [paste]\n\nPlease:\n1. Diff the two: cost centers missing in EPM, nodes in EPM with no ERP counterpart, and name/owner mismatches\n2. Detect structural issues — orphan nodes, cost centers reporting to two parents, closed cost centers still receiving plan data\n3. Propose the corrected hierarchy as an indented tree\n4. Write the change log entry and the note to planning admins\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A three-way diff of ERP vs EPM hierarchies, structural error list, corrected tree, and a paste-ready change note for planning admins.",
       "inputs": [
@@ -1235,7 +1235,7 @@
         "month-end-close"
       ],
       "prompt": "\"Help me clear my bank reconciliation exceptions faster.\n\nI will paste (A) unmatched bank statement lines and (B) unmatched cash ledger entries for [account/period].\n\nPlease:\n1. Propose matches across the two lists (amount, date proximity, reference fragments, sums of multiple items to one)\n2. For each proposed match, state the matching logic so I can verify\n3. Group the remainder: bank fees to book, timing items to carry, and true investigations\n4. Draft the journal entries for the fees and charges\n\nBank lines: [paste]\nLedger lines: [paste]\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "Proposed matches with explicit logic, a categorised remainder (book / carry / investigate), and draft journals for fees — cutting manual matching time sharply.",
       "inputs": [
@@ -1280,7 +1280,7 @@
         "audit"
       ],
       "prompt": "\"Tie out our fixed asset register to the general ledger for [period].\n\nFA register summary by class (cost, accumulated depreciation, NBV): [paste]\nGL balances for asset and depreciation accounts: [paste]\nMovements this period (additions, disposals, transfers, depreciation run): [paste]\n\nPlease:\n1. Reconcile cost and accumulated depreciation by asset class and isolate differences\n2. Check the movement schedule roll-forward: opening + additions − disposals ± transfers = closing\n3. Flag classic culprits: assets capitalised in GL but not in the register, disposal proceeds booked without register retirement, depreciation posted manually\n4. Produce the tie-out schedule for the audit file\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "An audit-ready fixed asset tie-out schedule with roll-forward proof and each difference attributed to a specific transaction type.",
       "inputs": [
@@ -1327,7 +1327,7 @@
         "month-end-close"
       ],
       "prompt": "\"Reconcile our payroll run to the GL posting for [month].\n\nPayroll register totals (gross, employer taxes, benefits, net pay, by cost center if available): [paste]\nGL payroll journal as posted: [paste]\nAccrual balances (bonus, vacation) before and after: [paste]\n\nPlease:\n1. Tie each payroll register component to its GL account and list the deltas\n2. Check the clearing account nets to zero after the net-pay bank file\n3. Verify accrual movements are consistent with the register (vacation taken vs accrued)\n4. Summarise in a checklist I can attach to the close task, and flag anything for HR vs accounting follow-up\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A component-by-component payroll tie-out with clearing-account proof, accrual consistency check, and a close-ready checklist splitting HR vs accounting follow-ups.",
       "inputs": [
@@ -1374,7 +1374,7 @@
         "internal-controls"
       ],
       "prompt": "\"I will describe (or paste a transcript of) how we actually perform [process, e.g., supplier onboarding] today, including the messy parts.\n\nPlease turn it into a formal SOP with:\n1. Purpose, scope, roles, systems used\n2. Numbered step-by-step procedure with screenshots placeholders and decision points ('if X then Y')\n3. Controls embedded at the right steps (who approves, what evidence is kept)\n4. A one-page quick-reference version for new joiners\n5. Open questions where my description was ambiguous — don't invent details\n\nTranscript/description: [paste]\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A formal, control-aware SOP plus a one-page quick reference, with ambiguities surfaced as questions instead of invented steps.",
       "inputs": [
@@ -1416,7 +1416,7 @@
         "raci"
       ],
       "prompt": "\"Design a month-end close calendar for our finance team.\n\nContext:\n- Entities: [number and names]\n- Team: [roles and headcount]\n- Systems: [ERP, consolidation, reporting tools]\n- Current close: workday [X]; target: workday [Y]\n- Known bottlenecks: [e.g., intercompany, late accruals from ops]\n\nPlease produce:\n1. A day-by-day close calendar (WD-2 to WD+[Y]) with task, owner, dependency, and cut-off time\n2. A RACI matrix for the 15–20 core close tasks\n3. The critical path and which 3 changes most likely save a day\n4. A daily 15-minute close stand-up agenda template\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A dependency-aware close calendar, RACI for core tasks, the identified critical path with the three highest-leverage changes, and a stand-up template.",
       "inputs": [
@@ -1470,7 +1470,7 @@
         "automation"
       ],
       "prompt": "\"Help me redesign our [finance process, e.g., customer credit approval] process.\n\nAs-is description (who does what, in which system, typical delays): [paste]\nPain points: [paste]\nConstraints: [e.g., ERP can't change, 4-eyes principle mandatory]\n\nPlease:\n1. Draw the as-is flow as a Mermaid swimlane-style flowchart (roles as lanes)\n2. Mark waste: handoffs, rework loops, waiting, duplicate data entry\n3. Propose the to-be flow (also Mermaid), respecting constraints, with automation candidates tagged [AUTO]\n4. Quantify expected impact per change (time saved, error reduction) and list what to pilot first\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "Paste-ready as-is and to-be Mermaid flowcharts, waste annotations, tagged automation candidates, and a pilot-first recommendation with impact estimates.",
       "inputs": [
@@ -1518,7 +1518,7 @@
         "audit"
       ],
       "prompt": "\"Write the control documentation for [control, e.g., quarterly balance sheet reconciliation review].\n\nContext:\n- Risk addressed: [e.g., material misstatement of account balances]\n- Control frequency and owner: [detail]\n- Evidence produced: [detail]\n- Systems involved: [detail]\nProcess walkthrough notes: [paste]\n\nPlease produce:\n1. A control narrative (objective, risk, control activity, precision, evidence) in standard SOX format\n2. The design-effectiveness walkthrough questions an auditor would ask\n3. An operating-effectiveness test script: population, sample size logic, attributes to test, pass/fail criteria\n4. Common deficiency scenarios for this control and how to remediate each\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "Audit-standard control narrative, walkthrough question set, a complete OE test script with sampling logic, and a deficiency/remediation playbook.",
       "inputs": [
@@ -1571,7 +1571,7 @@
         "t&e"
       ],
       "prompt": "\"Draft a [policy type, e.g., travel & expense / delegation of authority / credit] policy for a [size, industry] company operating in [countries].\n\nRequirements:\n- Approval thresholds: [paste or ask me]\n- Non-negotiables: [e.g., no cash advances, board approval above X]\n- Tone: clear and enforceable, not legalese\n\nPlease:\n1. Draft the full policy with numbered sections\n2. Include a threshold matrix table\n3. Add an exceptions process (who can approve deviations, how logged)\n4. List country-specific points I must verify with local advisors (per-diem rules, works council, tax caps) — flag, don't guess\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A complete, enforceable policy draft with threshold matrix and exception process, plus a flagged list of local-law items to verify rather than invented specifics.",
       "inputs": [
@@ -1622,7 +1622,7 @@
         "business-continuity"
       ],
       "prompt": "\"I recorded myself performing [task, e.g., the monthly FX revaluation run] and have the transcript (or my rough notes) here: [paste].\n\nTurn it into a desktop procedure that a competent stand-in could follow during my vacation:\n1. Numbered clicks/steps with system names, transaction codes, and exact field values\n2. 'What good looks like' checkpoints after each major step (expected record counts, control totals)\n3. Failure branches: the 3 most likely errors and exactly what to do\n4. Prerequisites and timing (what must be done before, deadlines)\nKeep it under 2 pages. Mark any step where my transcript was unclear with [VERIFY].\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A vacation-proof desktop procedure with checkpoints and failure branches, honest [VERIFY] marks where the source was unclear.",
       "inputs": [
@@ -1664,7 +1664,7 @@
         "data-engineering"
       ],
       "prompt": "\"We want to run process mining on our [process, e.g., purchase-to-pay] process in [tool, e.g., Celonis/open-source PM4Py].\n\nSystems involved and their tables/logs: [describe what you know]\n\nPlease:\n1. Define the event log spec: case ID choice (and why), mandatory activities with their timestamp sources, and attributes worth extracting (amount, vendor, plant, user)\n2. Write the extraction logic per activity (which table/field marks 'PO created', 'goods receipt', 'invoice posted', 'payment cleared')\n3. List data quality traps: missing timestamps, batch-job users, timezone mixing, deleted documents\n4. Propose the first 5 analyses to run and the concrete question each answers\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A complete event-log specification with case ID rationale, per-activity extraction logic, data-quality trap list, and the first five analyses to run.",
       "inputs": [
@@ -1710,7 +1710,7 @@
         "risk"
       ],
       "prompt": "\"Prepare a credit limit review for [customer].\n\nInputs:\n- Requested limit: [amount] (current: [amount])\n- Their latest financials or credit report summary: [paste]\n- Our trading history: [paste: revenue, payment behaviour, disputes]\n- Our exposure appetite: [policy, e.g., max 10% of receivables per customer]\n\nPlease:\n1. Analyse their capacity to pay: liquidity, leverage, trend, any red flags in the report\n2. Compute our concentration exposure at the requested limit\n3. Recommend approve / approve with conditions / decline, with specific conditions (payment terms, security, review cadence)\n4. Write the one-page memo for the credit committee\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A credit analysis with concentration math and a committee-ready one-page memo containing a clear conditional recommendation.",
       "inputs": [
@@ -1764,7 +1764,7 @@
         "three-way-match"
       ],
       "prompt": "\"Help me clear our blocked-invoice queue (PO / goods receipt / invoice mismatches).\n\nExceptions export: [paste: invoice no, vendor, PO, invoice qty/price, GR qty, PO qty/price, block reason]\nTolerance policy: [e.g., 2% or 50 EUR price, no qty tolerance]\n\nPlease:\n1. Classify each block: price variance, qty variance (over-delivery vs missing GR), unit-of-measure confusion, or duplicate\n2. State the resolution per class and who acts (AP posts / buyer confirms / warehouse posts GR / vendor credit note)\n3. Identify repeat-offender vendors and root causes worth fixing upstream\n4. Output the worklist sorted so the fastest 80% clears first\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A classified exception worklist with owner and resolution per item, repeat-offender vendor analysis, and quick-wins sorted first.",
       "inputs": [
@@ -1805,7 +1805,7 @@
         "audit"
       ],
       "prompt": "\"Run a duplicate-payment risk sweep over this AP payment history: [paste 6–12 months: payment date, vendor, invoice ref, amount, bank account].\n\nPlease:\n1. Apply layered matching: exact (vendor+ref+amount), fuzzy ref (INV-123 vs 123/INV), same amount ±0 days across *different* vendor IDs (the vendor-master-duplicate case), and split-then-full payments\n2. Score each hit by likelihood and recovery value; exclude plausible recurring charges (rent, leases) with reasoning\n3. Draft the vendor recovery letter for confirmed duplicates\n4. Recommend the 3 preventive controls that would have caught the top hits at entry\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A scored duplicate-payment hit list with recurring-charge false positives excluded, recovery letters drafted, and preventive controls mapped to actual findings.",
       "inputs": [
@@ -1844,7 +1844,7 @@
         "treasury"
       ],
       "prompt": "\"Before I release this payment run, review the proposal list for red flags: [paste: vendor, invoice refs, amount, bank country, due date, payment method].\n\nCheck for:\n1. Amounts that break round-number or benford-style patterns vs this vendor's history [paste history if available]\n2. Bank account country ≠ vendor country, or first payment to a recently changed account\n3. Invoices being paid well before due date (early-payment without discount = free lending)\n4. Same-day multiple payments to one vendor (split to stay under approval threshold?)\n\nGive me a go/no-go per line with a one-line reason, and the summary I can paste into the release approval.\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A line-by-line go/no-go with reasons, catching bank-detail fraud signals, threshold-splitting, and early-payment leakage before money leaves.",
       "inputs": [
@@ -1885,7 +1885,7 @@
         "order-to-cash"
       ],
       "prompt": "\"Audit whether we are billing customers what their contracts say.\n\nContract terms extract: [paste per customer: price/rate card, indexation clause, volume tiers, minimum commitments, expiry]\nActual invoicing last [period]: [paste: customer, item, qty, unit price, total]\n\nPlease:\n1. Compare invoiced prices vs contract rates line by line; flag undercharges, missed indexation (CPI uplift not applied), lapsed-but-still-honoured discounts, and unbilled minimum-commitment shortfalls\n2. Quantify total leakage and rank by recovery potential (contractual right + customer relationship risk)\n3. Draft the internal note to sales ops and the customer-facing correction letter for the top case\n4. Recommend which check should become a monthly automated control\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A quantified billing-leakage report with per-cause breakdown, recovery ranking, drafted correction letters, and a proposed recurring control.",
       "inputs": [
@@ -1930,7 +1930,7 @@
         "python"
       ],
       "prompt": "\"Build me a Monte Carlo simulation over our budget to quantify the range around our EBITDA target, in Python.\n\nBudget structure and key uncertain drivers: [paste: e.g., revenue growth by segment, gross margin, FX pairs, energy cost, wage inflation]\nFor each driver give my low/base/high estimates: [paste]\nCorrelations I believe exist: [e.g., FX and export revenue move together]\n\nPlease:\n1. Write a clean, commented Python script (numpy/pandas) using appropriate distributions per driver (justify each choice) and a correlation matrix via Cholesky\n2. Run 10,000 iterations; output P10/P50/P90 EBITDA, probability of missing the target, and a tornado chart of driver contributions\n3. Tell me which 2 drivers to buy down (hedge, contract, index) for the biggest P10 improvement\n4. Keep every assumption in a config block I can edit without touching the logic\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A runnable, config-driven Monte Carlo script with justified distributions and correlations, P10/P50/P90 outputs, tornado analysis, and concrete risk buy-down advice.",
       "inputs": [
@@ -1976,7 +1976,7 @@
         "supply-chain-finance"
       ],
       "prompt": "\"Prepare the finance view for our monthly S&OP (sales & operations planning) meeting.\n\nInputs:\n- Demand plan vs budget vs last cycle: [paste]\n- Supply constraints and inventory: [paste]\n- Standard costs and price assumptions: [paste]\n\nPlease:\n1. Translate the volume plan into revenue, margin, and inventory cash impact vs budget — show the bridge from last cycle's projection\n2. Flag disconnects: demand plan implies revenue above/below the financial forecast we told the board\n3. Quantify the cost of the top supply constraint (expediting, lost sales) vs the cost of fixing it\n4. Produce the 5-slide pack outline with one decision to make per slide, not status updates\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "A finance translation of the S&OP volume plan with plan-vs-forecast disconnects exposed and a decision-oriented five-slide outline.",
       "inputs": [
@@ -2022,7 +2022,7 @@
         "cost-allocation"
       ],
       "prompt": "\"Design the chargeback model for our shared service center covering [functions, e.g., AP, AR, payroll, IT helpdesk] serving [number] entities.\n\nInputs:\n- SSC cost base by function: [paste]\n- Volume data per entity: [paste: invoices processed, employees paid, tickets]\n- Current model and complaints about it: [describe]\n\nPlease:\n1. Propose unit rates per service (cost per invoice, per payslip, per ticket) with the volume math shown\n2. Compare three models — pure actuals, fixed rate card, banded subscription — on fairness, stability, admin effort, and gaming risk\n3. Recommend one, with the transition path from the current model\n4. Draft the service catalog page: service, unit, rate, what's included/excluded, SLA\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "Unit-rate math per service, a three-model comparison scored on fairness/stability/gaming, a recommendation with transition path, and a drafted service catalog.",
       "inputs": [
@@ -2072,7 +2072,7 @@
         "year-end"
       ],
       "prompt": "\"Prepare the year-over-year flux analysis our auditors require, with explanations that will hold up to follow-up questions.\n\nTrial balance current vs prior [period]: [paste]\nAuditor's threshold: explain movements > [amount] or > [%]\nWhat I know happened this year: [bullet the big events: acquisition, price increase, restructuring, new lease]\n\nPlease:\n1. Compute the flux per line and flag which cross the threshold\n2. Draft the explanation per flagged line — specific and quantified ('energy costs +18% driven by new DE contract at +0.4m and volume +0.2m'), never 'increase due to higher costs'\n3. Mark explanations where my input doesn't fully cover the movement — tell me the residual I still need to explain\n4. Format as the standard flux schedule (account, PY, CY, Δ, Δ%, explanation, support ref)\"",
-      "source": "Sintra editorial — finance operations expansion (Jul 2026)",
+      "source": "Praça IA editorial — finance operations expansion (Jul 2026)",
       "dateAdded": "2026-07-07",
       "outcome": "An audit-ready flux schedule where every explanation is quantified and residual unexplained amounts are surfaced instead of papered over.",
       "inputs": [

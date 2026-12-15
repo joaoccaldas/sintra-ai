@@ -53,7 +53,7 @@ Expected: Budget EUR 21,000; actual EUR 19,650; variance −EUR 1,350; total −
 
 
 ## Limits
-- Copilot was not run by Sintra; only the existing public reference calculation is tested.
+- Copilot was not run by Praça IA; only the existing public reference calculation is tested.
 - Licensing and mode names can vary by rollout. Do not infer that an available chat pane can edit the workbook.
 
 ## Starting prompt

@@ -52,7 +52,7 @@ Expected: Flag the sign/formula issue, cite the cells and propose Revenue−Cost
 
 
 ## Limits
-- Source-backed recipe; the add-in was not executed by Sintra.
+- Source-backed recipe; the add-in was not executed by Praça IA.
 - The add-in does not support macros/VBA or data tables. Specialist product checks and claimed time savings are not reproduced here.
 
 ## Starting prompt

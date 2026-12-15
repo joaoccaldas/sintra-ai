@@ -1,6 +1,6 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Sintra AI — AI News",
+  "title": "Praça IA — AI News",
   "home_page_url": "https://joaoccaldas.github.io/sintra-ai/news/",
   "feed_url": "https://joaoccaldas.github.io/sintra-ai/feed.json",
   "description": "Curated AI news: model releases, benchmarks, research breakthroughs, and industry events.",
@@ -369,7 +369,7 @@
     {
       "id": "https://joaoccaldas.github.io/sintra-ai/knowledge/power-bi-variance-review/",
       "url": "https://joaoccaldas.github.io/sintra-ai/knowledge/power-bi-variance-review/",
-      "title": "Sintra Lab: a reproducible Power BI variance example",
+      "title": "Praça IA Lab: a reproducible Power BI variance example",
       "content_text": "Revenue is EUR 1,350 below the EUR 21,000 budget (-6.43%). Download the synthetic data, query and HoldingCo cross-check. Tenant and DAX execution remain untested.",
       "_sintra": {
         "origin": "lab-tested",
@@ -380,7 +380,7 @@
       },
       "date_published": "2026-10-18T00:00:00.000Z",
       "tags": [
-        "Sintra Lab",
+        "Praça IA Lab",
         "Power BI",
         "Finance",
         "Tested example"

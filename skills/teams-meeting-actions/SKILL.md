@@ -52,7 +52,7 @@ Expected: One committed action for Alex; the dashboard remains a proposal with o
 
 
 ## Limits
-- Recipe not executed in Teams by Sintra. No messages, Planner tasks or notifications are created by this guide.
+- Recipe not executed in Teams by Praça IA. No messages, Planner tasks or notifications are created by this guide.
 - No transcript means no substantiated post-meeting spoken-content analysis; export can be disabled by policy.
 
 ## Starting prompt

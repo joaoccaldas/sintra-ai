@@ -54,7 +54,7 @@ Expected: The current brief uses 8 November, preserves the old decision in histo
 
 
 ## Limits
-- Sintra-authored procedure based on provider documentation or demonstrations; no execution in the named app was performed.
+- Praça IA-authored procedure based on provider documentation or demonstrations; no execution in the named app was performed.
 - Availability and results depend on your inputs, enabled tools and permissions; a suggested practice result is not a measured outcome.
 
 ## Starting prompt

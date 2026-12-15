@@ -52,7 +52,7 @@ Expected: The slide preserves the result, includes the unresolved question as un
 
 
 ## Limits
-- Source-backed recipe; no PowerPoint session was executed by Sintra.
+- Source-backed recipe; no PowerPoint session was executed by Praça IA.
 - UI routes and rollout differ. A topic-generated deck is not evidence that the selected file was read.
 
 ## Starting prompt

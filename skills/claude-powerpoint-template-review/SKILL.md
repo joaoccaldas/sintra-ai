@@ -52,7 +52,7 @@ Expected: The edited slide shows 20% growth, keeps the template and leaves the o
 
 
 ## Limits
-- Provider-demonstrated capability; Sintra did not run the add-in.
+- Provider-demonstrated capability; Praça IA did not run the add-in.
 - A branded first draft still requires visual and factual review; no exact fidelity or time saving is guaranteed.
 
 ## Starting prompt

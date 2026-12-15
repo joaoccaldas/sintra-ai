@@ -52,7 +52,7 @@ Expected: All formats show 20% revenue growth; costs remain missing and no margi
 
 
 ## Limits
-- Recipe not executed in Claude by Sintra; a generated file is not proof of correct contents.
+- Recipe not executed in Claude by Praça IA; a generated file is not proof of correct contents.
 - The Box architecture and reported outcomes are not reproduced. Treat generated charts and summaries as drafts.
 
 ## Starting prompt
