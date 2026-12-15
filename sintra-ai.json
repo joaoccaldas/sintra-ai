@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:26:57.889748+00:00",
+  "generatedAt": "2026-12-15T02:37:31.465140+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -17,12 +17,22 @@
   "items": [
     {
       "id": "76639dc6ff45076177cc5fb8b5a781cfec49dbd3c214e4086b14a04e654d8777",
-      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "publishedAt": "2026-12-15T00:46:47+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "summary": "Comments",
+      "publishedAt": "2026-12-15T00:41:50+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -189,7 +199,7 @@
       "id": "8a20ce81ae6f3178609e6e64d40d7a413746bc849a2634e28c5fc73308f84139",
       "title": "Anthropic boss says 'we don't know how' AI models work",
       "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
-      "summary": "31 points · 16 comments on Hacker News",
+      "summary": "32 points · 16 comments on Hacker News",
       "publishedAt": "2026-12-14T15:29:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -199,7 +209,7 @@
       "id": "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485",
       "title": "Algorithmic wage experiments destabilize nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "summary": "Comments",
+      "summary": "182 points · 192 comments on Hacker News",
       "publishedAt": "2026-12-14T15:22:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -209,7 +219,7 @@
       "id": "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c",
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
       "url": "https://bbodi.github.io/pomarlang",
-      "summary": "54 points · 61 comments on Hacker News",
+      "summary": "55 points · 61 comments on Hacker News",
       "publishedAt": "2026-12-14T15:18:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -341,16 +351,6 @@
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
       "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper vi",
       "publishedAt": "2026-12-13T23:45:15+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and d",
-      "publishedAt": "2026-12-13T22:16:51+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
