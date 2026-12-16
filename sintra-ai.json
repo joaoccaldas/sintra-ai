@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:59:20.693479+00:00",
+  "generatedAt": "2026-12-16T14:59:43.926255+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,26 @@
   ],
   "itemCount": 53,
   "items": [
+    {
+      "id": "3ad34c68a8bfed70ba5d9aeb667d441e4bb065ccb73631f547da580acf54c9a0",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c58100fb1a64f0b80ac8607197243012e3cafbf01d97f0f8f027126b43be9a09",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet com",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "5f6f56d9fead80bc97097bd3504cae07d03561335dfc4fad0a18f03ccca5093d",
       "title": "Modernizing enterprise infrastructure for AI",
@@ -39,7 +59,7 @@
       "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "summary": "Comments",
+      "summary": "528 points · 302 comments on Hacker News",
       "publishedAt": "2026-12-16T11:02:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -139,7 +159,7 @@
       "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "80 points · 94 comments on Hacker News",
+      "summary": "81 points · 98 comments on Hacker News",
       "publishedAt": "2026-12-16T01:02:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -251,16 +271,6 @@
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
       "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "publishedAt": "2026-12-15T20:49:47+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d2b49a59f03850660be76352827f021119a510b7e06353d86251bc03dfe0e5de",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "publishedAt": "2026-12-15T20:28:45+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -523,16 +533,6 @@
       "publishedAt": "2026-12-13T09:00:00+00:00",
       "source": "BAIR Berkeley",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "fb5d9aea37053c8c60b6f1269fe2981ba7803f332b426bd3a56a4d75f039b82b",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, L",
-      "publishedAt": "2026-12-11T18:23:07+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
