@@ -1,6 +1,6 @@
 # Praça IA
 
-> An AI learning reference: live signals, dated news, a 256-prompt library, tool and model comparisons, plain-English concepts, and topic playbooks. Built for people and for agents — every page below either has schema.org structured data or a matching JSON endpoint, and topics with a playbook include design principles, a recommended stack, best use cases, common pitfalls, and tips, not just a definition.
+> An AI learning reference: live signals, dated news, a 262-prompt library, tool and model comparisons, plain-English concepts, and topic playbooks. Built for people and for agents — every page below either has schema.org structured data or a matching JSON endpoint, and topics with a playbook include design principles, a recommended stack, best use cases, common pitfalls, and tips, not just a definition.
 
 ## Start here: workflows, skills and evidence
 - [Agent manifest](https://joaoccaldas.github.io/sintra-ai/api/index.json): endpoint discovery, retrieval instructions and trust policy. Public static HTTPS GET; no API key. This site does not host an MCP server.
@@ -153,7 +153,7 @@ Step-by-step how-tos, each with `Article` + `FAQPage` JSON-LD.
 - [Build and Auto-Test a Scratch Game with AI](https://joaoccaldas.github.io/sintra-ai/guides/ai-scratch-game-pipeline/): From idea to a real .sb3 file, then a browser agent that plays it back with computer vision — the full pipeline.
 
 ## Prompt Library
-- [Browse all 256 prompts](https://joaoccaldas.github.io/sintra-ai/library/): searchable and filterable by category, difficulty, and tool. Each prompt page (`/prompts/{slug}/`) carries `HowTo` JSON-LD with the full prompt text, inputs, and a sample output.
+- [Browse all 262 prompts](https://joaoccaldas.github.io/sintra-ai/library/): searchable and filterable by category, difficulty, and tool. Each prompt page (`/prompts/{slug}/`) carries `HowTo` JSON-LD with the full prompt text, inputs, and a sample output.
 
 ## Tools & Models
 - [AI Tools Directory](https://joaoccaldas.github.io/sintra-ai/tools/): 74 tools compared across category, pricing, and provider.

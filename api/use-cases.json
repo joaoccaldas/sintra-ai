@@ -3,9 +3,307 @@
   "source": "https://github.com/joaoccaldas/sintra-ai",
   "freshness": "generatedAt is file assembly time, not source verification. Inspect per-record review dates; missing dates mean unknown.",
   "siteUrl": "https://joaoccaldas.github.io/sintra-ai",
-  "generatedAt": "2026-12-16T03:47:46.749Z",
-  "count": 256,
+  "generatedAt": "2026-12-16T04:12:24.483Z",
+  "count": 262,
   "data": [
+    {
+      "id": 257,
+      "slug": "organizador-da-declaracao-anual-do-mei-dasn-simei",
+      "title": "Organizador da Declaração Anual do MEI (DASN-SIMEI)",
+      "desc": "MEIs que precisam somar o faturamento do ano e entregar a declaração anual sem medo de errar",
+      "category": "finance",
+      "difficulty": "beginner",
+      "tags": [
+        "mei",
+        "brasil",
+        "dasn-simei",
+        "imposto"
+      ],
+      "prompt": "Você é um contador que atende MEIs no Brasil e explica tudo em linguagem simples.\n\nPreciso entregar a Declaração Anual do MEI (DASN-SIMEI) referente ao ano passado.\n\nMeus dados:\n- Faturamento mês a mês: [faturamento de cada mês do ano]\n- Tipo de atividade: [comércio/indústria, serviços ou ambos]\n- Funcionário registrado no ano: [sim/não]\n- Mês de abertura do MEI (se foi aberto no ano): [mês ou 'aberto antes']\n\nFaça o seguinte:\n1. **Tabela do faturamento** por mês, com o total do ano separado em: receita de comércio/indústria e receita de serviços.\n2. **Conferência do limite anual do MEI**: compare meu total com o limite vigente (proporcional aos meses, se abri no meio do ano). Diga o limite que você está usando e peça para eu confirmar o valor atual no Portal do Empreendedor.\n3. **Se passei do limite**: explique, sem alarmismo, o que muda nos dois casos (até 20% acima e mais de 20% acima) e o que devo fazer.\n4. **Roteiro de preenchimento** da DASN-SIMEI no Portal do Empreendedor, campo a campo.\n5. **Checklist final**: prazo de entrega, DAS em atraso que preciso regularizar, documentos para guardar.\n\nNão invente valores: se faltar algum dado, pergunte. Indique sempre que os valores e prazos devem ser conferidos no gov.br antes do envio.",
+      "source": "Praça IA — prompt original (confira regras e prazos no Portal do Empreendedor)",
+      "dateAdded": "2026-12-16",
+      "outcome": "Uma planilha-resumo do faturamento do ano separada por tipo de receita, a conferência do limite anual e o roteiro de preenchimento da DASN-SIMEI.",
+      "inputs": [
+        {
+          "label": "faturamento de cada mês do ano (ou cole o extrato/relatório de vendas)"
+        },
+        {
+          "label": "tipo de atividade (comércio/indústria, serviços ou ambos)"
+        },
+        {
+          "label": "teve funcionário registrado no ano? (sim/não)"
+        },
+        {
+          "label": "mês de abertura do MEI, se foi aberto neste ano"
+        }
+      ],
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "Google Planilhas"
+      ],
+      "est_time": "20 min",
+      "output_kind": "table",
+      "sample_output": "**Faturamento 2025 — Designer (serviços), aberto antes de 2025**\n\n| Mês | Serviços |\n|---|---|\n| Jan | R$ 4.200 |\n| … | … |\n| Dez | R$ 6.100 |\n| **Total** | **R$ 61.300** |\n\n**Limite:** usei o limite anual vigente informado por você — total abaixo do teto ✅ (confirme o valor atual no Portal do Empreendedor).\n\n**Roteiro DASN-SIMEI**\n1. Portal do Empreendedor → Já sou MEI → Declaração Anual de Faturamento\n2. Informe o CNPJ e o ano-calendário\n3. Receita bruta total: R$ 61.300; receita de comércio/indústria: R$ 0\n4. Teve empregado? Não → Transmitir e salvar o recibo\n\n**Checklist:** guardar recibo e notas fiscais por 5 anos · conferir se há DAS em aberto antes do prazo.\n\n_(Valores ilustrativos.)_",
+      "best_llm": "GPT-5.5 Instant",
+      "llm_reason": "Strong at spreadsheets and structured financial data",
+      "confidence": "medium",
+      "region": "brazil",
+      "last_verified": "2026-12-16",
+      "related_tools": [
+        "claude",
+        "chatgpt"
+      ],
+      "validationStatus": "not-validated-by-export",
+      "url": "https://joaoccaldas.github.io/sintra-ai/prompts/organizador-da-declaracao-anual-do-mei-dasn-simei/"
+    },
+    {
+      "id": 258,
+      "slug": "resposta-profissional-no-reclame-aqui",
+      "title": "Resposta Profissional no Reclame Aqui",
+      "desc": "Pequenas empresas e lojas online que precisam responder reclamações públicas sem piorar a situação",
+      "category": "writing",
+      "difficulty": "beginner",
+      "tags": [
+        "reclame aqui",
+        "brasil",
+        "atendimento",
+        "consumidor"
+      ],
+      "prompt": "Você é especialista em atendimento ao consumidor no Brasil e conhece o Código de Defesa do Consumidor.\n\nReclamação publicada no Reclame Aqui:\n\"\"\"\n[texto da reclamação]\n\"\"\"\n\nVersão da empresa: [o que de fato aconteceu]\nO que podemos oferecer: [troca, reembolso, desconto, prazo]\nEmpresa e tom de voz: [nome da empresa e tom]\n\nEscreva:\n1. **Resposta pública** (até 600 caracteres): agradeça, reconheça o problema sem culpar o cliente, diga o que será feito e em quanto tempo. Nada de texto genérico nem de dados pessoais do cliente.\n2. **Mensagem privada** para o cliente com a solução concreta e os próximos passos.\n3. **Pedido de avaliação** para enviar depois que o problema for resolvido, sem pressionar.\n4. **3 causas prováveis** do problema e uma ação para evitar cada uma.\n5. **Alerta jurídico**: aponte se algum direito do CDC está em jogo (ex.: prazo de arrependimento, troca de produto com defeito) para a empresa não prometer menos do que a lei garante.\n\nResponda em português do Brasil, em tom humano e direto.",
+      "source": "Praça IA — prompt original",
+      "dateAdded": "2026-12-16",
+      "outcome": "Uma resposta pública curta e empática, uma mensagem privada com a solução e um checklist para evitar que o problema se repita.",
+      "inputs": [
+        {
+          "label": "texto da reclamação (copie e cole)"
+        },
+        {
+          "label": "o que de fato aconteceu, segundo a empresa"
+        },
+        {
+          "label": "o que a empresa pode oferecer (troca, reembolso, desconto, prazo)"
+        },
+        {
+          "label": "nome da empresa e tom de voz da marca"
+        }
+      ],
+      "tools": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "est_time": "10 min",
+      "output_kind": "templates",
+      "sample_output": "**Resposta pública**\nOlá, Mariana. Sentimos muito pelo atraso na entrega do seu pedido — você tem razão em cobrar. Já localizamos o pacote com a transportadora e ele sai hoje com entrega expressa, sem custo. Vamos te mandar o código de rastreio por e-mail ainda hoje. Equipe Loja Aurora.\n\n**Mensagem privada**\nMariana, o novo prazo é quinta-feira (dia 18). Como pedido de desculpas, deixamos um cupom de 15% para a próxima compra: AURORA15…\n\n**Causas prováveis**\n1. Transportadora sem atualização de status → alerta automático após 48 h parado\n…\n\n**Alerta CDC:** compra online → direito de arrependimento em 7 dias (art. 49). Não negue o reembolso se ela pedir.",
+      "best_llm": "Claude Haiku 5.5",
+      "llm_reason": "Fast, fluent copy generation for everyday tasks",
+      "confidence": "medium",
+      "region": "brazil",
+      "last_verified": "2026-12-16",
+      "related_tools": [
+        "claude",
+        "chatgpt"
+      ],
+      "validationStatus": "not-validated-by-export",
+      "url": "https://joaoccaldas.github.io/sintra-ai/prompts/resposta-profissional-no-reclame-aqui/"
+    },
+    {
+      "id": 259,
+      "slug": "anuncio-otimizado-para-mercado-livre-e-shopee",
+      "title": "Anúncio Otimizado para Mercado Livre e Shopee",
+      "desc": "Vendedores de marketplace que querem títulos e descrições que aparecem na busca e respondem às dúvidas antes da pergunta",
+      "category": "writing",
+      "difficulty": "beginner",
+      "tags": [
+        "mercado livre",
+        "shopee",
+        "brasil",
+        "e-commerce"
+      ],
+      "prompt": "Você é especialista em vendas em marketplaces brasileiros.\n\nProduto: [nome, marca, modelo]\nCaracterísticas e medidas: [características]\nDiferenciais e itens inclusos: [diferenciais]\nMarketplace: [Mercado Livre, Shopee ou ambos]\n\nCrie o anúncio completo:\n1. **Título** no padrão de busca do marketplace (produto + marca + modelo + atributo principal), respeitando o limite de caracteres do canal. Sem palavras proibidas como \"promoção\", \"frete grátis\" ou \"melhor\".\n2. **Ficha técnica** em tópicos.\n3. **Descrição** escaneável: para quem é, benefícios, especificações, o que vem na caixa, garantia, cuidados.\n4. **5 perguntas frequentes** de compradores com respostas prontas.\n5. **10 palavras-chave** que compradores brasileiros usam para buscar esse produto, incluindo sinônimos regionais.\n6. Se for para os dois canais, aponte o que muda entre Mercado Livre e Shopee.\n\nNão invente especificações nem certificações (ex.: Anatel, Inmetro): se forem necessárias e eu não informei, avise.",
+      "source": "Praça IA — prompt original (confira as regras atuais de cada marketplace)",
+      "dateAdded": "2026-12-16",
+      "outcome": "Título dentro do limite de caracteres, ficha técnica, descrição escaneável, respostas para as perguntas mais comuns e palavras-chave de busca.",
+      "inputs": [
+        {
+          "label": "produto (nome, marca, modelo)"
+        },
+        {
+          "label": "características e medidas"
+        },
+        {
+          "label": "diferenciais e o que vem na caixa"
+        },
+        {
+          "label": "marketplace (Mercado Livre, Shopee ou ambos)"
+        }
+      ],
+      "tools": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "est_time": "10 min",
+      "output_kind": "templates",
+      "sample_output": "**Título (ML):** Garrafa Térmica Inox 1 Litro Aurora Parede Dupla 24h Gelado Preta\n\n**Ficha técnica**\n- Capacidade: 1 L · Material: aço inox 304 · Mantém: 24 h gelado / 12 h quente\n\n**Descrição**\nPara quem passa o dia fora: academia, trabalho, praia…\n\n**Perguntas frequentes**\n- Vai na lava-louças? Só a tampa; o corpo deve ser lavado à mão.\n…\n\n**Palavras-chave:** garrafa térmica, squeeze inox, garrafinha de água, térmica 1 litro, …\n\n**ML x Shopee:** na Shopee vale usar variações de cor num único anúncio e foto com fundo de estilo de vida.",
+      "best_llm": "Claude Haiku 5.5",
+      "llm_reason": "Fast, fluent copy generation for everyday tasks",
+      "confidence": "medium",
+      "region": "brazil",
+      "last_verified": "2026-12-16",
+      "related_tools": [
+        "claude",
+        "chatgpt"
+      ],
+      "validationStatus": "not-validated-by-export",
+      "url": "https://joaoccaldas.github.io/sintra-ai/prompts/anuncio-otimizado-para-mercado-livre-e-shopee/"
+    },
+    {
+      "id": 260,
+      "slug": "resumo-de-edital-de-licitacao-lei-14-133-2021",
+      "title": "Resumo de Edital de Licitação (Lei 14.133/2021)",
+      "desc": "Pequenas empresas que querem vender para o governo e precisam entender rápido se um edital vale a pena",
+      "category": "research",
+      "difficulty": "intermediate",
+      "tags": [
+        "licitação",
+        "brasil",
+        "governo",
+        "lei 14.133"
+      ],
+      "prompt": "Você é consultor de licitações públicas no Brasil e conhece a Lei 14.133/2021 e o tratamento diferenciado para ME/EPP (LC 123/2006).\n\nEdital (anexado ou colado abaixo):\n\"\"\"\n[texto do edital]\n\"\"\"\n\nMinha empresa: [o que vende e porte]\nDocumentos que já tenho em dia: [lista]\n\nEntregue um resumo de uma página:\n1. **Objeto** em uma frase e valor estimado, se informado.\n2. **Modalidade, critério de julgamento e datas-chave** (esclarecimentos, impugnação, abertura das propostas), com o item do edital de onde tirou cada data.\n3. **Habilitação**: tabela com cada documento exigido e se eu já tenho (✅), falta (❌) ou não dá para saber (❓).\n4. **Benefícios para ME/EPP** previstos no edital (cota reservada, exclusividade, empate ficto).\n5. **Riscos**: multas, prazos de entrega curtos, garantia exigida, exigências que parecem restringir a competição.\n6. **Recomendação**: participar, participar com ressalvas ou não participar — e por quê.\n\nCite sempre o item do edital. Se algo não estiver no texto, diga que não está; não suponha.",
+      "source": "Praça IA — prompt original (não substitui assessoria jurídica)",
+      "dateAdded": "2026-12-16",
+      "outcome": "Um resumo em uma página do edital com objeto, prazos, exigências de habilitação, riscos e uma recomendação de participar ou não.",
+      "inputs": [
+        {
+          "label": "texto ou PDF do edital"
+        },
+        {
+          "label": "o que sua empresa vende e o porte (MEI, ME, EPP)"
+        },
+        {
+          "label": "documentos e certidões que você já tem em dia"
+        }
+      ],
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "NotebookLM"
+      ],
+      "est_time": "20 min",
+      "output_kind": "analysis",
+      "sample_output": "**Edital — Pregão eletrônico, aquisição de material de escritório (Prefeitura de exemplo)**\n\n**Objeto:** registro de preços de papel A4 e toner (item 1.1). Valor estimado: não divulgado.\n\n**Datas-chave:** impugnação até 3 dias úteis antes da abertura (item 8.1) · abertura: 15/01 às 9h (item 2.1)\n\n**Habilitação**\n| Documento | Situação |\n|---|---|\n| CNPJ e contrato social | ✅ |\n| CND federal | ✅ |\n| Atestado de capacidade técnica | ❌ |\n\n**ME/EPP:** item 4 reserva 25% do lote para ME/EPP.\n\n**Riscos:** entrega em 5 dias corridos (item 12.3) …\n\n**Recomendação:** participar com ressalvas — consiga o atestado antes da data de abertura.\n\n_(Exemplo ilustrativo.)_",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
+      "confidence": "medium",
+      "region": "brazil",
+      "last_verified": "2026-12-16",
+      "related_tools": [
+        "claude",
+        "chatgpt",
+        "notebooklm"
+      ],
+      "validationStatus": "not-validated-by-export",
+      "url": "https://joaoccaldas.github.io/sintra-ai/prompts/resumo-de-edital-de-licitacao-lei-14-133-2021/"
+    },
+    {
+      "id": 261,
+      "slug": "curriculo-para-vagas-no-brasil-gupy-linkedin-e-ats",
+      "title": "Currículo para Vagas no Brasil (Gupy, LinkedIn e ATS)",
+      "desc": "Quem está buscando emprego e quer passar pelos filtros automáticos das plataformas de recrutamento brasileiras",
+      "category": "productivity",
+      "difficulty": "beginner",
+      "tags": [
+        "currículo",
+        "brasil",
+        "carreira",
+        "gupy"
+      ],
+      "prompt": "Você é recrutador(a) no Brasil e conhece os sistemas de triagem automática (ATS) usados por plataformas como Gupy e LinkedIn.\n\nMeu currículo atual:\n\"\"\"\n[currículo]\n\"\"\"\n\nVaga:\n\"\"\"\n[descrição da vaga]\n\"\"\"\n\nConquistas que lembro: [conquistas com números]\n\nFaça:\n1. **Diagnóstico**: as 10 palavras-chave da vaga e quais faltam no meu currículo.\n2. **Currículo reescrito** em formato simples (sem tabelas, colunas ou ícones, que atrapalham a leitura automática), em português, com: resumo de 3 linhas, experiências em ordem cronológica inversa e cada item começando com verbo de ação e resultado em número.\n3. **Não invente** experiências, cursos ou números: onde faltar dado, deixe [COMPLETAR].\n4. **Resumo para o LinkedIn** (até 5 linhas) e um título de perfil.\n5. **3 perguntas prováveis** na entrevista para essa vaga, com dicas de resposta no método STAR.\n\nNão inclua dados que não devem ir no currículo no Brasil hoje (foto obrigatória, CPF, estado civil, idade), a menos que a vaga peça.",
+      "source": "Praça IA — prompt original",
+      "dateAdded": "2026-12-16",
+      "outcome": "Um currículo reescrito para a vaga, com palavras-chave da descrição, conquistas em números e um resumo para o LinkedIn.",
+      "inputs": [
+        {
+          "label": "seu currículo atual (cole o texto)"
+        },
+        {
+          "label": "descrição da vaga"
+        },
+        {
+          "label": "conquistas com números que você lembra (vendas, prazos, economia)"
+        }
+      ],
+      "tools": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "est_time": "15 min",
+      "output_kind": "templates",
+      "sample_output": "**Diagnóstico — Analista de Marketing Pleno**\nPalavras-chave que faltam: CRM, funil de vendas, Google Analytics 4, SQL básico.\n\n**Resumo**\nAnalista de marketing com 4 anos em e-commerce. Aumentei em 32% a conversão de e-mail marketing em 2024 [COMPLETAR período]…\n\n**Experiência**\nLoja Aurora — Analista de Marketing (2022–atual)\n- Reestruturei o funil de e-mail no CRM, elevando a conversão de 1,9% para 2,5%\n- …\n\n**LinkedIn — título:** Analista de Marketing | CRM, e-mail e performance para e-commerce",
+      "best_llm": "Claude Haiku 5.5",
+      "llm_reason": "Snappy responses for note-taking and scheduling",
+      "confidence": "medium",
+      "region": "brazil",
+      "last_verified": "2026-12-16",
+      "related_tools": [
+        "claude",
+        "chatgpt"
+      ],
+      "validationStatus": "not-validated-by-export",
+      "url": "https://joaoccaldas.github.io/sintra-ai/prompts/curriculo-para-vagas-no-brasil-gupy-linkedin-e-ats/"
+    },
+    {
+      "id": 262,
+      "slug": "roteiro-de-atendimento-no-whatsapp-com-ia",
+      "title": "Roteiro de Atendimento no WhatsApp com IA",
+      "desc": "Negócios locais que querem montar um assistente de WhatsApp que responde dúvidas comuns e passa para um humano na hora certa",
+      "category": "writing",
+      "difficulty": "intermediate",
+      "tags": [
+        "whatsapp",
+        "brasil",
+        "atendimento",
+        "lgpd"
+      ],
+      "prompt": "Você é especialista em atendimento por WhatsApp para pequenos negócios no Brasil.\n\nNegócio: [tipo de negócio e cidade]\nInformações fixas: [horário, endereço, formas de pagamento]\nDúvidas mais comuns: [lista]\nLimites do assistente: [o que ele não pode fazer]\n\nMonte o pacote completo:\n1. **Instruções do assistente** (prompt de sistema) em português, com tom de voz, regras e limites. Ele deve dizer que é um assistente virtual logo na primeira mensagem.\n2. **Base de respostas** para as 15 dúvidas mais prováveis, curtas e no estilo de mensagem de WhatsApp.\n3. **Regras de transferência para humano**: reclamação, pedido de desconto, pagamento com problema, cliente irritado, qualquer dúvida fora da base.\n4. **Mensagens prontas**: boas-vindas, fora do horário, confirmação de pedido, cobrança com chave Pix (sem expor dados sensíveis).\n5. **LGPD**: um aviso de privacidade curto para a primeira conversa (quais dados guardamos, por quanto tempo, como pedir exclusão) e uma lista do que o assistente nunca deve pedir pelo chat.\n6. **Como testar**: 10 mensagens difíceis para testar o assistente antes de ligar para clientes.",
+      "source": "Praça IA — prompt original",
+      "dateAdded": "2026-12-16",
+      "outcome": "As instruções do assistente, uma base de respostas para as 15 dúvidas mais comuns, as regras de quando chamar um humano e o aviso de privacidade conforme a LGPD.",
+      "inputs": [
+        {
+          "label": "tipo de negócio e cidade"
+        },
+        {
+          "label": "horário de atendimento, endereço, formas de pagamento (Pix, cartão)"
+        },
+        {
+          "label": "dúvidas que os clientes mais mandam"
+        },
+        {
+          "label": "o que o assistente NÃO pode fazer (ex.: dar desconto, marcar sem confirmar)"
+        }
+      ],
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "WhatsApp Business"
+      ],
+      "est_time": "30 min",
+      "output_kind": "spec",
+      "sample_output": "**Instruções do assistente — Padaria Pão da Vila, Recife**\nVocê é a assistente virtual da Pão da Vila. Na primeira mensagem, diga: \"Oi! Sou a assistente virtual da Pão da Vila 🥖\"…\nNunca: confirme encomendas acima de 50 unidades sem um atendente; ofereça desconto; peça dados de cartão.\n\n**Base de respostas**\n- Horário? \"Abrimos de seg. a sáb., das 6h às 20h, e domingo até 12h.\"\n- Aceita Pix? \"Aceitamos! A chave é o nosso CNPJ.\"\n…\n\n**Transferir para humano quando:** reclamação · pedido grande · cliente pedir \"falar com alguém\"\n\n**Aviso LGPD:** \"Guardamos seu nome e telefone só para atender seus pedidos, por até 12 meses. Para apagar, é só pedir aqui.\"",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Superior tone control and long-form writing quality",
+      "confidence": "medium",
+      "region": "brazil",
+      "last_verified": "2026-12-16",
+      "related_tools": [
+        "claude",
+        "chatgpt"
+      ],
+      "validationStatus": "not-validated-by-export",
+      "url": "https://joaoccaldas.github.io/sintra-ai/prompts/roteiro-de-atendimento-no-whatsapp-com-ia/"
+    },
     {
       "id": 254,
       "slug": "ai-vendor-safety-governance-due-diligence-checklist",
@@ -45,7 +343,7 @@
       "est_time": "1-2 hours",
       "output_kind": "table",
       "sample_output": "**Vendor Risk Summary — [Vendor]**\n\n| Domain | Evidence found | Gap | Verdict |\n|---|---|---|---|\n| Red-teaming | Public system card, 3rd-party eval cited | No incident-disclosure history published | Mitigable — require SLA on disclosure |\n| Pause commitments | Referenced in 2024 pledge | Not reaffirmed in 2026 policy update | Dealbreaker for regulated use case |\n| Data handling | SOC 2 Type II | No model-training opt-out documented | Mitigable — contractual clause needed |\n\n**Recommendation:** Proceed with contractual mitigations on data handling; escalate pause-commitment gap to legal before regulated-industry rollout.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Strong at structured triage and checklist-driven analysis",
       "related_tools": [
         "claude",
@@ -90,7 +388,7 @@
       "est_time": "2-4 hours",
       "output_kind": "plan",
       "sample_output": "**Assessment:** Behavior consistent with autonomous agentic execution — tactic changed within minutes of first failed lateral-move attempt, no operator-typical pauses between recon and exploitation (signal: sub-90-second adaptation time).\n\n**Immediate containment:**\n1. Isolate the Langflow instance (matches CVE-2025-3248 exposure) — patch or take offline\n2. Rotate all credentials touched by the compromised host, not just the initially stolen ones\n3. Treat this as a new detection category — static YARA rules on the ransomware binary will miss the reasoning layer\n\n**Unconfirmed:** Initial access vector into the credential store — logs show usage but not acquisition method.",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Deep reasoning for incident triage and adversarial scenarios",
       "related_tools": [
         "claude",
@@ -134,7 +432,7 @@
       "est_time": "2-3 hours",
       "output_kind": "plan",
       "sample_output": "**Excess permissions found:** Agent holds write access to the production email-send API but only ever needs to draft, not send; holds full filesystem read when it only touches /tickets/.\n\n**Least-privilege version:** Scope filesystem access to /tickets/ only; downgrade email to draft-only with human send approval; add a 15-minute credential TTL instead of a standing service account.\n\n**Blast radius comparison:** Current — a poisoned ticket could trigger unsolicited mass email + exfiltrate unrelated files. Reduced — worst case is a bad draft awaiting human approval.\n\n**Monitoring:** Alert on any filesystem read outside /tickets/, and on any API call attempted outside the agent's declared tool list.",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Deep reasoning for incident triage and adversarial scenarios",
       "related_tools": [
         "claude",
@@ -181,7 +479,7 @@
       "est_time": "40 min",
       "output_kind": "spec",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -231,7 +529,7 @@
       "est_time": "30 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -275,7 +573,7 @@
       "est_time": "40 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -322,7 +620,7 @@
       "est_time": "35 min",
       "output_kind": "table",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -369,7 +667,7 @@
       "est_time": "45 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -416,7 +714,7 @@
       "est_time": "45 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -466,7 +764,7 @@
       "est_time": "25 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -513,7 +811,7 @@
       "est_time": "20 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -557,7 +855,7 @@
       "est_time": "45 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -604,7 +902,7 @@
       "est_time": "40 min",
       "output_kind": "spec",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -651,7 +949,7 @@
       "est_time": "35 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -698,7 +996,7 @@
       "est_time": "40 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -748,7 +1046,7 @@
       "est_time": "45 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -795,7 +1093,7 @@
       "est_time": "25 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -839,7 +1137,7 @@
       "est_time": "40 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -886,7 +1184,7 @@
       "est_time": "35 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -930,7 +1228,7 @@
       "est_time": "30 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 5",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Fast, structured business output; strong tables and commentary at low cost.",
       "confidence": "high",
       "region": "global",
@@ -977,7 +1275,7 @@
       "est_time": "40 min",
       "output_kind": "spec",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Multi-schedule financial logic and consistency across linked calculations.",
       "confidence": "high",
       "region": "global",
@@ -1031,7 +1329,7 @@
       "est_time": "2 hours",
       "output_kind": "table",
       "sample_output": "| Account | GL | Subledger | Diff | Class | Action |\n|---|---|---|---|---|---|\n| 1210 AR-Trade | 4,218,400 | 4,204,150 | 14,250 | Timing | 3 receipts posted 07-01, clears next run |\n| 1230 AR-IC | 812,000 | 790,500 | 21,500 | Mapping | JE 4471 booked to 1230 instead of 1231 — reclass |\n| 1250 Unbilled | 240,300 | 240,300 | 0 | — | Reconciled |\n\n**Aging of open items:** 1 item <30d (14,250) · 1 item 30–60d (21,500)\n**Follow-up:** run FBL3N on 1230 filtered to doc type SA for June.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -1166,7 +1464,7 @@
       "est_time": "3-4 hours",
       "output_kind": "table",
       "sample_output": "**Kill list:** 214 dormant accounts (no postings ≥12m) · 38 near-duplicates (e.g., 60110 'Travel - Air' / 60111 'Airfare').\n\n| Legacy | Description | Target | Confidence |\n|---|---|---|---|\n| 60110 | Travel - Air | 6410 Travel | High |\n| 60111 | Airfare | 6410 Travel | High |\n| 71200 | Consulting - Mixed | ? | **Decision needed** |\n\n**Decision queue:** 71200 has 60% opex consulting, 40% capitalisable project spend — split into 6520/1810, or keep single with project-code discipline? Ask group accounting policy owner.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -1548,7 +1846,7 @@
       "est_time": "2 hours",
       "output_kind": "templates",
       "sample_output": "**Control C-BS-04: Balance Sheet Reconciliation Review**\n*Objective:* All balance sheet accounts >50k are reconciled and independently reviewed quarterly.\n*Precision:* Reviewer checks support ties to GL within 1k and open items <90 days.\n\n**Test script**\n- Population: all recs Q1–Q3 (est. 240)\n- Sample: 25 (random, per firm sampling guide for quarterly control)\n- Attributes: (a) preparer ≠ reviewer, (b) evidence attached, (c) review before WD10, (d) open items aged & actioned\n\n**Deficiency scenario:** reviewer = preparer on 2 samples → segregation failure; remediate with system-enforced reviewer field + retrain.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -1686,7 +1984,7 @@
       "est_time": "3 hours",
       "output_kind": "spec",
       "sample_output": "**Case ID:** PO line item (EBELN+EBELP) — invoice-level cases fragment multi-PO invoices; header-level hides line splits.\n\n**Activities**\n| Activity | Source | Timestamp |\n|---|---|---|\n| PO created | EKKO | AEDAT + creation time from CDHDR |\n| Goods receipt | MSEG (BWART 101) | CPUDT/CPUTM |\n| Invoice posted | RBKP | CPUDT |\n| Payment cleared | BSAK | AUGDT ⚠ date only — day precision |\n\n**Traps:** AUGDT has no time (order same-day events explicitly); batch user 'RFC_BATCH' masks real actor — join CDHDR.\n\n**First analyses:** maverick buying rate; touchless invoice %; approval bottleneck by plant; payment-term leakage; rework loops (PO changes after GR).",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -1820,7 +2118,7 @@
       "est_time": "2 hours",
       "output_kind": "analysis",
       "sample_output": "**Hits: 9 candidates, est. recovery 61k**\n\n1. **HIGH (23,400):** V1004 'INV-8812' paid 03-14 and V2381 'inv 8812' paid 03-28 — same IBAN, vendor-master duplicate. → recovery letter drafted.\n2. **HIGH (18,000):** ref '2026-044' paid as 9,000 × 2 (04-02) then full 18,000 (04-30) after vendor re-sent statement.\n3. *Excluded:* 12 × 4,150 monthly to V3300 — matches lease contract cadence.\n\n**Preventive controls:** normalise invoice refs on entry (strip separators); block same-IBAN different-vendor-ID; statement-vs-ledger match before re-payment.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -1906,7 +2204,7 @@
       "est_time": "3 hours",
       "output_kind": "analysis",
       "sample_output": "**Leakage found: 214k over 6 months (1.8% of billed revenue)**\n\n| Cause | Amount | Cases |\n|---|---|---|\n| CPI indexation not applied (Jan uplift 3.2%) | 96k | 14 customers |\n| Volume tier not stepped up | 62k | 4 |\n| Expired discount still active | 41k | 7 |\n| Minimum commitment shortfall unbilled | 15k | 2 |\n\n**Top recovery:** Contoso — contract §4.2 allows retro-billing 12m of missed indexation (38k, low relationship risk — clause is standard).\n**Automate:** monthly price-vs-rate-card diff; indexation flag every January.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -1952,7 +2250,7 @@
       "est_time": "Half a day",
       "output_kind": "code",
       "sample_output": "```python\nCONFIG = {\n  'iterations': 10_000,\n  'drivers': {\n    'rev_growth':  {'dist': 'triangular', 'low': -0.02, 'base': 0.06, 'high': 0.11},\n    'gross_margin':{'dist': 'normal',     'mu': 0.415, 'sigma': 0.012},\n    'eursek':      {'dist': 'lognormal',  'base': 11.4, 'vol': 0.06},\n  },\n  'correlations': [('eursek', 'rev_growth', -0.45)],\n}\n```\n**Output:** P10 38.2m · P50 44.6m · P90 50.1m · P(miss 42m target) = 31%\n**Tornado:** rev_growth explains 52% of variance; eursek 27%.\n**Buy-down:** hedging 70% of EURSEK exposure lifts P10 by 1.9m; indexing top-3 customer contracts to CPI lifts P10 by 1.1m.",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Complex cross-functional modeling and strategic trade-offs",
       "related_tools": [
         "claude-code",
@@ -2151,7 +2449,7 @@
       "est_time": "2-3 days",
       "output_kind": "spec",
       "sample_output": "## Invoice Coding Agent Architecture\n\n**Input Layer**\n- OCR extraction from PDF/email invoices\n- Structured data from SAP/ERP via API\n\n**Decision Engine**\n- Rule-based coding for high-confidence items (80% of volume)\n- ML-based classification for ambiguous items\n- Confidence threshold: 95% for auto-approval\n\n**Output Actions**\n- Auto-post to ERP with coding\n- Route exceptions (confidence < 95%) to shared inbox\n- Generate daily decision log\n\n**Key Metrics**\n- Touchless rate: 85% (target: 90%)\n- Average processing time: 2 min (down from 15 min)\n- Exception rate: 12% (human review required)",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -2262,7 +2560,7 @@
       "est_time": "4-8 weeks",
       "output_kind": "plan",
       "sample_output": "## Data-First Strategy Framework\n\n**Phase 1: Audit (Weeks 1-4)**\n- Inventory: 47 data sources identified across 12 systems\n- Quality score: 62/100 (target: 85+)\n- Top issues: Duplicate customer records (23%), missing cost centers (18%), stale prices (12%)\n\n**Phase 2: Model (Weeks 5-8)**\n- Unified chart of accounts across all entities\n- Single source of truth for customer, product, vendor master data\n- Automated data validation rules at ingestion\n\n**Phase 3: Enable (Weeks 9-16)**\n- Self-service reporting with governed datasets\n- ML-ready data pipelines for forecasting models\n- Real-time KPI dashboards for business partners",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -2379,7 +2677,7 @@
       "est_time": "45 min",
       "output_kind": "spec",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Long-context, structured financial reasoning and reliable formula construction across linked schedules.",
       "confidence": "high",
       "region": "global",
@@ -2429,7 +2727,7 @@
       "est_time": "20 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Strong at concise, accurate business narrative from tabular financial data.",
       "confidence": "high",
       "region": "global",
@@ -2483,7 +2781,7 @@
       "est_time": "40 min",
       "output_kind": "table",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Handles multi-week interdependent cash mechanics and scenario logic without losing the running balance.",
       "confidence": "high",
       "region": "global",
@@ -2533,7 +2831,7 @@
       "est_time": "40 min",
       "output_kind": "spec",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Precise rule design and edge-case reasoning for matching/survivorship logic.",
       "confidence": "high",
       "region": "global",
@@ -2586,7 +2884,7 @@
       "est_time": "20 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Reliable, well-structured procedural writing that stays clear for non-expert readers.",
       "confidence": "high",
       "region": "global",
@@ -2634,7 +2932,7 @@
       "est_time": "30 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Rigorous step-by-step reconciliation logic and accounting consistency checks.",
       "confidence": "high",
       "region": "global",
@@ -2684,7 +2982,7 @@
       "est_time": "30 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Systematic coverage of data quality dimensions with practical detection patterns.",
       "confidence": "high",
       "region": "global",
@@ -2737,7 +3035,7 @@
       "est_time": "30 min",
       "output_kind": "spec",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Strong at decomposing workflows into roles, handoffs, and accountability without losing structure.",
       "confidence": "high",
       "region": "global",
@@ -2790,7 +3088,7 @@
       "est_time": "35 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Produces structured, organization-appropriate policy language with clear ownership models.",
       "confidence": "high",
       "region": "global",
@@ -2840,7 +3138,7 @@
       "est_time": "35 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Opus 4.8",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Careful risk-and-control reasoning with attention to segregation of duties and audit evidence.",
       "confidence": "high",
       "region": "global",
@@ -2881,8 +3179,8 @@
       "est_time": "15 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -2937,8 +3235,8 @@
       "est_time": "20 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -3041,7 +3339,7 @@
       "est_time": "Half-day",
       "output_kind": "analysis",
       "sample_output": "**Issues Log — Acme Co Acquisition**\n\n| # | Area | Finding | Severity | Action |\n|---|------|---------|----------|--------|\n| 1 | Revenue | 3 customers = 61% revenue; largest contract expires Oct 2026 unrenewed | Critical | Obtain renewal LOI or price into model |\n| 2 | Working Capital | DSO increased 18→29 days YoY; AR aging not provided | Significant | Request aging schedule |\n| 3 | Debt | €4.2M lease liability not on face of balance sheet (IFRS 16 non-compliant) | Significant | Restate for normalised net debt |\n| 4 | Tax | €900K deferred tax asset assumes profitability — not supported by 3-year plan | Minor | Sensitise |\n\n**Normalised EBITDA bridge:** Reported €8.1M → +€0.4M owner salary → −€1.1M one-off contract → **Adjusted €7.4M (8.1× at €60M bid)**",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -3183,7 +3481,7 @@
       "est_time": "2-4 hours per contract",
       "output_kind": "analysis",
       "sample_output": "**Contract: Acme SaaS + Implementation + Training Bundle — $480K**\n\n**Performance obligations identified (3):**\n1. SaaS subscription — $320K SSP — recognised ratably over 24 months\n2. Implementation services — $130K SSP — POC method (estimated 65% complete at period end → $84.5K recognised)\n3. Training — $30K SSP — on delivery (2 days in Feb)\n\n**Variable consideration:** SLA penalty clause (max $24K) → fully constrained; not included in transaction price\n\n**Complexity: Medium** — Implementation % completion estimate requires documented methodology\n\n**Journal entry (period end):** DR Contract asset $84.5K / CR Revenue $84.5K",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -3353,7 +3651,7 @@
       "est_time": "Half-day",
       "output_kind": "analysis",
       "sample_output": "**Net Exposure — EUR (largest):** +$18.4M receivable over 6 months\n**Hedge target (80%):** $14.7M\n\n**Instrument comparison:**\n| Instrument | Cost | Protection | Upside |\n|------------|------|-----------|--------|\n| Forward | Zero (locked rate) | Full | None |\n| EUR Put option | $147K premium | Full below strike | Retained |\n| Zero-cost collar | Zero | Below floor | Capped |\n**Recommendation:** Zero-cost collar (floor 1.04, cap 1.12) — board risk appetite met at zero cost\n\n**P&L Sensitivity (EUR, hedged)**\n| FX Move | Unhedged P&L | Hedged P&L |\n|---------|--------------|-----------|\n| −15% | −$2.8M | −$0.3M |\n| −10% | −$1.8M | −$0.2M |\n| +10% | +$1.8M | +$1.3M |",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -3455,7 +3753,7 @@
       "est_time": "Half-day",
       "output_kind": "table",
       "sample_output": "**Portfolio Dashboard — May 2026**\n| Company | Entry EV | Current EV | MOIC | IRR | Flag |\n|---------|----------|------------|------|-----|------|\n| Acme SaaS | 6.2× | 9.1× | 2.4× | 31% | 🟢 |\n| Beta Infra | 8.0× | 7.4× | 1.1× | 4% | 🔴 3rd miss |\n| Gamma Health | 10.5× | 14.2× | 1.8× | 22% | 🟢 |\n\n**Top risk:** Beta Infra — EBITDA 3 consecutive misses; recommend operational review and management reset before Q3.\n\n**Top value-creation:** Acme SaaS — NRR at 118%; bolt-on of TechCo would lift EV by est. €22M at current multiple.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -3567,7 +3865,7 @@
       "est_time": "Half-day per transaction",
       "output_kind": "templates",
       "sample_output": "**Method assessment:** TNMM is appropriate for a limited-risk distributor; CUP would require internal comparables you don't have.\n\n**Functional Analysis (excerpt):**\n'Entity B (UK distribution subsidiary) performs limited distribution functions: it takes title to goods, manages local warehousing, and bears routine market risk. Entity A (US parent) owns the IP, bears product liability, and sets pricing policy. Under the OECD functional analysis, Entity B is characterised as a limited-risk distributor and TNMM is the most appropriate method.'\n\n**Top 3 audit risks:**\n1. Management fee quantum — no time-recording supports the 3% allocation\n2. IP royalty rate — last benchmarked 2019; HMRC likely to challenge currency\n3. Intercompany loan rate — Libor-based; must be updated to SONIA",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -3848,8 +4146,8 @@
       "est_time": "5 min",
       "output_kind": "code",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -3891,8 +4189,8 @@
       "est_time": "10 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -3940,7 +4238,7 @@
       "est_time": "5 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -3986,8 +4284,8 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4031,8 +4329,8 @@
       "est_time": "5 min",
       "output_kind": "code",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4079,8 +4377,8 @@
       "est_time": "10 min",
       "output_kind": "code",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4127,8 +4425,8 @@
       "est_time": "15 min",
       "output_kind": "code",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4172,8 +4470,8 @@
       "est_time": "20 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4217,7 +4515,7 @@
       "est_time": "10 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4268,8 +4566,8 @@
       "est_time": "15 min",
       "output_kind": "code",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4313,7 +4611,7 @@
       "est_time": "2 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4358,8 +4656,8 @@
       "est_time": "20 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4409,8 +4707,8 @@
       "est_time": "15 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4463,7 +4761,7 @@
       "est_time": "10 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4514,8 +4812,8 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "confidence": "high",
       "last_verified": "2026-05-30",
       "related_tools": [
@@ -4568,7 +4866,7 @@
       "est_time": "15 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4619,7 +4917,7 @@
       "est_time": "10 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4667,7 +4965,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4730,7 +5028,7 @@
       "est_time": "10 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4790,7 +5088,7 @@
       "est_time": "10 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4838,7 +5136,7 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4889,7 +5187,7 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -4949,7 +5247,7 @@
       "est_time": "20 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep BI workflow design and data pipeline reasoning",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5000,7 +5298,7 @@
       "est_time": "20 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep BI workflow design and data pipeline reasoning",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5057,7 +5355,7 @@
       "est_time": "20 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep BI workflow design and data pipeline reasoning",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5111,7 +5409,7 @@
       "est_time": "10 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5165,7 +5463,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5222,7 +5520,7 @@
       "est_time": "15 min",
       "output_kind": "analysis",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5276,7 +5574,7 @@
       "est_time": "10 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5339,7 +5637,7 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "confidence": "high",
       "last_verified": "2026-05-30",
@@ -5436,7 +5734,7 @@
       "est_time": "1 hour",
       "output_kind": "analysis",
       "sample_output": "**Second-Order Effects Analysis: AI-Generated Monthly Reports**\n\n**1. Review bottleneck**\nAt 10× volume (100 reports/month), 1 senior analyst is at capacity. At 100×, sign-off becomes a rubber stamp — unread.\n→ Mitigation: Triage by materiality; auto-approve reports below a $50K variance threshold.\n\n**2. QA scaling**\nTests grow quadratically — 10× more reports × 10× more edge cases = 100× test cases needed.\n→ Mitigation: Parameterised test suites against a golden dataset; not manual review.\n\n**3. Jevons Paradox**\nAt $0.001/report (vs. $50 analyst-hour), departments request 20× more ad-hoc analyses. Monthly AI cost: $500 → $10,000.\n→ Mitigation: Per-department budget caps, not per-request.\n\n**4. API surface**\nAgents discover the ERP read endpoint and query production data for draft reports at 3am without audit trail.\n→ Mitigation: Read-only agent service accounts with rate limiting and full audit logging.\n\n**5. Agentic conflicts**\nFX-adjusted and non-adjusted versions of the same report generated simultaneously; executive receives both, neither labelled canonical.\n→ Mitigation: Single-output rule per report type; version locking before distribution.\n\n**6. Intellectual control**\nAt 500 auto-generated reports/month, no human has read them all. Systematic prompt bias goes undetected for quarters.\n→ Mitigation: Monthly red-team sample — 5 random reports read in full by a senior analyst.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep literature synthesis with citation precision",
       "related_tools": [
         "perplexity",
@@ -5483,12 +5781,12 @@
       ],
       "est_time": "10 min",
       "output_kind": "analysis",
-      "sample_output": "**Análise de Fluxo Pix — Restaurante MEI**\n\n**Projeção mensal:**\n- Dias úteis (22 dias × 45 transações × R$35): R$ 34.650\n- Fins de semana (8 dias × 80 transações × R$45): R$ 28.800\n- **Total estimado: R$ 63.450/mês**\n\n**Limites relevantes (Banco Central 2026):**\n- Pix noturno (20h–6h): R$ 1.000 por transação para pessoa física; empresas MEI podem solicitar aumento\n- Limite diário padrão: definido pelo banco — revise no aplicativo\n\n**Riscos de caixa:**\n- Semanas com feriados emendados reduzem volume ~30%\n- Chargeback via Pix (MED) pode bloquear saldo em D+1\n\n**Recomendações:**\n1. Habilite chave Pix CNPJ separada da chave pessoal para controle fiscal\n2. Configure alerta de recebimento no app e registre no DRE semanal\n3. Mantenha reserva de 2 semanas de custo fixo para períodos de baixo movimento\n\n**Segurança:**\n- [ ] Nunca compartilhe QR Code estático em redes sociais\n- [ ] Use QR Code dinâmico para valores acima de R$ 200\n- [ ] Ative autenticação de dois fatores no banco",
+      "sample_output": "**Análise de Fluxo Pix — Restaurante MEI**\n\n**Projeção mensal:**\n- Dias úteis (22 dias × 45 transações × R$35): R$ 34.650\n- Fins de semana (8 dias × 80 transações × R$45): R$ 28.800\n- **Total estimado: R$ 63.450/mês**\n\n**Limites relevantes (regras do Banco Central; confira no app do seu banco):**\n- Pix noturno (20h–6h): R$ 1.000 por transação para pessoa física; empresas MEI podem solicitar aumento\n- Limite diário padrão: definido pelo banco — revise no aplicativo\n\n**Riscos de caixa:**\n- Semanas com feriados emendados reduzem volume ~30%\n- Chargeback via Pix (MED) pode bloquear saldo em D+1\n\n**Recomendações:**\n1. Habilite chave Pix CNPJ separada da chave pessoal para controle fiscal\n2. Configure alerta de recebimento no app e registre no DRE semanal\n3. Mantenha reserva de 2 semanas de custo fixo para períodos de baixo movimento\n\n**Segurança:**\n- [ ] Nunca compartilhe QR Code estático em redes sociais\n- [ ] Use QR Code dinâmico para valores acima de R$ 200\n- [ ] Ative autenticação de dois fatores no banco",
       "best_llm": "GPT-5.5 Instant",
       "llm_reason": "Strong at spreadsheets and structured financial data",
-      "confidence": "high",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt",
@@ -5534,12 +5832,12 @@
       ],
       "est_time": "15 min",
       "output_kind": "plan",
-      "sample_output": "**Guia MEI — Designer Gráfico Freelancer, SP**\n\n**Elegibilidade:**\n✅ Pode ser MEI — atividade permitida, faturamento dentro do limite de R$ 81.000/ano (R$ 6.750/mês)\n⚠️ Se tiver sócio em outra empresa, verifique restrição de participação societária\n\n**CNAE recomendado:** 7410-2/02 — Design de interiores / 7410-2/03 — Design gráfico e de produto\n\n**Passo a passo (Portal do Empreendedor):**\n1. Acesse gov.br/mei com CPF e senha\n2. Clique em 'Formalize-se' → preencha dados pessoais\n3. Escolha o CNAE → confirme endereço comercial\n4. Receba CNPJ em menos de 5 minutos\n\n**Obrigações mensais:**\n- DAS: R$ 75,90/mês (INSS + ISS, valor 2026)\n- DASN: declaração anual (prazo: 31 de maio)\n\n**3 erros comuns:**\n1. Não emitir nota fiscal — obrigatória para pessoas jurídicas\n2. Ultrapassar o limite anual sem trocar para ME\n3. Esquecer de atualizar dados no CCMEI após mudança de endereço",
+      "sample_output": "**Guia MEI — Designer Gráfico Freelancer, SP**\n\n**Elegibilidade:**\n✅ Pode ser MEI — atividade permitida, faturamento dentro do limite anual do MEI (R$ 81.000 na última verificação; confira o valor vigente no Portal do Empreendedor)\n⚠️ Se tiver sócio em outra empresa, verifique restrição de participação societária\n\n**CNAE recomendado:** 7410-2/02 — Design de interiores / 7410-2/03 — Design gráfico e de produto\n\n**Passo a passo (Portal do Empreendedor):**\n1. Acesse gov.br/mei com CPF e senha\n2. Clique em 'Formalize-se' → preencha dados pessoais\n3. Escolha o CNAE → confirme endereço comercial\n4. Receba CNPJ em menos de 5 minutos\n\n**Obrigações mensais:**\n- DAS: 5% do salário mínimo do ano (INSS) + R$ 5 de ISS para serviços — confira o valor exato do ano no Portal do Empreendedor\n- DASN: declaração anual (prazo: 31 de maio)\n\n**3 erros comuns:**\n1. Não emitir nota fiscal — obrigatória para pessoas jurídicas\n2. Ultrapassar o limite anual sem trocar para ME\n3. Esquecer de atualizar dados no CCMEI após mudança de endereço",
       "best_llm": "GPT-5.5 Instant",
       "llm_reason": "Strong at spreadsheets and structured financial data",
-      "confidence": "high",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt",
@@ -5691,7 +5989,7 @@
       "est_time": "10 min",
       "output_kind": "templates",
       "sample_output": "**Templates WhatsApp Business — Clínica de Estética Bella Vista**\n\n**1. Boas-vindas:**\nOlá, {{nome}}! 😊 Seja bem-vindo(a) à Bella Vista. Sou a Mari, sua consultora. Como posso ajudar você hoje?\n\n**2. Fora do horário:**\nOi! Recebemos sua mensagem. Nossa equipe atende de seg. a sáb., 9h–19h. Retornaremos em breve! 🌸\n\n**3. Confirmação de agendamento:**\n✅ Agendamento confirmado!\n📅 {{data}} às {{horário}}\n💆 Serviço: {{procedimento}}\n📍 Rua das Flores, 123 — Pinheiros\nAté lá! 😍\n\n**4. Follow-up pós-atendimento:**\nOlá, {{nome}}! Como foi seu procedimento de {{serviço}} conosco? Seu feedback é muito importante! ⭐⭐⭐⭐⭐\n\n**5. Cobrança amigável:**\nOi {{nome}}, tudo bem? 🙏 Passando para lembrar do pagamento referente a {{serviço}} no valor de R$ {{valor}}. Qualquer dúvida, estou aqui!",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "confidence": "high",
       "region": "brazil",
@@ -5742,8 +6040,8 @@
       "est_time": "20 min",
       "output_kind": "analysis",
       "sample_output": "**Diagnóstico LGPD — Clínica Médica ME, São Paulo**\n\n**⚠️ Dados sensíveis detectados:** Dados de saúde (categoria especial) exigem consentimento específico e medidas de segurança reforçadas.\n\n**Bases legais aplicáveis:**\n- Prestação do serviço médico: Execução de contrato\n- Dados de saúde: Proteção da saúde (Art. 11, II, f)\n- Marketing por WhatsApp: Consentimento (requer opt-in explícito)\n\n**Checklist Crítico (faça agora):**\n- [ ] Publicar Política de Privacidade no site com link visível\n- [ ] Nomear DPO (Encarregado) — pode ser o próprio sócio em PMEs\n- [ ] Mapear todos os dados coletados e onde são armazenados\n- [ ] Criar formulário de consentimento para coleta de dados de saúde\n\n**Plano 90 dias:**\nSemanas 1-2: Mapeamento de dados\nSemanas 3-4: Política de Privacidade + consentimento\nMês 2: Treinamento da equipe\nMês 3: Auditoria e ajustes\n\n**Multas ANPD:** Até 2% do faturamento, limitado a R$ 50M por infração",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "confidence": "high",
       "region": "brazil",
       "last_verified": "2026-05-24",
@@ -5795,12 +6093,12 @@
       ],
       "est_time": "10 min",
       "output_kind": "templates",
-      "sample_output": "**Guia NFS-e — Designer Gráfico MEI, São Paulo**\n\n**Código LC 116:** 17.06 — Propaganda e publicidade\n\n**ISS em São Paulo (2026):** 2% sobre o valor do serviço\nValor do ISS nesta nota: R$ 100 × 2% = R$ 2,00\n\n**Campos obrigatórios:**\n- Discriminação do serviço: 'Criação de identidade visual para marca XYZ, conforme briefing acordado'\n- Código do serviço: 17.06\n- Alíquota: 2%\n- Valor líquido: R$ 5.000\n\n**Retenção:** MEI não tem ISS retido — o imposto está incluído no DAS fixo mensal.\n\n**Erros comuns:**\n- Descrição genérica ('serviços prestados') → use descrição técnica\n- CNPJ do tomador com dígito errado → sistema rejeita automaticamente\n\n**Portal NFS-e SP:** nfse.prefeitura.sp.gov.br\n**Prazo de emissão:** No ato da prestação ou até o último dia útil do mês",
+      "sample_output": "**Guia NFS-e — Designer Gráfico MEI, São Paulo**\n\n**Código LC 116:** 17.06 — Propaganda e publicidade\n\n**ISS em São Paulo:** de 2% a 5%, conforme o código do serviço — neste exemplo, 2% (confira a alíquota do seu serviço na prefeitura)\nValor do ISS nesta nota: R$ 100 × 2% = R$ 2,00\n\n**Campos obrigatórios:**\n- Discriminação do serviço: 'Criação de identidade visual para marca XYZ, conforme briefing acordado'\n- Código do serviço: 17.06\n- Alíquota: 2% (exemplo)\n- Valor líquido: R$ 5.000\n\n**Retenção:** MEI não tem ISS retido — o imposto está incluído no DAS fixo mensal.\n\n**Erros comuns:**\n- Descrição genérica ('serviços prestados') → use descrição técnica\n- CNPJ do tomador com dígito errado → sistema rejeita automaticamente\n\n**Portal NFS-e SP:** nfse.prefeitura.sp.gov.br\n**Prazo de emissão:** No ato da prestação ou até o último dia útil do mês",
       "best_llm": "GPT-5.5 Instant",
       "llm_reason": "Strong at spreadsheets and structured financial data",
-      "confidence": "high",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt",
@@ -5847,8 +6145,8 @@
       "est_time": "15 min",
       "output_kind": "analysis",
       "sample_output": "**Análise CLT — Demissão sem justa causa após 3 anos, SP**\n\n**Seus direitos:**\n- Aviso prévio: 33 dias (30 dias + 3 dias por ano trabalhado)\n- FGTS: saldo + multa de 40%\n- Seguro-desemprego: 3 a 5 parcelas conforme histórico\n- Férias proporcionais + 1/3 constitucional\n- 13º salário proporcional\n\n**Artigos aplicáveis:** CLT Art. 477, 487, 496; FGTS Lei 8.036/90, Art. 18\n\n**O empregador não pode:**\n- Descontar o aviso prévio se ele for dispensado pelo empregador\n- Reter a CTPS por mais de 48h\n- Condicionar pagamento de verbas à assinatura de qualquer documento\n\n**Prazo:** 2 anos para reclamar após demissão (prescrição trabalhista)\n\n**Passos imediatos:**\n1. Exija homologação na DRT ou pelo sindicato\n2. Guarde contracheques, cartão de ponto e e-mails\n3. Confira os valores na calculadora da Receita Federal",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "confidence": "high",
       "region": "brazil",
       "last_verified": "2026-05-24",
@@ -5955,7 +6253,7 @@
       "est_time": "2 horas",
       "output_kind": "deck",
       "sample_output": "**Pitch Deck — FinTech de Crédito para PMEs**\n\n**Slide 1 — Abertura:**\n'Liberacred: crédito justo para os 17 milhões de MEIs e PMEs invisíveis para os grandes bancos'\n\n**Slide 2 — Problema:**\n- 65% dos MEIs recusados por bancos tradicionais\n- Taxa média de crédito PME: 4,2% ao mês (vs. 0,8% para grandes empresas)\n- 40% do PIB gerado por PMEs — mas <15% do crédito bancário vai para elas\n→ Perguntas dos VCs: 'Qual o LTV do cliente que você atinge?' / 'Como você mede o tamanho real do problema vs. os dados do BCB?'\n\n**Slide 7 — Unit Economics:**\n- CAC: R$ 180 (performance digital)\n- LTV médio: R$ 2.400 (18 meses × ticket médio)\n- LTV/CAC: 13×\n- Payback: 4,2 meses\n→ Perguntas: 'Como evolui o CAC com escala?' / 'Qual o churn por safra de crédito?'\n\n**Perguntas extras que investidores brasileiros fazem:**\n- 'Qual o risco regulatório com o Banco Central?'\n- 'Por que você não vai ser esmagado pela conta PJ do Nubank?'\n- 'Como você consegue funding para os empréstimos além do equity?'",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "confidence": "high",
       "region": "brazil",
@@ -5996,7 +6294,7 @@
       "est_time": "2 min",
       "output_kind": "plan",
       "sample_output": "**Action Items — Product Sync May 24**\n\n- [ ] **Ana** — Share updated roadmap deck by Friday\n- [ ] **Carlos** — Fix login bug before Thursday release\n- [ ] **Team** — Review Q3 OKRs before next Monday's all-hands\n- [ ] **Marketing** — Draft launch copy for Feature X by EOW\n\n**Open questions:**\n- Who owns the dashboard redesign?\n- What's the budget approval timeline for the new tool?",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6041,7 +6339,7 @@
       "est_time": "3 min",
       "output_kind": "templates",
       "sample_output": "**Original:** hey mark just wanted to check in on the proposal thing, can you send it over when you get a chance? thanks\n\n**Rewritten (friendly-professional):**\n\nHi Mark,\n\nI wanted to follow up on the proposal — could you send it over when you have a moment? Happy to discuss any questions.\n\nThanks,\n[Your name]",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6085,7 +6383,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "**Topic:** Why most team OKRs fail\n\n**1. Contrarian:**\nOKRs don't fail because teams set bad goals. They fail because the entire ritual is designed to look productive rather than be productive.\n\n**2. Statistic:**\nOnly 16% of knowledge workers say their OKRs helped them prioritize their daily work, according to a 2025 Lattice survey. The other 84% are writing them for their managers.\n\n**3. Story:**\nLast quarter, Sofia's team hit every single OKR. They also shipped nothing their customers cared about. Here's what that taught them about goal-setting.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6123,7 +6421,7 @@
       "est_time": "1 min",
       "output_kind": "analysis",
       "sample_output": "**TLDR:** Google's 2026 earnings beat expectations as Gemini API revenue grew 3× year-on-year.\n\n**Key points:**\n- Gemini API now generates $4.2B annualised revenue, up from $1.4B in 2025\n- Cloud division operating margin expanded to 32%, up 5pp\n- Search ad revenue declined 3% as AI overviews reduce click-through rates\n\n**Open question:** How much of the Gemini API growth is internal (Google products) vs. external developer usage?",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6161,7 +6459,7 @@
       "est_time": "3 min",
       "output_kind": "table",
       "sample_output": "**Task Prioritization — Impact/Effort Matrix**\n\n| Quadrant | Tasks |\n|---|---|\n| ⚡ Quick Wins | Reply to the Acme contract email, update README, cancel unused subscription |\n| 📅 Strategic | Rebuild onboarding flow, write Q3 strategy doc |\n| 💤 Fill-ins | Organize Notion archive, clean up Slack channels |\n| ✂️ Drop | Rewrite legacy Python script nobody uses |\n\n**Do first today:** Reply to Acme contract email (15 min, high stakes, low effort)",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6201,7 +6499,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "**Feedback received:** 'Your presentation was a bit all over the place. It was hard to follow your argument.'\n\n**What they likely meant:** The structure wasn't clear enough for the audience to track the logic from slide to slide.\n\n**The valid point:** The narrative thread was probably missing — each slide made sense individually but the through-line was unclear.\n\n**Draft response:**\nThanks for the honest feedback — I appreciate it. I think you're right that the structure could have been clearer. I'll work on building a stronger narrative thread next time, probably by leading with the conclusion and working backwards. Happy to talk through what would have helped.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6241,7 +6539,7 @@
       "est_time": "3 min",
       "output_kind": "templates",
       "sample_output": "**Original:** Worked on improving the customer onboarding process\n\n**Rewritten options:**\n\n1. Redesigned customer onboarding flow, reducing time-to-first-value from 14 days to 4 days and increasing 30-day activation by 22%\n2. Led cross-functional onboarding project that cut support tickets in first 30 days by approximately 35% (based on pre/post comparison)\n3. Rebuilt onboarding documentation and in-app guidance for 2,000+ new customers per month\n\n**If you lack metrics:**\n- Ask your manager or check your team's dashboards\n- Use relative language: 'reduced by ~X%' or 'eliminated'\n- Describe scale: 'serving 10,000 users' or 'across 5 product lines'",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6287,7 +6585,7 @@
       "est_time": "2 min",
       "output_kind": "templates",
       "sample_output": "**Icebreakers — Engineering Team Kickoff (10 min, thought-provoking)**\n\nQuick (5-second answers):\n1. Coffee or tea?\n2. Dark mode or light mode?\n3. What tab do you always have open?\n\nProfessional:\n4. What's one tool or practice you discovered this year that actually stuck?\n5. What's one thing you're hoping to learn in this project?\n6. What's something you're still bad at that you want to improve?\n\nDeeper:\n7. What's one assumption about software development you used to believe that you've changed your mind on?",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6332,7 +6630,7 @@
       "est_time": "3 min",
       "output_kind": "analysis",
       "sample_output": "**Error:** `TypeError: Cannot read properties of undefined (reading 'map')` (React, line 47)\n\n**What it means:** You're calling `.map()` on a variable that is `undefined` — JavaScript can't loop over something that doesn't exist yet.\n\n**Most likely cause:** Your data is fetched asynchronously and `items` is `undefined` on the first render before the API call returns.\n\n**Fastest fix:**\n```jsx\nconst items = data?.items ?? []; // default to empty array\n```\nOr add a loading check:\n```jsx\nif (!items) return <Spinner />;\n```\n\n**If that doesn't fix it:** `console.log(data)` right before line 47 — you'll see exactly what shape it has.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6370,7 +6668,7 @@
       "est_time": "2 min",
       "output_kind": "analysis",
       "sample_output": "**Clause:** 'The licensor reserves the right to modify, suspend, or terminate the service, or any portion thereof, at any time without notice, and shall not be liable for any resulting loss or damage.'\n\n**What it means:** The company can change, pause, or shut down the service whenever they want, and they don't have to tell you first.\n\n**What it requires of you:** Nothing — this is one-sided. It only restricts what you can claim against them.\n\n**Potential catch:** If you're relying on this service for your business, you have no contractual protection if they disappear or change the product significantly. Check if there's an SLA or enterprise agreement available that provides uptime guarantees.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6413,7 +6711,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "**Email:** Product update email — new AI feature for enterprise customers\n\n1. **Curiosity gap:** The one Claude integration most enterprise teams haven't tried yet\n2. **Benefit-first:** Cut your report review time by 60% — here's the feature that does it\n3. **Urgency:** Early access closes Friday — your team's spot is reserved\n4. **Conversational:** Quick question about your Q3 reporting workflow\n5. **Question:** What if your team spent 3 hours less on reports every week?",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6458,7 +6756,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "**Role:** Senior Product Manager at Linear\n\n**Option 1 (Achievement):** At my last company, I took a product from 3,000 to 50,000 monthly active users in 18 months by narrowing the value proposition and cutting three features. I want to bring that same bias for focus to Linear's developer tooling roadmap.\n\n**Option 2 (Mission):** Linear's bet that software teams deserve tools as fast as their thinking is one I've believed in since I watched engineers close Linear tabs to open Jira. The speed-first philosophy is something I want to contribute to, not just use.\n\n**Option 3 (Bold claim):** I'm the kind of PM who has an opinion about your changelog page, your pricing page, and why your 'New Issue' keyboard shortcut isn't as fast as it could be. I'd like to bring that level of product obsession to your team.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6504,7 +6802,7 @@
       "est_time": "5 min",
       "output_kind": "templates",
       "sample_output": "**Situation:** New job offer — $110K offered, targeting $125K\n\n**Opening anchor:**\n'I'm really excited about this role and I'd love to make it work. Based on my research on market rates for this role in this city and my seven years of experience in this domain, I was expecting a number closer to $125,000. Is there flexibility to get there?'\n\n**If they say 'best we can do':**\n'I appreciate the transparency. Are there other levers we could explore — additional equity, a signing bonus, or an earlier review cycle — that might bridge the gap?'\n\n**If they ask current salary:**\n'I'd prefer to focus on what the role requires and what I'd bring to it — I'm targeting $125K based on market data and the scope of this position.'\n\n**Closing (if accepting):**\n'I appreciate you working through this with me. I'm happy to accept at $125K and I'm looking forward to contributing from day one.'",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6547,7 +6845,7 @@
       "est_time": "5 min",
       "output_kind": "plan",
       "sample_output": "**Habits:** Exercise 20 min, read 10 pages, no phone after 9pm\n\n**Daily check-in (Notion, 90 seconds):**\n```\nDate: __\nExercise:  ☐ Done  ☐ Skip — reason: __\nReading:   ☐ Done  ☐ Skip — reason: __\nNo phone:  ☐ Done  ☐ Partial  ☐ Failed\nOne word for today: __\n```\n\n**Weekly review question (Sunday):** 'Which habit had the most skips this week, and was it a circumstance or a decision?'\n\n**Why people quit:** They track too many things. Start with your 3, add nothing for 30 days.\n\n**30-day milestone:** Aim for 20/30 days completed on each habit (67%) — not perfection. At day 30, ask: which habit costs the most friction to start? That's the one to improve.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6585,7 +6883,7 @@
       "est_time": "2 min",
       "output_kind": "analysis",
       "sample_output": "**TL;DR:** The new expense policy requires digital receipts and manager approval for all purchases over $50, effective June 1.\n\n**What's changing**\nStarting June 1, all expense claims must include a digital receipt. Paper receipts will no longer be accepted in the reimbursement portal.\n\n**Approval requirements**\n- Under $50: self-approve in Expensify\n- $50–$500: manager approval required\n- Over $500: finance + VP sign-off\n\n**How to submit**\n- Upload receipts within 7 days of the expense\n- Use the Expensify mobile app for same-day capture\n- Tag each expense with your cost centre code",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -6631,7 +6929,7 @@
       "est_time": "45 min",
       "output_kind": "spec",
       "sample_output": "**Brand Voice Guide — Volta (B2B SaaS for energy teams)**\n\n**Voice Pillars:**\n1. **Precise** — We say exactly what we mean. No vague claims, no jargon for its own sake.\n2. **Grounded** — We speak like a smart colleague, not a pitch deck. Real examples over abstractions.\n3. **Understated confident** — We don't sell hard. We show, let the numbers speak, and trust our audience to get it.\n\n**Tone Spectrum:**\n- Product UI: Direct, minimal (verb + object — 'Add meter', not 'Start adding your meter now')\n- Blog: Conversational with data — short paragraphs, specific numbers\n- Error messages: Honest + helpful ('Your file format isn't supported. Try CSV or XLSX.')\n\n**Do say:** specific, measurable, because, exactly, trade-off\n**Don't say:** revolutionary, seamless, world-class, leverage, synergize",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -6678,7 +6976,7 @@
       "est_time": "20 min",
       "output_kind": "templates",
       "sample_output": "**Sequence: AI analytics platform → Head of Data at mid-market SaaS**\n\n**Email 1 (Day 1) — Subject: Your dashboards vs. your decisions**\nHi [Name], most BI dashboards tell you what happened. They rarely tell you what to do next.\nWe help data teams at SaaS companies surface actionable signals — not just charts.\nWorth 20 minutes to show you how [similar company] cut their reporting cycle by 40%?\n[Calendly link]\n\n**Email 2 (Day 4) — Subject: How [Company X] reduced firefighting by half**\n[Name], quick follow-up. [Company X]'s data team was spending 60% of their time on ad hoc requests.\nAfter six weeks with us, that dropped to 30%.\nSame team, same tools — just smarter prioritization. Happy to show you the setup.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -6728,7 +7026,7 @@
       "est_time": "20 min",
       "output_kind": "templates",
       "sample_output": "**Email to users — AI scheduling assistant launch**\n\nSubject: You asked for fewer calendar conflicts. Here's your answer.\n\nStarting today, your calendar syncs automatically.\n\nEvery time you mark a meeting as 'important', your assistant learns your patterns and protects the time around it — so deep work blocks stop getting eaten by ad hoc requests.\n\nIn beta, 1,200 users recovered an average of 6 hours per week.\n\n**What's new:**\n✓ Smart buffer time — 15-minute recovery blocks auto-added after back-to-backs\n✓ Focus mode detection — your status updates automatically\n✓ Calendar health score — see your week before it happens\n\n[Turn it on in Settings → Calendar Sync]",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -6775,7 +7073,7 @@
       "est_time": "15 min",
       "output_kind": "templates",
       "sample_output": "Most AI product launches are just feature dumps with a press release.\n\nI've reviewed 40+ AI product launches in the past year as part of a VC due diligence process. The ones that converted were almost never the most technically impressive.\n\nThey had three things in common:\n\nThey led with a before/after story — not a capability list. They named a specific pain and then showed evidence it was gone.\n\nThey had a number that was easy to remember. Not '47.3% improvement'. Just 'half the time.'\n\nThey made the first action stupidly easy. Not 'sign up', not 'book a demo'. 'Paste your first document.'\n\nThe launches that flopped had one thing in common: they explained what the product does. The successful ones explained what your life is like after you use it.\n\nWhat's the most effective AI product announcement you've seen recently — and why did it work?",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Best-in-class writing with deep contextual nuance",
       "related_tools": [
         "claude",
@@ -6818,7 +7116,7 @@
       "est_time": "20 min",
       "output_kind": "spec",
       "sample_output": "**Original:** 'The system uses a horizontally scalable microservices architecture with Redis caching and a PostgreSQL read replica for query optimization, achieving p99 latency of <200ms.'\n\n**Rewritten for CFO:**\nThe platform is built to handle 10× more users without any additional investment in infrastructure. Think of it like a restaurant that can seat 10 people or 100 — same kitchen, same quality, just more tables.\n\nWhen the system gets busy, it serves information from a fast local copy instead of doing all the work from scratch — the same way a barista keeps common orders ready at the counter.\n\nNinety-nine percent of requests complete in under 200 milliseconds (less than the blink of an eye).\n\n**What this means for you:** No performance-related surprises as we scale to new markets, and no need for a platform infrastructure upgrade in the next 18 months.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -6868,7 +7166,7 @@
       "est_time": "30 min",
       "output_kind": "plan",
       "sample_output": "**Guest:** Lena Richter, ex-Google PM, founder of Compass AI\n**Topic:** Why most AI product teams are measuring the wrong things\n\n**Title options:**\n1. 'The Metric That's Killing Your AI Product'\n2. 'What Google Taught Me About Measuring AI'\n3. 'Stop Tracking Accuracy — With Lena Richter'\n\n**Outline (60 min):**\n0:00 — Intro + guest background (5 min)\n5:00 — The problem: how AI teams track success today (10 min)\n15:00 — The Compass framework: what to measure instead (15 min)\n30:00 — Real examples: what improved when teams changed metrics (10 min)\n40:00 — Audience pushback + Lena's responses (10 min)\n50:00 — One thing listeners can do this week (5 min)\n55:00 — Closing + where to find Lena (5 min)",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -6918,7 +7216,7 @@
       "est_time": "20 min",
       "output_kind": "templates",
       "sample_output": "FOR IMMEDIATE RELEASE\n\n**Volta Energy Raises $40M Series B to Scale AI-Powered Grid Management Across Latin America**\n\n*Funding will accelerate deployment in Brazil and Colombia as demand for smart grid infrastructure surges*\n\nSÃO PAULO, May 24, 2026 — Volta Energy, the AI platform helping utilities reduce grid losses by up to 35%, today announced a $40 million Series B led by Redpoint eventures, with participation from IFC and Valor Capital Group.\n\nThe funding arrives as Brazil's National Electric Energy Agency (ANEEL) mandates smart metering for all utilities serving over 100,000 customers by 2028.\n\n'Every percentage point of grid loss recovered goes directly back to lower consumer bills,' said Maria Souza, Volta's CEO. 'This funding lets us scale what we've proven in São Paulo across the entire country.'\n\n###\n\n**About Volta Energy:** [Company boilerplate]\n**Media Contact:** [Name, email, phone]",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -6967,7 +7265,7 @@
       "est_time": "30 min",
       "output_kind": "spec",
       "sample_output": "**How Meridian Health Reduced Patient No-Shows by 43%**\n\n**The Challenge**\nMeridian Health's network of 12 clinics was losing $2.1 million annually to appointment no-shows. Their reminder system — a single SMS sent 24 hours before — wasn't working for patients with complex schedules or language barriers.\n\n**The Solution**\nMeridian deployed an AI reminder system that sent personalized multi-channel reminders in the patient's preferred language, timed based on historical show-up patterns per patient segment.\n\n**The Results**\nWithin 90 days, no-show rates dropped from 22% to 12.5% — a 43% reduction. Recovered appointment slots generated $890,000 in incremental revenue in the first quarter alone. Staff hours spent on manual reminder calls dropped by 70%.\n\n'We tried everything — calls, SMS, even postcards,' said Operations Director Priya Nair. 'The difference was personalization at scale. Patients actually showed up because the reminder felt like it was meant for them.'\n\n| Metric | Result |\n|---|---|\n| No-show reduction | 43% |\n| Incremental Q1 revenue | $890K |\n| Staff time saved | 70% |",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -7017,7 +7315,7 @@
       "est_time": "1 hour",
       "output_kind": "deck",
       "sample_output": "**Slide 3: The Problem**\n\n**Say:** 'Your team is making pricing decisions every day. Some of those decisions recover margin. A lot of them leave money on the table — and you probably don't know which ones. That's not a people problem. It's a visibility problem.'\n\n**Don't read:** The bullet points on screen — let them read those while you talk.\n\n**Engagement question:** 'Before I go on — how does your team currently know when a discount was worth giving?'\n\n---\n**Slide 5: Objection Pre-emption**\n\n**Say:** 'I know what you're thinking — we already have Salesforce data for this. Here's the difference: Salesforce tells you what happened. We tell you what the discount did to LTV 6 months later, and whether giving it was worth it. That's a different question.'",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Best-in-class writing with deep contextual nuance",
       "related_tools": [
         "claude",
@@ -7067,7 +7365,7 @@
       "est_time": "20 min",
       "output_kind": "templates",
       "sample_output": "**Subject: We let you down last Tuesday — here's what happened and what we changed**\n\nOn May 20th, our platform was down for 4 hours and 17 minutes. During that window, you couldn't access your data or run reports.\n\nThat's unacceptable. We know some of you had client meetings. Some of you had board reports due.\n\n**What caused it:** A database migration we ran at 2am UTC hit an edge case we hadn't tested. Our rollback took longer than it should have because our runbook for this scenario was out of date.\n\n**What we've fixed:**\n- Updated rollback runbook and tested it twice\n- Added monitoring for the edge case that triggered the failure\n- Moving all infrastructure changes to a 72-hour review window\n\n**What we're giving you:** 15 days of credit added to your account automatically.\n\nIf you were directly affected and want to talk through what happened, reply and I'll call you.\n\n— [Name], CEO",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Best-in-class writing with deep contextual nuance",
       "related_tools": [
         "claude",
@@ -7113,7 +7411,7 @@
       "est_time": "5 min",
       "output_kind": "plan",
       "sample_output": "**Guia SUS — Cardiologista, São Paulo, rotina**\n\n**Passo a passo:**\n1. Vá à sua UBS de referência com RG, CPF e Cartão SUS\n2. Solicite encaminhamento ao cardiologista\n3. O médico da UBS emite guia de referência\n4. Regulação CROSS agenda a consulta no especialista\n5. Você recebe SMS/WhatsApp com data e local\n\n**Documentos:**\n- RG ou CNH\n- CPF\n- Cartão Nacional de Saúde (ou solicite na UBS)\n- Comprovante de residência (últimos 3 meses)\n\n**Direitos à prioridade:**\n- Idosos +60 anos: atendimento preferencial\n- Gestantes: fila prioritária para pré-natal\n- Pessoas com deficiência: prioritário em todas as filas\n\n**Tempo médio SP:** 45–90 dias para cardiologia\n\n**Alternativas gratuitas:** Faculdades de medicina (USP, UNIFESP) atendem gratuitamente e têm filas menores",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "confidence": "high",
       "region": "brazil",
@@ -7138,7 +7436,7 @@
         "brasil",
         "direitos"
       ],
-      "prompt": "Você é um especialista em direito do consumidor e regulação de planos de saúde no Brasil (ANS).\n\nMinha situação:\n- Procedimento/tratamento negado: [descreva o que foi negado]\n- Meu plano: [operadora e tipo do plano — individual, coletivo empresarial, etc.]\n- Motivo alegado pelo plano: [o que disseram na negativa]\n- Médico solicitou? [sim/não — e qual especialidade]\n\nMe ajude com:\n1. **Fundamento legal** — a negativa é legal? (ROL ANS 2026, RN 465/2021)\n2. **Protocolo de recurso interno** ao plano — prazo e como fazer\n3. **Reclamação na ANS** — passo a passo pelo app/site disque.ans.gov.br\n4. **Ação no Procon ou Juizado Especial** — quando e como escalar\n5. **Modelo de carta de contestação** para enviar ao plano\n\nResponda em português.",
+      "prompt": "Você é um especialista em direito do consumidor e regulação de planos de saúde no Brasil (ANS).\n\nMinha situação:\n- Procedimento/tratamento negado: [descreva o que foi negado]\n- Meu plano: [operadora e tipo do plano — individual, coletivo empresarial, etc.]\n- Motivo alegado pelo plano: [o que disseram na negativa]\n- Médico solicitou? [sim/não — e qual especialidade]\n\nMe ajude com:\n1. **Fundamento legal** — a negativa é legal? (Rol de Procedimentos da ANS em vigor, RN 465/2021 e atualizações, Lei 14.454/2022)\n2. **Protocolo de recurso interno** ao plano — prazo e como fazer\n3. **Reclamação na ANS** — passo a passo pelo app/site disque.ans.gov.br\n4. **Ação no Procon ou Juizado Especial** — quando e como escalar\n5. **Modelo de carta de contestação** para enviar ao plano\n\nResponda em português.",
       "dateAdded": "2026-05-24",
       "outcome": "Um guia completo para contestar negativa de plano de saúde, com fundamentos legais, recurso e modelo de carta.",
       "inputs": [
@@ -7161,12 +7459,12 @@
       ],
       "est_time": "15 min",
       "output_kind": "templates",
-      "sample_output": "**Análise: Negativa de Ressonância Magnética de Joelho**\n\n**Fundamento legal:**\nRessonância magnética consta no ROL ANS 2026 como procedimento coberto. Negativa sem justificativa clínica válida viola a RN 465/2021, Art. 4º.\n\n**Passo 1 — Recurso interno (prazo: imediato):**\nSolicite revisão por médico diferente do plano. Envie laudos médicos, relatório do especialista e exames anteriores. O plano tem 24h para procedimentos urgentes e 10 dias úteis para eletivos.\n\n**Passo 2 — ANS (se negado pelo plano):**\n1. Acesse www.ans.gov.br ou app ANS\n2. Abra NIP (Notificação de Intermediação Preliminar)\n3. O plano tem 5 dias úteis para responder\n\n**Modelo de carta:**\n'Pela presente, contesto a negativa referente ao procedimento [RM de joelho], solicitado pelo Dr. [nome], CRM [número], em [data]. Tal procedimento consta no ROL de Procedimentos da ANS (Resolução Normativa 465/2021), sendo obrigatória a cobertura pelo plano de saúde...'",
-      "best_llm": "Claude Haiku 4.5",
+      "sample_output": "**Análise: Negativa de Ressonância Magnética de Joelho**\n\n**Fundamento legal:**\nRessonância magnética consta no Rol de Procedimentos da ANS como procedimento coberto (confira a versão atual no site da ANS). Negativa sem justificativa clínica válida viola a RN 465/2021, Art. 4º.\n\n**Passo 1 — Recurso interno (prazo: imediato):**\nSolicite revisão por médico diferente do plano. Envie laudos médicos, relatório do especialista e exames anteriores. O plano tem 24h para procedimentos urgentes e 10 dias úteis para eletivos.\n\n**Passo 2 — ANS (se negado pelo plano):**\n1. Acesse www.ans.gov.br ou app ANS\n2. Abra NIP (Notificação de Intermediação Preliminar)\n3. O plano tem 5 dias úteis para responder\n\n**Modelo de carta:**\n'Pela presente, contesto a negativa referente ao procedimento [RM de joelho], solicitado pelo Dr. [nome], CRM [número], em [data]. Tal procedimento consta no ROL de Procedimentos da ANS (Resolução Normativa 465/2021), sendo obrigatória a cobertura pelo plano de saúde...'",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast and cost-effective for everyday productivity",
-      "confidence": "high",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -7208,8 +7506,8 @@
       "est_time": "10 min",
       "output_kind": "analysis",
       "sample_output": "**⚠️ Aviso: análise educacional — consulte sempre seu médico**\n\n**Medicamentos analisados:** Losartana 50mg, Metformina 850mg, Atorvastatina 20mg, AAS 100mg\n\n**Interações a conhecer:**\n- AAS + Losartana: o ácido acetilsalicílico em doses altas pode reduzir levemente o efeito anti-hipertensivo. Em 100mg (baixa dose), o risco é mínimo.\n- Atorvastatina: evitar suco de toranja (grapefruit) — pode aumentar a concentração do medicamento no sangue.\n\n**Horários recomendados:**\n- Losartana: de manhã\n- Metformina: com as refeições para reduzir desconforto gástrico\n- Atorvastatina: à noite (fígado sintetiza colesterol preferencialmente à noite)\n- AAS: com café da manhã\n\n**Perguntas para o médico:**\n1. 'Preciso monitorar algum exame específico por causa dessa combinação?'\n2. 'Posso tomar anti-inflamatórios como ibuprofeno com esses medicamentos?'",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "confidence": "medium",
       "region": "brazil",
       "last_verified": "2026-05-24",
@@ -7257,7 +7555,7 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "**Plano de Manejo — Diabetes Tipo 2**\n\n**Monitoramento diário:**\n- Glicemia de jejum: em casa, todo dia antes do café\n- Anotar no caderno ou app: valor, horário e o que comeu na noite anterior\n- Pressão arterial: 3× por semana (manhã, em repouso)\n\n**Alertas — vá ao médico ou UPA imediatamente se:**\n- Glicemia > 300 mg/dL com sintomas (visão turva, muita sede, confusão)\n- Ferida no pé que não cicatriza em 3 dias\n- Tontura ou sudorese intensa sem motivo\n\n**Apps gratuitos (2026):**\n- MySugr (diabetes)\n- Minha Pressão (hipertensão)\n- Lembrar Remédio (alarmes)\n\n**Alimentação acessível:**\n- Feijão + arroz integral: carboidrato de baixo índice glicêmico\n- Ovo: proteína barata para saciar e estabilizar glicemia\n- Folhas verdes: espinafre, couve, acelga — fibra que desacelera absorção",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "confidence": "medium",
       "region": "brazil",
@@ -7306,7 +7604,7 @@
       "est_time": "3 min",
       "output_kind": "analysis",
       "sample_output": "**⚠️ Em emergência real, ligue 192 (SAMU) antes de consultar qualquer app**\n\n**Sintomas:** Dor no peito + falta de ar, 58 anos, hipertensa\n\n**Nível de urgência: ALTO — vá ao Pronto-Socorro agora**\nNão espere UBS. Dor no peito em hipertensa pode ser infarto ou embolia.\n\n**O que falar ao médico:**\n- 'Dor iniciou há X minutos/horas'\n- 'Intensidade de 1-10: [número]'\n- 'Irradia para braço, mandíbula ou costas?'\n- 'Última medicação tomada: [nome e horário]'\n\n**Não faça:**\n- Não tome AAS por conta própria sem orientação\n- Não dirija sozinha — peça carona ou chame SAMU\n\n**Documentos:**\n- Cartão SUS ou carteirinha do plano\n- Lista de medicamentos ou caixinha dos remédios\n\n**Chame SAMU se:** perda de consciência, confusão, lábios roxos, dor 8+/10",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "confidence": "medium",
       "region": "brazil",
@@ -7358,7 +7656,7 @@
       "est_time": "15 min",
       "output_kind": "plan",
       "sample_output": "**Plano ENEM — 4 meses, 15h/semana, meta 750**\n\n**Cronograma semanal:**\n- 2ª/4ª: Matemática (3h) — álgebra e geometria são 40% das questões\n- 3ª/5ª: Ciências Humanas (3h) — maior peso em questões interdisciplinares\n- 6ª: Redação (1h30) — um texto completo por semana\n- Sábado: Simulado + revisão de erros (4h)\n- Domingo: Ciências da Natureza (3h)\n\n**Prioridades por área:**\n- Mat: funções, geometria, probabilidade (40% das questões)\n- CH: Brasil República, geopolítica contemporânea\n- CN: ecologia, genética, tabela periódica\n\n**Recursos gratuitos:**\n- Redação: Redação Online (corrige com IA)\n- Matemática: Ferretto Matemática (YouTube)\n- Geral: Estratégia ENEM (gratuito online)\n\n**Meta mensal:** Gabaritar 1 simulado do INEP por mês",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "confidence": "high",
       "region": "brazil",
@@ -7407,7 +7705,7 @@
       "est_time": "15 min",
       "output_kind": "spec",
       "sample_output": "**Tema: Desafios para a saúde mental na era digital — ENEM**\n\n**Análise:** A banca quer reflexão crítica sobre o impacto das redes sociais e conectividade permanente na saúde mental, com proposta que envolva Estado, família e escola.\n\n**Tese 1:** A exposição excessiva às redes sociais agrava a ansiedade e o isolamento, exigindo políticas de educação digital e acolhimento nas escolas.\n\n**Estrutura:**\n- Parágrafo 1 (intro): contextualização + tese\n- Parágrafo 2: argumento 1 + evidência\n- Parágrafo 3: argumento 2 + contraexemplo refutado\n- Parágrafo 4: proposta de intervenção\n\n**Proposta ENEM (5 elementos):**\nO Ministério da Educação (agente) deve implementar disciplinas de saúde digital (ação) nas escolas públicas (meio), promovendo autocuidado e uso consciente das redes (finalidade), sob pena de suspensão de repasses ao MEC (efeito).",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "confidence": "high",
       "region": "brazil",
@@ -7460,8 +7758,8 @@
       "est_time": "30 min",
       "output_kind": "spec",
       "sample_output": "**TCC — Administração, Gestão de Pessoas, Graduação**\n\n**Problema de pesquisa (opção 1):**\n'De que modo a implementação do trabalho remoto impacta o engajamento e a produtividade de colaboradores em empresas de médio porte do setor de serviços no Brasil?'\n\n**Objetivo geral:** Analisar o impacto do teletrabalho no engajamento de colaboradores em empresas de serviços de médio porte no Brasil pós-pandemia.\n\n**Objetivos específicos:**\n1. Mapear os modelos de trabalho remoto adotados pelas empresas estudadas\n2. Identificar fatores que influenciam o engajamento no trabalho remoto\n3. Propor diretrizes para gestores de RH otimizarem políticas de teletrabalho\n\n**Metodologia:** Mista — survey quantitativo (escala Likert) + entrevistas semiestruturadas qualitativas\n\n**Cronograma (4 meses):**\n- Mês 1: Revisão bibliográfica\n- Mês 2: Coleta de dados\n- Mês 3: Análise e escrita dos capítulos\n- Mês 4: Revisão, formatação ABNT e entrega",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "confidence": "high",
       "region": "brazil",
       "last_verified": "2026-05-24",
@@ -7507,7 +7805,7 @@
       "est_time": "5 min",
       "output_kind": "plan",
       "sample_output": "**Tema: Frações — 5º ano**\n\n**Explicação simples:**\nFração é uma parte de algo inteiro. O número de baixo (denominador) diz em quantas partes você cortou. O número de cima (numerador) diz quantas partes você pegou.\n\n**Analogia — pizza:**\n'Imagine uma pizza cortada em 8 pedaços. Se você comer 3 pedaços, comeu 3/8 da pizza. O 8 embaixo = quantos pedaços no total. O 3 em cima = quantos você comeu.'\n\n**Atividade prática:**\nPegue uma barra de chocolate e corte em 6 partes iguais. Pergunte: 'Se você comer 2 partes, que fração da barra você comeu?' (resposta: 2/6 ou 1/3)\n\n**Erros comuns:**\n- Somar numerador e denominador juntos (2/3 + 1/3 = 3/6 — errado!)\n- Esquecer de simplificar (2/6 = 1/3)\n\n**Teste:** Peça: 'Me mostra 3/4 de um copo de água.'",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "confidence": "high",
       "region": "brazil",
@@ -7556,12 +7854,12 @@
       ],
       "est_time": "20 min",
       "output_kind": "analysis",
-      "sample_output": "**Objetivo: Medicina — São Paulo, 2027**\n\n**Opções públicas:**\n- USP: nota de corte SISU ~800/1000 | gratuita | ~220 vagas\n- UNIFESP: nota ~780 | gratuita | ~100 vagas\n- FMUSP (concurso próprio): vestibular separado do ENEM\n\n**Privadas com ProUni:**\n- Einstein (FMABC): R$8.000–12.000/mês | ProUni bolsa parcial (renda até 3SM)\n- Anhembi Morumbi: R$6.500/mês | FIES disponível\n\n**ProUni — você se enquadra?**\nRenda bruta familiar ≤ 1,5 salário mínimo per capita → bolsa integral\nRenda ≤ 3 SM per capita → bolsa parcial 50%\n\n**Cronograma 2026/2027:**\n- Ago 2026: Inscrição ENEM\n- Nov 2026: Provas ENEM\n- Jan 2027: SISU + ProUni\n- Jan-Mar 2027: Vestibulares das federais\n\n**Cursinhos SP (orçamento médio):**\n- Poliedro, Objetivo, Anglo (R$1.200-2.500/mês)\n- Gratuitos: cursinho pré-vestibular comunitário da USP (seleção por renda)",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "sample_output": "**Objetivo: Medicina — São Paulo, 2027**\n\n**Opções públicas:**\n- USP: nota de corte SISU ~800/1000 | gratuita | ~220 vagas\n- UNIFESP: nota ~780 | gratuita | ~100 vagas\n- FMUSP (concurso próprio): vestibular separado do ENEM\n\n**Privadas com ProUni:**\n- Einstein (FMABC): R$8.000–12.000/mês | ProUni bolsa parcial (renda até 3SM)\n- Anhembi Morumbi: R$6.500/mês | FIES disponível\n\n**ProUni — você se enquadra?**\nRenda bruta familiar ≤ 1,5 salário mínimo per capita → bolsa integral\nRenda ≤ 3 SM per capita → bolsa parcial 50%\n\n**Cronograma 2026/2027:**\n- Maio–junho de 2027: inscrição no ENEM (datas exatas no edital do Inep)\n- Nov 2026: Provas ENEM\n- Jan 2027: SISU + ProUni\n- Jan-Mar 2027: Vestibulares das federais\n\n**Cursinhos SP (orçamento médio):**\n- Poliedro, Objetivo, Anglo (R$1.200-2.500/mês)\n- Gratuitos: cursinho pré-vestibular comunitário da USP (seleção por renda)",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt",
@@ -7606,12 +7904,12 @@
       ],
       "est_time": "20 min",
       "output_kind": "analysis",
-      "sample_output": "**Análise — Contrato Residencial, 30 meses, São Paulo**\n\n**Cláusulas potencialmente abusivas:**\n- Proibição de animais domésticos: só é válida se houver justificativa; decisões recentes do STJ protegem o direito à posse de animais\n- Multa por rescisão de 3 aluguéis após 12 meses: abusiva — a lei limita à proporcionalidade do prazo cumprido\n\n**Sobre o reajuste:**\n- IGPM em 2024 chegou a 7,6%, IPCA foi 4,9%\n- Tente negociar IPCA — mais previsível e favorável ao inquilino\n- Contrato deve especificar claramente o índice\n\n**Caução máximo:** 3 aluguéis (Lei 8.245/91, Art. 38) — se pedirem mais, é ilegal\n\n**3 pontos para negociar:**\n1. Índice de reajuste: IGPM → IPCA\n2. Prazo de carência para reforma antes da mudança\n3. Quem paga IPTU proporcional se sair antes do fim do ano",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
-      "confidence": "high",
+      "sample_output": "**Análise — Contrato Residencial, 30 meses, São Paulo**\n\n**Cláusulas potencialmente abusivas:**\n- Proibição de animais domésticos: só é válida se houver justificativa; decisões recentes do STJ protegem o direito à posse de animais\n- Multa por rescisão de 3 aluguéis após 12 meses: abusiva — a lei limita à proporcionalidade do prazo cumprido\n\n**Sobre o reajuste:**\n- Compare o IGP-M (FGV) e o IPCA (IBGE) acumulados nos últimos 12 meses: historicamente o IGP-M oscila mais\n- Tente negociar IPCA — mais previsível e favorável ao inquilino\n- Contrato deve especificar claramente o índice\n\n**Caução máximo:** 3 aluguéis (Lei 8.245/91, Art. 38) — se pedirem mais, é ilegal\n\n**3 pontos para negociar:**\n1. Índice de reajuste: IGPM → IPCA\n2. Prazo de carência para reforma antes da mudança\n3. Quem paga IPTU proporcional se sair antes do fim do ano",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -7655,12 +7953,12 @@
       ],
       "est_time": "15 min",
       "output_kind": "plan",
-      "sample_output": "**Divórcio Amigável — Comunhão Parcial, sem filhos menores**\n\n**Via extrajudicial (cartório) — seu caso se enquadra:**\nSem filhos menores + ambos de acordo = pode fazer em cartório sem precisar de juiz.\n\n**Documentos:**\n- RG e CPF de ambos\n- Certidão de casamento original\n- Escritura ou matrícula dos bens a partilhar\n- Comprovante de residência de cada um\n- Certidão de nascimento dos filhos (se houver filhos maiores que precisam ser mencionados)\n\n**Divisão de bens (Comunhão Parcial):**\n- Divide-se o que foi adquirido DURANTE o casamento\n- O que cada um tinha antes fica com quem já era dono\n- Dívidas contraídas juntos também são divididas\n\n**Custo médio SP 2026:**\n- Cartório: R$1.200–2.500 (tabela TCESP)\n- Advogado (obrigatório mesmo no extrajudicial): R$1.500–4.000\n\n**Prazo:** 15–45 dias (extrajudicial)",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
-      "confidence": "high",
+      "sample_output": "**Divórcio Amigável — Comunhão Parcial, sem filhos menores**\n\n**Via extrajudicial (cartório) — seu caso se enquadra:**\nSem filhos menores + ambos de acordo = pode fazer em cartório sem precisar de juiz.\n\n**Documentos:**\n- RG e CPF de ambos\n- Certidão de casamento original\n- Escritura ou matrícula dos bens a partilhar\n- Comprovante de residência de cada um\n- Certidão de nascimento dos filhos (se houver filhos maiores que precisam ser mencionados)\n\n**Divisão de bens (Comunhão Parcial):**\n- Divide-se o que foi adquirido DURANTE o casamento\n- O que cada um tinha antes fica com quem já era dono\n- Dívidas contraídas juntos também são divididas\n\n**Custo estimado em SP (varia por estado e por caso):**\n- Cartório: R$1.200–2.500 (tabela de emolumentos do estado)\n- Advogado (obrigatório mesmo no extrajudicial): R$1.500–4.000\n\n**Prazo:** 15–45 dias (extrajudicial)",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -7708,7 +8006,7 @@
       "est_time": "10 min",
       "output_kind": "templates",
       "sample_output": "**Análise — Cobrança indevida em fatura de celular, São Paulo**\n\n**Seus direitos (CDC):**\n- Art. 42: cobranças indevidas devem ser devolvidas em dobro\n- Art. 6º: direito à informação clara e correção imediata de erros\n\n**Prazo para reclamar:** 5 anos a partir da cobrança (Art. 27 CDC)\n\n**Passo a passo consumidor.gov.br:**\n1. Acesse consumidor.gov.br\n2. Busque a empresa pelo CNPJ ou nome\n3. Descreva o problema em até 2.000 caracteres\n4. Anexe prints, nota fiscal ou boleto\n5. A empresa tem 10 dias úteis para responder\n\n**Modelo de reclamação:**\n'Em [data], recebi cobrança de R$[valor] referente a [serviço] que não contratei / já cancelei em [data]. Entrei em contato pelo telefone [número] em [data] e recebi protocolo [número]. Até a presente data, não houve solução. Solicito devolução em dobro conforme Art. 42 do CDC.'\n\n**Escalar para:** ANATEL se for operadora de telefonia (anatel.gov.br)",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "confidence": "high",
       "region": "brazil",
@@ -7756,12 +8054,12 @@
       ],
       "est_time": "10 min",
       "output_kind": "templates",
-      "sample_output": "**PROCURAÇÃO PARTICULAR**\n\nPelo presente instrumento particular de procuração,\n\nEu, **[SEU NOME COMPLETO]**, brasileiro(a), [estado civil], [profissão], portador(a) do RG nº [número], inscrito(a) no CPF sob o nº [CPF], residente e domiciliado(a) na [endereço completo], nomeio e constituo como meu(minha) bastante procurador(a),\n\n**[NOME DO OUTORGADO]**, brasileiro(a), portador(a) do CPF nº [CPF], residente em [endereço],\n\na quem confiro poderes para: **[descreva exatamente o que a pessoa pode fazer]**.\n\nA presente procuração terá validade até [data] / por prazo indeterminado.\n\n[Cidade], [data].\n\n____________________________\n[SEU NOME] — Outorgante\n\n**Reconhecimento de firma:**\nPara bancos, cartórios e DETRAN: sim, necessário. Para uso pessoal simples: geralmente não. Custo: ~R$15-30 em cartório.\n\n**Para revogar:** Basta escrever um 'instrumento de revogação' e notificar o outorgado.",
-      "best_llm": "Claude Haiku 4.5",
+      "sample_output": "**PROCURAÇÃO PARTICULAR**\n\nPelo presente instrumento particular de procuração,\n\nEu, **[SEU NOME COMPLETO]**, brasileiro(a), [estado civil], [profissão], portador(a) do RG nº [número], inscrito(a) no CPF sob o nº [CPF], residente e domiciliado(a) na [endereço completo], nomeio e constituo como meu(minha) bastante procurador(a),\n\n**[NOME DO OUTORGADO]**, brasileiro(a), portador(a) do CPF nº [CPF], residente em [endereço],\n\na quem confiro poderes para: **[descreva exatamente o que a pessoa pode fazer]**.\n\nA presente procuração terá validade até [data] / por prazo indeterminado.\n\n[Cidade], [data].\n\n____________________________\n[SEU NOME] — Outorgante\n\n**Reconhecimento de firma:**\nPara bancos, cartórios e DETRAN: sim, necessário. Para uso pessoal simples: geralmente não. Custo: alguns reais a algumas dezenas de reais por firma reconhecida, conforme a tabela do estado.\n\n**Para revogar:** Basta escrever um 'instrumento de revogação' e notificar o outorgado.",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
-      "confidence": "high",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -7782,7 +8080,7 @@
         "justiça",
         "direitos"
       ],
-      "prompt": "Você é um especialista em acesso à justiça no Brasil, com foco nos Juizados Especiais Cíveis (Lei 9.099/95).\n\nMeu caso:\n- Problema: [descreva o conflito]\n- Valor envolvido: [R$ valor]\n- Réu (quem você vai acionar): [empresa / pessoa física / condomínio]\n- Já tentou resolver sem processo? [sim/não]\n- Estado: [seu estado]\n\nMe ajude com:\n1. **Meu caso cabe no Juizado Especial?** (limite de 40 salários mínimos, 2026 = até R$56.000)\n2. **Preciso de advogado?** (causas até 20 SM não precisam)\n3. **Como dar entrada** — presencialmente ou online (e-JEC)\n4. **O que levar** na audiência de conciliação\n5. **Prazo para sentença** — quanto tempo demora?\n6. **Como elaborar a petição inicial** de forma simples\n\nResponda em português.",
+      "prompt": "Você é um especialista em acesso à justiça no Brasil, com foco nos Juizados Especiais Cíveis (Lei 9.099/95).\n\nMeu caso:\n- Problema: [descreva o conflito]\n- Valor envolvido: [R$ valor]\n- Réu (quem você vai acionar): [empresa / pessoa física / condomínio]\n- Já tentou resolver sem processo? [sim/não]\n- Estado: [seu estado]\n\nMe ajude com:\n1. **Meu caso cabe no Juizado Especial?** (limite de 40 salários mínimos — use o salário mínimo vigente)\n2. **Preciso de advogado?** (causas até 20 SM não precisam)\n3. **Como dar entrada** — presencialmente ou online (e-JEC)\n4. **O que levar** na audiência de conciliação\n5. **Prazo para sentença** — quanto tempo demora?\n6. **Como elaborar a petição inicial** de forma simples\n\nResponda em português.",
       "dateAdded": "2026-05-24",
       "outcome": "Um guia prático para entrar com ação no Juizado Especial sem advogado, com modelo de petição e lista de documentos.",
       "inputs": [
@@ -7808,12 +8106,12 @@
       ],
       "est_time": "20 min",
       "output_kind": "plan",
-      "sample_output": "**Análise — Cobrança indevida de seguro em financiamento, R$1.800**\n\n**Seu caso cabe?** Sim — R$1.800 está muito abaixo do limite de R$56.000 (40 SM em 2026)\n\n**Precisa de advogado?** Não — abaixo de R$14.000 (20 SM) você pode se representar\n\n**Como dar entrada:**\n1. Acesse o portal do TJSP (ou do seu estado)\n2. Busque 'e-JEC' ou 'Peticionamento Eletrônico'\n3. Preencha formulário: seu nome, CPF, o que aconteceu, o que você quer\n4. Anexe documentos: contrato, extratos, print de e-mails, protocolo de reclamações\n\n**Modelo de petição simples:**\n'O requerente [nome], CPF [número], vem propor ação de repetição de indébito em dobro contra [banco], CNPJ [número], pelos seguintes fatos: Em [data], foram cobrados R$1.800 referentes a seguro não contratado (cláusula abusiva — Art. 42 CDC). O requerente solicita devolução em dobro = R$3.600 + danos morais no valor de R$2.000.'\n\n**Prazo médio:** 3-6 meses até sentença (varia por estado)",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
-      "confidence": "high",
+      "sample_output": "**Análise — Cobrança indevida de seguro em financiamento, R$1.800**\n\n**Seu caso cabe?** Sim — R$1.800 está muito abaixo do limite de 40 salários mínimos\n\n**Precisa de advogado?** Não — em causas de até 20 salários mínimos você pode se representar\n\n**Como dar entrada:**\n1. Acesse o portal do TJSP (ou do seu estado)\n2. Busque 'e-JEC' ou 'Peticionamento Eletrônico'\n3. Preencha formulário: seu nome, CPF, o que aconteceu, o que você quer\n4. Anexe documentos: contrato, extratos, print de e-mails, protocolo de reclamações\n\n**Modelo de petição simples:**\n'O requerente [nome], CPF [número], vem propor ação de repetição de indébito em dobro contra [banco], CNPJ [número], pelos seguintes fatos: Em [data], foram cobrados R$1.800 referentes a seguro não contratado (cláusula abusiva — Art. 42 CDC). O requerente solicita devolução em dobro = R$3.600 + danos morais no valor de R$2.000.'\n\n**Prazo médio:** 3-6 meses até sentença (varia por estado)",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
+      "confidence": "medium",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-16",
       "related_tools": [
         "claude",
         "chatgpt"
@@ -7917,7 +8215,7 @@
       "est_time": "20 min",
       "output_kind": "code",
       "sample_output": "**Production measure:**\n```dax\nRevenue YoY % =\nVAR _Curr = [Total Revenue]\nVAR _Prev = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Date'[Date]))\nRETURN\n    DIVIDE(_Curr - _Prev, _Prev, BLANK())\n```\n\n**Function explanations:**\n- `CALCULATE` — re-evaluates a measure under a modified filter context\n- `SAMEPERIODLASTYEAR` — shifts the date filter back exactly 12 months\n- `DIVIDE` — safe division that returns BLANK() instead of an error when the denominator is zero\n\n**Edge cases:**\n- Returns BLANK() for periods with no prior-year data — visuals handle this cleanly\n- Requires a marked date table; if not marked, replace with `DATEADD('Date'[Date], -1, YEAR)`\n- Slicer selections (e.g. Region) are automatically respected via filter context\n\n**Simplified version:**\n```dax\nRevenue YoY % Simple =\nDIVIDE(\n    [Total Revenue] - CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Date'[Date])),\n    CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Date'[Date]))\n)\n```",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -7969,7 +8267,7 @@
       "est_time": "45 min",
       "output_kind": "visual",
       "sample_output": "**Page layout blueprint:**\n```\n┌──────────────────────────────────────────────────┐\n│ KPI Row: [Revenue] [vs Target %] [YoY %] [Open Pipeline] │\n├──────────────────────────────────────────────────┤\n│ Main (60% width): Line — Monthly Revenue vs Target by Region │\n│ Right (40% width): Bar — Top 10 Accounts by Revenue  │\n├──────────────────────────────────────────────────┤\n│ Bottom: Matrix — Region × Product (heat map colour scale)  │\n└──────────────────────────────────────────────────┘\nSlicer: Region (top-right, horizontal pill style)\n```\n\n**DAX — Revenue vs Target %:**\n```dax\nRevenue vs Target % =\nVAR _A = [Total Revenue]\nVAR _T = SUM('Targets'[Revenue Target])\nRETURN DIVIDE(_A - _T, _T)\n```\n\n**Copilot prompt:**\n\"Create a sales performance page with a KPI row (Total Revenue, Revenue vs Target %, YoY Growth, Open Pipeline), a line chart of Monthly Revenue vs Target by Region, a Top 10 Accounts bar chart, and a Region × Product matrix. Add a Region slicer.\"\n\n**Design tip for Sales Director:** Lead with the traffic-light KPI row — executives scan top-left first. Use conditional formatting (red/green) on the matrix so underperforming cells are instantly visible without reading numbers.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -8021,7 +8319,7 @@
       "est_time": "1.5 hours",
       "output_kind": "spec",
       "sample_output": "**Field descriptions (sample):**\n- `Net Revenue`: Total sales after discounts and returns, in USD. Excludes intercompany and contra-revenue items.\n- `Gross Margin %`: Gross profit divided by Net Revenue. Use this — not Revenue — to compare profitability across segments.\n- `Close Date`: Date a deal was marked Won in Salesforce. Use for period reporting; distinct from Invoice Date.\n- `ARR`: Annual Recurring Revenue. Annualised value of active subscriptions; excludes one-time fees.\n\n**AI Instructions text:**\n> \"This model covers B2B Sales performance for the Americas region. 'Revenue' always means Net Revenue after returns. For 'targets', use the [Quota] table, not [Forecast]. Our fiscal year starts February 1 — when asked about 'this year' or 'YTD', use fiscal year. Default to current fiscal period unless the user specifies otherwise. 'Churn' refers to the [Churned ARR] measure.\"\n\n**Synonyms:**\n- Net Revenue → Sales, Bookings, Income, Top Line\n- Gross Margin % → Margin, Profitability, GM%\n- Churned ARR → Churn, Lost Revenue, Cancellations\n\n**Gap analysis:**\n- ✅ 'What is our revenue this quarter?' — answerable\n- ✅ 'Which region is furthest behind target?' — answerable\n- ❌ 'Why did churn spike in March?' — needs a narrative/commentary measure; model has no causal layer\n- ❌ 'What will Q4 look like?' — no forecast table connected; add [Forecast] table\n- ⚠️ 'Show me deals at risk' — partial: pipeline data exists but no risk-score measure",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep BI workflow design and data pipeline reasoning",
       "related_tools": [
         "claude",
@@ -8267,7 +8565,7 @@
       "est_time": "Multi-week",
       "output_kind": "code",
       "sample_output": "**Architecture**\n```\nERP → Ingest (Airflow) → Validate (Great Expectations)\n    → Transform (dbt) → Forecast (Prophet/SARIMA)\n    → Report (python-pptx) → Alert (Slack/Email)\n```\n\n**Code skeleton — validation step**\n```python\nfrom great_expectations.dataset import PandasDataset\n\ndef validate(df: pd.DataFrame) -> ValidationResult:\n    ds = PandasDataset(df)\n    ds.expect_column_values_to_not_be_null(\"account_id\")\n    ds.expect_column_values_to_be_between(\"amount\", -1e9, 1e9)\n    ds.expect_column_values_to_match_regex(\"period\", r\"^\\d{4}-\\d{2}$\")\n    return ds.validate()\n```\n\n**Testing:** 80%+ coverage on transforms; smoke-test full pipeline on synthetic 100-row sample daily.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -8312,7 +8610,7 @@
       "est_time": "Multi-year",
       "output_kind": "visual",
       "sample_output": "**Phases**\n1. Months 0–3: Foundation — data warehouse (Snowflake), identity (Okta), governance.\n2. Months 4–9: Core planning — Anaplan/Pigment migration, workflow approvals, multi-currency.\n3. Months 10–14: Self-service — Power BI semantic layer, exec dashboards.\n4. Months 15–18: AI overlay — forecast assistance, anomaly detection.\n\n**Stack:** Snowflake · dbt · Anaplan · Power BI · Okta · GitHub Actions\n\n**Org:** 1 Director, 3 Senior FP&A, 2 Data Eng, 1 Solutions Architect, 1 PM\n\n**TCO (3-yr):** $4.8–6.2 M (60% software, 30% people, 10% integrators)",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Complex cross-functional modeling and strategic trade-offs",
       "related_tools": [
         "claude",
@@ -8403,8 +8701,8 @@
       "est_time": "Half day",
       "output_kind": "analysis",
       "sample_output": "**SWOT (you vs. top 3)**\n| | Strengths | Weaknesses |\n|---|---|---|\n| You | Product depth, NPS 62 | Slow GTM, no SMB pricing |\n| Comp A | Brand, channel | Bloated UX |\n| Comp B | Price, speed | Thin enterprise feature set |\n\n**Pricing band:** $49–$199/mo. You sit at $129 — premium-mid.\n\n**Scenarios**\n1. Hold the line, fortify enterprise — defensible, slow growth.\n2. Launch SMB tier @ $39 — opens TAM 3×, risks cannibalisation.\n3. Acquire Comp B — instant channel, $80–120M, ~6 months to close.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "related_tools": [
         "perplexity",
         "claude",
@@ -8457,7 +8755,7 @@
       "est_time": "Multi-week",
       "output_kind": "visual",
       "sample_output": "**Pipeline**\n```\nSources (Bright Data / RSS / APIs)\n  → Queue (SQS) → Workers (Python, 5 replicas)\n  → DB (Postgres) → API (FastAPI) → UI (Next.js + Tremor)\n```\n\n**Alerts**\n- Price change ≥5% within 24h → Slack #commercial\n- New review with rating ≤2 → Slack #cx\n- Competitor pricing page hash change → Email + Slack\n\n**Cost:** ~$420/mo (scraping $180, infra $140, monitoring $100). Maintenance: 4 hrs/week.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep literature synthesis with citation precision",
       "related_tools": [
         "perplexity",
@@ -8551,7 +8849,7 @@
       "est_time": "Half day",
       "output_kind": "plan",
       "sample_output": "**Inefficiencies found**\n- 38% of SKUs sit in 2+ warehouses unnecessarily (carrying cost: $1.2M/yr)\n- Lead time variance 4–18 days on a single supplier\n- Safety stock set on rule-of-thumb, not service-level math\n\n**Scenarios**\n| | Cost | Annual saving | Service level |\n|---|---|---|---|\n| Consolidate to 3 DCs | $2.1M one-time | $1.8M | 97% |\n| Add 4th regional DC | $3.4M one-time | $2.6M | 99% |\n| Optimise w/o new DCs | $200k | $0.9M | 96% |\n\n**Risk:** scenario 1 risks weather concentration on the Memphis hub.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -8592,7 +8890,7 @@
       "est_time": "1 hour",
       "output_kind": "visual",
       "sample_output": "**Templates**\n1. **Acknowledgement** — \"Got it, [name]. Looking into it now — back to you within 2 hours.\"\n2. **Asking for more info** — \"Quick thing to unblock me: could you send [X, Y]?\"\n3. **Known issue** — \"Yep, known one — fix is going out [date]. Workaround: [...]\"\n4. **Escalation** — \"Pulling in [team]. Owner is [name]. Updates in this thread.\"\n5. **Resolution** — \"[Fix] is live. Anything else from this ticket?\"\n\n**Flowchart** (login issue): Reset password? → Y: send link / N: 2FA enrolled? → Y: code working? → escalate.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "related_tools": [
         "claude",
@@ -8639,7 +8937,7 @@
       "est_time": "Half day",
       "output_kind": "templates",
       "sample_output": "**Decision tree (login)**\n```\nIssue → Account locked?\n├─ Y → Unlock + send reset → Resolved\n└─ N → 2FA enrolled?\n    ├─ Y → Codes working? → escalate L2 if no\n    └─ N → Enrol + verify → Resolved\n```\n\n**KPIs:** FCR (target 78%), AHT (≤6 min), CSAT (≥4.4/5), repeat-contact rate (≤8%).\n\n**QA checklist (per ticket)**\n- [ ] Asked the diagnostic Q first\n- [ ] Verified identity\n- [ ] Logged root cause code\n- [ ] Sent confirmation summary",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "related_tools": [
         "claude",
@@ -8684,7 +8982,7 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Architecture**\n```\nTicket → Classifier (BERT, 12 classes)\n       → KB retriever (embeddings + reranker)\n       → Drafter (LLM, brand-tuned)\n       → Human-in-loop (L1 review for low-confidence)\n       → Send / Escalate\n```\n\n**Training data:** ~5k labelled tickets minimum; 80/10/10 split; include 200 hard negatives.\n\n**Rollout:** shadow-mode (4 wk) → suggest-only (8 wk) → auto-send tier-1 (gated by confidence ≥0.92).",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for complex workflow automation",
       "related_tools": [
         "claude",
@@ -8959,7 +9257,7 @@
       "est_time": "Multi-week",
       "output_kind": "plan",
       "sample_output": "**As-is (12 hrs/wk)**\n1. Pull exports from SAP, Salesforce, ADP (3 hrs)\n2. Stitch in Excel (5 hrs)\n3. Manual variance commentary (3 hrs)\n4. Format deck (1 hr)\n\n**To-be (~1 hr/wk)**\n1. Python pulls from APIs nightly\n2. dbt transforms + tests\n3. LLM drafts commentary from variance table\n4. python-pptx generates deck\n\n**Tool stack:** Python · dbt · Anthropic API · python-pptx · Airflow\n\n**Change mgmt:** 4-week parallel run, weekly QA, sign-off from controller before cutover.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -9005,7 +9303,7 @@
       "est_time": "Multi-month",
       "output_kind": "spec",
       "sample_output": "**Architecture**\n```\nERP/BI → Data lake (Snowflake)\n       → Feature store (Feast)\n       → LLM layer (Claude / GPT-4) ← embeddings of GL + commentary corpus\n       → NL query interface (LangChain agent)\n       → Outputs: commentary, anomaly alerts, forecast deltas\n```\n\n**Governance:** every AI-generated number gets a citation back to the source row; commentary stored with prompt + version hash for audit.\n\n**ROI:** ~$240k/yr saved (1.5 FTE equivalent) against $80k build + $35k/yr run cost. Payback < 6 months.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -9057,7 +9355,7 @@
       "est_time": "Multi-year",
       "output_kind": "visual",
       "sample_output": "**Phases**\n- Yr 1 — Foundations: cloud DW, identity, governance, dashboarding standard\n- Yr 2 — Planning: replace spreadsheet plan with Anaplan/Pigment\n- Yr 3 — AI overlay: automated commentary, anomaly detection, NL queries\n\n**Org shift**\n- FP&A FTEs: 24 → 18 (reskill 6 into analytics engineers)\n- New roles: 2 ML engineers, 1 finance data steward\n\n**Investment case (3-yr)**\n- Spend: $9.6M\n- Savings: $14.2M (productivity, cycle-time reduction)\n- Net: +$4.6M, payback yr 2.5\n\n**Risks:** vendor lock-in (mitigate with semantic layer), change fatigue (sequence releases).",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Complex cross-functional modeling and strategic trade-offs",
       "related_tools": [
         "claude",
@@ -9202,7 +9500,7 @@
       "est_time": "Half day",
       "output_kind": "table",
       "sample_output": "**Critical (3)**\n- `WACC!C18` references a deleted range — #REF!\n- BS doesn't balance in years 4–5: $1.2M, $0.9M off\n- Tax rate hard-coded inside a formula in CF tab\n\n**Warnings (7)**\n- Revenue growth jumps 14% → 41% Y3 with no driver explanation\n- Two circularities resolved silently — flag for review\n- Three named ranges declared but unused\n\n**Info (12)** — naming, colour coding, font drift.\n\n**Recommendation:** fix criticals before sending; warnings before signing.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -9247,7 +9545,7 @@
       "est_time": "Half day",
       "output_kind": "code",
       "sample_output": "**Suggested renames**\n- `fact_sale_qty_v2` → `Sales Quantity`\n- `dim_cust_full` → `Customer`\n- `_calc_yoy_pct` → `Revenue YoY %`\n\n**Display folders added**\n- `Sales\\Volume` — Units, Returns, Net Units\n- `Sales\\Value` — Revenue, GM, GM%\n- `Time Intel` — YoY, MTD, QTD measures\n\n**Optimisation**\n- 14 string cols converted to integer keys → file size 89 MB → 41 MB\n- Refresh time: 14 min → 6 min\n\n**Doc output:** 28-page Markdown + Mermaid relationship diagram.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -9286,7 +9584,7 @@
       "est_time": "30 min",
       "output_kind": "table",
       "sample_output": "**New table:** `_Measures`\n\n**Per category:**\n```dax\n[Sales — Hardware] = CALCULATE([Sales Amount], 'Product'[Category] = \"Hardware\")\n[Sales — Software] = CALCULATE([Sales Amount], 'Product'[Category] = \"Software\")\n[Sales — Services] = CALCULATE([Sales Amount], 'Product'[Category] = \"Services\")\n```\n\n**Net:** `Net Sales = [Sales Amount] − [Returns Amount]`\n\n**Time intel (for each measure):** MTD, QTD, YTD, MoM, YoY, Rolling 3M, Rolling 12M.\n\nPlaceholder integer column `_placeholder` hidden from report view.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -9332,7 +9630,7 @@
       "est_time": "Half day",
       "output_kind": "code",
       "sample_output": "**Cell formulas (sample)**\n```\nA4:  =CUBEMEMBER(\"Model\",\"[Date].[Calendar].[Month].&[2026-04]\")\nB4:  =CUBEVALUE(\"Model\",\"[Measures].[Revenue]\", A4, $A$1)\nC4:  =CUBEVALUE(\"Model\",\"[Measures].[Revenue YoY %]\", A4, $A$1)\nA20: =CUBERANKEDMEMBER(\"Model\",\"[Product].[Top 10]\",1)\n```\n\n**Layout:** quarter-bands in rows, scenarios in columns, two narration columns between sections — impossible to do this cleanly with a PivotTable.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Handles complex queries across large datasets",
       "related_tools": [
         "claude",
@@ -9376,7 +9674,7 @@
       "est_time": "2–4 days",
       "output_kind": "code",
       "sample_output": "**Generated Markdown (excerpt)**\n```markdown\n## Model overview\nThis semantic model serves the Commercial Reporting team and powers\n12 reports, 3 Power BI Apps, and 1 paginated weekly board pack.\n\n## Relationship diagram\n\\`\\`\\`mermaid\nflowchart LR\n  Date --> Sales\n  Customer --> Sales\n  Product --> Sales\n  Sales --> InvoiceLine\n\\`\\`\\`\n\n## Measures\n### Revenue\n**DAX**\n\\`\\`\\`dax\nRevenue = SUMX('Sales', 'Sales'[Quantity] * 'Sales'[Unit Price])\n\\`\\`\\`\n**Business logic:** sales revenue net of returns, recognised on shipment.\n```",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep BI workflow design and data pipeline reasoning",
       "related_tools": [
         "claude",
@@ -9424,7 +9722,7 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Hierarchy**\n```\nMaster agent (daily 06:00 UTC)\n├─ Morning briefing sub-agent → industry news + competitor moves\n├─ Calendar sub-agent → today's meetings + prep\n└─ Unblocked-tasks sub-agent → cross-checks email + Slack\n\nFriday 16:00 UTC\n└─ Email recap sub-agent → urgent unresponded, ranked\n```\n\n**Stack:** Claude Code + cron + S3 (state) + Slack/email (delivery).\n\n**Monitoring:** every run writes structured log; dashboard alerts on >2 consecutive failures or runtime drift >2σ.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep BI workflow design and data pipeline reasoning",
       "related_tools": [
         "claude",
@@ -9468,7 +9766,7 @@
       "est_time": "1 hour",
       "output_kind": "templates",
       "sample_output": "**Prioritisation (Eisenhower + energy)**\n1. Urgent + important + high-energy first hour\n2. Important not urgent → schedule into deep-work blocks\n3. Urgent not important → batch into a 30-min slot\n4. Neither → delete, don't defer\n\n**Daily template**\n- 09:00–10:30 — Deep work block 1 (Slack off, phone away)\n- 10:30–11:00 — Email / Slack triage\n- 11:00–12:30 — Deep work block 2\n- Afternoon: meetings + lighter work\n\n**Habits:** (1) inbox-zero by 17:00, (2) one weekly review, (3) 50-min focus, 10-min reset.\n\n**Mac tools:** Things 3, Cron, Raycast.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "related_tools": [
         "claude",
@@ -9514,7 +9812,7 @@
       "est_time": "Half day",
       "output_kind": "visual",
       "sample_output": "**PARA**\n- `01-Projects` — active, with a deadline (≤6)\n- `02-Areas` — ongoing responsibilities (Health, Finance, Team)\n- `03-Resources` — references you'll consult\n- `04-Archive` — done or paused\n\n**Weekly review (Fri 16:00, 45 min)**\n1. Clear inbox, calendar, and capture tray\n2. Move stale projects to Archive\n3. Pick three priorities for next week\n4. Two-line journal entry\n\n**Automation:** Calendar → Notion meeting note auto-created with attendees + agenda block.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "related_tools": [
         "claude",
@@ -9564,7 +9862,7 @@
       "est_time": "2–4 days",
       "output_kind": "code",
       "sample_output": "**Data flow**\n```\nEmail/Slack/Calendar → Webhooks → AI scorer (priority 1–5)\n   → Todoist (auto-tagged)\n   → Calendar (deep-work blocks auto-inserted Mon–Fri 09–11)\n   → Time tracker (auto-start on focus)\n   → Weekly report (Notion page, Sunday 18:00)\n```\n\n**Scoring prompt (excerpt)**\n> Score 1–5 on urgency, importance, and energy-fit. Output JSON: {score, reason, suggested_block}.\n\n**Tech:** Python + n8n + Anthropic API + Todoist + Google Calendar.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for complex workflow automation",
       "related_tools": [
         "claude",
@@ -9605,7 +9903,7 @@
       "est_time": "15 min",
       "output_kind": "templates",
       "sample_output": "**Agenda (30 min)**\n1. Context recap (3 min)\n2. Decisions needed (10 min) — list 2 here\n3. Open risks (8 min)\n4. Next steps + owners (5 min)\n5. Parking lot (4 min)\n\n**Questions to ask**\n1. What's the success criterion for this in 30 days?\n2. What's the blocker we're not naming?\n3. Who's the single accountable owner?\n4. What signal will tell us to course-correct?\n5. What's the one thing we're optimising for?\n\n**Follow-up template:** Decisions / Owners / Risks / Next sync — one line each.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "related_tools": [
         "claude",
@@ -9643,7 +9941,7 @@
       "est_time": "Half day",
       "output_kind": "templates",
       "sample_output": "**Quality checklist (run before sending the invite)**\n- [ ] Is there a single decision or output? If not, don't schedule.\n- [ ] Is the right person in the room? Limit to ≤6.\n- [ ] Pre-read attached and read by attendees?\n\n**Agenda types**\n- Decision (30 min) — context, options, decide, owner\n- Working session (60 min) — goal, work, check-out\n- Status (15 min) — async-first; meet only if blocked\n\n**Decision log columns:** Date · Decision · Owner · Rationale · Reversal cost.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "related_tools": [
         "claude",
@@ -9685,7 +9983,7 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Pipeline**\n```\nZoom recording → Local Whisper (large-v3) → Diarised transcript\n   → LLM extractor → JSON {decisions, actions, owners, due}\n   → Topic tracker (vector DB) → Trend dashboard\n   → Project tool sync (Linear / Jira)\n```\n\n**Sample extraction**\n```json\n{\n  \"actions\": [\n    {\"text\": \"Send pricing memo to Alex\", \"owner\": \"Sam\", \"due\": \"2026-05-22\"},\n    {\"text\": \"Spike on auth migration\", \"owner\": \"Priya\", \"due\": \"2026-05-29\"}\n  ],\n  \"decisions\": [\"Ship dark mode behind a flag in 1.4.0\"]\n}\n```",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for complex workflow automation",
       "related_tools": [
         "claude",
@@ -9726,7 +10024,7 @@
       "est_time": "Self-paced",
       "output_kind": "templates",
       "sample_output": "**Week 1 — Foundations**\n- 4 × 1-hr lessons (e.g., Andrew Ng intro)\n- Read 3 short essays, write reactions\n- Mini project: rebuild a basic example end-to-end\n\n**Week 2 — Apply**\n- Pick a small dataset / problem from your own work\n- Ship a v0 by Friday\n\n**Week 3 — Stretch**\n- Find a community (Discord/forum) and post one question\n- Read 1 deeper paper or book chapter\n\n**Week 4 — Consolidate**\n- Write a 600-word \"what I learned\" note\n- Share it; ask for one critique\n\n**Milestones:** day 7 (first ship), day 14 (community), day 30 (public artefact).",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Snappy responses for note-taking and scheduling",
       "related_tools": [
         "claude",
@@ -9773,7 +10071,7 @@
       "est_time": "Half day",
       "output_kind": "spec",
       "sample_output": "**Competency map** (target: Senior PM, 12 months)\n| Skill | Now | Target | Gap |\n|---|---|---|---|\n| Product strategy | 3/5 | 4/5 | course + 1 case study |\n| Stakeholder mgmt | 4/5 | 4/5 | maintain |\n| Analytical depth | 2/5 | 4/5 | SQL + analytics cert |\n| Influence at exec level | 2/5 | 4/5 | mentor + practice |\n\n**Quarter 1 plan:** SQL course, 2 user-research interviews/wk, weekly 1:1 with skip-level.\n\n**Portfolio:** ship 3 case studies (problem, decision, outcome) by month 9.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Balances speed with structured planning output",
       "related_tools": [
         "claude",
@@ -9911,7 +10209,7 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Token tree**\n```\ncolor/\n  bg/{abyss, steel, hairline}\n  fg/{1, 2, 3, on-violet}\n  accent/{violet, cyan-ice}\n  diff/{beginner, intermediate, advanced, expert}\ntype/{display, h1, h2, body, eyebrow, mono}\nspace/{1..24}    // 4px grid\nradius/{none, sm, md, lg, pill}\nshadow/{1, 2, 3, glow, glow-strong}\nmotion/{ease-out, dur-fast, dur-base, dur-slow}\n```\n\n**Governance:** all changes via PR, two reviewers (1 design + 1 eng), Storybook snapshots + visual diff CI.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Detailed prompt engineering for generative models",
       "related_tools": [
         "midjourney",
@@ -10057,7 +10355,7 @@
       "est_time": "Multi-week",
       "output_kind": "visual",
       "sample_output": "**Frontend**\n- React + TanStack Query for data\n- D3 for custom charts, Tremor for stock components\n- State: Zustand for UI, React Query for server-state\n\n**Data path**\n```\nKafka → Pinot (OLAP) → REST/WS → React\n                       ↳ SSE for live KPIs\n```\n\n**Perf**\n- Virtualise tables >200 rows\n- Web workers for any chart computing >5ms\n- LRU on dimension queries (TTL 30s)\n\n**Testing:** Playwright e2e for critical flows, Storybook visual regression, k6 load test (500 RPS sustained).",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Detailed prompt engineering for generative models",
       "related_tools": [
         "midjourney",
@@ -10205,7 +10503,7 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Pipeline**\n```\nTopic queue → Outline LLM → Section drafts (parallel)\n   → Brand-voice critic (LLM with rubric)\n   → SEO optimiser (keyword density, headings)\n   → Human review (5-min sanity check)\n   → CMS publish → Schedule social\n```\n\n**Voice tuning:** 30 best-of corpus samples in an Anthropic file; system prompt anchors tone, banned words, sentence rhythm.\n\n**A/B headlines:** generate 5 variants per post; rotate top-2 in social; declare winner after 72 hrs.\n\n**Tracking:** scroll depth, time-on-page, conversion to newsletter, share rate.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Detailed prompt engineering for generative models",
       "related_tools": [
         "midjourney",
@@ -10253,7 +10551,7 @@
       "est_time": "30 min",
       "output_kind": "code",
       "sample_output": "**Verdict:** automatable in under 30 minutes.\n\n**Simplest path:** Excel formulas + Power Query — no macros, no Python.\n\n**Steps**\n1. Save your source files in one folder, e.g. `~/Reports`.\n2. Open Excel → Data → Get Data → From Folder → point to that folder.\n3. Power Query stitches them. Click \"Combine & Transform\".\n4. Sheet auto-refreshes when files are added.\n\n**Formula to replace your VLOOKUP chain:**\n```\n=XLOOKUP(A2, LookupTable[Key], LookupTable[Value], \"—\", 0)\n```\n\n**Maintenance:** check column names monthly; if a source file renames a column, Power Query will flag it.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "related_tools": [
         "cursor",
@@ -10304,8 +10602,8 @@
       "est_time": "Half day",
       "output_kind": "code",
       "sample_output": "**Script skeleton**\n```python\nimport logging, schedule, time\nfrom pathlib import Path\n\nlog = logging.getLogger(\"autoreport\")\n\ndef run() -> None:\n    try:\n        df = ingest(Path(\"~/inputs\").expanduser())\n        cleaned = clean(df)\n        save(cleaned, Path(\"~/out\") / \"report.xlsx\")\n        notify(\"OK\")\n    except Exception:\n        log.exception(\"run failed\")\n        notify(\"FAIL\")\n\nschedule.every().day.at(\"06:00\").do(run)\nwhile True: schedule.run_pending(); time.sleep(60)\n```\n\n**Setup:** `pipx install pdm`; `pdm add pandas openpyxl schedule`; cron entry on Mac/Linux or Task Scheduler on Windows.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "related_tools": [
         "cursor",
         "github-copilot",
@@ -10357,8 +10655,8 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Architecture**\n```\nEvent bus (NATS) ↔ Orchestrator (Prefect)\n                   ↔ Workers (FastAPI, autoscaled)\n                   ↔ Postgres (state) · S3 (artefacts) · Redis (cache)\n                   ↔ Observability (OTel → Grafana)\n```\n\n**Job table**\n```sql\ncreate table jobs (\n  id uuid primary key,\n  kind text not null,\n  payload jsonb,\n  status text check (status in ('queued','running','done','failed')),\n  attempts int default 0,\n  created_at timestamptz default now()\n);\n```\n\n**DR:** RPO 15 min (WAL streaming), RTO 30 min (warm standby), monthly restore drills.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "related_tools": [
         "cursor",
         "github-copilot",
@@ -10406,7 +10704,7 @@
       "est_time": "1 hour",
       "output_kind": "code",
       "sample_output": "**Clean**\n```python\nimport pandas as pd\ndf = pd.read_csv(\"raw.csv\")\n\ndf = (\n    df.drop_duplicates()\n      .assign(date=lambda d: pd.to_datetime(d[\"date\"], errors=\"coerce\"))\n      .dropna(subset=[\"date\", \"amount\"])\n      .query(\"amount.abs() < 1e7\")  # outliers\n)\n\ndf[\"amount\"] = df[\"amount\"].astype(float).round(2)\ndf.to_csv(\"clean.csv\", index=False)\n```\n\n**Explore**\n```python\ndf.describe(); df.isna().sum(); df.groupby(\"region\")[\"amount\"].sum().plot.bar()\n```",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "related_tools": [
         "cursor",
@@ -10456,8 +10754,8 @@
       "est_time": "Half day",
       "output_kind": "spec",
       "sample_output": "**Architecture (ELT)**\n```\nSources (SAP, Salesforce, files)\n  → Fivetran / Airbyte (ingest)\n  → Snowflake raw schema\n  → dbt models (staging → marts)\n  → Great Expectations (tests)\n  → BI (Power BI / Looker)\n```\n\n**Marts**\n- `mart_finance.fct_invoice` — grain = invoice line\n- `mart_finance.dim_customer` — SCD type 2\n\n**Quality (per run)**\n- Row count vs. prior run (alert if >5% drift)\n- Null %, distinct count\n- Joinable to dim tables = 100%",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "related_tools": [
         "cursor",
         "github-copilot",
@@ -10498,8 +10796,8 @@
       "est_time": "Multi-week",
       "output_kind": "visual",
       "sample_output": "**Architecture**\n```\nIngest: Fivetran + Kafka\nStore: Snowflake (warehouse) + Iceberg (lake)\nTransform: dbt\nCatalog: DataHub\nQuality: Great Expectations\nReverse-ETL: Hightouch\nBI: Looker (semantic) + Power BI (long tail)\n```\n\n**Team (yr 1):** 1 lead, 2 analytics engineers, 1 data eng, 1 platform eng, 0.5 PM.\n\n**Cost (annual run-rate):** $480k software, $1.1M people = $1.6M.\n\n**Migration:** strangler-fig; new pipelines on platform from day 1, legacy decommission over 18 mo.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "related_tools": [
         "cursor",
         "github-copilot",
@@ -10545,7 +10843,7 @@
       "est_time": "1 hour",
       "output_kind": "code",
       "sample_output": "**Fit check:** YES — but use rules + LLM, not ML from scratch. Your data shape (text + categories) is ideal for LLM classification with few-shot examples.\n\n**Simplest path**\n1. 20–50 hand-labelled examples\n2. Prompt with examples + output schema\n3. Run in batch (Make.com / Zapier scheduled)\n\n**Effort:** ~2 hours setup, ~$5–20/month in LLM cost.\n\n**Expected accuracy:** 88–94% on the obvious cases; design a fallback for the 6–12% it gets wrong.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Quick snippets and boilerplate at low latency",
       "related_tools": [
         "cursor",
@@ -10595,8 +10893,8 @@
       "est_time": "Half day – 1 week",
       "output_kind": "spec",
       "sample_output": "**Pipeline**\n```\nRaw → feature store (Feast)\n   → training (XGBoost + LightGBM ensemble)\n   → eval (MAPE, prediction interval coverage)\n   → registry (MLflow)\n   → serving (FastAPI / Triton)\n   → monitoring (Evidently)\n```\n\n**Eval (forecasting)**\n- MAPE: target ≤8% at SKU-week grain\n- 80% prediction interval coverage ≥75%\n- Bias drift week-over-week ≤2pp\n\n**Business metrics:** stockout rate (↓ target 35%), overstock cost (↓ target $1.2M/yr).",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Top SWE-bench score; precise multi-file reasoning",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Strong multi-file coding at mid-tier cost",
       "related_tools": [
         "cursor",
         "github-copilot",
@@ -10630,8 +10928,8 @@
       "est_time": "Multi-month",
       "output_kind": "spec",
       "sample_output": "**Stack**\n- Feature store: Feast\n- Experiment tracking: Weights & Biases\n- Registry + serving: MLflow + KServe\n- Orchestration: Argo Workflows\n- Monitoring: Evidently + Prometheus + Grafana\n- Governance: model card per release, signed by data steward\n\n**Rollout (12 mo)**\n- Q1: foundation (registry, serving, baseline monitoring)\n- Q2: first two production models (forecasting, churn)\n- Q3: feature store, A/B framework\n- Q4: governance, audit, multi-cloud failover\n\n**TCO yr 1:** $1.8–2.4M.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "Leads coding benchmarks for complex refactors",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Reliable on complex refactors at mid-tier cost",
       "related_tools": [
         "cursor",
         "github-copilot",
@@ -10709,8 +11007,8 @@
       "est_time": "Half day – 1 day",
       "output_kind": "analysis",
       "sample_output": "**Executive summary**\n- Market: $12.4B, growing 11% CAGR\n- Top-3 control 54%; long tail of 200+ players\n- The decisive shift is from horizontal SaaS to vertical AI; budget will follow the workflow, not the tool\n\n**Competitor profiles** (sample of one)\n> **Player A** — Founded 2014, ~$320M ARR. Strengths: brand + channel. Weaknesses: legacy data model, slow on AI. Strategic moves: hired ex-Snowflake CRO, opened London office. Threat to us: medium — they're 18 months behind on AI but have the customer base.\n\n**Recommendation:** focus enterprise GTM on three verticals where AI maturity differential is widest.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "related_tools": [
         "perplexity",
         "claude",
@@ -10747,8 +11045,8 @@
       "est_time": "Half day",
       "output_kind": "plan",
       "sample_output": "**Overview** — Founded 2017. ~620 FTEs. PE-backed (Series D, last priced 2024). HQ Austin, eng team in Krakow.\n\n**Portfolio:** one flagship product, three adjacent SKUs (analytics, audit, compliance).\n\n**Pricing:** $99 / $249 / Enterprise (call). 14-day trial, no card.\n\n**Strengths:** integrations breadth, partner channel.\n**Weaknesses:** product velocity (~6 releases/yr), thin data-science chops.\n\n**Recent moves:** acquired a 12-person ML team (Q2), launched a free tier (Q3).\n\n**Threat level:** HIGH on SMB segment, LOW on enterprise.",
-      "best_llm": "Claude Sonnet 4.6",
-      "llm_reason": "200k context; excels at multi-source synthesis",
+      "best_llm": "Claude Sonnet 5.5",
+      "llm_reason": "Long context; excels at multi-source synthesis",
       "related_tools": [
         "perplexity",
         "claude",
@@ -10782,7 +11080,7 @@
       "est_time": "Multi-week",
       "output_kind": "spec",
       "sample_output": "**Sources**\n- Website diff: weekly snapshot, HTML diff with semantic noise filter\n- Pricing pages: daily check (specific selectors)\n- Job boards: Greenhouse/Lever scrape + keyword classifier\n- Patents: USPTO RSS by competitor name\n- Reviews: G2 / Capterra weekly pull\n\n**Pipeline**\n```\nSource → Raw store (S3) → Classifier (LLM)\n   → Significance scorer → Slack / Email\n```\n\n**Alerts:** major change = pricing ±5%, exec hire, M&A rumour, raise announcement.\n\n**Weekly brief:** auto-generated Notion page Fri 09:00.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Deep literature synthesis with citation precision",
       "related_tools": [
         "perplexity",
@@ -10826,7 +11124,7 @@
       "est_time": "1 hour",
       "output_kind": "analysis",
       "sample_output": "**Doc structure**\n1. Who this is for (1 line)\n2. Prerequisites (3–5 bullets)\n3. Steps (numbered, screenshot every 3rd)\n4. Verification checklist\n5. Troubleshooting (top 5 issues)\n6. Glossary\n7. Last updated + owner\n\n**Tone:** imperative, second person — \"Open the file\" not \"The user opens the file\".\n\n**Where to store:** if it's product → docs site (Mintlify); if it's internal → Notion (one page per process, linked from a process index).",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "related_tools": [
         "claude",
@@ -10874,7 +11172,7 @@
       "est_time": "Half day",
       "output_kind": "spec",
       "sample_output": "**Skeleton**\n```\ndocs/\n  README.md          # overview + diagram\n  install.md         # platforms, prerequisites\n  api/\n    endpoints.md     # generated from OpenAPI\n    auth.md\n  examples/\n    quickstart.md\n    advanced.md\n  troubleshooting.md\n  faq.md\n  changelog.md\n```\n\n**API reference (sample entry)**\n```\n### POST /v1/jobs\nCreate a new job. Idempotent on `Idempotency-Key` header.\n\n**Body:** { kind: string, payload: object }\n**Returns:** 201 + { id, status_url }\n**Errors:** 400 (invalid kind), 409 (duplicate key)\n```",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -10919,7 +11217,7 @@
       "est_time": "Multi-week",
       "output_kind": "code",
       "sample_output": "**IA (3 trees)**\n1. Get started (onboarding) — < 5 min reads\n2. How-to (task-oriented) — recipe format\n3. Reference (deep) — searchable, structured\n\n**Stack:** Mintlify / Docusaurus → GitHub → Vercel · Algolia search · Plausible analytics.\n\n**Standards**\n- Active voice, second person\n- Sentence case headings\n- Every page: who-it's-for + outcome at top\n- Code blocks always copy-pasteable, no shell prompts\n\n**Maintenance:** quarterly stale-page sweep; PR template enforces the standard.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Best-in-class writing with deep contextual nuance",
       "related_tools": [
         "claude",
@@ -10969,7 +11267,7 @@
       "est_time": "1 hour",
       "output_kind": "visual",
       "sample_output": "**Outline (15 min)**\n- Title — \"Why we should bet on X\"\n- Section 1 — The shift (3 slides, 4 min)\n- Section 2 — Our position (2 slides, 3 min)\n- Section 3 — The wedge (3 slides, 5 min)\n- Section 4 — Ask (1 slide, 2 min)\n- Q&A (1 min)\n\n**Open:** \"I'm asking for one decision today, and I'll get to it in 12 minutes.\"\n\n**Close:** \"If we approve this, here's what we're doing next week. If we don't, here's what we'll regret.\"\n\n**Recommended:** 10 slides. Less is more.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "related_tools": [
         "claude",
@@ -11019,7 +11317,7 @@
       "est_time": "Half day",
       "output_kind": "visual",
       "sample_output": "**Arc**\n1. Setup — the world they know\n2. Disruption — what's changed\n3. Resolution — what we do about it\n4. Ask — the decision\n\n**Speaker notes (slide 4)**\n> \"Three numbers tell this story. The first is [X] — that's our baseline. The second is [Y] — that's the new reality. The third is [Z] — that's the gap we have to close.\"\n\n**Anticipated Q1:** \"Why now, not next year?\" — A: 2-sentence answer + back-up slide ready.\n\n**Handout:** 2-pager, exec summary front, FAQ back.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -11062,7 +11360,7 @@
       "est_time": "Multi-week",
       "output_kind": "visual",
       "sample_output": "**Pipeline**\n```\nSources → SQL → DataFrame\n   → Template engine (python-pptx + branded slide masters)\n   → Narrative generator (LLM with structured prompt per slide)\n   → QA pass (LLM critic + rule-based checks)\n   → S3 + Slack delivery\n```\n\n**Slide mapping**\n| Slide | Data query | Layout |\n|---|---|---|\n| 1 — Headline | revenue_summary.sql | KPI tile |\n| 2 — Trend | revenue_monthly.sql | line chart |\n| 3 — Variance | budget_var.sql | table + comment |\n\n**QA:** every number must trace to a query hash; LLM critic checks for tone + cross-slide consistency.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Best-in-class writing with deep contextual nuance",
       "related_tools": [
         "claude",
@@ -11103,7 +11401,7 @@
       "est_time": "30 min",
       "output_kind": "templates",
       "sample_output": "**Initial outreach**\n> Subject: [their company] × [your company] — quick idea\n> Hi [name], saw [specific signal]. We help [people like them] do [specific outcome]. Worth a 15-min chat next week?\n\n**Follow-up (after no reply)**\n> Subject: bumping this up\n> Hi [name], jumping back here. If now's a bad week, just let me know and I'll try again in [month].\n\n**Meeting request**\n> Subject: 20 min, [topic]?\n> Goal: decide [X]. Tue 10am, Thu 2pm — what works?\n\n**Thank-you**\n> Thanks for the time. Three things I owe you: [...]. Talk [date].\n\n**Status update**\n> [Project] · [colour] · [1-line headline]. Wins: [...]. Risks: [...]. Asks: [...].",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast, fluent copy generation for everyday tasks",
       "related_tools": [
         "claude",
@@ -11153,7 +11451,7 @@
       "est_time": "Half day",
       "output_kind": "templates",
       "sample_output": "**Core message** (1 sentence)\n> \"We're moving [process] to [new tool] over the next 8 weeks so [outcome] — and we're keeping [thing they care about] exactly as it is.\"\n\n**FAQ (sample 3 of 10)**\n- Q: Why now? A: [specific reason + signal]\n- Q: What changes for me? A: [day-1 impact, week-1 impact]\n- Q: What if I disagree? A: [exact path + when]\n\n**Timeline**\n- Week 0: leader pre-brief\n- Week 1: all-hands announcement + FAQ doc\n- Week 2: 1:1s for top concerns\n- Week 4: midpoint pulse survey\n- Week 8: retro\n\n**Feedback loop:** anonymous form + biweekly office hours; ship one visible change in response.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Superior tone control and long-form writing quality",
       "related_tools": [
         "claude",
@@ -11191,7 +11489,7 @@
       "est_time": "",
       "output_kind": "analysis",
       "sample_output": "**The concept:** Kubernetes\n\n**Analogy:** Think of your apps like shipping containers. Kubernetes is the shipping port — it decides which ships (servers) carry which containers, automatically reroutes if a ship has problems, and scales up when demand surges.\n\n**3 things you need to know:**\n1. It auto-heals: if your app crashes, Kubernetes restarts it\n2. It scales: add more traffic, it adds more instances automatically\n3. It abstracts infrastructure: you describe *what* you want, not *where* it runs\n\n**You can ignore for now:** etcd, control plane internals, CNI plugins — those are ops concerns unless you're running the cluster yourself.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11231,7 +11529,7 @@
       "est_time": "",
       "output_kind": "analysis",
       "sample_output": "**Summary: Q3 Investor Update**\n\n- Revenue hit $4.2M ARR (+18% QoQ) driven by enterprise expansion, not new logos\n- Churn ticked up to 3.2% — two large accounts left citing \"missing integrations\"\n- Hiring plan is 6 engineers by year-end; currently 2 offers outstanding\n- Runway is 22 months at current burn; Series B target is Q1 next year\n- Product roadmap: API v2 is the top priority for Q4\n\n**Most important takeaway:** Growth is healthy but churn signal on integrations needs immediate product response.\n\n**Risk:** If the two outstanding offers don't close, engineering plan slips and API v2 is at risk.\n\n**Action today:** Schedule a 30-min call with the two churned accounts to validate the integration gap before roadmap is locked.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11268,7 +11566,7 @@
       "est_time": "",
       "output_kind": "templates",
       "sample_output": "**Original:** \"In order to facilitate the optimisation of our cross-functional synergy initiatives, we will be leveraging a new paradigm of collaborative frameworks going forward.\"\n\n**Rewritten:** \"We're rolling out a new approach to help teams work together better.\"\n\n**Main change:** Removed every piece of corporate jargon and cut from 27 words to 11 without losing meaning.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11306,7 +11604,7 @@
       "est_time": "",
       "output_kind": "templates",
       "sample_output": "Hi Sarah,\n\nThanks for reaching out — yes, we can move the Thursday call to 3 PM instead of 2 PM. Works perfectly.\n\nI'll send a revised invite now. Looking forward to walking through the Q4 plan with you.\n\nBest,\nAlex",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11344,7 +11642,7 @@
       "est_time": "",
       "output_kind": "table",
       "sample_output": "**Action Items**\n\n| Owner | Action | Deadline |\n|---|---|---|\n| Priya | Send revised pricing deck to enterprise accounts | Friday EOD |\n| Marcus | Book venue for Q4 kickoff | Next Wednesday |\n| Team | Review updated OKRs before next sync | Thursday AM |\n\n**Slack summary:**\nWe aligned on Q4 priorities — pricing update and venue booking are the two blockers. Full action list in Notion.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11387,7 +11685,7 @@
       "est_time": "",
       "output_kind": "table",
       "sample_output": "**Option A: Hire a full-time designer**\n\n| Pro | Con |\n|---|---|\n| Deep brand consistency | 3-month ramp time |\n| Embedded in team | $90k+ cost |\n| Long-term asset | Risk if workload drops |\n\n**Option B: Use a design agency**\n\n| Pro | Con |\n|---|---|\n| Fast start (1–2 weeks) | Less brand ownership |\n| Flexible scope | Higher per-hour cost |\n| No hiring risk | Communication overhead |\n\n**Recommendation:** Start with the agency. Your product roadmap is still shifting — locking in a full-time hire before the design direction is settled is premature.",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11425,7 +11723,7 @@
       "est_time": "",
       "output_kind": "templates",
       "sample_output": "**PROJECT KICKOFF BRIEF**\n\n<!-- Project name: e.g. \"Website Redesign Q1\" -->\n**Project:** [PROJECT NAME]\n\n<!-- One sentence describing the goal -->\n**Objective:** [PROJECT OBJECTIVE]\n\n<!-- Format: Month DD, YYYY -->\n**Launch date:** [TARGET LAUNCH DATE]\n\n<!-- List 2-4 people and their role -->\n**Team:**\n- [NAME] — [ROLE]\n- [NAME] — [ROLE]\n\n<!-- What does success look like? List 2-3 measurable outcomes -->\n**Success metrics:**\n1. [METRIC 1]\n2. [METRIC 2]",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11462,7 +11760,7 @@
       "est_time": "",
       "output_kind": "templates",
       "sample_output": "We almost launched the wrong product.\n\nThree months ago, we were convinced users wanted a dashboard. We built mockups, wrote specs, and had the engineers ready to start.\n\nThen we did 8 customer calls.\n\nNobody cared about the dashboard. They cared about one thing: getting their data out faster. The dashboard was just how they thought they'd use it.\n\nWe killed the dashboard. Built a one-click export instead. Shipped in 2 weeks. NPS jumped 18 points.\n\nThe lesson: users describe solutions, not problems. Your job is to ask one layer deeper — *why* do you want that?\n\nWhat's the last assumption a customer call killed for you?",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Instant responses for simple, high-frequency tasks",
       "related_tools": [
         "claude",
@@ -11665,7 +11963,7 @@
       "est_time": "",
       "output_kind": "spec",
       "sample_output": "**Character:** Lyra — young mage, silver hair, emerald eyes, worn leather coat, staff\n\n**Canonical base prompt:**\n`lyra, 20s female mage, silver hair swept back, emerald eyes glowing faintly, worn brown leather duster, wooden staff with orb, fantasy, detailed illustration, artstation quality`\n\n**Pose variants:**\n- Standing neutral: `standing pose, three-quarter view, neutral expression`\n- Casting spell: `dynamic casting pose, hands raised, magical energy swirling`\n\n**SD consistency tip:** Train a LoRA on 15-20 approved outputs. Use `lyra_v1:0.8` in prompt weight to maintain face/costume consistency across scenes.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Detailed prompt engineering for generative models",
       "related_tools": [
         "midjourney",
@@ -11707,7 +12005,7 @@
       "est_time": "",
       "output_kind": "spec",
       "sample_output": "**App:** Wellness tracker | Principles: calm, human, minimal\n\n**Icon set:** `line icon set, wellness and health theme, 24px grid, 1.5px stroke, rounded caps, monochrome, clean minimal style, SVG-ready, white on dark --ar 1:1`\n\n**Illustration:** `gentle pastel illustration, person meditating in nature, flat design, soft gradients, breathing space, Headspace-adjacent style, no text --ar 4:3`\n\n**Hero image:** `serene landscape at dawn, soft golden light, person on hill, minimalist, editorial photography feel, lots of sky --ar 16:9`\n\n**Empty state:** `friendly abstract shape, no data yet, pastel tones, encouraging feeling, tiny character looking up, white background --ar 3:2`",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Detailed prompt engineering for generative models",
       "related_tools": [
         "midjourney",
@@ -11792,7 +12090,7 @@
       "est_time": "",
       "output_kind": "spec",
       "sample_output": "**Game:** Tower Defense Roguelite (Mobile)\n\n**Core loop:**\n- **Primary action:** Place and upgrade towers using earned currency\n- **Immediate feedback:** Visual + haptic pop when a tower kills an enemy; currency counter ticks up\n- **Session goal (5–10 min):** Survive N waves and reach the boss\n- **Progression goal:** Unlock permanent upgrades, new tower types, harder maps\n- **Re-engagement hook:** Daily challenge with unique constraint; streak reward system\n\n**Top 3 risks:**\n1. **Upgrade overwhelm** — Too many options at once kills mobile pacing. Solution: gate by wave milestone.\n2. **No comeback mechanic** — If a run goes bad early, players quit. Add a 'Last Stand' emergency ability.\n3. **Progression plateau** — If permanent upgrades cap out, endgame feels flat. Plan a prestige system from day one.",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Game logic, dialogue systems, and level design",
       "related_tools": [
         "claude",
@@ -11841,7 +12139,7 @@
       "est_time": "",
       "output_kind": "templates",
       "sample_output": "**NPC:** Maren — tired city guard, underpaid, secretly sympathetic\n\n**PATH A — Friendly**\nPlayer: \"Rough shift?\"\nMaren: \"You have no idea. Third double this week. What do you need?\"\nPlayer: \"Just trying to get into the merchants' quarter.\"\nMaren: *sighs* \"Gate closes at ninth bell. But… I didn't see you walk through just now. Move quick.\"\n*Outcome: Passage granted, +5 reputation with City Guard faction*\n\n**PATH B — Aggressive**\nPlayer: \"Get out of my way.\"\nMaren: \"Excuse me? You want to try that again?\"\n*Outcome: Hostile, -10 City Guard reputation, forced combat or retreat*\n\n**PATH C — Persuasion**\nPlayer: \"I heard the captain skims the gate fees. Must be frustrating doing the work and seeing none of it.\"\nMaren: *quietly* \"Who told you that?\" *pause* \"Fine. But you didn't hear this from me.\"\n*Outcome: Access + quest hook: Expose corrupt captain*",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Game logic, dialogue systems, and level design",
       "related_tools": [
         "claude",
@@ -11886,7 +12184,7 @@
       "est_time": "",
       "output_kind": "code",
       "sample_output": "```csharp\n// InventorySystem.cs\n// Architecture: Uses event-driven design to decouple UI from inventory logic.\n// Subscribe to OnInventoryChanged to update any UI without direct references.\n\nusing UnityEngine;\nusing System;\nusing System.Collections.Generic;\n\npublic class InventorySystem : MonoBehaviour\n{\n    public static event Action<List<Item>> OnInventoryChanged;\n\n    [SerializeField] private int maxSlots = 20;\n    private List<Item> _items = new List<Item>();\n\n    public bool AddItem(Item item)\n    {\n        if (_items.Count >= maxSlots) return false;\n        _items.Add(item);\n        OnInventoryChanged?.Invoke(_items);\n        return true;\n    }\n\n    public void RemoveItem(Item item)\n    {\n        if (_items.Remove(item))\n            OnInventoryChanged?.Invoke(_items);\n    }\n}\n```",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Complex game mechanics and AI agent workflows",
       "related_tools": [
         "claude",
@@ -11931,7 +12229,7 @@
       "est_time": "",
       "output_kind": "analysis",
       "sample_output": "**Diagnosis:** Soft currency inflation\n\nYour daily quest rewards (500 coins) outpace the primary sink (upgrades average 800 coins but only needed every 3 days). Players accumulate ~1,500 coins/day with nowhere to spend them, making purchases feel meaningless.\n\n**Fix 1 — Add a time-limited sink**\nFlash merchant appears daily with exclusive cosmetics for 2,000 coins. *Trade-off:* Requires art/content overhead.\n\n**Fix 2 — Reduce quest rewards by 30%**\nSimple lever, ships fast. *Trade-off:* Risk of player backlash; needs communication.\n\n**Fix 3 — Add a prestige/conversion system**\n10,000 coins → 1 premium token. Creates an aspirational sink. *Trade-off:* Competitive pressure with IAP.\n\n**Spreadsheet schema:**\n| Day | Coins earned | Coins spent | Net | Running total | Active sinks |",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Complex game mechanics and AI agent workflows",
       "related_tools": [
         "claude",
@@ -11971,7 +12269,7 @@
       "est_time": "",
       "output_kind": "spec",
       "sample_output": "**Architecture: LLM NPC Brain v1**\n\n**Context window strategy:**\n- Fixed system prompt: ~800 tokens (personality, world, current state)\n- Rolling dialogue window: last 10 exchanges (~600 tokens)\n- Injected memory summary: top 3 relevant memories (~200 tokens)\n- Total budget: 1,600 tokens in, 200 tokens out\n\n**Memory system:**\n- Short-term: last 10 messages in RAM\n- Long-term: vector DB (Chroma) — embed each exchange, retrieve top-3 by cosine similarity at query time\n\n**System prompt skeleton:**\n```\nYou are Aldric, a suspicious tavern keeper in the city of Veth.\nPersonality: guarded, dry humour, loyal to paying customers.\nCurrent state: {npc_mood}, {time_of_day}, {player_reputation}\nRecent memory: {memory_summary}\nRespond in 1-2 sentences. Stay in character. Never break the fourth wall.\n```\n\n**Cost control:** Cache system prompt with Anthropic prompt caching. Use Haiku for ambient chatter, Sonnet for quest-critical dialogue.",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Deep systems design for advanced game architecture",
       "related_tools": [
         "claude",
@@ -12011,7 +12309,7 @@
       "est_time": "",
       "output_kind": "spec",
       "sample_output": "**System: Dungeon Crawler Level Generator**\n\n**Grammar rules:**\nRoom types: [ENTRANCE, COMBAT, TREASURE, PUZZLE, BOSS]\nSequence: ENTRANCE → (COMBAT|PUZZLE)+ → TREASURE? → BOSS\nConstraint: No two COMBAT rooms adjacent; TREASURE only after COMBAT\n\n**Difficulty curve:**\nEnemy HP = base × (1 + 0.15 × roomIndex)\nRoom count = 8 + floor(level/3)\n\n**Pseudocode:**\n```\nfunction generateLevel(seed, difficulty):\n  rng = SeededRandom(seed)\n  rooms = [ENTRANCE]\n  while not valid(rooms):\n    rooms = buildChain(rng, difficulty)\n  return connectRooms(rooms, rng)\n\nfunction validate(rooms):\n  return isReachable(rooms) and hasBoss(rooms) and difficultyInBounds(rooms)\n```\n\n**Sample output (seed 4821, difficulty 2):**\nENTRANCE → COMBAT(3 goblins) → PUZZLE(pressure plates) → COMBAT(5 goblins + archer) → TREASURE(rare sword) → BOSS(Lich, 240HP)",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Deep systems design for advanced game architecture",
       "related_tools": [
         "claude",
@@ -12058,7 +12356,7 @@
       "est_time": "3–5 hours",
       "output_kind": "spec",
       "sample_output": "**Agent Architecture: Personal Finance AI**\n\n**DB Schema (SQLite):**\n```sql\nCREATE TABLE transactions (\n  id TEXT PRIMARY KEY,\n  date TEXT, amount REAL, merchant TEXT,\n  category TEXT, raw_category TEXT, flagged INTEGER DEFAULT 0\n);\nCREATE TABLE daily_summaries (date TEXT PRIMARY KEY, json TEXT);\n```\n\n**Ingestion pipeline:**\n1. Pull transactions via Plaid /transactions/sync (or parse CSV)\n2. Upsert into SQLite (dedup by transaction id)\n3. For each uncategorised row, call Claude with merchant name + amount → returns category\n\n**Categorisation prompt:**\n```\nClassify this transaction into one of: [Food, Transport, Housing, Subscriptions, Shopping, Health, Entertainment, Other].\nMerchant: {merchant}  Amount: ${amount}\nReturn only the category name.\n```\n\n**Anomaly detection logic:**\n- Flag if amount > 2× rolling 30-day average for that category\n- Flag if merchant appears for the first time and amount > $50\n\n**Daily briefing prompt:**\n```\nGiven these transactions from {date}: {json}\nAnd monthly budget targets: {targets}\nWrite a 5-bullet morning briefing covering: total spend, top category, biggest single charge, any flagged anomalies, and one actionable suggestion.\n```",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -12109,7 +12407,7 @@
       "est_time": "30 minutes",
       "output_kind": "analysis",
       "sample_output": "**Top 5 Tax Strategies for Your Profile**\n\n**1. Max Solo 401(k) — estimated savings: $14,280**\nAs a self-employed person you can contribute up to $66,000 (2024). The employer contribution side (25% of net self-employment income) is deductible on Schedule 1. *IRC §401(a).* Action: open a Solo 401(k) by Dec 31; fund by tax deadline.\n\n**2. Home Office Deduction (Simplified Method) — ~$1,500**\n$5/sq ft × up to 300 sq ft. No depreciation recapture risk. *IRC §280A.* Action: measure dedicated workspace, document with photos.\n\n**3. SEP-IRA vs Solo 401(k) comparison**\nSEP-IRA simpler to open, but Solo 401(k) allows employee deferrals — better if income < $200k.\n\n**4. Qualified Business Income (QBI) Deduction — up to 20% of net income**\nAvailable for pass-through entities below $182,050 (single). *IRC §199A.* Risk: phase-out applies to specified service trades.\n\n**5. Tax-Loss Harvesting on taxable portfolio**\nRealise ~$8k in unrealised losses to offset gains. Beware 30-day wash-sale rule. *IRC §1091.*\n\n**Action checklist:**\n- [ ] Open Solo 401(k) before Dec 31\n- [ ] Calculate exact home office sq footage\n- [ ] Review taxable account for harvesting candidates\n- [ ] Confirm QBI eligibility with your business type",
-      "best_llm": "Claude Sonnet 4.6",
+      "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
         "claude",
@@ -12154,7 +12452,7 @@
       "est_time": "10 minutes",
       "output_kind": "analysis",
       "sample_output": "**Health Metrics Summary**\n\n| Marker | Your Value | Lab Range | Optimal Range | Status |\n|---|---|---|---|---|\n| LDL Cholesterol | 142 mg/dL | <160 | <100 | ⚠️ Elevated |\n| HbA1c | 5.8% | <5.7 pre-diabetic | <5.4 | ⚠️ Borderline |\n| Vitamin D | 24 ng/mL | 20–50 | 40–60 | ⚠️ Sub-optimal |\n| Ferritin | 68 ng/mL | 12–300 | 50–150 | ✅ Good |\n| TSH | 2.1 mIU/L | 0.4–4.0 | 0.5–2.5 | ✅ Good |\n\n**Flagged patterns:**\n- LDL + borderline HbA1c together suggest early metabolic stress worth monitoring.\n- Low-normal Vitamin D may be contributing to fatigue.\n\n**Lifestyle adjustments to discuss with your doctor:**\n1. Mediterranean-style diet to address LDL and glycaemic trends simultaneously.\n2. Vitamin D3 + K2 supplementation (2,000–4,000 IU/day) — confirm dose with doctor.\n3. 150 min/week moderate cardio — independently improves all three flagged markers.\n\n*This is pattern recognition, not medical advice. Bring this table to your next appointment.*",
-      "best_llm": "Claude Haiku 4.5",
+      "best_llm": "Claude Haiku 5.5",
       "llm_reason": "Fast and cost-effective for everyday productivity",
       "related_tools": [
         "claude",
@@ -12203,7 +12501,7 @@
       "est_time": "2–4 hours",
       "output_kind": "spec",
       "sample_output": "**Ghost Database Architecture**\n\n**Memory layers:**\n\n| Layer | Store | TTL | Use case |\n|---|---|---|---|\n| Episodic (short-term) | Redis list (sliding window) | Last 20 turns | Recent dialogue context |\n| Semantic (long-term) | ChromaDB / Pinecone | Permanent | Past interactions, docs |\n| Structured facts | PostgreSQL key-value table | Permanent, mutable | User prefs, entity state |\n\n**Structured facts schema:**\n```sql\nCREATE TABLE agent_facts (\n  agent_id TEXT, key TEXT, value JSONB,\n  confidence REAL, updated_at TIMESTAMPTZ,\n  PRIMARY KEY (agent_id, key)\n);\n```\n\n**Retrieval orchestration (pseudocode):**\n```python\ndef build_context(query, agent_id):\n  episodic  = redis.lrange(f'ep:{agent_id}', 0, 19)      # always include\n  semantic  = chroma.query(query, n_results=4)             # top-4 semantic hits\n  facts     = pg.fetch('SELECT key, value FROM agent_facts WHERE agent_id=$1', agent_id)\n  return format_context(episodic, semantic, facts)\n```\n\n**System-prompt injection template:**\n```\n[MEMORY]\nRecent context: {episodic_summary}\nRelevant past knowledge: {semantic_hits}\nKnown facts about user: {facts_json}\n[/MEMORY]\n```\n\n**Write rules:**\n- After every turn → append to episodic Redis list, pop oldest if > 20\n- After task completion → embed summary → upsert to vector DB\n- When agent learns a stable fact (name, preference, goal) → upsert to PostgreSQL facts table",
-      "best_llm": "Claude Opus 4.7",
+      "best_llm": "Claude Opus 5.5",
       "llm_reason": "Deepest architectural reasoning for system design",
       "related_tools": [
         "cursor",

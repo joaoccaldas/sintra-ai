@@ -3,7 +3,7 @@
   "source": "https://github.com/joaoccaldas/sintra-ai",
   "freshness": "generatedAt is file assembly time, not source verification. Inspect per-record review dates; missing dates mean unknown.",
   "siteUrl": "https://joaoccaldas.github.io/sintra-ai",
-  "generatedAt": "2026-12-16T03:47:46.745Z",
+  "generatedAt": "2026-12-16T04:12:24.479Z",
   "count": 12,
   "data": [
     {
@@ -84,7 +84,7 @@
         },
         {
           "heading": "Choosing an embedding model",
-          "body": "OpenAI's text-embedding-3-large is best-in-class quality but costs money per token. For open-source, nomic-embed-text-v1.5 and BGE-M3 are state-of-the-art and run locally. For multilingual content (Portuguese, Swedish, etc.), E5-multilingual or LaBSE outperform English-first models significantly. Always embed queries and documents with the same model — mixing models breaks the similarity scores.",
+          "body": "Hosted embedding APIs (OpenAI, Voyage AI, Cohere, Google) give strong quality with no infrastructure and charge per token. Open models such as BGE-M3, nomic-embed and multilingual-e5 run locally for free. For Portuguese, Spanish or mixed-language content, pick a model built for many languages (BGE-M3, multilingual-e5, or a provider's multilingual endpoint): English-first models lose noticeably on other languages. Check the MTEB leaderboard for the current leaders, which change every few months. Always embed queries and documents with the same model — mixing models breaks the similarity scores.",
           "tip": "Benchmark on your actual data. MTEB scores are useful signals but your domain may behave differently."
         },
         {
@@ -120,16 +120,16 @@
       "sections": [
         {
           "heading": "The capability–cost–speed triangle",
-          "body": "Every model sits in a triangle of three constraints: capability (how well it handles complex tasks), cost ($ per million tokens), and speed (tokens per second). You can rarely optimize all three simultaneously. Frontier models (Claude Opus, GPT-4o, Gemini 1.5 Pro) are most capable but expensive and sometimes slower. Mid-tier models (Claude Sonnet, GPT-4.1 mini, Gemini 2.0 Flash) offer the best balance for most production tasks. Small models (Claude Haiku, GPT-4o-mini) are cheapest and fastest — ideal for high-volume, simple tasks.",
+          "body": "Every model sits in a triangle of three constraints: capability (how well it handles complex tasks), cost ($ per million tokens), and speed (tokens per second). You can rarely optimize all three simultaneously. Frontier models (as of late 2026: Claude Opus 5.5 and Fable 5.1, GPT-5.5, Gemini 3.1 Pro) are most capable but expensive and sometimes slower. Mid-tier models (Claude Sonnet 5.5, Gemini 3.5 Flash) offer the best balance for most production tasks. Small models (Claude Haiku 5.5 and other efficient-tier models) are cheapest and fastest — ideal for high-volume, simple tasks. Names change every few months; the tiers don't.",
           "tip": "Start with a mid-tier model. Drop to small if the quality holds; upgrade to frontier only if it doesn't."
         },
         {
           "heading": "Task-to-model matching",
-          "body": "Complex reasoning, long documents (>100K tokens), coding, multi-step agents → Frontier tier. General chat, summarization, classification, standard coding → Mid-tier. Short text classification, extraction, simple Q&A, high-volume batch jobs → Small tier. For image understanding: Claude Sonnet, GPT-4o, or Gemini 1.5 Pro. For real-time streaming chat: Gemini 2.0 Flash or Claude Haiku. For strict privacy (no cloud): Llama 3.3 70B or Mistral Nemo, hosted locally."
+          "body": "Complex reasoning, long documents (>100K tokens), coding, multi-step agents → Frontier tier. General chat, summarization, classification, standard coding → Mid-tier. Short text classification, extraction, simple Q&A, high-volume batch jobs → Small tier. For image understanding: any current Claude, GPT or Gemini model; Gemini is strongest on video. For real-time streaming chat: a fast tier such as Claude Haiku 5.5 or Gemini 3.5 Flash. For strict privacy (no cloud): an open-weights model such as Llama 4, DeepSeek V4 or Mistral Medium 3.5, hosted on your own hardware."
         },
         {
           "heading": "Context window: how much text can the model see?",
-          "body": "Context window is how many tokens the model can process in one call — including your prompt, retrieved documents, conversation history, and the response. Claude models offer up to 200K tokens; Gemini 1.5 Pro handles 1M. For document analysis, a longer context window is directly valuable. For chat, 32K is plenty. Beware: long contexts cost more and can degrade quality (models struggle with information in the middle of very long contexts)."
+          "body": "Context window is how many tokens the model can process in one call — including your prompt, retrieved documents, conversation history, and the response. Current Claude models accept up to 1M tokens, and GPT-5.5 and Gemini 3.1 Pro are in the same range. For document analysis, a longer context window is directly valuable. For chat, 32K is plenty. Beware: long contexts cost more and can degrade quality (models struggle with information in the middle of very long contexts)."
         },
         {
           "heading": "Benchmark scores: what to trust",
@@ -137,7 +137,7 @@
         },
         {
           "heading": "Cost estimation in practice",
-          "body": "Cost = (input tokens + output tokens) × price per million tokens. A typical chat message is 50–200 input tokens; a response is 100–500 output tokens. For a mid-tier model at $1/M input + $3/M output, that's roughly $0.001 per conversation turn — essentially free at low volume. It scales: 100,000 turns/day × $0.001 = $100/day. For batch document processing (long inputs, short outputs), input cost dominates — use a model with low input pricing.",
+          "body": "Cost = (input tokens + output tokens) × price per million tokens. A typical chat message is 50–200 input tokens; a response is 100–500 output tokens. For a mid-tier model at, say, $1/M input + $3/M output (an illustrative price — check the Models page), that's roughly $0.001 per conversation turn — essentially free at low volume. It scales: 100,000 turns/day × $0.001 = $100/day. For batch document processing (long inputs, short outputs), input cost dominates — use a model with low input pricing.",
           "tip": "Use the Models page to compare current pricing across providers — prices change frequently."
         }
       ],
@@ -186,7 +186,7 @@
         },
         {
           "heading": "Providers and cost",
-          "body": "For fine-tuning with managed APIs: OpenAI offers GPT-4o mini fine-tuning via API. Google offers Gemini 1.5 Flash fine-tuning on Vertex AI. For open-source models (Llama, Mistral, Qwen), use Together AI, Replicate, or Hugging Face AutoTrain for managed training, or run locally with Axolotl or LLaMA-Factory. A typical LoRA fine-tuning run on a 7B model costs $5–50 depending on dataset size and provider. Running the fine-tuned model typically costs the same as the base model."
+          "body": "For fine-tuning with managed APIs: OpenAI and Google (Vertex AI) offer fine-tuning on selected models — which ones changes often, so check their docs; frontier models are usually not tunable. For open-weights models (Llama, Mistral, Qwen, Gemma), use Together AI, Replicate, or Hugging Face AutoTrain for managed training, or run locally with Axolotl or LLaMA-Factory. A typical LoRA fine-tuning run on a 7B model costs $5–50 depending on dataset size and provider. Running the fine-tuned model typically costs the same as the base model."
         }
       ],
       "relatedLinks": [
@@ -222,11 +222,11 @@
         },
         {
           "heading": "Prompt caching (biggest lever)",
-          "body": "Anthropic and OpenAI both offer prompt caching: if the beginning of your prompt is identical across calls (system prompt, static documents, few-shot examples), the cached portion is charged at 10% of normal input cost on subsequent calls. For a 2000-token system prompt repeated 1M times/month: uncached = $2 per M input tokens × 2000 tokens × 1M calls = $4,000/month. Cached = $0.40/month for the system prompt portion. This is the single highest-impact optimization for production systems."
+          "body": "Anthropic, OpenAI and Google all offer prompt caching: if the beginning of your prompt is identical across calls (system prompt, static documents, few-shot examples), the cached portion is charged at a fraction of normal input cost on later calls (on Anthropic, cache reads cost 10% of the base input price). For a 2000-token system prompt repeated 1M times/month: uncached = $2 per M input tokens × 2000 tokens × 1M calls = $4,000/month. Cached = $0.40/month for the system prompt portion. This is the single highest-impact optimization for production systems."
         },
         {
           "heading": "Model routing",
-          "body": "Not every request needs your most capable model. Classify incoming requests by complexity — simple factual questions, classification tasks, and format transformations can go to a small model (Haiku, GPT-4o-mini) at 10–20× lower cost. Complex reasoning, synthesis, and creative tasks go to your frontier model. A 70/30 split between small and frontier models can cut overall costs by 60% with minimal quality loss. Implement routing as a fast, cheap classifier call before the main call — the meta-cost is tiny."
+          "body": "Not every request needs your most capable model. Classify incoming requests by complexity — simple factual questions, classification tasks, and format transformations can go to a small model (Claude Haiku 5.5 or another efficient-tier model) at 10–20× lower cost. Complex reasoning, synthesis, and creative tasks go to your frontier model. A 70/30 split between small and frontier models can cut overall costs by 60% with minimal quality loss. Implement routing as a fast, cheap classifier call before the main call — the meta-cost is tiny."
         },
         {
           "heading": "Context window hygiene",
@@ -314,7 +314,7 @@
       "sections": [
         {
           "heading": "What vision models actually see",
-          "body": "When you send an image to a vision model, it is encoded into visual tokens — a grid of patches across the image, each represented as a vector. The model processes these alongside your text tokens. For a 1024×1024 image, Claude uses around 1,600 visual tokens; GPT-4o uses a similar approach. This means: larger images cost more tokens, and very small text in images may be difficult to read if the resolution is low. Resize and crop to focus the model on the relevant region before sending."
+          "body": "When you send an image to a vision model, it is encoded into visual tokens — a grid of patches across the image, each represented as a vector. The model processes these alongside your text tokens. For a 1024×1024 image, Claude uses roughly 1,400 visual tokens (about width × height ÷ 750); other providers use similar schemes. This means: larger images cost more tokens, and very small text in images may be difficult to read if the resolution is low. Resize and crop to focus the model on the relevant region before sending."
         },
         {
           "heading": "The five most valuable vision use cases",
@@ -375,7 +375,7 @@
         },
         {
           "heading": "Model selection for finance",
-          "body": "For text generation (commentary, summaries, narratives): Claude Sonnet or GPT-4o — the writing quality is measurably better than smaller models. For data extraction from PDFs and scanned documents: use a vision-capable model (Claude, GPT-4o, Gemini) — OCR-then-parse pipelines are being replaced. For high-volume classification tasks (categorise 10,000 transactions): GPT-4o-mini or Claude Haiku — 10–20× cheaper, accurate enough. Avoid using reasoning models (o3, Claude with extended thinking) for routine commentary — the token cost is 5–10× higher with minimal quality gain for this use case."
+          "body": "For text generation (commentary, summaries, narratives): a mid-tier or frontier model such as Claude Sonnet 5.5 or GPT-5.5 — the writing quality is measurably better than small models. For data extraction from PDFs and scanned documents: any current vision-capable model (Claude, GPT, Gemini) — OCR-then-parse pipelines are being replaced. For high-volume classification tasks (categorise 10,000 transactions): an efficient-tier model such as Claude Haiku 5.5 — 10–20× cheaper, accurate enough. Avoid extended-thinking or reasoning modes for routine commentary — the token cost is 5–10× higher with minimal quality gain for this use case."
         },
         {
           "heading": "Governance and accuracy requirements",
@@ -481,7 +481,7 @@
         },
         {
           "heading": "Patient communication",
-          "body": "AI is highly effective for translating clinical language into plain-language patient communication. Workflow: write the clinical summary in standard medical terms, then ask AI to rewrite for a patient at a 6th-grade reading level, avoiding jargon, explaining any unavoidable medical terms. For multilingual communication: frontier models (Claude, GPT-4o, Gemini) can translate and culturally adapt patient communications in 30+ languages — validate with native-speaker review for high-stakes communications. Patient education materials (condition explanations, procedure prep instructions, post-discharge care) are a high-volume, high-value use case where AI quality typically matches or exceeds standard institutional materials."
+          "body": "AI is highly effective for translating clinical language into plain-language patient communication. Workflow: write the clinical summary in standard medical terms, then ask AI to rewrite for a patient at a 6th-grade reading level, avoiding jargon, explaining any unavoidable medical terms. For multilingual communication: current frontier models (Claude, GPT, Gemini) can translate and culturally adapt patient communications in 30+ languages — validate with native-speaker review for high-stakes communications. Patient education materials (condition explanations, procedure prep instructions, post-discharge care) are a high-volume, high-value use case where AI quality typically matches or exceeds standard institutional materials."
         },
         {
           "heading": "Regulatory, privacy, and safety requirements",
@@ -540,7 +540,7 @@
         },
         {
           "heading": "Resolution, duration, and platform limits",
-          "body": "Higgsfield's current generation limits: images up to 4K resolution, video clips up to 15 seconds. These caps apply regardless of which underlying model handles the request, so plan multi-shot sequences as separate 15-second generations stitched together afterward rather than expecting one continuous long-form clip. SOUL ID consistency holds best within a single session — for a character that needs to recur across many separate generations over time, save and reuse the SOUL ID reference rather than re-describing the character from scratch each time."
+          "body": "Higgsfield's generation limits when this guide was written (2026): images up to 4K resolution, video clips up to 15 seconds — check the current limits on Higgsfield's site. These caps apply regardless of which underlying model handles the request, so plan multi-shot sequences as separate 15-second generations stitched together afterward rather than expecting one continuous long-form clip. SOUL ID consistency holds best within a single session — for a character that needs to recur across many separate generations over time, save and reuse the SOUL ID reference rather than re-describing the character from scratch each time."
         },
         {
           "heading": "Production tips and where this fits",
