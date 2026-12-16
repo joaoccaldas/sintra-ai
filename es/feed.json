@@ -7,10 +7,10 @@
   "language": "en-us",
   "items": [
     {
-      "id": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "content_text": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be prac",
+      "id": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "content_text": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -20,17 +20,17 @@
       },
       "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
-        "MIT Technology Review",
-        "MIT Technology Review",
-        "Press",
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
         "Live"
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "content_text": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "id": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "content_text": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -47,10 +47,30 @@
       ]
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "content_text": "Comments",
+      "id": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "content_text": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "content_text": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -67,10 +87,10 @@
       ]
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "content_text": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized tab",
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "content_text": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -78,7 +98,7 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
         "Simon Willison",
         "Simon Willison",
@@ -87,10 +107,10 @@
       ]
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "title": "Quoting Sarah Drasner",
-      "content_text": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If y",
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "title": "datasette-secrets 0.3a1",
+      "content_text": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: ",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -98,7 +118,7 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
         "Simon Willison",
         "Simon Willison",
@@ -107,10 +127,10 @@
       ]
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "title": "sqlite-utils 4.4",
-      "content_text": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That featur",
+      "id": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "content_text": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -118,18 +138,98 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
         "Live"
       ]
     },
     {
-      "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "id": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "content_text": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "content_text": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "title": "AI agents are running into a busywork problem",
+      "content_text": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "content_text": "Google DeepMind — Labs",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "Google DeepMind",
+        "Google DeepMind",
+        "Labs",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "content_text": "Hugging Face — Open Source",
       "_sintra": {
         "origin": "aggregated",
@@ -138,7 +238,7 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
         "Hugging Face",
         "Hugging Face",
@@ -147,10 +247,10 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "content_text": "Perplexity's pivot to enterprise AI is working.",
+      "id": "https://openai.com/index/the-judgement-bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "content_text": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -158,27 +258,7 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/norad-tracks-santa-2026",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "content_text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
         "OpenAI",
         "OpenAI",
@@ -187,10 +267,10 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "content_text": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "title": "A more helpful creative agent in Google Flow",
+      "content_text": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -198,19 +278,19 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
+        "Google AI",
+        "Google AI",
+        "Labs",
         "Live"
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "content_text": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "id": "https://openai.com/index/dynamic-weird-machine-programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "content_text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -218,47 +298,7 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
-      "title": "The AI clone economy",
-      "content_text": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-14T00:00:00.000Z",
-      "tags": [
-        "MIT Technology Review",
-        "MIT Technology Review",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/is-insurance-the-answer",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "title": "Is insurance the answer?",
-      "content_text": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
         "OpenAI",
         "OpenAI",
@@ -267,10 +307,10 @@
       ]
     },
     {
-      "id": "https://openai.com/index/meet-skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "title": "Meet Skydive",
-      "content_text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "content_text": "Google DeepMind — Labs",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -278,19 +318,19 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
-        "OpenAI",
-        "OpenAI",
+        "Google DeepMind",
+        "Google DeepMind",
         "Labs",
         "Live"
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "content_text": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "id": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "title": "Ask HN: How do I stop getting dumber",
+      "content_text": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Code",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -298,71 +338,11 @@
         "workflowResource": null,
         "verification": "not-reverified"
       },
-      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_published": "2026-12-15T00:00:00.000Z",
       "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "content_text": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-14T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://openai.com/index/preserving-human-understanding",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "content_text": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-14T00:00:00.000Z",
-      "tags": [
-        "OpenAI",
-        "OpenAI",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "content_text": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those d",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-14T00:00:00.000Z",
-      "tags": [
-        "MIT Technology Review",
-        "MIT Technology Review",
-        "Press",
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
         "Live"
       ]
     },
@@ -1042,6 +1022,27 @@
         "AI Infrastructure",
         "Cloud",
         "Llama"
+      ]
+    },
+    {
+      "id": "https://www.altinget.se/artikel/maangmiljonsatsning-ska-driva-paa-ai-anvandningen-i-offentlig-sektor",
+      "url": "https://www.altinget.se/artikel/maangmiljonsatsning-ska-driva-paa-ai-anvandningen-i-offentlig-sektor",
+      "title": "Sweden Opens the 'AI-Verkstad' to Drive AI Adoption Across Its Public Sector",
+      "content_text": "Sweden's AI-verkstad (AI Workshop), run jointly by the Tax Agency and Social Insurance Agency, opened its pilot phase on July 1 with ten pilot organizations and three shared AI services for municipalities, regions, and agencies. The government has budgeted roughly SEK 200 million per year for the effort through 2030 as part of its national AI strategy targeting a top-10 global ranking.",
+      "_sintra": {
+        "origin": "editorial",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-07-01T00:00:00.000Z",
+      "tags": [
+        "Swedish Government",
+        "Sweden",
+        "Public Sector",
+        "AI Adoption",
+        "Government"
       ]
     }
   ]

@@ -7,169 +7,160 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 10:42:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:47:45 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
-    <title><![CDATA[AI taught robots to think. Now they need to learn to move.]]></title>
-    <description><![CDATA[Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be prac]]></description>
-    <link>https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move</guid>
+    <title><![CDATA[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)]]></title>
+    <description><![CDATA[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways]]></description>
+    <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
+    <category>Simon Willison</category>
   </item>
 
   <item>
-    <title><![CDATA[Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out]]></title>
-    <description><![CDATA[Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.]]></description>
-    <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</guid>
+    <title><![CDATA[Allstate finally admits massive tech outage was caused by AI-driven cyberattacks]]></title>
+    <description><![CDATA[The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.]]></description>
+    <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
-    <description><![CDATA[Comments]]></description>
-    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
+    <title><![CDATA[Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation]]></title>
+    <description><![CDATA[Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.]]></description>
+    <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-agent-sandbox-sprites 0.1a0]]></title>
+    <description><![CDATA[Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing]]></description>
+    <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
 
   <item>
-    <title><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)]]></title>
-    <description><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" ( PR here ), which adds a UI to Datasette for refactoring a denormalized tab]]></description>
-    <link>https://simonwillison.net/2026/Dec/14/refactoring-tables</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/refactoring-tables</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[datasette-agent-sandbox 0.1a0]]></title>
+    <description><![CDATA[Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette]]></description>
+    <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
 
   <item>
-    <title><![CDATA[Quoting Sarah Drasner]]></title>
-    <description><![CDATA[AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If y]]></description>
-    <link>https://simonwillison.net/2026/Dec/14/sarah-drasner</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[datasette-secrets 0.3a1]]></title>
+    <description><![CDATA[Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: ]]></description>
+    <link>https://simonwillison.net/2026/Dec/15/datasette-secrets</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-secrets</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
 
   <item>
-    <title><![CDATA[sqlite-utils 4.4]]></title>
-    <description><![CDATA[Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That featur]]></description>
-    <link>https://simonwillison.net/2026/Dec/14/sqlite-utils</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sqlite-utils</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
+    <title><![CDATA[Nvidia is latest to challenge Jev with its first open weight decision model]]></title>
+    <description><![CDATA[While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.]]></description>
+    <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
   </item>
 
   <item>
-    <title><![CDATA[Programmatic Inference: Compiling Requests into Self-Verifying Programs]]></title>
+    <title><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
+    <description><![CDATA[The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.]]></description>
+    <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Will a cuter robot get physical AI into homes faster?]]></title>
+    <description><![CDATA[Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.]]></description>
+    <link>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AI agents are running into a busywork problem]]></title>
+    <description><![CDATA[AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.]]></description>
+    <link>https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Lyria 4: Evolving music generation into co-production]]></title>
+    <description><![CDATA[Google DeepMind — Labs]]></description>
+    <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
+  </item>
+
+  <item>
+    <title><![CDATA[NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
   </item>
 
   <item>
-    <title><![CDATA[Perplexity raises at $35B valuation with participation from Nvidia]]></title>
-    <description><![CDATA[Perplexity's pivot to enterprise AI is working.]]></description>
-    <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]></title>
-    <description><![CDATA[Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.]]></description>
-    <link>https://openai.com/index/norad-tracks-santa-2026</link>
-    <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[The judgement bubble]]></title>
+    <description><![CDATA[Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.]]></description>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
   </item>
 
   <item>
-    <title><![CDATA[OpenAI’s Skydive offers high-speed voice-controlled computer use]]></title>
-    <description><![CDATA[Skydive allows you to control your computer by speaking to OpenAI's models directly.]]></description>
-    <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
+    <title><![CDATA[A more helpful creative agent in Google Flow]]></title>
+    <description><![CDATA[Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.]]></description>
+    <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
   </item>
 
   <item>
-    <title><![CDATA[Apple says Siri Recap and Live Rewind won’t ship with its latest software update]]></title>
-    <description><![CDATA[Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.]]></description>
-    <link>https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[The AI clone economy]]></title>
-    <description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who]]></description>
-    <link>https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Is insurance the answer?]]></title>
-    <description><![CDATA[Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.]]></description>
-    <link>https://openai.com/index/is-insurance-the-answer</link>
-    <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title><![CDATA[Dynamic Weird Machine Programming]]></title>
+    <description><![CDATA[OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]></description>
+    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+    <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
   </item>
 
   <item>
-    <title><![CDATA[Meet Skydive]]></title>
-    <description><![CDATA[Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.]]></description>
-    <link>https://openai.com/index/meet-skydive</link>
-    <guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
+    <title><![CDATA[How Gemini 4 is helping scientists accelerate their research]]></title>
+    <description><![CDATA[Google DeepMind — Labs]]></description>
+    <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
   </item>
 
   <item>
-    <title><![CDATA[Google’s new Gemini agent takes on Muse and Instinct]]></title>
-    <description><![CDATA[Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.]]></description>
-    <link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Kara raises $8.2M to cool AI chips with lab-grown diamonds]]></title>
-    <description><![CDATA[Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.]]></description>
-    <link>https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Preserving human understanding in the age of superintelligence]]></title>
-    <description><![CDATA[OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.]]></description>
-    <link>https://openai.com/index/preserving-human-understanding</link>
-    <guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Doctors are getting paid $500 an hour to create AI clones of themselves]]></title>
-    <description><![CDATA[Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those d]]></description>
-    <link>https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
+    <title><![CDATA[Ask HN: How do I stop getting dumber]]></title>
+    <description><![CDATA[My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the "Code]]></description>
+    <link>https://simonwillison.net/2026/Dec/15/hn-50906511</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/hn-50906511</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
   </item>
 
   <item>
@@ -458,6 +449,15 @@
     <guid isPermaLink="true">https://news.ainvest.com/deep-topic/topic/meta-to-sell-ai-computing-power-2607</guid>
     <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
     <category>Meta</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Sweden Opens the 'AI-Verkstad' to Drive AI Adoption Across Its Public Sector]]></title>
+    <description><![CDATA[Sweden's AI-verkstad (AI Workshop), run jointly by the Tax Agency and Social Insurance Agency, opened its pilot phase on July 1 with ten pilot organizations and three shared AI services for municipalities, regions, and agencies. The government has budgeted roughly SEK 200 million per year for the effort through 2030 as part of its national AI strategy targeting a top-10 global ranking.]]></description>
+    <link>https://www.altinget.se/artikel/maangmiljonsatsning-ska-driva-paa-ai-anvandningen-i-offentlig-sektor</link>
+    <guid isPermaLink="true">https://www.altinget.se/artikel/maangmiljonsatsning-ska-driva-paa-ai-anvandningen-i-offentlig-sektor</guid>
+    <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+    <category>Swedish Government</category>
   </item>
   </channel>
 </rss>
