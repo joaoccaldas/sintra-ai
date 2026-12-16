@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:00:31.656648+00:00",
+  "generatedAt": "2026-12-16T18:01:01.426778+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,50 @@
   "itemCount": 55,
   "items": [
     {
+      "id": "c4aba7cf29e6d7540d53ed23abe7734e2089b016f694fee8d9e9decfdd03fde3",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "publishedAt": "2026-12-16T17:39:53+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f30172a6e27ef8394e3e3582a6840b343935a1e640b138903c5c8bdc1c93b9aa",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "summary": "44 points · 14 comments on Hacker News",
+      "publishedAt": "2026-12-16T16:53:55+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "07f52b38b49e41816b3e36c5055a11db36da45b3c3263859deacf8661ab57db9",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "summary": "75 points · 79 comments on Hacker News",
+      "publishedAt": "2026-12-16T16:24:50+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d1d50c1b2152b1e2c1b8a195ac0bd0617c5209ed51f0bbb894d76dbebacd1e7a",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+      "summary": "43 points · 13 comments on Hacker News",
+      "publishedAt": "2026-12-16T16:23:17+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "summary": "38 points · 10 comments on Hacker News",
+      "summary": "155 points · 98 comments on Hacker News",
       "publishedAt": "2026-12-16T16:22:03+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +69,7 @@
       "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "summary": "175 points · 81 comments on Hacker News",
+      "summary": "308 points · 158 comments on Hacker News",
       "publishedAt": "2026-12-16T16:03:28+00:00",
       "source": "Google AI",
       "category": "Labs",
@@ -49,7 +89,7 @@
       "id": "f7f4a3d730b912835dfdab597f940151dfe8c5442380b0e36be7091f60aa3c82",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-      "summary": "146 points · 38 comments on Hacker News",
+      "summary": "268 points · 81 comments on Hacker News",
       "publishedAt": "2026-12-16T15:54:59+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -129,7 +169,7 @@
       "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "summary": "541 points · 325 comments on Hacker News",
+      "summary": "547 points · 329 comments on Hacker News",
       "publishedAt": "2026-12-16T11:02:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -216,26 +256,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "summary": "404 points · 247 comments on Hacker News",
-      "publishedAt": "2026-12-16T03:26:39+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "84 points · 112 comments on Hacker News",
-      "publishedAt": "2026-12-16T01:02:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -243,6 +263,16 @@
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -276,16 +306,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "df36a00369765391b390d6d77a50ed53ee210b5b4bf2ecdecad01c51f604ef9b",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "publishedAt": "2026-12-15T23:35:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "a7a8d60a7c5cf62b75e14a5bc44df83c024ec4994c7d35a8cc765130decefa5d",
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
@@ -313,16 +333,6 @@
       "publishedAt": "2026-12-15T22:27:05+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "summary": "554 points · 163 comments on Hacker News",
-      "publishedAt": "2026-12-15T22:07:20+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -493,16 +503,6 @@
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "publishedAt": "2026-12-14T20:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
