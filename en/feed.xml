@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 15:02:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:03:27 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Ramp’s valuation nearly doubles in six months with $3B raise]]></title>
+    <description><![CDATA[Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.]]></description>
+    <link>https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Meta adds teen safety features, including 15-minute break reminders, after $18B settlement]]></title>
+    <description><![CDATA[Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.]]></description>
+    <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Adobe will let Photoshop and Lightroom users turn off generative AI]]></title>
@@ -47,6 +65,15 @@
   </item>
 
   <item>
+    <title><![CDATA[Hugging Face Memo Series]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
     <title><![CDATA[datasette 1.0a49]]></title>
     <description><![CDATA[Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The ]]></description>
     <link>https://simonwillison.net/2026/Dec/16/datasette</link>
@@ -62,6 +89,15 @@
     <guid isPermaLink="true">https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[tokenizers v1.0.0: Faster. Correct. Everywhere.]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
   </item>
 
   <item>
@@ -128,48 +164,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Nvidia is latest to challenge Jev with its first open weight decision model]]></title>
-    <description><![CDATA[While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.]]></description>
-    <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
-    <description><![CDATA[The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.]]></description>
-    <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Lyria 4: Evolving music generation into co-production]]></title>
     <description><![CDATA[Google DeepMind — Labs]]></description>
     <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
     <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Google DeepMind</category>
-  </item>
-
-  <item>
-    <title><![CDATA[NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[The judgement bubble]]></title>
-    <description><![CDATA[Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.]]></description>
-    <link>https://openai.com/index/the-judgement-bubble</link>
-    <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
   </item>
 
   <item>
