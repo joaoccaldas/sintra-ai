@@ -7,10 +7,30 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "content_text": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
       "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
       "title": "Gemini Titanium",
-      "content_text": "175 points · 81 comments on Hacker News",
+      "content_text": "308 points · 158 comments on Hacker News",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -247,6 +267,26 @@
       ]
     },
     {
+      "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "content_text": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "tags": [
+        "OpenAI",
+        "OpenAI",
+        "Labs",
+        "Live"
+      ]
+    },
+    {
       "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -307,50 +347,10 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "content_text": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-15T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "content_text": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-15T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "content_text": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,

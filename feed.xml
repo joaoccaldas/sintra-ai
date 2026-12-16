@@ -7,12 +7,21 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 17:34:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:04:45 GMT</lastBuildDate>
     <ttl>1440</ttl>
 
   <item>
+    <title><![CDATA[Google will let schools switch off AI in Search after $1B FTC settlement]]></title>
+    <description><![CDATA[Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.]]></description>
+    <link>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
     <title><![CDATA[Gemini Titanium]]></title>
-    <description><![CDATA[175 points · 81 comments on Hacker News]]></description>
+    <description><![CDATA[308 points · 158 comments on Hacker News]]></description>
     <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</link>
     <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
@@ -119,6 +128,15 @@
   </item>
 
   <item>
+    <title><![CDATA[How Brex is testing Daybreak to speed up security reviews]]></title>
+    <description><![CDATA[Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.]]></description>
+    <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/brex-daybreak-security-reviews</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
     <title><![CDATA[How Deutsche Telekom turns conversation into connection]]></title>
     <description><![CDATA[Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.]]></description>
     <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
@@ -146,28 +164,10 @@
   </item>
 
   <item>
-    <title><![CDATA[Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation]]></title>
-    <description><![CDATA[Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.]]></description>
-    <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[datasette-agent-sandbox-sprites 0.1a0]]></title>
     <description><![CDATA[Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing]]></description>
     <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-agent-sandbox 0.1a0]]></title>
-    <description><![CDATA[Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette]]></description>
-    <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
