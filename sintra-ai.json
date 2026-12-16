@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:19:17.168793+00:00",
+  "generatedAt": "2026-12-16T04:19:51.666504+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,30 @@
   "itemCount": 55,
   "items": [
     {
+      "id": "5d88a7249303c6ae526e322f215855e2def0a79c11a15e248fc3c7eff37c92f6",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "publishedAt": "2026-12-16T03:42:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "summary": "Comments",
+      "publishedAt": "2026-12-16T03:26:39+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
       "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "36 points · 33 comments on Hacker News",
+      "summary": "44 points · 42 comments on Hacker News",
       "publishedAt": "2026-12-16T01:02:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,7 +109,7 @@
       "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "summary": "240 points · 84 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-15T22:07:20+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +119,7 @@
       "id": "2216db65db911c610d52c0648c1dd296f72808b6210d618f8f5f127ab224e8cc",
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "summary": "98 points · 154 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-15T21:57:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -136,20 +156,10 @@
       "color": "#5B48D9"
     },
     {
-      "id": "a107087618c69c6e20c1e0c27a7d1b73972e80f2a8e46300f7eb4c3357bada57",
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "publishedAt": "2026-12-15T19:48:51+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0",
-      "summary": "636 points · 240 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-15T19:14:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -159,18 +169,8 @@
       "id": "961eef3106bf4ccfd7d4381fb29f4b785470aba48cb3226f854b7af60ed96852",
       "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-      "summary": "57 points · 59 comments on Hacker News",
+      "summary": "58 points · 59 comments on Hacker News",
       "publishedAt": "2026-12-15T18:44:36+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4301242bde4fbe093399f48c6a7a0e75a39d9acf71bd7eda5a7d334425cec384",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
-      "summary": "79 points · 79 comments on Hacker News",
-      "publishedAt": "2026-12-15T18:36:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -568,7 +568,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-15T17:44:02.137948+00:00",
+    "generatedAt": "2026-12-16T07:20:42.223730+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1739,8 +1739,8 @@
         ],
         "value": 6.2064,
         "period": "2026-12-15",
-        "retrievedAt": "2026-12-15T17:44:02.137917+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-16T07:20:42.223712+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2911,8 +2911,8 @@
         ],
         "value": 11.3465,
         "period": "2026-12-15",
-        "retrievedAt": "2026-12-15T17:44:02.137944+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-16T07:20:42.223727+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -4083,8 +4083,8 @@
         ],
         "value": 1.0733,
         "period": "2026-12-15",
-        "retrievedAt": "2026-12-15T17:44:02.137948+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-16T07:20:42.223730+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
