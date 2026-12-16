@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:19:51.666504+00:00",
+  "generatedAt": "2026-12-16T07:23:40.748367+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 55,
   "items": [
+    {
+      "id": "603302508d064f5ec378347788736c66c3953b33274af67791e841c4a37b7653",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The ",
+      "publishedAt": "2026-12-16T05:30:37+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "5d88a7249303c6ae526e322f215855e2def0a79c11a15e248fc3c7eff37c92f6",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -37,9 +47,9 @@
     },
     {
       "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "44 points · 42 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-16T01:02:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -169,7 +179,7 @@
       "id": "961eef3106bf4ccfd7d4381fb29f4b785470aba48cb3226f854b7af60ed96852",
       "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-      "summary": "58 points · 59 comments on Hacker News",
+      "summary": "64 points · 60 comments on Hacker News",
       "publishedAt": "2026-12-15T18:44:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -413,16 +423,6 @@
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "46472ac689c155d96089636ec9d231c6c4db8eef98ee5b0e58e836c1a2b51b32",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized tab",
-      "publishedAt": "2026-12-14T23:52:55+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
