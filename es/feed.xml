@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 07:21:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:01:52 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[datasette 1.0a49]]></title>
+    <description><![CDATA[Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The ]]></description>
+    <link>https://simonwillison.net/2026/Dec/16/datasette</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[Meta brings Muse to India after forcing Instinct off WhatsApp]]></title>
@@ -152,15 +161,6 @@
     <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Google DeepMind</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Ask HN: How do I stop getting dumber]]></title>
-    <description><![CDATA[My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the "Code]]></description>
-    <link>https://simonwillison.net/2026/Dec/15/hn-50906511</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/hn-50906511</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
