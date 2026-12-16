@@ -2,6 +2,7 @@ import { GUIDES, type Guide } from "./guidesData";
 import { BUILD_LOCALE } from "./constants";
 import type { Locale } from "./i18n";
 import { GUIDES_PT } from "./guides-pt";
+import { GUIDES_ES } from "./guides-es";
 
 /**
  * Translated text for one guide. Everything else (slug, colour, level, links)
@@ -27,6 +28,7 @@ export interface LocalGuide extends Guide {
 
 const TRANSLATIONS: Partial<Record<Locale, Record<string, GuideText>>> = {
   pt: GUIDES_PT,
+  es: GUIDES_ES,
 };
 
 const TEXT_LANG: Record<Locale, string> = { pt: "pt-BR", en: "en", es: "es" };

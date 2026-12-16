@@ -50,6 +50,8 @@ export interface PromptInput {
 export interface UseCase {
   id: number;
   slug: string;
+  /** Language the text fields are written in (BCP 47), e.g. "en", "pt-BR", "es". */
+  textLang?: string;
   title: string;
   desc: string;
   category: Exclude<Category, "all">;
