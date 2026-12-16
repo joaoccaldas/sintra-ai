@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:39:29.603908+00:00",
+  "generatedAt": "2026-12-16T10:58:35.151552+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,7 +13,7 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 55,
+  "itemCount": 51,
   "items": [
     {
       "id": "603302508d064f5ec378347788736c66c3953b33274af67791e841c4a37b7653",
@@ -23,6 +23,66 @@
       "publishedAt": "2026-12-16T05:30:37+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "030fb1861a8c947b57e9d9341221088df304cce203f9f9392bb29479b9bed517",
+      "title": "From mentoring to co-creation: research visions for trustworthy data \\& AI pipelines from the ADBIS 2025 doctoral consortium school",
+      "url": "https://arxiv.org/abs/2612.24091",
+      "summary": "Authors: Luis Filipe Campos Cardoso (UNIBO), Bingxiang Chen (UNIBO), Pedro Natanael da Silva (UNIBO), Enrico Gallinucci (UNIBO), Paolo Giordano (GEM), Achraf Hmimou (UniCal), Lena John (UniCal), Tommaso Ruga (UniCal), Maja Schneider (BD), Guillaume Dominguez (",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "04adf56786afb1383cdce1c44781e1c53ecea38ace38ce278939fda8169011ef",
+      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.23724",
+      "summary": "Authors: Zenan Li, Ziran Yang, Mike He, Zhaoyu Li, Aarti Gupta, Kaiyu Yang · arXiv:2612.23724v1 Announce Type: new Abstract: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testin",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0c5b9f5a949bb208d2abec82d826ae907831e4875d4e4ecf872b169643c0066b",
+      "title": "An AI scientist for verifiable wireless communications research",
+      "url": "https://arxiv.org/abs/2612.23943",
+      "summary": "Authors: Yuan Guo, Zixiang Ren, Xianghao Yu, Han Hu, Liang Hong, Jie Xu · arXiv:2612.23943v1 Announce Type: new Abstract: Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and v",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0ed38bdbc4b76ee7a9e7b6e05cad7cae6fabc5a49f8c7a724ecb75effdce7cc9",
+      "title": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
+      "url": "https://arxiv.org/abs/2612.23643",
+      "summary": "Authors: Siddhartha Datta · arXiv:2612.23643v1 Announce Type: new Abstract: Mechanical parts are still often specified by 2D engineering drawings, and turning a drawing back into a CAD model is slow, skilled work. Learning this task needs drawings paired with ",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "117c8e99c91fd492e9bd5ba6cf34a2684982a60363b944ad2c41308824f20882",
+      "title": "Forecasting AI Adoption Across U.S. States",
+      "url": "https://arxiv.org/abs/2612.23309",
+      "summary": "Authors: Khandker Sadia Rahman · arXiv:2612.23309v1 Announce Type: new Abstract: As Artificial Intelligence (AI) adoption expands across sectors, understanding where and how adoption occurs has become an important research and policy question. However, AI adop",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "14c52187fe8e4eea8c6799e380ff1d26e00330632b8d7f4bcf5bb7cea54fc877",
+      "title": "Tractability of Multi-Scale Mereological Relations",
+      "url": "https://arxiv.org/abs/2612.23278",
+      "summary": "Authors: Quentin Cohen-Solal · arXiv:2612.23278v1 Announce Type: new Abstract: In this paper, we formalize multi-scale mereological relations and study the tractability of the satisfiability decision for qualitative constraint networks based on such relations.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -49,10 +109,20 @@
       "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "Comments",
+      "summary": "73 points · 80 comments on Hacker News",
       "publishedAt": "2026-12-16T01:02:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -346,66 +416,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "019709c236f44652b66db99deacfe6353355c0895dbcf4aa35101e8f9e59e013",
-      "title": "ChemVerse: Benchmarking Scientific Discovery within Random Worlds",
-      "url": "https://arxiv.org/abs/2612.19752",
-      "summary": "Authors: Zhiyuan Chen, Fan Wang, Chuan Lin, Jing Hu · arXiv:2612.19752v1 Announce Type: new Abstract: Benchmarking scientific discovery is unusually difficult: discovery concerns knowledge beyond the current frontier, whereas objectively scored benchmarks requ",
-      "publishedAt": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "024e9f342d121afcf7bf8206becd5f1bce50ba1d068946d3eb7d65455bf0aaef",
-      "title": "Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pok\\'emon VGC",
-      "url": "https://arxiv.org/abs/2612.20094",
-      "summary": "Authors: Xin Li · arXiv:2612.20094v1 Announce Type: new Abstract: Many competitive settings pit the same two players against each other repeatedly, both within a short match series and across rematches on an online ladder. We study how far a lightweight agent ",
-      "publishedAt": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "06fcd567a554848849b1911a7480e936d5eb4bb94208995ad14ad2b16287ded5",
-      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-      "url": "https://arxiv.org/abs/2612.19294",
-      "summary": "Authors: Boyang Yi, Ningning Xu · arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with",
-      "publishedAt": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "075d1c5abd9d1f5a2eaa9e975a266ec164b79266e4c9f54259fdde3256ce22da",
-      "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
-      "url": "https://arxiv.org/abs/2612.21080",
-      "summary": "Authors: Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed, Hesham Omran, Mohamed Elhoseiny, Abduallah Mohamed · arXiv:2612.21080v1 Announce Type: new Abstract: Tool-using LLM agents now do open-ended expert work that no trusted verifier c",
-      "publishedAt": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "07c9696e70149797b3ff5e72e8b16e5018f8e8a491a2f4ab34d34f95744d442a",
-      "title": "Auditable vision language model consensus for citywide property condition monitoring",
-      "url": "https://arxiv.org/abs/2612.19513",
-      "summary": "Authors: Hossein ZareMehrjerdi, Aditya Balu, Anuprit Minhas, Baskar Ganapathysubramanian · arXiv:2612.19513v1 Announce Type: new Abstract: Property-condition surveys guide urban inspection and investment but are costly to repeat. With the City of Des Moines, w",
-      "publishedAt": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0e7bd105b5a1f98423a9e91e6e99a7e3b45ac2b7de9e81984a4cedc635bbb1c7",
-      "title": "DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding",
-      "url": "https://arxiv.org/abs/2612.19987",
-      "summary": "Authors: Wenyu Ruan, Hao Yan, Yuyi Zhang, Xiaojin Zhang, Minghui Liao, Yuliang Liu, Wei Chen, Xiang Bai · arXiv:2612.19987v1 Announce Type: new Abstract: OCR-free multi-page document question answering requires a model to both route evidence across pages and g",
-      "publishedAt": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "url": "https://huggingface.co/blog/diffusersjs",
@@ -453,16 +463,6 @@
       "publishedAt": "2026-12-14T18:07:49+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "publishedAt": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -521,46 +521,6 @@
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "publishedAt": "2026-12-11T14:59:34+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a66c1182f9780ed0e404e200455271e7774cbde2925ff6d58cee5676cdca56ee",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1da7d8d014844a5c36126ac1653f2ba664c43d113170fbf2832171544437318e",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "publishedAt": "2026-12-10T17:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d84a02b6fe9592f353c22829e75875b608cd1783c28b07b92ad5b9d3da4bbfbf",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "publishedAt": "2026-12-10T17:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f3b98ebd5cc3efb04e7a2538e5843efe08994cbaba4b80a4d1aacd590ec0aad6",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
       "color": "#5B48D9"
