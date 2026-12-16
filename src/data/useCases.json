@@ -11313,5 +11313,285 @@
       "claude",
       "claude-code"
     ]
+  },
+  {
+    "title": "Organizador da Declaração Anual do MEI (DASN-SIMEI)",
+    "domain": "Finance & FP&A",
+    "section": "Gestão Financeira",
+    "skill_level": "BEGINNER",
+    "skill_emoji": "🟢",
+    "best_for": "MEIs que precisam somar o faturamento do ano e entregar a declaração anual sem medo de errar",
+    "outcome": "Uma planilha-resumo do faturamento do ano separada por tipo de receita, a conferência do limite anual e o roteiro de preenchimento da DASN-SIMEI.",
+    "inputs": [
+      {
+        "label": "faturamento de cada mês do ano (ou cole o extrato/relatório de vendas)"
+      },
+      {
+        "label": "tipo de atividade (comércio/indústria, serviços ou ambos)"
+      },
+      {
+        "label": "teve funcionário registrado no ano? (sim/não)"
+      },
+      {
+        "label": "mês de abertura do MEI, se foi aberto neste ano"
+      }
+    ],
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Google Planilhas"
+    ],
+    "est_time": "20 min",
+    "output_kind": "table",
+    "prompt": "Você é um contador que atende MEIs no Brasil e explica tudo em linguagem simples.\n\nPreciso entregar a Declaração Anual do MEI (DASN-SIMEI) referente ao ano passado.\n\nMeus dados:\n- Faturamento mês a mês: [faturamento de cada mês do ano]\n- Tipo de atividade: [comércio/indústria, serviços ou ambos]\n- Funcionário registrado no ano: [sim/não]\n- Mês de abertura do MEI (se foi aberto no ano): [mês ou 'aberto antes']\n\nFaça o seguinte:\n1. **Tabela do faturamento** por mês, com o total do ano separado em: receita de comércio/indústria e receita de serviços.\n2. **Conferência do limite anual do MEI**: compare meu total com o limite vigente (proporcional aos meses, se abri no meio do ano). Diga o limite que você está usando e peça para eu confirmar o valor atual no Portal do Empreendedor.\n3. **Se passei do limite**: explique, sem alarmismo, o que muda nos dois casos (até 20% acima e mais de 20% acima) e o que devo fazer.\n4. **Roteiro de preenchimento** da DASN-SIMEI no Portal do Empreendedor, campo a campo.\n5. **Checklist final**: prazo de entrega, DAS em atraso que preciso regularizar, documentos para guardar.\n\nNão invente valores: se faltar algum dado, pergunte. Indique sempre que os valores e prazos devem ser conferidos no gov.br antes do envio.",
+    "sample_output": "**Faturamento 2025 — Designer (serviços), aberto antes de 2025**\n\n| Mês | Serviços |\n|---|---|\n| Jan | R$ 4.200 |\n| … | … |\n| Dez | R$ 6.100 |\n| **Total** | **R$ 61.300** |\n\n**Limite:** usei o limite anual vigente informado por você — total abaixo do teto ✅ (confirme o valor atual no Portal do Empreendedor).\n\n**Roteiro DASN-SIMEI**\n1. Portal do Empreendedor → Já sou MEI → Declaração Anual de Faturamento\n2. Informe o CNPJ e o ano-calendário\n3. Receita bruta total: R$ 61.300; receita de comércio/indústria: R$ 0\n4. Teve empregado? Não → Transmitir e salvar o recibo\n\n**Checklist:** guardar recibo e notas fiscais por 5 anos · conferir se há DAS em aberto antes do prazo.\n\n_(Valores ilustrativos.)_",
+    "tags": [
+      "mei",
+      "brasil",
+      "dasn-simei",
+      "imposto",
+      "empreendedorismo"
+    ],
+    "dateAdded": "2026-12-16",
+    "region": "brazil",
+    "confidence": "medium",
+    "last_verified": "2026-12-16",
+    "source": "Praça IA — prompt original (confira regras e prazos no Portal do Empreendedor)",
+    "related_tools": [
+      "claude",
+      "chatgpt"
+    ]
+  },
+  {
+    "title": "Resposta Profissional no Reclame Aqui",
+    "domain": "Communication & Writing",
+    "section": "Atendimento ao Cliente",
+    "skill_level": "BEGINNER",
+    "skill_emoji": "🟢",
+    "best_for": "Pequenas empresas e lojas online que precisam responder reclamações públicas sem piorar a situação",
+    "outcome": "Uma resposta pública curta e empática, uma mensagem privada com a solução e um checklist para evitar que o problema se repita.",
+    "inputs": [
+      {
+        "label": "texto da reclamação (copie e cole)"
+      },
+      {
+        "label": "o que de fato aconteceu, segundo a empresa"
+      },
+      {
+        "label": "o que a empresa pode oferecer (troca, reembolso, desconto, prazo)"
+      },
+      {
+        "label": "nome da empresa e tom de voz da marca"
+      }
+    ],
+    "tools": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "est_time": "10 min",
+    "output_kind": "templates",
+    "prompt": "Você é especialista em atendimento ao consumidor no Brasil e conhece o Código de Defesa do Consumidor.\n\nReclamação publicada no Reclame Aqui:\n\"\"\"\n[texto da reclamação]\n\"\"\"\n\nVersão da empresa: [o que de fato aconteceu]\nO que podemos oferecer: [troca, reembolso, desconto, prazo]\nEmpresa e tom de voz: [nome da empresa e tom]\n\nEscreva:\n1. **Resposta pública** (até 600 caracteres): agradeça, reconheça o problema sem culpar o cliente, diga o que será feito e em quanto tempo. Nada de texto genérico nem de dados pessoais do cliente.\n2. **Mensagem privada** para o cliente com a solução concreta e os próximos passos.\n3. **Pedido de avaliação** para enviar depois que o problema for resolvido, sem pressionar.\n4. **3 causas prováveis** do problema e uma ação para evitar cada uma.\n5. **Alerta jurídico**: aponte se algum direito do CDC está em jogo (ex.: prazo de arrependimento, troca de produto com defeito) para a empresa não prometer menos do que a lei garante.\n\nResponda em português do Brasil, em tom humano e direto.",
+    "sample_output": "**Resposta pública**\nOlá, Mariana. Sentimos muito pelo atraso na entrega do seu pedido — você tem razão em cobrar. Já localizamos o pacote com a transportadora e ele sai hoje com entrega expressa, sem custo. Vamos te mandar o código de rastreio por e-mail ainda hoje. Equipe Loja Aurora.\n\n**Mensagem privada**\nMariana, o novo prazo é quinta-feira (dia 18). Como pedido de desculpas, deixamos um cupom de 15% para a próxima compra: AURORA15…\n\n**Causas prováveis**\n1. Transportadora sem atualização de status → alerta automático após 48 h parado\n…\n\n**Alerta CDC:** compra online → direito de arrependimento em 7 dias (art. 49). Não negue o reembolso se ela pedir.",
+    "tags": [
+      "reclame aqui",
+      "brasil",
+      "atendimento",
+      "consumidor",
+      "e-commerce"
+    ],
+    "dateAdded": "2026-12-16",
+    "region": "brazil",
+    "confidence": "medium",
+    "last_verified": "2026-12-16",
+    "source": "Praça IA — prompt original",
+    "related_tools": [
+      "claude",
+      "chatgpt"
+    ]
+  },
+  {
+    "title": "Anúncio Otimizado para Mercado Livre e Shopee",
+    "domain": "Communication & Writing",
+    "section": "Vendas e Marketing",
+    "skill_level": "BEGINNER",
+    "skill_emoji": "🟢",
+    "best_for": "Vendedores de marketplace que querem títulos e descrições que aparecem na busca e respondem às dúvidas antes da pergunta",
+    "outcome": "Título dentro do limite de caracteres, ficha técnica, descrição escaneável, respostas para as perguntas mais comuns e palavras-chave de busca.",
+    "inputs": [
+      {
+        "label": "produto (nome, marca, modelo)"
+      },
+      {
+        "label": "características e medidas"
+      },
+      {
+        "label": "diferenciais e o que vem na caixa"
+      },
+      {
+        "label": "marketplace (Mercado Livre, Shopee ou ambos)"
+      }
+    ],
+    "tools": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "est_time": "10 min",
+    "output_kind": "templates",
+    "prompt": "Você é especialista em vendas em marketplaces brasileiros.\n\nProduto: [nome, marca, modelo]\nCaracterísticas e medidas: [características]\nDiferenciais e itens inclusos: [diferenciais]\nMarketplace: [Mercado Livre, Shopee ou ambos]\n\nCrie o anúncio completo:\n1. **Título** no padrão de busca do marketplace (produto + marca + modelo + atributo principal), respeitando o limite de caracteres do canal. Sem palavras proibidas como \"promoção\", \"frete grátis\" ou \"melhor\".\n2. **Ficha técnica** em tópicos.\n3. **Descrição** escaneável: para quem é, benefícios, especificações, o que vem na caixa, garantia, cuidados.\n4. **5 perguntas frequentes** de compradores com respostas prontas.\n5. **10 palavras-chave** que compradores brasileiros usam para buscar esse produto, incluindo sinônimos regionais.\n6. Se for para os dois canais, aponte o que muda entre Mercado Livre e Shopee.\n\nNão invente especificações nem certificações (ex.: Anatel, Inmetro): se forem necessárias e eu não informei, avise.",
+    "sample_output": "**Título (ML):** Garrafa Térmica Inox 1 Litro Aurora Parede Dupla 24h Gelado Preta\n\n**Ficha técnica**\n- Capacidade: 1 L · Material: aço inox 304 · Mantém: 24 h gelado / 12 h quente\n\n**Descrição**\nPara quem passa o dia fora: academia, trabalho, praia…\n\n**Perguntas frequentes**\n- Vai na lava-louças? Só a tampa; o corpo deve ser lavado à mão.\n…\n\n**Palavras-chave:** garrafa térmica, squeeze inox, garrafinha de água, térmica 1 litro, …\n\n**ML x Shopee:** na Shopee vale usar variações de cor num único anúncio e foto com fundo de estilo de vida.",
+    "tags": [
+      "mercado livre",
+      "shopee",
+      "brasil",
+      "e-commerce",
+      "vendas"
+    ],
+    "dateAdded": "2026-12-16",
+    "region": "brazil",
+    "confidence": "medium",
+    "last_verified": "2026-12-16",
+    "source": "Praça IA — prompt original (confira as regras atuais de cada marketplace)",
+    "related_tools": [
+      "claude",
+      "chatgpt"
+    ]
+  },
+  {
+    "title": "Resumo de Edital de Licitação (Lei 14.133/2021)",
+    "domain": "Research & Analysis",
+    "section": "Direito",
+    "skill_level": "INTERMEDIATE",
+    "skill_emoji": "🟡",
+    "best_for": "Pequenas empresas que querem vender para o governo e precisam entender rápido se um edital vale a pena",
+    "outcome": "Um resumo em uma página do edital com objeto, prazos, exigências de habilitação, riscos e uma recomendação de participar ou não.",
+    "inputs": [
+      {
+        "label": "texto ou PDF do edital"
+      },
+      {
+        "label": "o que sua empresa vende e o porte (MEI, ME, EPP)"
+      },
+      {
+        "label": "documentos e certidões que você já tem em dia"
+      }
+    ],
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "NotebookLM"
+    ],
+    "est_time": "20 min",
+    "output_kind": "analysis",
+    "prompt": "Você é consultor de licitações públicas no Brasil e conhece a Lei 14.133/2021 e o tratamento diferenciado para ME/EPP (LC 123/2006).\n\nEdital (anexado ou colado abaixo):\n\"\"\"\n[texto do edital]\n\"\"\"\n\nMinha empresa: [o que vende e porte]\nDocumentos que já tenho em dia: [lista]\n\nEntregue um resumo de uma página:\n1. **Objeto** em uma frase e valor estimado, se informado.\n2. **Modalidade, critério de julgamento e datas-chave** (esclarecimentos, impugnação, abertura das propostas), com o item do edital de onde tirou cada data.\n3. **Habilitação**: tabela com cada documento exigido e se eu já tenho (✅), falta (❌) ou não dá para saber (❓).\n4. **Benefícios para ME/EPP** previstos no edital (cota reservada, exclusividade, empate ficto).\n5. **Riscos**: multas, prazos de entrega curtos, garantia exigida, exigências que parecem restringir a competição.\n6. **Recomendação**: participar, participar com ressalvas ou não participar — e por quê.\n\nCite sempre o item do edital. Se algo não estiver no texto, diga que não está; não suponha.",
+    "sample_output": "**Edital — Pregão eletrônico, aquisição de material de escritório (Prefeitura de exemplo)**\n\n**Objeto:** registro de preços de papel A4 e toner (item 1.1). Valor estimado: não divulgado.\n\n**Datas-chave:** impugnação até 3 dias úteis antes da abertura (item 8.1) · abertura: 15/01 às 9h (item 2.1)\n\n**Habilitação**\n| Documento | Situação |\n|---|---|\n| CNPJ e contrato social | ✅ |\n| CND federal | ✅ |\n| Atestado de capacidade técnica | ❌ |\n\n**ME/EPP:** item 4 reserva 25% do lote para ME/EPP.\n\n**Riscos:** entrega em 5 dias corridos (item 12.3) …\n\n**Recomendação:** participar com ressalvas — consiga o atestado antes da data de abertura.\n\n_(Exemplo ilustrativo.)_",
+    "tags": [
+      "licitação",
+      "brasil",
+      "governo",
+      "lei 14.133",
+      "pme"
+    ],
+    "dateAdded": "2026-12-16",
+    "region": "brazil",
+    "confidence": "medium",
+    "last_verified": "2026-12-16",
+    "source": "Praça IA — prompt original (não substitui assessoria jurídica)",
+    "related_tools": [
+      "claude",
+      "chatgpt",
+      "notebooklm"
+    ]
+  },
+  {
+    "title": "Currículo para Vagas no Brasil (Gupy, LinkedIn e ATS)",
+    "domain": "Personal Productivity",
+    "section": "Carreira",
+    "skill_level": "BEGINNER",
+    "skill_emoji": "🟢",
+    "best_for": "Quem está buscando emprego e quer passar pelos filtros automáticos das plataformas de recrutamento brasileiras",
+    "outcome": "Um currículo reescrito para a vaga, com palavras-chave da descrição, conquistas em números e um resumo para o LinkedIn.",
+    "inputs": [
+      {
+        "label": "seu currículo atual (cole o texto)"
+      },
+      {
+        "label": "descrição da vaga"
+      },
+      {
+        "label": "conquistas com números que você lembra (vendas, prazos, economia)"
+      }
+    ],
+    "tools": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "est_time": "15 min",
+    "output_kind": "templates",
+    "prompt": "Você é recrutador(a) no Brasil e conhece os sistemas de triagem automática (ATS) usados por plataformas como Gupy e LinkedIn.\n\nMeu currículo atual:\n\"\"\"\n[currículo]\n\"\"\"\n\nVaga:\n\"\"\"\n[descrição da vaga]\n\"\"\"\n\nConquistas que lembro: [conquistas com números]\n\nFaça:\n1. **Diagnóstico**: as 10 palavras-chave da vaga e quais faltam no meu currículo.\n2. **Currículo reescrito** em formato simples (sem tabelas, colunas ou ícones, que atrapalham a leitura automática), em português, com: resumo de 3 linhas, experiências em ordem cronológica inversa e cada item começando com verbo de ação e resultado em número.\n3. **Não invente** experiências, cursos ou números: onde faltar dado, deixe [COMPLETAR].\n4. **Resumo para o LinkedIn** (até 5 linhas) e um título de perfil.\n5. **3 perguntas prováveis** na entrevista para essa vaga, com dicas de resposta no método STAR.\n\nNão inclua dados que não devem ir no currículo no Brasil hoje (foto obrigatória, CPF, estado civil, idade), a menos que a vaga peça.",
+    "sample_output": "**Diagnóstico — Analista de Marketing Pleno**\nPalavras-chave que faltam: CRM, funil de vendas, Google Analytics 4, SQL básico.\n\n**Resumo**\nAnalista de marketing com 4 anos em e-commerce. Aumentei em 32% a conversão de e-mail marketing em 2024 [COMPLETAR período]…\n\n**Experiência**\nLoja Aurora — Analista de Marketing (2022–atual)\n- Reestruturei o funil de e-mail no CRM, elevando a conversão de 1,9% para 2,5%\n- …\n\n**LinkedIn — título:** Analista de Marketing | CRM, e-mail e performance para e-commerce",
+    "tags": [
+      "currículo",
+      "brasil",
+      "carreira",
+      "gupy",
+      "linkedin"
+    ],
+    "dateAdded": "2026-12-16",
+    "region": "brazil",
+    "confidence": "medium",
+    "last_verified": "2026-12-16",
+    "source": "Praça IA — prompt original",
+    "related_tools": [
+      "claude",
+      "chatgpt"
+    ]
+  },
+  {
+    "title": "Roteiro de Atendimento no WhatsApp com IA",
+    "domain": "Communication & Writing",
+    "section": "Atendimento ao Cliente",
+    "skill_level": "INTERMEDIATE",
+    "skill_emoji": "🟡",
+    "best_for": "Negócios locais que querem montar um assistente de WhatsApp que responde dúvidas comuns e passa para um humano na hora certa",
+    "outcome": "As instruções do assistente, uma base de respostas para as 15 dúvidas mais comuns, as regras de quando chamar um humano e o aviso de privacidade conforme a LGPD.",
+    "inputs": [
+      {
+        "label": "tipo de negócio e cidade"
+      },
+      {
+        "label": "horário de atendimento, endereço, formas de pagamento (Pix, cartão)"
+      },
+      {
+        "label": "dúvidas que os clientes mais mandam"
+      },
+      {
+        "label": "o que o assistente NÃO pode fazer (ex.: dar desconto, marcar sem confirmar)"
+      }
+    ],
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "WhatsApp Business"
+    ],
+    "est_time": "30 min",
+    "output_kind": "spec",
+    "prompt": "Você é especialista em atendimento por WhatsApp para pequenos negócios no Brasil.\n\nNegócio: [tipo de negócio e cidade]\nInformações fixas: [horário, endereço, formas de pagamento]\nDúvidas mais comuns: [lista]\nLimites do assistente: [o que ele não pode fazer]\n\nMonte o pacote completo:\n1. **Instruções do assistente** (prompt de sistema) em português, com tom de voz, regras e limites. Ele deve dizer que é um assistente virtual logo na primeira mensagem.\n2. **Base de respostas** para as 15 dúvidas mais prováveis, curtas e no estilo de mensagem de WhatsApp.\n3. **Regras de transferência para humano**: reclamação, pedido de desconto, pagamento com problema, cliente irritado, qualquer dúvida fora da base.\n4. **Mensagens prontas**: boas-vindas, fora do horário, confirmação de pedido, cobrança com chave Pix (sem expor dados sensíveis).\n5. **LGPD**: um aviso de privacidade curto para a primeira conversa (quais dados guardamos, por quanto tempo, como pedir exclusão) e uma lista do que o assistente nunca deve pedir pelo chat.\n6. **Como testar**: 10 mensagens difíceis para testar o assistente antes de ligar para clientes.",
+    "sample_output": "**Instruções do assistente — Padaria Pão da Vila, Recife**\nVocê é a assistente virtual da Pão da Vila. Na primeira mensagem, diga: \"Oi! Sou a assistente virtual da Pão da Vila 🥖\"…\nNunca: confirme encomendas acima de 50 unidades sem um atendente; ofereça desconto; peça dados de cartão.\n\n**Base de respostas**\n- Horário? \"Abrimos de seg. a sáb., das 6h às 20h, e domingo até 12h.\"\n- Aceita Pix? \"Aceitamos! A chave é o nosso CNPJ.\"\n…\n\n**Transferir para humano quando:** reclamação · pedido grande · cliente pedir \"falar com alguém\"\n\n**Aviso LGPD:** \"Guardamos seu nome e telefone só para atender seus pedidos, por até 12 meses. Para apagar, é só pedir aqui.\"",
+    "tags": [
+      "whatsapp",
+      "brasil",
+      "atendimento",
+      "lgpd",
+      "chatbot"
+    ],
+    "dateAdded": "2026-12-16",
+    "region": "brazil",
+    "confidence": "medium",
+    "last_verified": "2026-12-16",
+    "source": "Praça IA — prompt original",
+    "related_tools": [
+      "claude",
+      "chatgpt"
+    ]
   }
 ]

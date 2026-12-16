@@ -23,7 +23,7 @@ export default function MobileDock() {
   const segment = path.split("/").filter(Boolean)[0] ?? "";
   const links = [
     { id: "home", label: (pt ? "Início" : es ? "Inicio" : "Home"), href: `${BASE_PATH}/`, icon: House, active: segment === "" },
-    { id: "explore", label: (pt ? "Explorar" : es ? "Explorar" : "Explore"), href: `${BASE_PATH}/news/`, icon: Compass, active: ["news", "live", "topics", "tools", "models", "research", "weekly"].includes(segment) },
+    { id: "explore", label: (pt ? "Explorar" : es ? "Explorar" : "Explore"), href: `${BASE_PATH}/news/`, icon: Compass, active: ["news", "brasil", "live", "topics", "tools", "models", "research", "weekly"].includes(segment) },
     { id: "learn", label: (pt ? "Aprender" : es ? "Aprender" : "Learn"), href: `${BASE_PATH}/learn/`, icon: BookOpen, active: ["learn", "guides", "concepts", "knowledge", "videos"].includes(segment) },
     { id: "build", label: (pt ? "Construir" : es ? "Construir" : "Build"), href: `${BASE_PATH}/library/`, icon: Wrench, active: ["library", "prompts", "automate", "ai-labs", "collections"].includes(segment) },
   ];

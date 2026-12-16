@@ -4,17 +4,17 @@ import Link from "next/link";
 import { ArrowLeft, Clock, ExternalLink } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { GUIDES } from "@/lib/guidesData";
+import { LOCAL_GUIDES as GUIDES, GUIDE_COPY } from "@/lib/guidesI18n";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
-import { EDITION_URL } from "@/lib/constants";
+import { EDITION_URL, HTML_LANG, BUILD_LOCALE } from "@/lib/constants";
 import { jsonLdHtml } from "@/lib/jsonLd";
 
 const SITE_URL = EDITION_URL;
 
 const LEVEL_STYLE = {
-  beginner: { label: "Beginner", color: "#10b981" },
-  intermediate: { label: "Intermediate", color: "#9F8CFF" },
-  advanced: { label: "Advanced", color: "#ef4444" },
+  beginner: { label: GUIDE_COPY.levels.beginner, color: "#10b981" },
+  intermediate: { label: GUIDE_COPY.levels.intermediate, color: "#9F8CFF" },
+  advanced: { label: GUIDE_COPY.levels.advanced, color: "#ef4444" },
 } as const;
 
 export function generateStaticParams() {
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!guide) return { title: "Not Found" };
 
   return {
-    title: `${guide.title} — AI Guide | Praça IA`,
+    title: `${guide.title} — ${GUIDE_COPY.titleSuffix}`,
     description: guide.tagline,
     keywords: [guide.title, "AI guide", "AI playbook", guide.level, "how to"],
     openGraph: {
@@ -57,6 +57,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       "@type": "Article",
       headline: guide.title,
       description: guide.tagline,
+      inLanguage: guide.textLang,
       articleSection: lvl.label,
       url: `${SITE_URL}/guides/${guide.slug}/`,
       publisher: { "@id": `${SITE_URL}/#organization` },
@@ -65,8 +66,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     {
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
-        { "@type": "ListItem", position: 2, name: "Guides", item: `${SITE_URL}/guides/` },
+        { "@type": "ListItem", position: 1, name: GUIDE_COPY.home, item: `${SITE_URL}/` },
+        { "@type": "ListItem", position: 2, name: GUIDE_COPY.guides, item: `${SITE_URL}/guides/` },
         { "@type": "ListItem", position: 3, name: guide.title, item: `${SITE_URL}/guides/${guide.slug}/` },
       ],
     },
@@ -98,10 +99,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           {/* Breadcrumb trail (mirrors BreadcrumbList schema) */}
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 flex-wrap font-mono text-[11px] tracking-[0.1em] uppercase text-fg-4 mb-10">
             <Link href="/" className="hover:text-violet-bright transition-colors inline-flex items-center gap-1.5">
-              <ArrowLeft size={12} /> Home
+              <ArrowLeft size={12} /> {GUIDE_COPY.home}
             </Link>
             <span>/</span>
-            <Link href="/guides" className="hover:text-violet-bright transition-colors">Guides</Link>
+            <Link href="/guides" className="hover:text-violet-bright transition-colors">{GUIDE_COPY.guides}</Link>
             <span>/</span>
             <span className="text-fg-3 normal-case tracking-normal truncate max-w-[220px]">{guide.title}</span>
           </nav>
@@ -117,9 +118,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <span className="font-mono text-[10px] text-fg-4 flex items-center gap-1">
               <Clock size={10} /> {guide.estimatedRead}
             </span>
-            <span className="font-mono text-[10px] text-fg-4">{guide.sections.length} sections</span>
+            <span className="font-mono text-[10px] text-fg-4">{GUIDE_COPY.sections(guide.sections.length)}</span>
           </div>
 
+          {!guide.translated && GUIDE_COPY.untranslated && (
+            <p className="mb-6 rounded-lg border border-hairline bg-steel/40 px-4 py-3 font-sans text-[13px] text-fg-3">
+              {GUIDE_COPY.untranslated}
+            </p>
+          )}
+          <div lang={guide.textLang === HTML_LANG[BUILD_LOCALE] ? undefined : guide.textLang}>
           <h1 className="font-serif font-light text-[clamp(32px,5vw,56px)] leading-[1.06] tracking-[-0.02em] text-fg-1 mb-5">
             {guide.title}
           </h1>
@@ -144,10 +151,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               </section>
             ))}
           </div>
+          </div>
 
           {guide.relatedLinks && guide.relatedLinks.length > 0 && (
             <div className="mt-12 pt-8 border-t border-violet/[0.12]">
-              <h2 className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 mb-4">Related</h2>
+              <h2 className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 mb-4">{GUIDE_COPY.related}</h2>
               <div className="flex flex-col gap-2">
                 {guide.relatedLinks.map((link) => (
                   <a key={link.href} href={link.href}
@@ -162,11 +170,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
 
           {related.length > 0 && (
             <div className="mt-12 pt-8 border-t border-hairline">
-              <h2 className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 mb-5">More {lvl.label} guides</h2>
+              <h2 className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 mb-5">{GUIDE_COPY.more(lvl.label)}</h2>
               <div className="flex flex-col gap-3">
                 {related.map((r) => (
                   <Link key={r.id} href={`/guides/${r.slug}/`}
-                    className="flex items-start gap-3 p-4 rounded-xl border border-white/[0.06] hover:border-violet/30 bg-white/[0.02] hover:bg-white/[0.04] transition-all group">
+                    className="flex items-start gap-3 p-4 rounded-xl border border-hairline hover:border-violet/30 bg-steel/30 hover:bg-steel/60 transition-all group">
                     <span className="text-xl leading-none">{r.emoji}</span>
                     <div>
                       <p className="font-serif text-[15px] text-fg-1 group-hover:text-violet-bright transition-colors">{r.title}</p>

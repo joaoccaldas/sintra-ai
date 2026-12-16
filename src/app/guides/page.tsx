@@ -4,13 +4,14 @@ import Footer from "@/components/Footer";
 import GuidesClient from "./GuidesClient";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { EDITION_URL } from "@/lib/constants";
+import { GUIDE_COPY } from "@/lib/guidesI18n";
 
 export const metadata: Metadata = {
-  title: "AI Guides & Playbooks — Praça IA",
-  description: "Practical guides on building with AI: agents, RAG pipelines, model selection, fine-tuning, and cost optimization.",
+  title: GUIDE_COPY.listTitle,
+  description: GUIDE_COPY.listDescription,
   openGraph: {
-    title: "AI Guides & Playbooks — Praça IA",
-    description: "Practical how-to guides for AI practitioners.",
+    title: GUIDE_COPY.listTitle,
+    description: GUIDE_COPY.listDescription,
   },
   alternates: { canonical: `${EDITION_URL}/guides/` },
 };

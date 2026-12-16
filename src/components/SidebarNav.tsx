@@ -30,6 +30,7 @@ import {
   Workflow,
   Wrench,
   X,
+  MapPin,
 } from "lucide-react";
 import SintraBrandLockup from "./SintraBrandLockup";
 import { useFocusTrap } from "@/lib/hooks";
@@ -64,6 +65,7 @@ const NAV: NavGroup[] = [
       { href: `${BASE_PATH}/automate/`, labelKey: "side_automate", Icon: Workflow, pathKey: "automate" },
       { href: `${BASE_PATH}/library/`, labelKey: "side_library", Icon: Sparkles, count: USE_CASES_COUNT, pathKey: "library" },
       { href: `${BASE_PATH}/news/`, labelKey: "side_news", Icon: Newspaper, pathKey: "news" },
+      { href: `${BASE_PATH}/brasil/`, labelKey: "side_brasil", Icon: MapPin, pathKey: "brasil" },
       { href: `${BASE_PATH}/weekly/`, labelKey: "side_weekly", Icon: Calendar, pathKey: "weekly" },
       { href: `${BASE_PATH}/topics/`, labelKey: "side_topics", Icon: Tag, pathKey: "topics" },
       { href: `${BASE_PATH}/ai-history/`, labelKey: "side_history", Icon: Clock, pathKey: "ai-history" },

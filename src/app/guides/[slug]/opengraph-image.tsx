@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { GUIDES } from "@/lib/guidesData";
+import { LOCAL_GUIDES as GUIDES, GUIDE_COPY } from "@/lib/guidesI18n";
 
 export const dynamic = "force-static";
 export const size = { width: 1200, height: 630 };
@@ -39,7 +39,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
       >
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 28 }}>
           <div style={{ display: "flex", fontSize: 22, color: "#8B8AA6", letterSpacing: "0.12em", textTransform: "uppercase" }}>
-            Praça IA · Guide
+            {GUIDE_COPY.ogKicker}
           </div>
           <div
             style={{
@@ -54,7 +54,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
               marginLeft: 12,
             }}
           >
-            {level}
+            {GUIDE_COPY.levels[level]}
           </div>
         </div>
         <div

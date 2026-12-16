@@ -10,7 +10,7 @@ test("replication guides reuse existing prompt identities and preserve execution
   const slugs = new Set(USE_CASES.map(record => record.slug));
   assert.equal(skills.length, 23);
   assert.equal(KNOWLEDGE.length, 38);
-  assert.equal(USE_CASES.length, 256);
+  assert.equal(USE_CASES.length, 262); // 256 + 6 Brasil prompts added 2026-12-16
   for (const record of skills) {
     const guide = record.replication!;
     assert.equal(record.kind, "workflow");

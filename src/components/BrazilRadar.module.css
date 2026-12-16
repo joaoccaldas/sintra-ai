@@ -5,6 +5,7 @@
 .kicker { display:inline-flex; align-items:center; gap:9px; font:600 11px/1.3 var(--font-mono); letter-spacing:.12em; color:var(--sintra-coral-ink, #B65344); }
 .heading h2 { font:400 clamp(30px,4vw,54px)/1.08 var(--font-serif); letter-spacing:-.04em; margin:16px 0 10px; }
 .heading p { color:var(--ond-muted, #586376); font:400 15px/1.65 var(--font-sans); max-width:640px; }
+.actions { display:flex; flex-wrap:wrap; gap:8px; flex-shrink:0; }
 .global { display:inline-flex; flex-shrink:0; align-items:center; gap:8px; color:var(--ond-ink, #172238); border:1px solid var(--ond-line, #DDE5EE); border-radius:12px; padding:13px 16px; text-decoration:none; font:500 12px/1.4 var(--font-sans); min-height:46px; }
 .global:hover, .global:focus-visible { border-color:var(--sintra-coral-ink, #B65344); }
 .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
