@@ -50,7 +50,7 @@ export const PART1: Record<string, GuideText> = {
       },
       {
         heading: "Escolhendo um modelo de embeddings",
-        body: "O text-embedding-3-large da OpenAI tem a melhor qualidade da categoria, mas é cobrado por token. Entre os de código aberto, nomic-embed-text-v1.5 e BGE-M3 estão no estado da arte e rodam localmente. Para conteúdo em vários idiomas (português, espanhol etc.), E5-multilingual ou LaBSE superam com folga os modelos pensados para o inglês. Use sempre o mesmo modelo para as perguntas e para os documentos: misturar modelos quebra as pontuações de similaridade.",
+        body: "As APIs de embeddings hospedadas (OpenAI, Voyage AI, Cohere, Google) dão boa qualidade sem infraestrutura e cobram por token. Modelos abertos como BGE-M3, nomic-embed e multilingual-e5 rodam localmente de graça. Para conteúdo em português, espanhol ou em vários idiomas, escolha um modelo feito para muitas línguas (BGE-M3, multilingual-e5 ou o endpoint multilíngue de um fornecedor): modelos pensados para o inglês perdem bastante em outros idiomas. Consulte o ranking MTEB para ver os líderes atuais, que mudam a cada poucos meses. Use sempre o mesmo modelo para as perguntas e para os documentos: misturar modelos quebra as pontuações de similaridade.",
         tip: "Faça testes com os seus próprios dados. As notas do MTEB são um bom indicativo, mas o seu domínio pode se comportar de outro jeito.",
       },
       {

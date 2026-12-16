@@ -36,7 +36,7 @@ export const PART3: Record<string, GuideText> = {
     sections: [
       {
         heading: "O que os modelos de visão realmente enxergam",
-        body: "Quando você envia uma imagem a um modelo de visão, ela é codificada em tokens visuais: uma grade de pedaços da imagem, cada um representado por um vetor. O modelo processa esses tokens junto com os tokens do seu texto. Numa imagem de 1024×1024, o Claude usa cerca de 1.600 tokens visuais; o GPT-4o segue uma abordagem parecida. Ou seja: imagens maiores custam mais tokens, e textos muito pequenos podem ficar ilegíveis se a resolução for baixa. Redimensione e recorte a imagem para focar o modelo na região que importa antes de enviá-la.",
+        body: "Quando você envia uma imagem a um modelo de visão, ela é codificada em tokens visuais: uma grade de pedaços da imagem, cada um representado por um vetor. O modelo processa esses tokens junto com os tokens do seu texto. Numa imagem de 1024×1024, o Claude usa cerca de 1.400 tokens visuais (aproximadamente largura × altura ÷ 750); outros fornecedores usam esquemas parecidos. Ou seja: imagens maiores custam mais tokens, e textos muito pequenos podem ficar ilegíveis se a resolução for baixa. Redimensione e recorte a imagem para focar o modelo na região que importa antes de enviá-la.",
       },
       {
         heading: "Os cinco usos de visão que mais valem a pena",
@@ -78,7 +78,7 @@ export const PART3: Record<string, GuideText> = {
       },
       {
         heading: "Escolhendo o modelo para finanças",
-        body: "Para gerar texto (comentários, resumos, narrativas): Claude Sonnet ou GPT-4o — a qualidade da escrita é mensuravelmente melhor que a dos modelos menores. Para extrair dados de PDFs e documentos digitalizados: use um modelo com visão (Claude, GPT-4o, Gemini) — os pipelines de OCR seguido de interpretação estão sendo substituídos. Para classificação em grande volume (categorizar 10 mil transações): GPT-4o-mini ou Claude Haiku — de 10 a 20 vezes mais baratos e precisos o bastante. Evite modelos de raciocínio (o3, Claude com raciocínio estendido) para comentários de rotina: o custo em tokens é de 5 a 10 vezes maior, com ganho mínimo de qualidade nesse uso.",
+        body: "Para gerar texto (comentários, resumos, narrativas): um modelo intermediário ou de fronteira, como Claude Sonnet 5.5 ou GPT-5.5 — a qualidade da escrita é mensuravelmente melhor que a dos modelos pequenos. Para extrair dados de PDFs e documentos digitalizados: qualquer modelo atual com visão (Claude, GPT, Gemini) — os pipelines de OCR seguido de interpretação estão sendo substituídos. Para classificação em grande volume (categorizar 10 mil transações): um modelo da faixa eficiente, como Claude Haiku 5.5 — de 10 a 20 vezes mais barato e preciso o bastante. Evite modos de raciocínio estendido para comentários de rotina: o custo em tokens é de 5 a 10 vezes maior, com ganho mínimo de qualidade nesse uso.",
       },
       {
         heading: "Governança e exigências de precisão",

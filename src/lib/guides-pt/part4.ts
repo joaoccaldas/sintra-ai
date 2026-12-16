@@ -50,7 +50,7 @@ export const PART4: Record<string, GuideText> = {
       },
       {
         heading: "Comunicação com pacientes",
-        body: "A IA é muito eficaz para traduzir a linguagem clínica em comunicação simples para o paciente. Fluxo: escreva o resumo clínico em termos médicos padrão e peça à IA que o reescreva para um paciente com leitura de nível fundamental, sem jargão, explicando os termos médicos inevitáveis. Para comunicação em outros idiomas: modelos de fronteira (Claude, GPT-4o, Gemini) traduzem e adaptam culturalmente comunicações a pacientes em mais de 30 idiomas — valide com revisão de um falante nativo quando o assunto for sensível. Materiais de educação em saúde (explicações sobre doenças, preparo para procedimentos, cuidados após a alta) são um uso de alto volume e alto valor, em que a qualidade da IA costuma igualar ou superar os materiais institucionais comuns.",
+        body: "A IA é muito eficaz para traduzir a linguagem clínica em comunicação simples para o paciente. Fluxo: escreva o resumo clínico em termos médicos padrão e peça à IA que o reescreva para um paciente com leitura de nível fundamental, sem jargão, explicando os termos médicos inevitáveis. Para comunicação em outros idiomas: os modelos de fronteira atuais (Claude, GPT, Gemini) traduzem e adaptam culturalmente comunicações a pacientes em mais de 30 idiomas — valide com revisão de um falante nativo quando o assunto for sensível. Materiais de educação em saúde (explicações sobre doenças, preparo para procedimentos, cuidados após a alta) são um uso de alto volume e alto valor, em que a qualidade da IA costuma igualar ou superar os materiais institucionais comuns.",
       },
       {
         heading: "Exigências regulatórias, de privacidade e de segurança",

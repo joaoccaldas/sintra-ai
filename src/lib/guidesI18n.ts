@@ -69,6 +69,7 @@ export const LOCAL_GUIDES: LocalGuide[] = GUIDES.map(guide => localizeGuide(guid
 
 export const GUIDE_UI = {
   pt: {
+    reviewed: "Revisado em",
     levels: { beginner: "Iniciante", intermediate: "Intermediário", advanced: "Avançado" },
     sections: (n: number) => `${n} seções`,
     related: "Veja também",
@@ -88,6 +89,7 @@ export const GUIDE_UI = {
     footer: "Cada guia leva a prompts, conceitos, ferramentas e modelos relacionados da biblioteca.",
   },
   en: {
+    reviewed: "Reviewed",
     levels: { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced" },
     sections: (n: number) => `${n} sections`,
     related: "Related",
@@ -107,6 +109,7 @@ export const GUIDE_UI = {
     footer: "Each guide links to related prompts, concepts, tools, and models already in the library.",
   },
   es: {
+    reviewed: "Revisado el",
     levels: { beginner: "Principiante", intermediate: "Intermedio", advanced: "Avanzado" },
     sections: (n: number) => `${n} secciones`,
     related: "Ver también",

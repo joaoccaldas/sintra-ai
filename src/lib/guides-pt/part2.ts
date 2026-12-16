@@ -7,16 +7,16 @@ export const PART2: Record<string, GuideText> = {
     sections: [
       {
         heading: "O triângulo capacidade–custo–velocidade",
-        body: "Todo modelo fica dentro de um triângulo de três restrições: capacidade (quão bem lida com tarefas complexas), custo (US$ por milhão de tokens) e velocidade (tokens por segundo). Raramente dá para otimizar as três ao mesmo tempo. Os modelos de fronteira (Claude Opus, GPT-4o, Gemini 1.5 Pro) são os mais capazes, mas caros e às vezes mais lentos. Os intermediários (Claude Sonnet, GPT-4.1 mini, Gemini 2.0 Flash) oferecem o melhor equilíbrio para a maioria das tarefas em produção. Os pequenos (Claude Haiku, GPT-4o-mini) são os mais baratos e rápidos, ideais para tarefas simples em grande volume.",
+        body: "Todo modelo fica dentro de um triângulo de três restrições: capacidade (quão bem lida com tarefas complexas), custo (US$ por milhão de tokens) e velocidade (tokens por segundo). Raramente dá para otimizar as três ao mesmo tempo. Os modelos de fronteira (no fim de 2026: Claude Opus 5.5 e Fable 5.1, GPT-5.5, Gemini 3.1 Pro) são os mais capazes, mas caros e às vezes mais lentos. Os intermediários (Claude Sonnet 5.5, Gemini 3.5 Flash) oferecem o melhor equilíbrio para a maioria das tarefas em produção. Os pequenos (Claude Haiku 5.5 e outros modelos da faixa eficiente) são os mais baratos e rápidos, ideais para tarefas simples em grande volume. Os nomes mudam a cada poucos meses; as faixas, não.",
         tip: "Comece com um modelo intermediário. Desça para um pequeno se a qualidade se mantiver; suba para um de fronteira só se não se mantiver.",
       },
       {
         heading: "Qual modelo para qual tarefa",
-        body: "Raciocínio complexo, documentos longos (mais de 100 mil tokens), programação, agentes de várias etapas → modelos de fronteira. Conversa geral, resumos, classificação, programação comum → intermediários. Classificação de textos curtos, extração, perguntas e respostas simples, processamento em lote de alto volume → pequenos. Para entender imagens: Claude Sonnet, GPT-4o ou Gemini 1.5 Pro. Para chat com streaming em tempo real: Gemini 2.0 Flash ou Claude Haiku. Para privacidade rigorosa (sem nuvem): Llama 3.3 70B ou Mistral Nemo, hospedados localmente.",
+        body: "Raciocínio complexo, documentos longos (mais de 100 mil tokens), programação, agentes de várias etapas → modelos de fronteira. Conversa geral, resumos, classificação, programação comum → intermediários. Classificação de textos curtos, extração, perguntas e respostas simples, processamento em lote de alto volume → pequenos. Para entender imagens: qualquer modelo atual do Claude, GPT ou Gemini; o Gemini é o mais forte em vídeo. Para chat com streaming em tempo real: uma faixa rápida, como Claude Haiku 5.5 ou Gemini 3.5 Flash. Para privacidade rigorosa (sem nuvem): um modelo de pesos abertos, como Llama 4, DeepSeek V4 ou Mistral Medium 3.5, rodando no seu próprio hardware.",
       },
       {
         heading: "Janela de contexto: quanto texto o modelo enxerga?",
-        body: "A janela de contexto é quantos tokens o modelo processa numa chamada, somando seu prompt, os documentos recuperados, o histórico da conversa e a resposta. Os modelos Claude aceitam até 200 mil tokens; o Gemini 1.5 Pro chega a 1 milhão. Para analisar documentos, uma janela maior vale muito. Para chat, 32 mil bastam. Cuidado: contextos longos custam mais e podem piorar a qualidade (os modelos têm dificuldade com informações no meio de contextos muito longos).",
+        body: "A janela de contexto é quantos tokens o modelo processa numa chamada, somando seu prompt, os documentos recuperados, o histórico da conversa e a resposta. Os modelos Claude atuais aceitam até 1 milhão de tokens, e o GPT-5.5 e o Gemini 3.1 Pro estão na mesma faixa. Para analisar documentos, uma janela maior vale muito. Para chat, 32 mil bastam. Cuidado: contextos longos custam mais e podem piorar a qualidade (os modelos têm dificuldade com informações no meio de contextos muito longos).",
       },
       {
         heading: "Benchmarks: em que confiar",
@@ -24,7 +24,7 @@ export const PART2: Record<string, GuideText> = {
       },
       {
         heading: "Estimando custos na prática",
-        body: "Custo = (tokens de entrada + tokens de saída) × preço por milhão de tokens. Uma mensagem típica de chat tem de 50 a 200 tokens de entrada; uma resposta, de 100 a 500 tokens de saída. Num modelo intermediário a US$ 1/milhão de entrada + US$ 3/milhão de saída, isso dá cerca de US$ 0,001 por troca de mensagens — praticamente de graça em volume baixo. Mas escala: 100 mil trocas por dia × US$ 0,001 = US$ 100 por dia. No processamento de documentos em lote (entradas longas, saídas curtas), o custo de entrada domina: use um modelo com preço de entrada baixo.",
+        body: "Custo = (tokens de entrada + tokens de saída) × preço por milhão de tokens. Uma mensagem típica de chat tem de 50 a 200 tokens de entrada; uma resposta, de 100 a 500 tokens de saída. Num modelo intermediário a, digamos, US$ 1/milhão de entrada + US$ 3/milhão de saída (preço ilustrativo — confira a página de Modelos), isso dá cerca de US$ 0,001 por troca de mensagens — praticamente de graça em volume baixo. Mas escala: 100 mil trocas por dia × US$ 0,001 = US$ 100 por dia. No processamento de documentos em lote (entradas longas, saídas curtas), o custo de entrada domina: use um modelo com preço de entrada baixo.",
         tip: "Use a página de Modelos para comparar os preços atuais entre fornecedores — eles mudam com frequência.",
       },
     ],
@@ -54,7 +54,7 @@ export const PART2: Record<string, GuideText> = {
       },
       {
         heading: "Fornecedores e custos",
-        body: "Para fine-tuning com APIs gerenciadas: a OpenAI oferece ajuste do GPT-4o mini via API, e o Google oferece ajuste do Gemini 1.5 Flash no Vertex AI. Para modelos abertos (Llama, Mistral, Qwen), use Together AI, Replicate ou Hugging Face AutoTrain para treino gerenciado, ou rode localmente com Axolotl ou LLaMA-Factory. Uma rodada típica de LoRA num modelo de 7B custa de US$ 5 a US$ 50, conforme o tamanho do conjunto de dados e o fornecedor. Usar o modelo ajustado costuma custar o mesmo que o modelo-base.",
+        body: "Para fine-tuning com APIs gerenciadas: a OpenAI e o Google (Vertex AI) oferecem ajuste de modelos selecionados — quais mudam com frequência, então confira a documentação; modelos de fronteira em geral não podem ser ajustados. Para modelos de pesos abertos (Llama, Mistral, Qwen, Gemma), use Together AI, Replicate ou Hugging Face AutoTrain para treino gerenciado, ou rode localmente com Axolotl ou LLaMA-Factory. Uma rodada típica de LoRA num modelo de 7B custa de US$ 5 a US$ 50, conforme o tamanho do conjunto de dados e o fornecedor. Usar o modelo ajustado costuma custar o mesmo que o modelo-base.",
       },
     ],
     relatedLabels: ["Conceitos: fine-tuning", "Conceitos: engenharia de prompt", "Recursos: ferramentas de treino de modelos"],
@@ -71,11 +71,11 @@ export const PART2: Record<string, GuideText> = {
       },
       {
         heading: "Cache de prompt (a maior alavanca)",
-        body: "A Anthropic e a OpenAI oferecem cache de prompt: se o início do seu prompt é idêntico entre chamadas (prompt de sistema, documentos fixos, exemplos), a parte em cache é cobrada a 10% do preço normal de entrada nas chamadas seguintes. Para um prompt de sistema de 2.000 tokens repetido 1 milhão de vezes por mês: sem cache = US$ 2 por milhão de tokens de entrada × 2.000 tokens × 1 milhão de chamadas = US$ 4.000 por mês. Com cache = US$ 0,40 por mês para a parte do prompt de sistema. É a otimização de maior impacto para sistemas em produção.",
+        body: "A Anthropic, a OpenAI e o Google oferecem cache de prompt: se o início do seu prompt é idêntico entre chamadas (prompt de sistema, documentos fixos, exemplos), a parte em cache é cobrada a uma fração do preço normal de entrada nas chamadas seguintes (na Anthropic, a leitura do cache custa 10% do preço-base de entrada). Para um prompt de sistema de 2.000 tokens repetido 1 milhão de vezes por mês: sem cache = US$ 2 por milhão de tokens de entrada × 2.000 tokens × 1 milhão de chamadas = US$ 4.000 por mês. Com cache = US$ 0,40 por mês para a parte do prompt de sistema. É a otimização de maior impacto para sistemas em produção.",
       },
       {
         heading: "Roteamento entre modelos",
-        body: "Nem toda solicitação precisa do seu modelo mais capaz. Classifique as solicitações por complexidade: perguntas factuais simples, tarefas de classificação e conversões de formato podem ir para um modelo pequeno (Haiku, GPT-4o-mini), de 10 a 20 vezes mais barato. Raciocínio complexo, síntese e tarefas criativas vão para o modelo de fronteira. Uma divisão de 70/30 entre modelos pequenos e de fronteira pode cortar o custo total em 60% com perda mínima de qualidade. Implemente o roteamento como uma chamada rápida e barata de classificação antes da chamada principal: o custo extra é ínfimo.",
+        body: "Nem toda solicitação precisa do seu modelo mais capaz. Classifique as solicitações por complexidade: perguntas factuais simples, tarefas de classificação e conversões de formato podem ir para um modelo pequeno (Claude Haiku 5.5 ou outro da faixa eficiente), de 10 a 20 vezes mais barato. Raciocínio complexo, síntese e tarefas criativas vão para o modelo de fronteira. Uma divisão de 70/30 entre modelos pequenos e de fronteira pode cortar o custo total em 60% com perda mínima de qualidade. Implemente o roteamento como uma chamada rápida e barata de classificação antes da chamada principal: o custo extra é ínfimo.",
       },
       {
         heading: "Higiene da janela de contexto",

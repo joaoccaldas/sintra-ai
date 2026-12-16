@@ -26,7 +26,7 @@ export const PART5: Record<string, GuideText> = {
       },
       {
         heading: "Resolução, duração e limites da plataforma",
-        body: "Os limites atuais de geração do Higgsfield: imagens de até 4K e clipes de vídeo de até 15 segundos. Esses limites valem qualquer que seja o modelo que atende o pedido; por isso, planeje sequências com vários planos como gerações separadas de 15 segundos, unidas depois na edição, em vez de esperar um clipe longo e contínuo. A consistência do SOUL ID funciona melhor dentro de uma mesma sessão: para um personagem que precisa reaparecer em muitas gerações ao longo do tempo, salve e reutilize a referência do SOUL ID em vez de descrever o personagem do zero a cada vez.",
+        body: "Os limites de geração do Higgsfield quando este guia foi escrito (2026): imagens de até 4K e clipes de vídeo de até 15 segundos — confira os limites atuais no site do Higgsfield. Esses limites valem qualquer que seja o modelo que atende o pedido; por isso, planeje sequências com vários planos como gerações separadas de 15 segundos, unidas depois na edição, em vez de esperar um clipe longo e contínuo. A consistência do SOUL ID funciona melhor dentro de uma mesma sessão: para um personagem que precisa reaparecer em muitas gerações ao longo do tempo, salve e reutilize a referência do SOUL ID em vez de descrever o personagem do zero a cada vez.",
       },
       {
         heading: "Dicas de produção e onde isso se encaixa",

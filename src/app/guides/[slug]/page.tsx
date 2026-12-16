@@ -5,6 +5,7 @@ import { ArrowLeft, Clock, ExternalLink } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { LOCAL_GUIDES as GUIDES, GUIDE_COPY } from "@/lib/guidesI18n";
+import { GUIDES_REVIEWED_AT } from "@/lib/guidesData";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { EDITION_URL, HTML_LANG, BUILD_LOCALE } from "@/lib/constants";
 import { jsonLdHtml } from "@/lib/jsonLd";
@@ -58,6 +59,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       headline: guide.title,
       description: guide.tagline,
       inLanguage: guide.textLang,
+      dateModified: GUIDES_REVIEWED_AT,
       articleSection: lvl.label,
       url: `${SITE_URL}/guides/${guide.slug}/`,
       publisher: { "@id": `${SITE_URL}/#organization` },
@@ -119,6 +121,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               <Clock size={10} /> {guide.estimatedRead}
             </span>
             <span className="font-mono text-[10px] text-fg-4">{GUIDE_COPY.sections(guide.sections.length)}</span>
+            <span className="font-mono text-[10px] text-fg-4">
+              {GUIDE_COPY.reviewed} <time dateTime={GUIDES_REVIEWED_AT}>{new Intl.DateTimeFormat(HTML_LANG[BUILD_LOCALE], { month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(GUIDES_REVIEWED_AT))}</time>
+            </span>
           </div>
 
           {!guide.translated && GUIDE_COPY.untranslated && (
