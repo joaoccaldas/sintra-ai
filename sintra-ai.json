@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:59:43.926255+00:00",
+  "generatedAt": "2026-12-16T16:00:07.926935+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,26 @@
   ],
   "itemCount": 53,
   "items": [
+    {
+      "id": "6b09dccf4dd5616f43a89d7c4a235fbc6b61a9e103d1e35352a296f61c19f044",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "publishedAt": "2026-12-16T15:54:58+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "37bc355ac7ada19ac508f8e7fc781760d1029deeb5c31371eb6b2079a78ea69e",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "publishedAt": "2026-12-16T15:34:04+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "3ad34c68a8bfed70ba5d9aeb667d441e4bb065ccb73631f547da580acf54c9a0",
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
@@ -56,10 +76,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:20:44+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
       "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "summary": "528 points · 302 comments on Hacker News",
+      "summary": "537 points · 319 comments on Hacker News",
       "publishedAt": "2026-12-16T11:02:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -149,7 +179,7 @@
       "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "summary": "Comments",
+      "summary": "384 points · 237 comments on Hacker News",
       "publishedAt": "2026-12-16T03:26:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -159,10 +189,20 @@
       "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "81 points · 98 comments on Hacker News",
+      "summary": "84 points · 106 comments on Hacker News",
       "publishedAt": "2026-12-16T01:02:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "summary": "",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -239,7 +279,7 @@
       "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "summary": "Comments",
+      "summary": "541 points · 157 comments on Hacker News",
       "publishedAt": "2026-12-15T22:07:20+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -249,37 +289,17 @@
       "id": "2216db65db911c610d52c0648c1dd296f72808b6210d618f8f5f127ab224e8cc",
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "summary": "Comments",
+      "summary": "347 points · 390 comments on Hacker News",
       "publishedAt": "2026-12-15T21:57:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "6946ee3607c0dbe6e8ab6db8ca368299befe89bc41e2dd06a4df66c02f2e01e1",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "publishedAt": "2026-12-15T21:34:10+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8e77cb9a926838a582b5e0415c6078479dbc8fc058f10036d3944eb69accf181",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "publishedAt": "2026-12-15T20:49:47+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0",
-      "summary": "Comments",
+      "summary": "1026 points · 359 comments on Hacker News",
       "publishedAt": "2026-12-15T19:14:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -451,26 +471,6 @@
       "url": "https://huggingface.co/blog/diffusersjs",
       "summary": "",
       "publishedAt": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b8d15c129b8995d54fb4d67d6bb7cdfff1b0c7ade9a8f12ab2e146aa4abe9cfa",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "summary": "",
-      "publishedAt": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "summary": "",
-      "publishedAt": "2026-12-14T21:49:44+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
       "color": "#5B48D9"
