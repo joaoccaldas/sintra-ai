@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 13:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:01:31 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Modernizing enterprise infrastructure for AI]]></title>
+    <description><![CDATA[For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key b]]></description>
+    <link>https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Making data security an advantage in the AI era]]></title>
+    <description><![CDATA[From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they ]]></description>
+    <link>https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
 
   <item>
     <title><![CDATA[datasette 1.0a49]]></title>
@@ -152,24 +170,6 @@
     <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Dynamic Weird Machine Programming]]></title>
-    <description><![CDATA[OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]></description>
-    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-    <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How Gemini 4 is helping scientists accelerate their research]]></title>
-    <description><![CDATA[Google DeepMind — Labs]]></description>
-    <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</link>
-    <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google DeepMind</category>
   </item>
 
   <item>
