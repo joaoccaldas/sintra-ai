@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:00:07.926935+00:00",
+  "generatedAt": "2026-12-16T17:00:31.656648+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,48 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 53,
+  "itemCount": 55,
   "items": [
+    {
+      "id": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "summary": "38 points · 10 comments on Hacker News",
+      "publishedAt": "2026-12-16T16:22:03+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "summary": "175 points · 81 comments on Hacker News",
+      "publishedAt": "2026-12-16T16:03:28+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f7f4a3d730b912835dfdab597f940151dfe8c5442380b0e36be7091f60aa3c82",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "summary": "146 points · 38 comments on Hacker News",
+      "publishedAt": "2026-12-16T15:54:59+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "6b09dccf4dd5616f43a89d7c4a235fbc6b61a9e103d1e35352a296f61c19f044",
       "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
@@ -89,7 +129,7 @@
       "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "summary": "537 points · 319 comments on Hacker News",
+      "summary": "541 points · 325 comments on Hacker News",
       "publishedAt": "2026-12-16T11:02:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -179,7 +219,7 @@
       "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "summary": "384 points · 237 comments on Hacker News",
+      "summary": "404 points · 247 comments on Hacker News",
       "publishedAt": "2026-12-16T03:26:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -189,7 +229,7 @@
       "id": "9c71f68cbb51e0decbc3e27c9b95d2bfa3349e86402fa488990d5946bf1d4672",
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "summary": "84 points · 106 comments on Hacker News",
+      "summary": "84 points · 112 comments on Hacker News",
       "publishedAt": "2026-12-16T01:02:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -279,28 +319,8 @@
       "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "summary": "541 points · 157 comments on Hacker News",
+      "summary": "554 points · 163 comments on Hacker News",
       "publishedAt": "2026-12-15T22:07:20+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2216db65db911c610d52c0648c1dd296f72808b6210d618f8f5f127ab224e8cc",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "summary": "347 points · 390 comments on Hacker News",
-      "publishedAt": "2026-12-15T21:57:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0",
-      "summary": "1026 points · 359 comments on Hacker News",
-      "publishedAt": "2026-12-15T19:14:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
