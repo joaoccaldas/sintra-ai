@@ -31,13 +31,43 @@ const rss = `<?xml version="1.0"?>
 </channel></rss>`;
 
 test("Brazil source registry uses HTTPS known publisher hosts, not user supplied feed URLs", () => {
-  assert.equal(BRAZIL_SOURCES.length, 2);
+  assert.ok(BRAZIL_SOURCES.length >= 12, "radar should carry a plural set of Brazilian publishers");
+  assert.equal(new Set(BRAZIL_SOURCES.map(source => source.id)).size, BRAZIL_SOURCES.length);
   for (const source of BRAZIL_SOURCES) {
     assert.ok(source.feedUrl.startsWith("https://"));
     assert.equal(source.coverageRegion, "BR");
     assert.equal(source.language, "pt-BR");
     assert.ok(source.publisherHost);
   }
+});
+
+test("publisher subdomains and declared sister hosts pass; look-alike hosts do not", () => {
+  const folha = BRAZIL_SOURCES.find(source => source.id === "folha");
+  const tecmundo = BRAZIL_SOURCES.find(source => source.id === "tecmundo");
+  assert.ok(folha && tecmundo);
+  const item = (link: string) => `<rss><channel><item><title>IA no Brasil</title><link>${link}</link>
+    <pubDate>Fri, 23 Oct 2026 10:00:00 GMT</pubDate></item></channel></rss>`;
+  const one = (link: string, source = folha) => extractRssItems(item(link), source)[0].url;
+  // Folha's click-counter wrapper is unwrapped to the real article.
+  assert.equal(one("https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/tec/2026/10/ia.shtml"),
+    "https://www1.folha.uol.com.br/tec/2026/10/ia.shtml");
+  assert.equal(one("https://c-level.folha.uol.com.br/ia/2026/10/x.shtml"), "https://c-level.folha.uol.com.br/ia/2026/10/x.shtml");
+  // A wrapper pointing off-publisher, or a look-alike domain, is dropped.
+  assert.equal(one("https://redir.folha.com.br/redir/online/tec/rss091/*https://evil.example/ia"), null);
+  assert.equal(one("https://folha.uol.com.br.evil.example/ia"), null);
+  assert.equal(one("https://notfolha.uol.com.br/ia"), null);
+  assert.equal(one("https://www.estadao.com.br/tecmundo/ia/", tecmundo), "https://www.estadao.com.br/tecmundo/ia/");
+});
+
+test("no single publisher can fill the radar", () => {
+  const rows = Array.from({ length: 10 }, (_, i) => ({
+    title: "Nova IA " + i, url: "https://canaltech.com.br/ia/" + i, providerExcerpt: "",
+    publishedAt: "2026-10-23T0" + (i % 10) + ":00:00Z", sourceId: "canaltech", source: "Canaltech",
+  }));
+  const other = { ...rows[0], url: "https://tecnoblog.net/ia/1", sourceId: "tecnoblog", source: "Tecnoblog" };
+  const list = selectBrazilNews([...rows, other], { now: new Date("2026-10-23T11:00:00Z") });
+  assert.equal(list.filter(item => item.sourceId === "canaltech").length, 4);
+  assert.equal(list.filter(item => item.sourceId === "tecnoblog").length, 1);
 });
 
 test("filters a proper Portuguese AI term, not substring 'ia' inside unrelated words", () => {

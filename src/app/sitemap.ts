@@ -51,6 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/ai-history/`,    changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/ai-labs/`,       changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/models/`,          changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/brasil/`,          changeFrequency: "daily",  priority: 0.9 },
     { url: `${SITE_URL}/weekly/`,          lastModified: newsDate, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/weekly/archive/`,  changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/guides/`,          changeFrequency: "monthly", priority: 0.8 },

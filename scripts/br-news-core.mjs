@@ -42,11 +42,23 @@ function tag(block, name) {
   return match ? match[1].trim() : "";
 }
 
-function sourceUrl(raw, host) {
+/** The publisher's own host or one of its subdomains (www1., c-level., …). */
+function hostAllowed(hostname, source) {
+  const hosts = [source.publisherHost, ...(source.extraHosts || [])];
+  return hosts.some(host => hostname === host || hostname.endsWith("." + host));
+}
+
+function sourceUrl(raw, source) {
   try {
-    const url = new URL(strip(raw));
+    let text = strip(raw);
+    // Some publishers (Folha) wrap links in a click-counter: ".../redir/...*https://real-url".
+    // Only the part after the marker is used, and it must still be on the publisher's host.
+    if (source.unwrapAfter && text.includes(source.unwrapAfter + "https://")) {
+      text = text.slice(text.indexOf(source.unwrapAfter + "https://") + source.unwrapAfter.length);
+    }
+    const url = new URL(text);
     const normalizedHost = url.hostname.toLowerCase().replace(/^www\./, "");
-    if (url.protocol !== "https:" || normalizedHost !== host) return null;
+    if (url.protocol !== "https:" || !hostAllowed(normalizedHost, source)) return null;
     url.hash = "";
     for (const name of [...url.searchParams.keys()]) {
       if (/^utm_/i.test(name) || ["fbclid", "gclid"].includes(name.toLowerCase())) url.searchParams.delete(name);
@@ -61,7 +73,7 @@ function publishedDate(raw) {
 }
 
 /**
- * Minimal RSS 2.0 reader for two fixed publisher endpoints.
+ * Minimal RSS 2.0 reader for the fixed publisher registry in br-news-sources.mjs.
  * No arbitrary user URL input, no XML entity expansion, no HTML rendering.
  * This is intentionally not a general-purpose document XML parser.
  */
@@ -69,7 +81,7 @@ export function extractRssItems(xml, source) {
   if (typeof xml !== "string" || xml.length > 2_000_000) throw new Error("RSS exceeds 2 MB text limit");
   return [...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].slice(0, 120).map(([, part]) => ({
     title: strip(tag(part, "title")).slice(0, 230),
-    url: sourceUrl(tag(part, "link"), source.publisherHost),
+    url: sourceUrl(tag(part, "link"), source),
     providerExcerpt: strip(tag(part, "description")).slice(0, 320),
     publishedAt: publishedDate(tag(part, "pubDate") || tag(part, "dc:date")),
     sourceId: source.id,
@@ -79,7 +91,7 @@ export function extractRssItems(xml, source) {
   }));
 }
 
-export function selectBrazilNews(rows, { now = new Date(), maxItems = 12, maxAgeDays = 21 } = {}) {
+export function selectBrazilNews(rows, { now = new Date(), maxItems = 30, maxAgeDays = 21, maxPerSource = 4 } = {}) {
   const asOf = new Date(now).getTime();
   if (!Number.isFinite(asOf)) throw new Error("Invalid reference date");
   const seen = new Set();
@@ -108,5 +120,12 @@ export function selectBrazilNews(rows, { now = new Date(), maxItems = 12, maxAge
   }
   items.sort((a, b) => Number(b.brazilImpact) - Number(a.brazilImpact) ||
     Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.id.localeCompare(b.id));
-  return items.slice(0, maxItems);
+  // Keep the radar plural: no single publisher may fill it.
+  const perSource = new Map();
+  const balanced = items.filter(item => {
+    const count = perSource.get(item.sourceId) || 0;
+    perSource.set(item.sourceId, count + 1);
+    return count < maxPerSource;
+  });
+  return balanced.slice(0, maxItems);
 }

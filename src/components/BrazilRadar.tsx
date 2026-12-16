@@ -24,13 +24,21 @@ export default function BrazilRadar() {
             <h2 id="br-radar-heading">{(pt ? "IA no Brasil, sem ruído." : es ? "IA en Brasil, sin ruido." : "AI through a Brazilian lens.")}</h2>
             <p>{pt
               ? "Destaques da imprensa brasileira sobre IA, inclusive notícias globais. Fontes originais sempre visíveis."
+              : es ? "Lo que la prensa brasileña publica sobre IA, incluidas noticias globales. Las fuentes originales siempre a la vista."
               : "AI coverage from Brazilian publishers, including world events. Original sources remain visible."}</p>
           </div>
-          <a href={`${BASE_PATH}/news/`} className={styles.global}>
-            <Globe2 size={16} aria-hidden="true" />
-            {(pt ? "Depois: mundo" : es ? "Después: el mundo" : "Then: world")}
-            <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
+          <div className={styles.actions}>
+            <a href={`${BASE_PATH}/brasil/`} className={styles.global}>
+              <MapPin size={16} aria-hidden="true" />
+              {(pt ? `Radar completo (${BRAZIL_NEWS_SIGNALS.length})` : es ? `Radar completo (${BRAZIL_NEWS_SIGNALS.length})` : `Full radar (${BRAZIL_NEWS_SIGNALS.length})`)}
+              <ArrowUpRight size={15} aria-hidden="true" />
+            </a>
+            <a href={`${BASE_PATH}/news/`} className={styles.global}>
+              <Globe2 size={16} aria-hidden="true" />
+              {(pt ? "Depois: mundo" : es ? "Después: el mundo" : "Then: world")}
+              <ArrowUpRight size={15} aria-hidden="true" />
+            </a>
+          </div>
         </header>
 
         {featured.length ? (
@@ -56,6 +64,7 @@ export default function BrazilRadar() {
             <Newspaper size={20} aria-hidden="true"/>
             <p>{pt
               ? "Os feeds brasileiros não trouxeram manchetes elegíveis sobre IA. Não inventamos notícias para preencher a página."
+              : es ? "Las fuentes brasileñas no trajeron titulares de IA elegibles. No inventamos noticias para llenar la página."
               : "The Brazilian radar has no eligible AI headlines from available feeds. We don't invent stories to fill the screen."}</p>
             <a href={`${BASE_PATH}/news/`}>{(pt ? "Explorar o radar mundial" : es ? "Explorar el radar mundial" : "Browse world news")} <ArrowUpRight size={15} aria-hidden="true"/></a>
           </div>

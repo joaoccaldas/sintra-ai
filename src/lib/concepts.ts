@@ -171,7 +171,7 @@ At inference time you give it a prompt; it predicts the most likely continuation
 
 If the window is 128,000 tokens (~96,000 words) and your conversation exceeds that, earlier messages are dropped. The model has no memory of them.
 
-Modern frontier models: GPT-5.5 supports 1M tokens, Claude Opus 4.7 and Sonnet 4.6 also support 1M, and Gemini 3.1 Pro extends to 2M — the largest of any frontier model as of mid-2026. This is critical for analysing long documents, maintaining long conversations, or processing entire codebases.`,
+Modern frontier models work with very long windows: the current Claude line (Opus 5.5, Sonnet 5.5, Haiku 5.5) accepts up to 1M tokens, and GPT-5.5 and Gemini 3.1 Pro are in the same 1M+ range (check each provider's docs — limits change with new versions). This is critical for analysing long documents, maintaining long conversations, or processing entire codebases.`,
     analogy: "The context window is like a whiteboard in the room. The AI can only reference what's written on it — once it fills up, you must erase something to write more.",
     related: ["tokens", "llm", "rag"],
     addedAt: "2025-05-17",
@@ -399,7 +399,7 @@ Run via **Ollama**, **LM Studio**, or cloud APIs (Together AI, Groq, Fireworks A
     difficulty: 2,
     body: `**Jevons Paradox** (1865) states that when the cost of a resource falls, total consumption rises — often dramatically — as new use cases become economically viable.
 
-In AI this plays out constantly: as token prices drop, organisations don't use the same amount of AI more cheaply; they find entirely new applications that were previously unaffordable. Claude Haiku 4.5 at $0.80/M tokens unlocks checks that teams would never have commissioned at $15/M.
+In AI this plays out constantly: as token prices drop, organisations don't use the same amount of AI more cheaply; they find entirely new applications that were previously unaffordable. An efficient-tier model at well under $1 per million input tokens (Claude Haiku 5.5 lists from $0.10/M) unlocks checks that teams would never have commissioned at $15/M.
 
 Two practical implications:
 - **Cost governance** — cheaper models don't reduce your AI bill; they expand the scope of what gets automated
@@ -577,15 +577,15 @@ Anytime the task requires more than one logical step — arithmetic, multi-condi
     body: `**Multimodal AI** refers to models that process or generate multiple types of data (modalities) — most commonly text + images, but increasingly audio, video, documents, and code.
 
 **Input modalities (what the model can receive):**
-- **Vision** — understand photos, screenshots, diagrams, charts (GPT-4o, Claude 3.5+, Gemini)
+- **Vision** — understand photos, screenshots, diagrams, charts (all current Claude, GPT and Gemini models)
 - **Audio** — transcribe and understand speech (Whisper, Gemini Live)
-- **Video** — analyze video frames and sequences (Gemini 1.5+)
+- **Video** — analyze video frames and sequences (Gemini is the strongest here)
 - **Documents** — PDFs, spreadsheets, slides with formatting intact
 
 **Output modalities (what the model can generate):**
 - **Text** — all frontier models
 - **Images** — DALL·E, Imagen, Stable Diffusion, Midjourney
-- **Audio/Speech** — ElevenLabs, Gemini Live, GPT-4o voice
+- **Audio/Speech** — ElevenLabs, Gemini Live, ChatGPT voice
 - **Code** — all frontier models, often better than pure-text outputs
 
 **Practical implications:**
@@ -641,11 +641,11 @@ When you send a message to Claude or GPT, you're triggering inference. The model
 
 **Latency** — time to first token (TTFT). Users notice anything over ~500ms.
 
-**Throughput** — tokens per second. GPT-4o runs at ~100 tok/s; older models at 20–40 tok/s. Matters for streaming long responses.
+**Throughput** — tokens per second. Fast-tier models stream at roughly 100+ tok/s, large reasoning models much slower. Matters for streaming long responses.
 
 **Batch inference** — processing many requests at once, more efficient, used for non-real-time jobs (the Claude Batch API cuts costs by ~50%).
 
-**On-device inference** — running small models locally (Phi-3 Mini, Llama 3.2 1B) — no API call, private, lower latency, limited capability.
+**On-device inference** — running small open models locally (small Llama, Gemma, Qwen or Phi variants via Ollama or LM Studio) — no API call, private, lower latency, limited capability.
 
 **Inference cost** — billed per input + output token. Frontier models cost $3–$75 per million tokens; efficient models cost $0.10–$0.40.
 
@@ -905,11 +905,11 @@ Reasoning model: prompt → [internal thinking: tries approach A, finds flaw, tr
 
 The thinking is often hidden from the user (Claude's extended thinking), sometimes visible (DeepSeek R1 shows its scratchpad), and always billed for at the output token rate.
 
-**Key models (mid-2026):**
-- **OpenAI o3/o4-mini** — flagship reasoning; best at math and coding
-- **Claude (extended thinking mode)** — available on Sonnet and Opus models
-- **DeepSeek R1** — open-source, shows reasoning trace, rivals o1 on benchmarks
-- **Gemini 2.0 Flash Thinking** — Google's efficient reasoning variant
+**Where you find it (late 2026):** reasoning is now a mode of the main models rather than a separate product line.
+- **Claude** — extended thinking on the current Opus, Sonnet and Haiku 5.5 models; Claude Fable 5.1 for long-horizon reasoning
+- **OpenAI** — reasoning built into GPT-5.5 (the earlier o-series pioneered it)
+- **Google** — thinking modes in Gemini 3.1 Pro and 3.5 Flash
+- **Open models** — DeepSeek's reasoning models show their trace and can be self-hosted
 
 **When to use:** Multi-step math, complex code planning, strategic analysis, hard logic puzzles. Not cost-effective for simple tasks — thinking tokens add significant cost.`,
     analogy: "The difference between blurting out your first thought vs. drafting a rough answer, checking it, noticing the error, and then giving the corrected version.",
@@ -999,12 +999,11 @@ Review: "It's okay, nothing special." → [model fills this in]
 3. **Use models with web search** (Perplexity, ChatGPT with browsing, Claude with search tools)
 4. **Build time context in** — paste the relevant current information directly into the prompt
 
-**Common cutoff dates:**
-- Claude 3.5 Sonnet: April 2024
-- GPT-4o: October 2023
-- Claude Sonnet 4.6: August 2025
-- Always verify at the provider's docs — cutoffs are updated with new model versions.`,
-    analogy: "A brilliant researcher who went into isolation in April 2024 and has been completely offline since. Extraordinarily knowledgeable — but genuinely unaware of anything that happened after that date.",
+**Cutoff dates:**
+- Every model version has its own cutoff, usually several months before its release date.
+- Providers publish them on each model's documentation page — check there rather than trusting a list, because cutoffs move with every new version.
+- Rule of thumb: assume a model knows nothing about the last 6–12 months unless it has search or you give it the documents.`,
+    analogy: "A brilliant researcher who went into isolation on a fixed date and has been completely offline since. Extraordinarily knowledgeable — but genuinely unaware of anything that happened after that date.",
     related: ["llm", "rag", "hallucination"],
     addedAt: "2026-06-03",
   },

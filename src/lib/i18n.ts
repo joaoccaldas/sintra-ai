@@ -95,6 +95,7 @@ export interface Translations {
   side_agents: string;
   side_library:   string;
   side_news:      string;
+  side_brasil:    string;
   side_weekly:    string;
   side_topics:    string;
   side_history:   string;
@@ -324,6 +325,7 @@ const translations: Record<Locale, Translations> = {
     side_agents: "For LLMs",
     side_library:   "Prompt Library",
     side_news:      "AI News",
+    side_brasil:    "Brazil Radar",
     side_weekly:    "Weekly Digest",
     side_topics:    "Topic Hubs",
     side_history:   "AI History",
@@ -551,6 +553,7 @@ const translations: Record<Locale, Translations> = {
     side_agents: "Para LLMs",
     side_library:   "Biblioteca de prompts",
     side_news:      "Notícias de IA",
+    side_brasil:    "Radar Brasil",
     side_weekly:    "Resumo semanal",
     side_topics:    "Centrais de tópicos",
     side_history:   "História da IA",
@@ -778,6 +781,7 @@ const translations: Record<Locale, Translations> = {
     side_agents: "Para LLMs",
     side_library:   "Biblioteca de prompts",
     side_news:      "Noticias de IA",
+    side_brasil:    "Radar Brasil",
     side_weekly:    "Resumen semanal",
     side_topics:    "Temas",
     side_history:   "Historia de la IA",
