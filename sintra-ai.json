@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:15:34.154152+00:00",
+  "generatedAt": "2026-12-17T15:04:33.474971+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,28 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 54,
+  "itemCount": 55,
   "items": [
+    {
+      "id": "83c889d3c912283d06fedfc806b32c73d770f610ed4c0a2c180cfa7115df60aa",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "publishedAt": "2026-12-17T14:30:22+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9c77a1b5e0b6291529fcce0bc511cee8606f260a55f12933d545b739e30106bd",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "publishedAt": "2026-12-17T14:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
     {
       "id": "da82f599e542f574965cf59a8c275ae4035926ccf99047573a95b9e963a00a4e",
       "title": "These 10 charts show what changed in AI in 2026",
@@ -99,7 +119,7 @@
       "id": "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
       "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "summary": "39 points · 16 comments on Hacker News",
+      "summary": "39 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-17T02:59:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -196,20 +216,10 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b6735b37ee230163dcf3730c0185a3141440f21bc2bb0a7585782b8b384de1af",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "publishedAt": "2026-12-16T20:40:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2",
       "title": "Muse Ember 1.1",
       "url": "https://dev.meta.ai/models/muse-ember",
-      "summary": "Comments",
+      "summary": "214 points · 85 comments on Hacker News",
       "publishedAt": "2026-12-16T20:31:53+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -219,7 +229,7 @@
       "id": "4ce31e1a33946a795d295d3b202069ee02de0274dcf91d024381d7161a74ea17",
       "title": "You have to be disagreeable to use AI well",
       "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
-      "summary": "49 points · 13 comments on Hacker News",
+      "summary": "50 points · 13 comments on Hacker News",
       "publishedAt": "2026-12-16T20:28:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
