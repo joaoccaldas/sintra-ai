@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:17:25.376992+00:00",
+  "generatedAt": "2026-12-17T23:32:14.476179+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,26 @@
   "itemCount": 55,
   "items": [
     {
+      "id": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary": "",
+      "publishedAt": "2026-12-17T22:51:03+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "872a8b929c87769bee204905f59277430c725e50b27583383ed702db3c46ea0c",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Glou",
+      "publishedAt": "2026-12-17T22:32:19+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "7229c1f3964c7c45827c5b387703be3e48952b2bbd278d7c12161321a13836d2",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
@@ -29,7 +49,7 @@
       "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "Comments",
+      "summary": "115 points · 120 comments on Hacker News",
       "publishedAt": "2026-12-17T21:33:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -169,7 +189,7 @@
       "id": "1868313c1684a18fdafc3ee7afd8a2a8a49edfede003defa776df2cbccd28a77",
       "title": "Mistral 5 Flash and Nano",
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "summary": "305 points · 9 comments on Hacker News",
+      "summary": "306 points · 9 comments on Hacker News",
       "publishedAt": "2026-12-17T16:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -199,7 +219,7 @@
       "id": "2d82edaf61ee47d317a73771464e4ab7698937adfe9fcc781a25adade2c10f16",
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "summary": "90 points · 233 comments on Hacker News",
+      "summary": "97 points · 253 comments on Hacker News",
       "publishedAt": "2026-12-17T13:40:46+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -356,16 +376,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "feec7e60f78de38da802a8e4ea0409f3f90b5e8b4844dd3f9ad702e5df80bbec",
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their ra",
-      "publishedAt": "2026-12-16T16:35:00+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
@@ -421,16 +431,6 @@
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "summary": "",
       "publishedAt": "2026-12-16T12:20:44+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "summary": "",
-      "publishedAt": "2026-12-16T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
       "color": "#5B48D9"
