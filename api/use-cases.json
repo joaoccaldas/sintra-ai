@@ -3,7 +3,7 @@
   "source": "https://github.com/joaoccaldas/sintra-ai",
   "freshness": "generatedAt is file assembly time, not source verification. Inspect per-record review dates; missing dates mean unknown.",
   "siteUrl": "https://joaoccaldas.github.io/sintra-ai",
-  "generatedAt": "2026-12-17T02:43:10.944Z",
+  "generatedAt": "2026-12-17T03:04:08.859Z",
   "count": 262,
   "data": [
     {
@@ -5978,7 +5978,7 @@
         "finanças"
       ],
       "prompt": "Você é um contador especializado em IRPF (Imposto de Renda Pessoa Física) no Brasil, atualizado com as regras vigentes em 2025/2026.\n\nMinha situação fiscal:\n- Renda tributável anual: R$ [renda tributável anual]\n- Despesas médicas: R$ [despesas médicas totais pagas no ano]\n- Dependentes: [filhos ou dependentes]\n- Previdência privada (PGBL): R$ [contribuições à previdência privada]\n- INSS recolhido: R$ [incluído nas contribuições]\n- Despesas com educação: R$ [despesas com educação]\n\nRealice uma análise completa:\n1. **Comparativo simplificado × completo** — qual resulta em menor imposto?\n2. **Lista de deduções legais** que se aplicam ao meu perfil\n3. **Limites de dedução** vigentes (médico, educação, PGBL)\n4. **Alertas de malha fina** — o que pode chamar atenção da Receita?\n5. **Documentos que devo guardar** por 5 anos\n6. **Prazo e multa** por atraso na entrega\n\nResponda em português, com cálculos exemplificativos e linguagem acessível.",
-      "source": "Receita Federal do Brasil — tabela IRPF 2025",
+      "source": "Receita Federal do Brasil — tabela IRPF e limites de dedução; Lei 15.270/2025",
       "dateAdded": "2026-05-24",
       "outcome": "Uma análise comparativa entre declaração simplificada e completa, com lista personalizada de deduções e alertas de malha fina.",
       "inputs": [
@@ -6004,12 +6004,12 @@
       ],
       "est_time": "20 min",
       "output_kind": "analysis",
-      "sample_output": "**Análise IRPF 2025 — Analista de TI, solteiro, SP**\n\n**Comparativo:**\n| Modalidade | Base de cálculo | Imposto estimado |\n|---|---|---|\n| Simplificada (20% desc.) | R$ 72.000 | R$ 8.400 |\n| Completa (deduções reais) | R$ 58.200 | R$ 6.100 |\n→ **Recomendação: Declaração completa — economia de ~R$ 2.300**\n\n**Deduções aplicáveis:**\n- Dependentes: R$ 2.275,08/filho (2 filhos = R$ 4.550)\n- Despesas médicas: R$ 12.000 (dedução integral)\n- Educação: R$ 3.561,50 (limite 2025)\n- PGBL: R$ 4.800 (até 12% da renda tributável)\n\n**Alertas de malha fina:**\n⚠️ Despesas médicas sem CPF do prestador — cruzamento automático\n⚠️ Rendimentos de aluguel não declarados por inquilino\n\n**Documentos por 5 anos:**\n- Recibos médicos com CPF/CNPJ\n- Comprovantes de escola/faculdade\n- Informes de rendimento do empregador",
+      "sample_output": "**Análise IRPF 2026 (ano-base 2025) — Analista de TI, dois filhos, SP**\n\n**Comparativo:**\n| Modalidade | Base de cálculo | Imposto estimado |\n|---|---|---|\n| Simplificada (20% desc.) | R$ 72.000 | R$ 8.400 |\n| Completa (deduções reais) | R$ 58.200 | R$ 6.100 |\n→ **Recomendação: Declaração completa — economia de ~R$ 2.300**\n\n**Deduções aplicáveis:**\n- Dependentes: R$ 2.275,08/filho (2 filhos = R$ 4.550)\n- Despesas médicas: R$ 12.000 (dedução integral)\n- Educação: R$ 3.561,50 por pessoa (limite anual vigente)\n- PGBL: R$ 4.800 (até 12% da renda tributável)\n\n**Atenção para o próximo ano:** a Lei 15.270/2025 isenta rendimentos de até R$ 5.000/mês a partir de janeiro de 2026 (com redução parcial até R$ 7.350). Isso muda a retenção na fonte de 2026 e a declaração de 2027, não a deste ano.\n\n**Alertas de malha fina:**\n⚠️ Despesas médicas sem CPF do prestador — cruzamento automático\n⚠️ Rendimentos de aluguel não declarados por inquilino\n\n**Documentos por 5 anos:**\n- Recibos médicos com CPF/CNPJ\n- Comprovantes de escola/faculdade\n- Informes de rendimento do empregador",
       "best_llm": "GPT-5.5 Instant",
       "llm_reason": "Excellent tabular logic and financial model structuring",
       "confidence": "high",
       "region": "brazil",
-      "last_verified": "2026-05-24",
+      "last_verified": "2026-12-17",
       "related_tools": [
         "claude",
         "chatgpt",
@@ -8246,6 +8246,7 @@
         "direitos"
       ],
       "prompt": "Você é um especialista em acesso à justiça no Brasil, com foco nos Juizados Especiais Cíveis (Lei 9.099/95).\n\nMeu caso:\n- Problema: [descreva o conflito]\n- Valor envolvido: [R$ valor]\n- Réu (quem você vai acionar): [empresa / pessoa física / condomínio]\n- Já tentou resolver sem processo? [sim/não]\n- Estado: [seu estado]\n\nMe ajude com:\n1. **Meu caso cabe no Juizado Especial?** (limite de 40 salários mínimos — use o salário mínimo vigente)\n2. **Preciso de advogado?** (causas até 20 SM não precisam)\n3. **Como dar entrada** — presencialmente ou online (e-JEC)\n4. **O que levar** na audiência de conciliação\n5. **Prazo para sentença** — quanto tempo demora?\n6. **Como elaborar a petição inicial** de forma simples\n\nResponda em português.",
+      "source": "Lei 9.099/1995 (Juizados Especiais), arts. 3º e 9º",
       "dateAdded": "2026-05-24",
       "outcome": "Um guia prático para entrar com ação no Juizado Especial sem advogado, com modelo de petição e lista de documentos.",
       "inputs": [
@@ -9492,7 +9493,7 @@
       ],
       "est_time": "Multi-month",
       "output_kind": "spec",
-      "sample_output": "**Architecture**\n```\nERP/BI → Data lake (Snowflake)\n       → Feature store (Feast)\n       → LLM layer (Claude / GPT-4) ← embeddings of GL + commentary corpus\n       → NL query interface (LangChain agent)\n       → Outputs: commentary, anomaly alerts, forecast deltas\n```\n\n**Governance:** every AI-generated number gets a citation back to the source row; commentary stored with prompt + version hash for audit.\n\n**ROI:** ~$240k/yr saved (1.5 FTE equivalent) against $80k build + $35k/yr run cost. Payback < 6 months.",
+      "sample_output": "**Architecture**\n```\nERP/BI → Data lake (Snowflake)\n       → Feature store (Feast)\n       → LLM layer (Claude / GPT) ← embeddings of GL + commentary corpus\n       → NL query interface (LangChain agent)\n       → Outputs: commentary, anomaly alerts, forecast deltas\n```\n\n**Governance:** every AI-generated number gets a citation back to the source row; commentary stored with prompt + version hash for audit.\n\n**ROI:** ~$240k/yr saved (1.5 FTE equivalent) against $80k build + $35k/yr run cost. Payback < 6 months.",
       "best_llm": "Claude Sonnet 5.5",
       "llm_reason": "Long context for multi-document FP&A analysis",
       "related_tools": [
