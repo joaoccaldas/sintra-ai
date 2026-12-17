@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion } from "@/lib/motion";
 import { ArrowLeft, ArrowRight, CheckCircle2, ChevronRight, Clock, X } from "lucide-react";
 import { LEARNING_PATHS, type LearningPath } from "@/lib/learningPathsData";
 import { BASE_PATH } from "@/lib/constants";

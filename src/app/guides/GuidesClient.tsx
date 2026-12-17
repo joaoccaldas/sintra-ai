@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 import { LOCAL_GUIDES as GUIDES, GUIDE_COPY, type LocalGuide as Guide } from "@/lib/guidesI18n";
 import { BASE_PATH } from "@/lib/constants";

@@ -22,11 +22,12 @@ const UI_ALL = {
     difficulties: { all: "All", beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced", expert: "Expert" },
     pricing: { free: "Free", freemium: "Freemium", paid: "Paid", enterprise: "Enterprise" },
     tool: {
-      beta: "Beta", waitlist: "Waitlist", about: "About", keyDifferentiator: "Key differentiator", close: "Close",
+      beta: "Beta", waitlist: "Waitlist", open: "Open", about: "About", keyDifferentiator: "Key differentiator", close: "Close",
       compareMax: "You can compare up to four tools", compareRemove: "Remove from comparison", compareAdd: "Add to comparison",
       search: "Search tools, providers, or tasks…", clearSearch: "Clear tool search", pricingFilter: "Pricing filter",
       allPricing: "All pricing", categoryFilter: "Tool category", all: "All", noMatch: "No tools match these filters",
       clearFilters: "Clear filters", ptInterface: "", fxNote: "",
+      allTools: "All tools", toolWord: "AI tool", relatedPrompts: (name: string) => `Prompts that work great with ${name}`, moreIn: (cat: string) => `More ${cat} tools`,
     },
     card: {
       related: "Related prompts", tryWith: "Try with:", suggestedModel: "Suggested model", prev: "Previous use case",
@@ -53,12 +54,13 @@ const UI_ALL = {
     difficulties: { all: "Todos", beginner: "Iniciante", intermediate: "Intermediário", advanced: "Avançado", expert: "Especialista" },
     pricing: { free: "Gratuito", freemium: "Freemium", paid: "Pago", enterprise: "Corporativo" },
     tool: {
-      beta: "Beta", waitlist: "Lista de espera", about: "Sobre", keyDifferentiator: "Principal diferencial", close: "Fechar",
+      beta: "Beta", waitlist: "Lista de espera", open: "Abrir", about: "Sobre", keyDifferentiator: "Principal diferencial", close: "Fechar",
       compareMax: "Você pode comparar até quatro ferramentas", compareRemove: "Tirar da comparação", compareAdd: "Adicionar à comparação",
       search: "Busque ferramentas, empresas ou tarefas…", clearSearch: "Limpar busca", pricingFilter: "Filtro de preço",
       allPricing: "Todos os preços", categoryFilter: "Categoria da ferramenta", all: "Todas", noMatch: "Nenhuma ferramenta com esses filtros",
       clearFilters: "Limpar filtros", ptInterface: "Interface em português",
       fxNote: "Valores em R$ aproximados, pela PTAX de venda do Banco Central de 16/12/2026 (R$ 5,7691). Impostos e IOF não incluídos.",
+      allTools: "Todas as ferramentas", toolWord: "Ferramenta de IA", relatedPrompts: (name: string) => `Prompts que funcionam bem com ${name}`, moreIn: (cat: string) => `Mais ferramentas: ${cat}`,
     },
     card: {
       related: "Prompts relacionados", tryWith: "Experimente com:", suggestedModel: "Modelo sugerido", prev: "Caso anterior",
@@ -85,11 +87,12 @@ const UI_ALL = {
     difficulties: { all: "Todos", beginner: "Principiante", intermediate: "Intermedio", advanced: "Avanzado", expert: "Experto" },
     pricing: { free: "Gratis", freemium: "Freemium", paid: "De pago", enterprise: "Empresas" },
     tool: {
-      beta: "Beta", waitlist: "Lista de espera", about: "Acerca de", keyDifferentiator: "Principal diferencia", close: "Cerrar",
+      beta: "Beta", waitlist: "Lista de espera", open: "Abrir", about: "Acerca de", keyDifferentiator: "Principal diferencia", close: "Cerrar",
       compareMax: "Puedes comparar hasta cuatro herramientas", compareRemove: "Quitar de la comparación", compareAdd: "Añadir a la comparación",
       search: "Busca herramientas, empresas o tareas…", clearSearch: "Borrar búsqueda", pricingFilter: "Filtro de precio",
       allPricing: "Todos los precios", categoryFilter: "Categoría de herramienta", all: "Todas", noMatch: "Ninguna herramienta coincide con estos filtros",
       clearFilters: "Borrar filtros", ptInterface: "", fxNote: "",
+      allTools: "Todas las herramientas", toolWord: "Herramienta de IA", relatedPrompts: (name: string) => `Prompts que funcionan bien con ${name}`, moreIn: (cat: string) => `Más herramientas: ${cat}`,
     },
     card: {
       related: "Prompts relacionados", tryWith: "Pruébalo con:", suggestedModel: "Modelo sugerido", prev: "Caso anterior",

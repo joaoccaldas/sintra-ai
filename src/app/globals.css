@@ -736,6 +736,15 @@ a.tag:focus-visible {
   .expanded-card__bar { padding: 16px 36px; }
 }
 
+/* Sidebar: CSS replacements for the former framer-motion transitions */
+.sidebar-group-in { animation: scrim-in 180ms var(--ease-out); }
+.sidebar-scrim-in { animation: scrim-in 220ms var(--ease-out); }
+.sidebar-drawer-in { animation: sidebar-drawer-in 220ms cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes sidebar-drawer-in {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
 /* prefers-reduced-motion — disable atmospheric animations */
 @media (prefers-reduced-motion: reduce) {
   *,

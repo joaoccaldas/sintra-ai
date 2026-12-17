@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { ArrowRight, Newspaper, Lightbulb, BookOpen, FlaskConical, type LucideProps } from "lucide-react";
 import { THIS_WEEK, type FeaturedItem, type FeaturedItemType } from "@/lib/featuredData";
 import { BASE_PATH, withBasePath } from "@/lib/constants";

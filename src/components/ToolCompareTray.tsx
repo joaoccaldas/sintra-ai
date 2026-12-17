@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { X, ExternalLink, Scale } from "lucide-react";
 import { AITool, TOOL_CATEGORIES } from "@/lib/toolsData";
 import { UI } from "@/lib/uiText";

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const desc = `${tool.tagline} ${tool.highlight} — ${PRICING_LABEL[tool.pricing]} · ${tool.provider}`;
 
   return {
-    title: `${tool.name} — AI ${cat?.label ?? "Tool"} | Praça IA`,
+    title: `${tool.name} — ${cat?.label ?? UI.tool.toolWord} | Praça IA`,
     description: desc,
     keywords: [...tool.tags, tool.category, tool.provider, "AI tool", cat?.label ?? ""],
     openGraph: {
@@ -111,10 +111,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           <div className="flex items-center gap-4 mb-10">
             <Link
               href="/tools/"
+              prefetch={false}
               className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group"
             >
               <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-              All tools
+              {UI.tool.allTools}
             </Link>
             {cat && (
               <>
@@ -193,12 +194,12 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           )}
 
           {/* CTA */}
-          <ToolPageClient tool={tool} />
+          <ToolPageClient tool={{ url: tool.url, name: tool.name }} openLabel={UI.tool.open} />
 
           {/* Related prompts */}
           {relatedPrompts.length > 0 && (
             <div className="border-t border-hairline pt-10 mb-10">
-              <h2 className="eyebrow block mb-5">Prompts that work great with {tool.name}</h2>
+              <h2 className="eyebrow block mb-5">{UI.tool.relatedPrompts(tool.name)}</h2>
               <div className="flex flex-col gap-3">
                 {relatedPrompts.map(p => (
                   <Link
@@ -220,7 +221,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           {/* Related tools */}
           {related.length > 0 && (
             <div className="border-t border-hairline pt-10">
-              <h2 className="eyebrow block mb-5">More {cat?.label ?? ""} tools</h2>
+              <h2 className="eyebrow block mb-5">{UI.tool.moreIn(cat?.label ?? "")}</h2>
               <div className="flex flex-col gap-3">
                 {related.map(r => (
                   <Link

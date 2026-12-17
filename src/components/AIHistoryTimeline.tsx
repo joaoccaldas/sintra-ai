@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import * as THREE from "three";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { ERAS, MILESTONES, type Era, type Milestone } from "@/lib/timelineData";

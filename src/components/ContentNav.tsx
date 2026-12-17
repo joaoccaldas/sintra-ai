@@ -3,7 +3,7 @@
 import { useFeedClock } from "@/hooks/useFeedClock";
 
 import { useState, useMemo } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import {
   ArrowRight, ExternalLink,
   Zap, BookOpen, Wrench, Newspaper, Lightbulb, FlaskConical,

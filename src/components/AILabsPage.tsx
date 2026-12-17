@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { X, ExternalLink, Zap, Globe, ChevronDown } from "lucide-react";
 import { AI_LABS, LAB_TYPES, type AILab, type LabModel } from "@/lib/aiLabsData";
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { X, ExternalLink } from "lucide-react";
 import { AITool, TOOL_CATEGORIES } from "@/lib/toolsData";
 import type { UseCase } from "@/lib/constants";

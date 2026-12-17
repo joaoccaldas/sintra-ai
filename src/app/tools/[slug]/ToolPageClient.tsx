@@ -1,9 +1,9 @@
 "use client";
 
 import { ExternalLink } from "lucide-react";
-import { AITool } from "@/lib/toolsData";
+import type { AITool } from "@/lib/toolsData";
 
-export default function ToolPageClient({ tool }: { tool: AITool }) {
+export default function ToolPageClient({ tool, openLabel }: { tool: Pick<AITool, "url" | "name">; openLabel: string }) {
   return (
     <div className="flex items-center gap-3 mb-10">
       <a
@@ -12,7 +12,7 @@ export default function ToolPageClient({ tool }: { tool: AITool }) {
         rel="noopener noreferrer"
         className="btn"
       >
-        <ExternalLink size={14} /> Open {tool.name}
+        <ExternalLink size={14} /> {openLabel} {tool.name}
       </a>
     </div>
   );

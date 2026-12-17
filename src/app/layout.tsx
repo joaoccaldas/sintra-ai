@@ -11,7 +11,6 @@ import { SidebarProvider } from "@/context/SidebarContext";
 import SidebarNav from "@/components/SidebarNav";
 import ScrollProgress from "@/components/ScrollProgress";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
-import MotionProvider from "@/components/MotionProvider";
 import { USE_CASES_COUNT } from "@/lib/useCasesCount.generated";
 import { jsonLdHtml } from "@/lib/jsonLd";
 
@@ -177,12 +176,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <SidebarProvider>
             <LanguageProvider>
               <SavedPromptsProvider>
-                <MotionProvider>
-                  <ServiceWorkerRegister />
-                  <ScrollProgress />
-                  <SidebarNav />
-                  <div className="sidebar-content-shift">{children}</div>
-                </MotionProvider>
+                <ServiceWorkerRegister />
+                <ScrollProgress />
+                <SidebarNav />
+                <div className="sidebar-content-shift">{children}</div>
               </SavedPromptsProvider>
             </LanguageProvider>
           </SidebarProvider>
