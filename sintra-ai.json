@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:25:49.558929+00:00",
+  "generatedAt": "2026-12-17T13:15:34.154152+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,98 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 56,
+  "itemCount": 54,
   "items": [
+    {
+      "id": "da82f599e542f574965cf59a8c275ae4035926ccf99047573a95b9e963a00a4e",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handfu",
+      "publishedAt": "2026-12-17T09:40:09+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "067093e6cf77546ff19a70cd662c8e477cbb080dbe74324d8b91b83f472ea199",
+      "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
+      "url": "https://arxiv.org/abs/2612.25201",
+      "summary": "Authors: Zhiwu Yin, Jianbiao Dai · arXiv:2612.25201v1 Announce Type: cross Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interact",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "08bd6a5e215037f857933ba9ede331e777ddfdf34210f60d40771329c3f4526b",
+      "title": "When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning",
+      "url": "https://arxiv.org/abs/2612.26098",
+      "summary": "Authors: Xiang Chen, Futao Su, Kong Wang, Yan Wu, Jiayi Chen · arXiv:2612.26098v1 Announce Type: new Abstract: A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attempt ",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "09a7b01c08b672e4e51071cd8076e339478acde28876177beda5eb5c1534267b",
+      "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+      "url": "https://arxiv.org/abs/2612.26457",
+      "summary": "Authors: Jinguang Gu, Zixiang Meng, Haijiang Liu · arXiv:2612.26457v1 Announce Type: new Abstract: Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic predi",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0e73275b5e51a72c6e19694f56080de2b84c94157e3291eae831268928602063",
+      "title": "Can LLMs Plan Without PDDL Post-Training?",
+      "url": "https://arxiv.org/abs/2612.25471",
+      "summary": "Authors: Augusto B. Corr\\^ea, Alexander Tuisov, Alexander Shleyfman, Andr\\'e G. Pereira · arXiv:2612.25471v1 Announce Type: new Abstract: In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of ",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "115a1297b32b9c264013b7913863abd79bf1fdce41c72170bc6391ebdb9a97a2",
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "url": "https://arxiv.org/abs/2612.25397",
+      "summary": "Authors: Xuechun Luo, Ray Zhang, Haoyu Zhou, William Yolland, Shashank Kedia, Ximing Chen, Hengji Wang, Sunil Kumar Garg, Yi Meng, Hao Yan, Wenlin Chen, Shuo Chang, Xiaorui Gan, Yijia Liu, Santanu Kolay, Gursharan Singh, Chenchen Ma, Weicheng Wang · arXiv:2612",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "131518bea8fe3daf0fdf0a6d4e75082fcdce18444fed58d0a0bc1233ecfb79f6",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "summary": "Authors: Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He · arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback o",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c98840d649ee9edee1a327c9adbdc4ea18d0e0801b4caa1d4e0c502111abb495",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "publishedAt": "2026-12-17T04:53:24+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
+      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "39 points · 16 comments on Hacker News",
+      "publishedAt": "2026-12-17T02:59:38+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "c414574a156a194135721e375c1728e7adcf13e241cc1b50758ab81a318e1550",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -33,6 +123,16 @@
       "publishedAt": "2026-12-17T00:21:58+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -76,6 +176,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "97134709d683b10cd07016b07d378b5ed7b690f5d41fe434029685ad6f3e8e1d",
+      "title": "OpenCode – Degraded Performance",
+      "url": "https://opencode.ai/status",
+      "summary": "33 points · 13 comments on Hacker News",
+      "publishedAt": "2026-12-16T20:58:30+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "c64ced234a59e0dc8234d4a09100d12d9d1df2038167a7531966386ab8c0f4ce",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
@@ -96,16 +206,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "e0455a1d4f9469bbe0053ca92f1783a84dc856faac1365d3f5762a44290e4696",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "publishedAt": "2026-12-16T20:38:07+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2",
       "title": "Muse Ember 1.1",
       "url": "https://dev.meta.ai/models/muse-ember",
@@ -119,7 +219,7 @@
       "id": "4ce31e1a33946a795d295d3b202069ee02de0274dcf91d024381d7161a74ea17",
       "title": "You have to be disagreeable to use AI well",
       "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
-      "summary": "44 points · 9 comments on Hacker News",
+      "summary": "49 points · 13 comments on Hacker News",
       "publishedAt": "2026-12-16T20:28:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -146,16 +246,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "f30172a6e27ef8394e3e3582a6840b343935a1e640b138903c5c8bdc1c93b9aa",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "summary": "214 points · 88 comments on Hacker News",
-      "publishedAt": "2026-12-16T16:53:55+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "feec7e60f78de38da802a8e4ea0409f3f90b5e8b4844dd3f9ad702e5df80bbec",
       "title": "California Brown Pelican",
       "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
@@ -163,16 +253,6 @@
       "publishedAt": "2026-12-16T16:35:00+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "07f52b38b49e41816b3e36c5055a11db36da45b3c3263859deacf8661ab57db9",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "summary": "201 points · 192 comments on Hacker News",
-      "publishedAt": "2026-12-16T16:24:50+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -243,66 +323,6 @@
       "publishedAt": "2026-12-16T05:30:37+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "030fb1861a8c947b57e9d9341221088df304cce203f9f9392bb29479b9bed517",
-      "title": "From mentoring to co-creation: research visions for trustworthy data \\& AI pipelines from the ADBIS 2025 doctoral consortium school",
-      "url": "https://arxiv.org/abs/2612.24091",
-      "summary": "Authors: Luis Filipe Campos Cardoso (UNIBO), Bingxiang Chen (UNIBO), Pedro Natanael da Silva (UNIBO), Enrico Gallinucci (UNIBO), Paolo Giordano (GEM), Achraf Hmimou (UniCal), Lena John (UniCal), Tommaso Ruga (UniCal), Maja Schneider (BD), Guillaume Dominguez (",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "04adf56786afb1383cdce1c44781e1c53ecea38ace38ce278939fda8169011ef",
-      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
-      "url": "https://arxiv.org/abs/2612.23724",
-      "summary": "Authors: Zenan Li, Ziran Yang, Mike He, Zhaoyu Li, Aarti Gupta, Kaiyu Yang · arXiv:2612.23724v1 Announce Type: new Abstract: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testin",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0c5b9f5a949bb208d2abec82d826ae907831e4875d4e4ecf872b169643c0066b",
-      "title": "An AI scientist for verifiable wireless communications research",
-      "url": "https://arxiv.org/abs/2612.23943",
-      "summary": "Authors: Yuan Guo, Zixiang Ren, Xianghao Yu, Han Hu, Liang Hong, Jie Xu · arXiv:2612.23943v1 Announce Type: new Abstract: Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and v",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0ed38bdbc4b76ee7a9e7b6e05cad7cae6fabc5a49f8c7a724ecb75effdce7cc9",
-      "title": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
-      "url": "https://arxiv.org/abs/2612.23643",
-      "summary": "Authors: Siddhartha Datta · arXiv:2612.23643v1 Announce Type: new Abstract: Mechanical parts are still often specified by 2D engineering drawings, and turning a drawing back into a CAD model is slow, skilled work. Learning this task needs drawings paired with ",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "117c8e99c91fd492e9bd5ba6cf34a2684982a60363b944ad2c41308824f20882",
-      "title": "Forecasting AI Adoption Across U.S. States",
-      "url": "https://arxiv.org/abs/2612.23309",
-      "summary": "Authors: Khandker Sadia Rahman · arXiv:2612.23309v1 Announce Type: new Abstract: As Artificial Intelligence (AI) adoption expands across sectors, understanding where and how adoption occurs has become an important research and policy question. However, AI adop",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "14c52187fe8e4eea8c6799e380ff1d26e00330632b8d7f4bcf5bb7cea54fc877",
-      "title": "Tractability of Multi-Scale Mereological Relations",
-      "url": "https://arxiv.org/abs/2612.23278",
-      "summary": "Authors: Quentin Cohen-Solal · arXiv:2612.23278v1 Announce Type: new Abstract: In this paper, we formalize multi-scale mereological relations and study the tractability of the satisfiability decision for qualitative constraint networks based on such relations.",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -496,16 +516,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-15T06:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "url": "https://huggingface.co/blog/diffusersjs",
@@ -521,16 +531,6 @@
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who",
       "publishedAt": "2026-12-14T18:07:49+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "295fb28d665ddc086cedfbfb9cc260561e9b9bfbb94e46df0bb37a443d85f11e",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those d",
-      "publishedAt": "2026-12-14T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
@@ -553,26 +553,6 @@
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "source": "BAIR Berkeley",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1a7ce56f4522138671f51de50545be9638551f4993f2a16b734cb6d27364d644",
-      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
-      "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure o",
-      "publishedAt": "2026-12-13T09:00:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
       "color": "#5B48D9"
     }
   ],
