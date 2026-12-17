@@ -33,6 +33,19 @@ const UI_ALL = {
       related: "Related prompts", tryWith: "Try with:", suggestedModel: "Suggested model", prev: "Previous use case",
       next: "Next use case", copyLink: "Copy link to this prompt", unsave: "Remove from saved", save: "Save this prompt",
     },
+    search: {
+      dialog: "Search Praça IA", placeholder: "Search prompts, tools, concepts, news…", inputLabel: "Search prompts, tools, concepts and news",
+      clear: "Clear search", results: "Search results", noResults: "No results for",
+      intro: (n: number) => `Search across ${n} documents including prompts, tools, concepts, news, labs and models.`,
+      hint: "Enter opens the selected result. Prompt results also include a separate copy action.",
+      more: (n: number, kind: string) => `+${n} more ${kind}`, navigate: "navigate", open: "open", close: "close",
+      copy: "Copy prompt", copyNamed: (title: string) => `Copy prompt: ${title}`,
+      kinds: {
+        knowledge: ["Knowledge", "Knowledge"], use_case: ["Use Case", "Use Cases"], tool: ["Tool", "Tools"], concept: ["Concept", "Concepts"],
+        lab: ["AI Lab", "AI Labs"], news: ["News", "News"], path: ["Learning Path", "Learning Paths"], resource: ["Resource", "Resources"],
+        topic: ["Topic Hub", "Topic Hubs"], model: ["AI Model", "AI Models"], automation: ["Automation", "Automation"],
+      } as Record<string, [string, string]>,
+    },
     runners: {
       perplexity: "Web-grounded answers · opens prefilled", duckduckgo: "Anonymous AI chat (GPT, Llama, Mistral)",
       lmarena: "Chat with frontier models free · paste the prompt", perchance: "No-login AI chat · paste the prompt",
@@ -66,6 +79,19 @@ const UI_ALL = {
       related: "Prompts relacionados", tryWith: "Experimente com:", suggestedModel: "Modelo sugerido", prev: "Caso anterior",
       next: "Próximo caso", copyLink: "Copiar o link deste prompt", unsave: "Tirar dos salvos", save: "Salvar este prompt",
     },
+    search: {
+      dialog: "Buscar na Praça IA", placeholder: "Busque prompts, ferramentas, conceitos, notícias…", inputLabel: "Buscar prompts, ferramentas, conceitos e notícias",
+      clear: "Limpar busca", results: "Resultados da busca", noResults: "Nenhum resultado para",
+      intro: (n: number) => `Busque em ${n} documentos: prompts, ferramentas, conceitos, notícias, laboratórios e modelos.`,
+      hint: "Enter abre o resultado selecionado. Nos prompts também há um botão para copiar.",
+      more: (n: number, _kind: string) => `+${n} resultados`, navigate: "navegar", open: "abrir", close: "fechar",
+      copy: "Copiar prompt", copyNamed: (title: string) => `Copiar prompt: ${title}`,
+      kinds: {
+        knowledge: ["Conhecimento", "Conhecimento"], use_case: ["Prompt", "Prompts"], tool: ["Ferramenta", "Ferramentas"], concept: ["Conceito", "Conceitos"],
+        lab: ["Laboratório de IA", "Laboratórios de IA"], news: ["Notícia", "Notícias"], path: ["Trilha", "Trilhas"], resource: ["Recurso", "Recursos"],
+        topic: ["Tema", "Temas"], model: ["Modelo de IA", "Modelos de IA"], automation: ["Automação", "Automações"],
+      } as Record<string, [string, string]>,
+    },
     runners: {
       perplexity: "Respostas com fontes da web · abre já preenchido", duckduckgo: "Chat de IA anônimo (GPT, Llama, Mistral)",
       lmarena: "Converse com modelos de ponta de graça · cole o prompt", perchance: "Chat de IA sem login · cole o prompt",
@@ -98,6 +124,19 @@ const UI_ALL = {
       related: "Prompts relacionados", tryWith: "Pruébalo con:", suggestedModel: "Modelo sugerido", prev: "Caso anterior",
       next: "Caso siguiente", copyLink: "Copiar el enlace de este prompt", unsave: "Quitar de guardados", save: "Guardar este prompt",
     } ,
+    search: {
+      dialog: "Buscar en Praça IA", placeholder: "Busca prompts, herramientas, conceptos, noticias…", inputLabel: "Buscar prompts, herramientas, conceptos y noticias",
+      clear: "Borrar búsqueda", results: "Resultados de búsqueda", noResults: "Sin resultados para",
+      intro: (n: number) => `Busca en ${n} documentos: prompts, herramientas, conceptos, noticias, laboratorios y modelos.`,
+      hint: "Enter abre el resultado seleccionado. Los prompts también tienen un botón para copiar.",
+      more: (n: number, _kind: string) => `+${n} resultados más`, navigate: "navegar", open: "abrir", close: "cerrar",
+      copy: "Copiar prompt", copyNamed: (title: string) => `Copiar prompt: ${title}`,
+      kinds: {
+        knowledge: ["Conocimiento", "Conocimiento"], use_case: ["Prompt", "Prompts"], tool: ["Herramienta", "Herramientas"], concept: ["Concepto", "Conceptos"],
+        lab: ["Laboratorio de IA", "Laboratorios de IA"], news: ["Noticia", "Noticias"], path: ["Ruta", "Rutas"], resource: ["Recurso", "Recursos"],
+        topic: ["Tema", "Temas"], model: ["Modelo de IA", "Modelos de IA"], automation: ["Automatización", "Automatizaciones"],
+      } as Record<string, [string, string]>,
+    },
     runners: {
       perplexity: "Respuestas con fuentes web · se abre ya rellenado", duckduckgo: "Chat de IA anónimo (GPT, Llama, Mistral)",
       lmarena: "Chatea gratis con modelos punteros · pega el prompt", perchance: "Chat de IA sin registro · pega el prompt",
