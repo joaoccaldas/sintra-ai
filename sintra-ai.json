@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:05:39.613152+00:00",
+  "generatedAt": "2026-12-17T19:17:58.425934+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,96 @@
   ],
   "itemCount": 55,
   "items": [
+    {
+      "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5",
+      "summary": "73 points · 94 comments on Hacker News",
+      "publishedAt": "2026-12-17T18:33:57+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fa4fe6f1d0157298c467de281ca2a5072e0dc22a67a5c589bed29b0039d4d451",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "publishedAt": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c5a093e7cb1bfb6e197db0557db342ac08231036877e82d85810e44e960569ca",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "publishedAt": "2026-12-17T18:09:35+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "628f07185602d7a6c0fdbd47b5b1ea00575af41365513d48fb0ddf98fa92e823",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "publishedAt": "2026-12-17T18:00:31+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e9fa7cb4f73e6df8f1b22bc7781ecd8b04019cb597cca03692f3fe3ca60353ef",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "publishedAt": "2026-12-17T18:00:08+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7f542a1bad197181780b8152c8ebeb506348bd940a96267442c80167e6404277",
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "summary": "79 points · 8 comments on Hacker News",
+      "publishedAt": "2026-12-17T17:56:25+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:52:43+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "cd3547d0f3757a04673ffc292fb99ae9a86353d6f4951186588cd99436e92cc1",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "publishedAt": "2026-12-17T17:42:57+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4b512fbdde871c84489d8811c5da92f5c57be4e208a7e12446d26b407b903db4",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
     {
       "id": "5ec085498076502e8abd2737790546d6c14da9635b2f831d7c9b58b1dfede89a",
       "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
@@ -36,43 +126,33 @@
       "color": "#5B48D9"
     },
     {
+      "id": "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "1868313c1684a18fdafc3ee7afd8a2a8a49edfede003defa776df2cbccd28a77",
       "title": "Mistral 5 Flash and Nano",
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "summary": "Comments",
+      "summary": "301 points · 9 comments on Hacker News",
       "publishedAt": "2026-12-17T16:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "c0edce07187341a7c7d42a5e8e9235edd41dd7a9413bc8ddca5707610160be71",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "publishedAt": "2026-12-17T15:21:16+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "Comments",
+      "summary": "553 points · 288 comments on Hacker News",
       "publishedAt": "2026-12-17T15:01:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "83c889d3c912283d06fedfc806b32c73d770f610ed4c0a2c180cfa7115df60aa",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "publishedAt": "2026-12-17T14:30:22+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -89,7 +169,7 @@
       "id": "2d82edaf61ee47d317a73771464e4ab7698937adfe9fcc781a25adade2c10f16",
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "summary": "35 points · 77 comments on Hacker News",
+      "summary": "47 points · 97 comments on Hacker News",
       "publishedAt": "2026-12-17T13:40:46+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +179,7 @@
       "id": "5df1f026b09472c0565f6e9339a2204980c849b8cd2596af48601fcaed697d08",
       "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
       "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
-      "summary": "32 points · 6 comments on Hacker News",
+      "summary": "36 points · 6 comments on Hacker News",
       "publishedAt": "2026-12-17T12:24:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -119,7 +199,7 @@
       "id": "067093e6cf77546ff19a70cd662c8e477cbb080dbe74324d8b91b83f472ea199",
       "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
       "url": "https://arxiv.org/abs/2612.25201",
-      "summary": "Authors: Zhiwu Yin, Jianbiao Dai · arXiv:2612.25201v1 Announce Type: new Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interactio",
+      "summary": "Authors: Zhiwu Yin, Jianbiao Dai · arXiv:2612.25201v1 Announce Type: cross Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interact",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -129,7 +209,7 @@
       "id": "08bd6a5e215037f857933ba9ede331e777ddfdf34210f60d40771329c3f4526b",
       "title": "When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning",
       "url": "https://arxiv.org/abs/2612.26098",
-      "summary": "Authors: Xiang Chen, Futao Su, Kong Wang, Yan Wu, Jiayi Chen · arXiv:2612.26098v1 Announce Type: new Abstract: A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attempt ",
+      "summary": "Authors: Xiang Chen, Futao Su, Kong Wang, Yan Wu, Jiayi Chen · arXiv:2612.26098v1 Announce Type: cross Abstract: A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attemp",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -139,7 +219,7 @@
       "id": "09a7b01c08b672e4e51071cd8076e339478acde28876177beda5eb5c1534267b",
       "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
       "url": "https://arxiv.org/abs/2612.26457",
-      "summary": "Authors: Jinguang Gu, Zixiang Meng, Haijiang Liu · arXiv:2612.26457v1 Announce Type: new Abstract: Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic predi",
+      "summary": "Authors: Jinguang Gu, Zixiang Meng, Haijiang Liu · arXiv:2612.26457v1 Announce Type: cross Abstract: Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic pre",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -169,50 +249,10 @@
       "id": "131518bea8fe3daf0fdf0a6d4e75082fcdce18444fed58d0a0bc1233ecfb79f6",
       "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
       "url": "https://arxiv.org/abs/2612.25282",
-      "summary": "Authors: Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He · arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback o",
+      "summary": "Authors: Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He · arXiv:2612.25282v1 Announce Type: cross Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c98840d649ee9edee1a327c9adbdc4ea18d0e0801b4caa1d4e0c502111abb495",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "publishedAt": "2026-12-17T04:53:24+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
-      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "summary": "41 points · 18 comments on Hacker News",
-      "publishedAt": "2026-12-17T02:59:38+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c414574a156a194135721e375c1728e7adcf13e241cc1b50758ab81a318e1550",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "publishedAt": "2026-12-17T01:09:22+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8518ed88916f0a01ca12a337fe7914f258f4d89679c29d3acbfb377f11648ee9",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "publishedAt": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -246,16 +286,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "c81a3d17ff63a6c8a387b6181ee3619ee0b442915fa23807f226bc9d4b5633ec",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "summary": "Comments",
-      "publishedAt": "2026-12-16T23:02:25+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "1986f8ffe7740a502eefad5d11f0fa1d4aad43c45ff8c7b82a499d50a95936fd",
       "title": "datasette-enrichments 0.7a0",
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
@@ -282,16 +312,6 @@
       "summary": "",
       "publishedAt": "2026-12-16T20:03:38+00:00",
       "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4b512fbdde871c84489d8811c5da92f5c57be4e208a7e12446d26b407b903db4",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "publishedAt": "2026-12-16T17:00:00+00:00",
-      "source": "Google AI",
       "category": "Labs",
       "color": "#5B48D9"
     },
@@ -496,16 +516,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b0322f4778df8572a95395999a4b5ec2d273d50ee5b2302b8a3cc89cbf625e0e",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "summary": "",
-      "publishedAt": "2026-12-15T15:47:52+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "33f75fa8623c51b024d4cc1cc44ad641e11ebcb3c2e0ad4f134c343594e8db03",
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
@@ -523,16 +533,6 @@
       "publishedAt": "2026-12-15T08:24:23+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
