@@ -47,3 +47,17 @@ Sources checked 17/12/2026. The secondary sources agree with each other. Confirm
 The PT edition shows US$ prices with an approximate R$ value, using the BCB PTAX selling rate of 16/12/2026 (R$ 5,7691, [source](https://www.piranot.com.br/2026/12/16/noticias/economia/dolar-ptax-fecha-em-r-57691-nesta-quarta-feira-16-12-2026-veja-a/)). The rate and date live in `USD_BRL` in `src/lib/toolsI18n.ts`; update both together. The note on the page says IOF and taxes are not included.
 
 The "Interface em português" badge covers 9 tools. The list comes from the editor's knowledge of each product's language settings and was **not re-checked live**. Add a tool only after confirming it in that tool's settings menu.
+
+## 6. Correction: false "PL 2338 passed" news items
+
+Three news items in `src/lib/newsData.ts` said the Câmara **passed** PL 2338 on 27 May 2026 and that it was heading for presidential signature. A fourth framed expert warnings as coming "after the Chamber vote". The Câmara's official record ([ficha de tramitação](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262)) shows no vote on the merits. Plenary urgency was approved on 16/12/2026, and the merits vote was still pending at review time. The cited sources were law-firm and press previews of a vote *scheduled* for 27 May.
+
+Corrected in place (ids kept so links still work, `checkedAt: 2026-12-17`):
+
+- `brazil-marco-legal-ia-camara-approved-may2026`
+- `brazil-ai-law-2338-passed-chamber`
+- `brazil-ai-law-final-legislative-stage-2026`
+
+All three are retitled "Correction: …", downgraded from landmark to notable, re-sourced to the Câmara record, and their recommendations to act on an "approved" law were removed. `brazil-ai-startup-chilling-effect-warnings` is reworded to "ahead of the vote then scheduled". The pre-correction file is kept outside the repo, and `scripts/tests/regulation-hub.test.ts` now fails if a news item claims passage again.
+
+**Process gap:** these items appear to come from automated news ingestion that took "vote scheduled" for "vote held". Before ingesting legislative items, compare them against the official record.
