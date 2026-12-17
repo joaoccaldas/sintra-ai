@@ -3,6 +3,14 @@
 import { useEffect, useRef, useState } from "react";
 import { Sparkles, ExternalLink, Check, ChevronDown } from "lucide-react";
 import { FREE_AI_RUNNERS, runnerUrl, type FreeAiRunner } from "@/lib/freeAiRunners";
+import { BUILD_LOCALE } from "@/lib/constants";
+const RUNNER_UI = {
+  en: { title: "Run this prompt in a free AI tool — no login or API key", button: "Try free", menu: "Free no-login AI tools", note1: "Runs in a free AI —", note2: "no login or API key", note3: "The prompt is copied to your clipboard; paste it if the tool doesn't prefill." },
+  pt: { title: "Rode este prompt numa IA gratuita — sem login nem chave de API", button: "Testar grátis", menu: "IAs gratuitas sem login", note1: "Roda numa IA gratuita —", note2: "sem login nem chave de API", note3: "O prompt é copiado para a área de transferência; cole se a ferramenta não preencher sozinha." },
+  es: { title: "Ejecuta este prompt en una IA gratuita — sin registro ni clave de API", button: "Probar gratis", menu: "IA gratuitas sin registro", note1: "Funciona en una IA gratuita —", note2: "sin registro ni clave de API", note3: "El prompt se copia al portapapeles; pégalo si la herramienta no lo rellena sola." },
+};
+const T = RUNNER_UI[BUILD_LOCALE];
+
 
 /**
  * "Try free — no login" control. Opens a small menu of free, no-login AI tools.
@@ -58,20 +66,19 @@ export default function PromptRunner({
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen(o => !o)}
-        title="Run this prompt in a free AI tool — no login or API key"
+        title={T.title}
       >
-        <Sparkles size={14} /> Try free <ChevronDown size={13} className={open ? "rotate-180 transition-transform" : "transition-transform"} />
+        <Sparkles size={14} /> {T.button} <ChevronDown size={13} className={open ? "rotate-180 transition-transform" : "transition-transform"} />
       </button>
 
       {open && (
         <div
           role="menu"
-          aria-label="Free no-login AI tools"
+          aria-label={T.menu}
           className="absolute left-0 bottom-full mb-2 z-50 w-[280px] rounded-xl border border-violet/20 bg-abyss/95 backdrop-blur-md shadow-xl p-1.5"
         >
           <p className="px-2.5 pt-1.5 pb-2 text-[11px] leading-snug text-fg-4">
-            Runs in a free AI — <strong className="text-fg-3">no login or API key</strong>. The
-            prompt is copied to your clipboard; paste it if the tool doesn&apos;t prefill.
+            {T.note1} <strong className="text-fg-3">{T.note2}</strong>. {T.note3}
           </p>
           {FREE_AI_RUNNERS.map(runner => (
             <button

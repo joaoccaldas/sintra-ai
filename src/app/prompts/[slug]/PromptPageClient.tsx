@@ -12,9 +12,10 @@ import { useSavedPrompts } from "@/context/SavedPromptsContext";
 interface Props {
   item: UseCase;
   catColor: string;
+  labels: Record<"thePrompt" | "save" | "saved" | "share" | "copiedLink" | "copy" | "copied" | "openIn", string>;
 }
 
-export default function PromptPageClient({ item, catColor }: Props) {
+export default function PromptPageClient({ item, catColor, labels: UI }: Props) {
   const [copied, setCopied] = useState(false);
   const [shared, setShared] = useState(false);
   const { isSaved, toggle } = useSavedPrompts();
@@ -54,7 +55,7 @@ export default function PromptPageClient({ item, catColor }: Props) {
   return (
     <div className="mb-10">
       <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
-        <h2 className="eyebrow">The prompt</h2>
+        <h2 className="eyebrow">{UI.thePrompt}</h2>
         <div className="flex items-center gap-2">
           <button
             onClick={() => toggle(item.id)}
@@ -63,19 +64,19 @@ export default function PromptPageClient({ item, catColor }: Props) {
               saved ? "text-violet-bright" : "text-fg-3 hover:text-fg-1"
             }`}
           >
-            <Bookmark size={11} fill={saved ? "currentColor" : "none"} /> {saved ? "Saved" : "Save"}
+            <Bookmark size={11} fill={saved ? "currentColor" : "none"} /> {saved ? UI.saved : UI.save}
           </button>
           <button
             onClick={share}
             className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-[0.06em] uppercase text-fg-3 hover:text-fg-1 transition-colors"
           >
-            {shared ? <><Check size={11} /> Copied link</> : <><Share2 size={11} /> Share</>}
+            {shared ? <><Check size={11} /> {UI.copiedLink}</> : <><Share2 size={11} /> {UI.share}</>}
           </button>
           <button
             onClick={copy}
             className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-[0.06em] uppercase text-violet-bright hover:text-fg-1 transition-colors"
           >
-            {copied ? <><Check size={11} /> Copied!</> : <><Copy size={11} /> Copy prompt</>}
+            {copied ? <><Check size={11} /> {UI.copied}</> : <><Copy size={11} /> {UI.copy}</>}
           </button>
         </div>
       </div>
@@ -96,11 +97,11 @@ export default function PromptPageClient({ item, catColor }: Props) {
           rel="noopener noreferrer"
           className="btn"
         >
-          <ExternalLink size={14} /> Open in {getLaunchLabel(item.best_llm)}
+          <ExternalLink size={14} /> {UI.openIn} {getLaunchLabel(item.best_llm)}
         </a>
         <PromptRunner prompt={item.prompt} />
         <button onClick={copy} className="btn btn-ghost">
-          {copied ? <><Check size={14} /> Copied!</> : <><Copy size={14} /> Copy prompt</>}
+          {copied ? <><Check size={14} /> {UI.copied}</> : <><Copy size={14} /> {UI.copy}</>}
         </button>
       </div>
     </div>

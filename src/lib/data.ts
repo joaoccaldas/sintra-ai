@@ -1,4 +1,5 @@
 import rawData from "@/data/useCases.json";
+import { promptText } from "./promptsI18n";
 import { slugify, type Category, type Difficulty, type OutputKind, type UseCase } from "./constants";
 
 export * from "./constants";
@@ -87,23 +88,26 @@ export const USE_CASES: UseCase[] = (rawData as any[])
     const cat   = DOMAIN_MAP[item.domain] ?? "productivity";
     const skill = (item.skill_level as string).toLowerCase();
     const llmRec = LLM_MAP[cat]?.[skill] ?? { model: "Claude Sonnet 5.5", reason: "Best overall balance of capability and speed" };
+    const slug = slugify(item.title); // always from the English title: same URL in every edition
+    const { text: local, textLang } = promptText(slug, { title: item.title, prompt: item.prompt, inputs: item.inputs || [], region: item.region });
     return {
       id: idx + 1,
-      slug: slugify(item.title),
-      title: item.title,
-      desc: item.best_for || item.outcome || "",
+      slug,
+      textLang,
+      title: local?.title ?? item.title,
+      desc: local?.desc ?? (item.best_for || item.outcome || ""),
       category: cat,
       difficulty: skill as UseCase["difficulty"],
       tags: (item.tags as string[]).slice(0, 4),
-      prompt: item.prompt,
+      prompt: local?.prompt ?? item.prompt,
       source: item.source,
       dateAdded: item.dateAdded ?? "2025-01-01",
-      outcome: item.outcome || "",
-      inputs: item.inputs || [],
+      outcome: local?.outcome ?? (item.outcome || ""),
+      inputs: local ? local.inputs.map(label => ({ label })) : (item.inputs || []),
       tools: item.tools || [],
-      est_time: item.est_time || "",
+      est_time: local?.est_time ?? (item.est_time || ""),
       output_kind: (item.output_kind as OutputKind) || "analysis",
-      sample_output: item.sample_output || "",
+      sample_output: local?.sample_output ?? (item.sample_output || ""),
       best_llm:   item.best_llm   ?? llmRec.model,
       llm_reason: item.llm_reason ?? llmRec.reason,
       confidence:    item.confidence,
