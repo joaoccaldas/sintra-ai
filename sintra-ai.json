@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:17:58.425934+00:00",
+  "generatedAt": "2026-12-17T22:17:25.376992+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,90 @@
   "itemCount": 55,
   "items": [
     {
+      "id": "7229c1f3964c7c45827c5b387703be3e48952b2bbd278d7c12161321a13836d2",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "publishedAt": "2026-12-17T22:16:36+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "summary": "Comments",
+      "publishedAt": "2026-12-17T21:33:07+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "11f9faa2f1c43a76a3d70fe44b0f932817b49dc011d7b090e7a1f3e65f15e71b",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datas",
+      "publishedAt": "2026-12-17T21:14:21+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1b4a1f6b47e4e7e459251b2669773f39b8bbe48d101c824601c7c0f364a5b1a2",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "publishedAt": "2026-12-17T20:58:38+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5956159c363735e0614b6ddad4c52a6076ff4a99fe36435480462e2d52cc9129",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "publishedAt": "2026-12-17T20:52:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7c15b92f8f920c912c0e7a5cd1a67929ec2d0b6e8165f76caf18f0ddbff1f96d",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "publishedAt": "2026-12-17T19:55:41+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "73e1e7dda6881f0af1b181996f7600e71fcadab1dc64bce4110d6e316dbf4881",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality,",
+      "publishedAt": "2026-12-17T19:30:32+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "publishedAt": "2026-12-17T19:24:18+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
       "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5",
-      "summary": "73 points · 94 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-17T18:33:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -36,40 +116,10 @@
       "color": "#5B48D9"
     },
     {
-      "id": "c5a093e7cb1bfb6e197db0557db342ac08231036877e82d85810e44e960569ca",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "publishedAt": "2026-12-17T18:09:35+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "628f07185602d7a6c0fdbd47b5b1ea00575af41365513d48fb0ddf98fa92e823",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "publishedAt": "2026-12-17T18:00:31+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e9fa7cb4f73e6df8f1b22bc7781ecd8b04019cb597cca03692f3fe3ca60353ef",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "publishedAt": "2026-12-17T18:00:08+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7f542a1bad197181780b8152c8ebeb506348bd940a96267442c80167e6404277",
       "title": "Mistral 5 Flash",
       "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "summary": "79 points · 8 comments on Hacker News",
+      "summary": "80 points · 10 comments on Hacker News",
       "publishedAt": "2026-12-17T17:56:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -86,16 +136,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "cd3547d0f3757a04673ffc292fb99ae9a86353d6f4951186588cd99436e92cc1",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "publishedAt": "2026-12-17T17:42:57+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4b512fbdde871c84489d8811c5da92f5c57be4e208a7e12446d26b407b903db4",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
@@ -103,16 +143,6 @@
       "publishedAt": "2026-12-17T17:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5ec085498076502e8abd2737790546d6c14da9635b2f831d7c9b58b1dfede89a",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -139,7 +169,7 @@
       "id": "1868313c1684a18fdafc3ee7afd8a2a8a49edfede003defa776df2cbccd28a77",
       "title": "Mistral 5 Flash and Nano",
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "summary": "301 points · 9 comments on Hacker News",
+      "summary": "305 points · 9 comments on Hacker News",
       "publishedAt": "2026-12-17T16:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -147,9 +177,9 @@
     },
     {
       "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "553 points · 288 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-17T15:01:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -169,18 +199,8 @@
       "id": "2d82edaf61ee47d317a73771464e4ab7698937adfe9fcc781a25adade2c10f16",
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "summary": "47 points · 97 comments on Hacker News",
+      "summary": "90 points · 233 comments on Hacker News",
       "publishedAt": "2026-12-17T13:40:46+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5df1f026b09472c0565f6e9339a2204980c849b8cd2596af48601fcaed697d08",
-      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
-      "summary": "36 points · 6 comments on Hacker News",
-      "publishedAt": "2026-12-17T12:24:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -253,6 +273,26 @@
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fddf7091f40abcf84d8c16b2a85f661c41507c9b3e079f7c74dd08af88253099",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edit",
+      "publishedAt": "2026-12-17T01:02:01+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d5c838ae7e38afbc13fe71266ae8dfc775da07a4ccd2e508d061150e64e1318c",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance ",
+      "publishedAt": "2026-12-17T00:42:42+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -386,16 +426,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "603302508d064f5ec378347788736c66c3953b33274af67791e841c4a37b7653",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The ",
-      "publishedAt": "2026-12-16T05:30:37+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -426,26 +456,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "846835537df51a8025b3aa6edccd64baab93009d18fcf74403a9ff321fc8285e",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways",
-      "publishedAt": "2026-12-15T23:54:07+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a7a8d60a7c5cf62b75e14a5bc44df83c024ec4994c7d35a8cc765130decefa5d",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "publishedAt": "2026-12-15T22:58:14+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f32437f6f03eec581593db0143720b9ea4cfd349e5b37364bc248291e8bdf573",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
@@ -453,16 +463,6 @@
       "publishedAt": "2026-12-15T18:01:30+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:00:53+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -568,7 +568,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-17T14:31:09.136376+00:00",
+    "generatedAt": "2026-12-17T22:17:30.057268+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1739,11 +1739,15 @@
           {
             "date": "2026-12-16",
             "value": 6.1585
+          },
+          {
+            "date": "2026-12-17",
+            "value": 6.1274
           }
         ],
-        "value": 6.1585,
-        "period": "2026-12-16",
-        "retrievedAt": "2026-12-17T14:31:09.136345+00:00",
+        "value": 6.1274,
+        "period": "2026-12-17",
+        "retrievedAt": "2026-12-17T22:17:30.057240+00:00",
         "stale": false
       },
       {
@@ -2915,11 +2919,15 @@
           {
             "date": "2026-12-16",
             "value": 11.3685
+          },
+          {
+            "date": "2026-12-17",
+            "value": 11.3355
           }
         ],
-        "value": 11.3685,
-        "period": "2026-12-16",
-        "retrievedAt": "2026-12-17T14:31:09.136369+00:00",
+        "value": 11.3355,
+        "period": "2026-12-17",
+        "retrievedAt": "2026-12-17T22:17:30.057265+00:00",
         "stale": false
       },
       {
@@ -4091,11 +4099,15 @@
           {
             "date": "2026-12-16",
             "value": 1.0704
+          },
+          {
+            "date": "2026-12-17",
+            "value": 1.0711
           }
         ],
-        "value": 1.0704,
-        "period": "2026-12-16",
-        "retrievedAt": "2026-12-17T14:31:09.136376+00:00",
+        "value": 1.0711,
+        "period": "2026-12-17",
+        "retrievedAt": "2026-12-17T22:17:30.057268+00:00",
         "stale": false
       },
       {
