@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { Play, X, ExternalLink, Search, Clock, ArrowLeft } from "lucide-react";
 import { YOUTUBE_VIDEOS, type YouTubeVideo } from "@/lib/videoData";
 import { BASE_PATH } from "@/lib/constants";

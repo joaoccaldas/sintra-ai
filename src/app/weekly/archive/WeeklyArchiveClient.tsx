@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { ArrowLeft, ArrowRight, Newspaper, Lightbulb, BookOpen, FlaskConical, Wrench } from "lucide-react";
 import { WEEKLY_ARCHIVE, THIS_WEEK, type WeeklyFeature, type FeaturedItemType } from "@/lib/featuredData";
 import { BASE_PATH } from "@/lib/constants";

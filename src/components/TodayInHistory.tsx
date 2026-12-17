@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { Clock, ArrowRight } from "lucide-react";
 import { MILESTONES } from "@/lib/timelineData";
 import { BASE_PATH } from "@/lib/constants";

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { X, Copy, Check, Trash2, Bookmark, BookmarkX } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { useSavedPrompts } from "@/context/SavedPromptsContext";
 import { USE_CASES } from "@/lib/data";
 

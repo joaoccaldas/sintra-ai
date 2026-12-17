@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { X, ExternalLink, Scale } from "lucide-react";
 import { AITool, TOOL_CATEGORIES } from "@/lib/toolsData";
+import { UI } from "@/lib/uiText";
 
 const PRICING_COLOR: Record<string, string> = {
   free:       "#10b981",
@@ -12,12 +13,7 @@ const PRICING_COLOR: Record<string, string> = {
   enterprise: "#e8c089",
 };
 
-const PRICING_LABEL: Record<string, string> = {
-  free:       "Free",
-  freemium:   "Freemium",
-  paid:       "Paid",
-  enterprise: "Enterprise",
-};
+const PRICING_LABEL = UI.pricing;
 
 interface TrayProps {
   tools: AITool[];

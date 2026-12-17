@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { ArrowLeft } from "lucide-react";
 import {
   CONCEPTS, CAT_META, DIFF_HEX, DIFF_LABEL,

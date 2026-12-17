@@ -2,10 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { X, ExternalLink } from "lucide-react";
 import { AITool, TOOL_CATEGORIES } from "@/lib/toolsData";
 import type { UseCase } from "@/lib/constants";
+import { UI } from "@/lib/uiText";
 
 interface Props {
   tool: AITool | null;
@@ -19,12 +20,7 @@ const PRICING_COLOR: Record<string, string> = {
   enterprise: "#e8c089",
 };
 
-const PRICING_LABEL: Record<string, string> = {
-  free:       "Free",
-  freemium:   "Freemium",
-  paid:       "Paid",
-  enterprise: "Enterprise",
-};
+const PRICING_LABEL = UI.pricing;
 
 const FOCUSABLE = 'a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])';
 
@@ -110,7 +106,7 @@ export default function ToolModal({ tool, onClose }: Props) {
                   <div className="flex items-center gap-2 flex-wrap mb-1.5">
                     <h2 id="tm-title" className="font-serif text-[28px] leading-none text-fg-1">{tool.name}</h2>
                     {tool.status === "beta" && (
-                      <span className="font-mono text-[9px] px-2 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em]">Beta</span>
+                      <span className="font-mono text-[9px] px-2 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em]">{UI.tool.beta}</span>
                     )}
                   </div>
                   <p className="font-sans text-[14px] text-fg-4">{tool.provider}</p>
@@ -148,14 +144,14 @@ export default function ToolModal({ tool, onClose }: Props) {
 
               {/* Description */}
               <div className="mb-6">
-                <span className="eyebrow block mb-3">About</span>
+                <span className="eyebrow block mb-3">{UI.tool.about}</span>
                 <p className="font-sans text-[14.5px] leading-[1.65] text-fg-2">{tool.description}</p>
               </div>
 
               {/* Highlight */}
               {tool.highlight && (
                 <div className="rounded-lg px-4 py-3 mb-6 border border-violet/20 bg-violet/[0.06]">
-                  <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">Key differentiator</span>
+                  <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">{UI.tool.keyDifferentiator}</span>
                   <p className="font-sans text-[14px] text-fg-1 leading-[1.55]">{tool.highlight}</p>
                 </div>
               )}
@@ -207,7 +203,7 @@ export default function ToolModal({ tool, onClose }: Props) {
                 <Link href={`/tools/${tool.id}/`} onClick={onClose} className="btn btn-ghost">
                   Full details
                 </Link>
-                <button className="btn btn-ghost" onClick={onClose}>Close</button>
+                <button className="btn btn-ghost" onClick={onClose}>{UI.tool.close}</button>
               </div>
             </div>
           </motion.div>

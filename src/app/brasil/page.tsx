@@ -27,6 +27,7 @@ const COPY = {
     empty: "Nenhuma manchete elegível sobre IA nas fontes agora. Não inventamos notícias para preencher a página.",
     world: "Notícias do mundo",
     perSource: "No máximo 4 itens por veículo, para o radar não depender de uma só fonte.",
+    regulation: "PL 2338 x AI Act europeu: o que muda para empresas no Brasil",
   },
   en: {
     count: "headlines",
@@ -44,6 +45,7 @@ const COPY = {
     empty: "No eligible AI headlines from the sources right now. We don't invent stories to fill the page.",
     world: "World AI news",
     perSource: "At most 4 items per publisher, so no single source dominates.",
+    regulation: "Brazil's AI bill (PL 2338) vs the EU AI Act: what changes for companies",
   },
   es: {
     count: "titulares",
@@ -61,6 +63,7 @@ const COPY = {
     empty: "Ahora no hay titulares de IA elegibles en las fuentes. No inventamos noticias para llenar la página.",
     world: "Noticias del mundo",
     perSource: "Como máximo 4 notas por medio, para que ninguna fuente domine el radar.",
+    regulation: "PL 2338 frente a la Ley de IA europea: qué cambia para las empresas",
   },
 } as const;
 
@@ -128,6 +131,9 @@ export default function BrasilRadarPage() {
             </p>
             <a className={styles.prompts} href={`${BASE_PATH}/topics/brazil/`}>
               {C.prompts(BRAZIL_PROMPTS)} <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+            <a className={styles.prompts} href={`${BASE_PATH}/regulation/`}>
+              {C.regulation} <ArrowUpRight size={14} aria-hidden="true" />
             </a>
           </header>
 

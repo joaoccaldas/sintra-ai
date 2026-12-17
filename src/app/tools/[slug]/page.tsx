@@ -7,12 +7,12 @@ import { AI_TOOLS, TOOL_CATEGORIES } from "@/lib/toolsData";
 import ToolPageClient from "./ToolPageClient";
 import { EDITION_URL } from "@/lib/constants";
 import { jsonLdHtml } from "@/lib/jsonLd";
+import { UI } from "@/lib/uiText";
+import { PT_INTERFACE } from "@/lib/toolsI18n";
 
 const SITE_URL = EDITION_URL;
 
-const PRICING_LABEL: Record<string, string> = {
-  free: "Free", freemium: "Freemium", paid: "Paid", enterprise: "Enterprise",
-};
+const PRICING_LABEL = UI.pricing;
 
 export function generateStaticParams() {
   return AI_TOOLS.map(t => ({ slug: t.id }));
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const desc = `${tool.tagline} ${tool.highlight} — ${PRICING_LABEL[tool.pricing]} · ${tool.provider}`;
 
   return {
-    title: `${tool.name} — AI ${cat?.label ?? "Tool"} | Praça IA`,
+    title: `${tool.name} — ${cat?.label ?? UI.tool.toolWord} | Praça IA`,
     description: desc,
     keywords: [...tool.tags, tool.category, tool.provider, "AI tool", cat?.label ?? ""],
     openGraph: {
@@ -111,10 +111,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           <div className="flex items-center gap-4 mb-10">
             <Link
               href="/tools/"
+              prefetch={false}
               className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.12em] uppercase text-fg-3 hover:text-violet-bright transition-colors group"
             >
               <ArrowLeft size={13} className="group-hover:-translate-x-0.5 transition-transform" />
-              All tools
+              {UI.tool.allTools}
             </Link>
             {cat && (
               <>
@@ -135,7 +136,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
                   {tool.name}
                 </h1>
                 {tool.status === "beta" && (
-                  <span className="font-mono text-[10px] px-2 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em] self-end mb-1">Beta</span>
+                  <span className="font-mono text-[10px] px-2 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em] self-end mb-1">{UI.tool.beta}</span>
                 )}
               </div>
               <p className="font-sans text-[15px] text-fg-4">{tool.provider}</p>
@@ -154,7 +155,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
 
           {/* About */}
           <div className="mb-8">
-            <h2 className="eyebrow block mb-3">About</h2>
+            <h2 className="eyebrow block mb-3">{UI.tool.about}</h2>
             <p className="font-sans text-[15px] leading-[1.65] text-fg-2">{tool.description}</p>
           </div>
 
@@ -163,13 +164,22 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             <div className="flex items-start gap-3 rounded-xl px-4 py-3 mb-8 border border-violet/20 bg-violet/[0.06]">
               <span className="text-violet-bright text-[16px] leading-none mt-0.5">★</span>
               <div>
-                <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">Key differentiator</span>
+                <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">{UI.tool.keyDifferentiator}</span>
                 <p className="font-sans text-[14px] text-fg-1 leading-[1.55]">{tool.highlight}</p>
               </div>
             </div>
           )}
 
           {/* Pricing note */}
+          {UI.tool.ptInterface && PT_INTERFACE.has(tool.id) && (
+            <p className="inline-flex items-center gap-1.5 font-mono text-[11px] px-2.5 py-1 rounded-full border border-emerald-500/40 text-emerald-400 bg-emerald-500/10 mb-4">
+              🇧🇷 {UI.tool.ptInterface}
+            </p>
+          )}
+
+          {tool.priceNote && UI.tool.fxNote && tool.priceNote.includes("R$") && (
+            <p className="font-sans text-[11px] text-fg-4 -mb-1">{UI.tool.fxNote}</p>
+          )}
           {tool.priceNote && (
             <p className="font-mono text-[12px] text-fg-4 mb-8">{tool.priceNote}</p>
           )}
@@ -184,12 +194,12 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           )}
 
           {/* CTA */}
-          <ToolPageClient tool={tool} />
+          <ToolPageClient tool={{ url: tool.url, name: tool.name }} openLabel={UI.tool.open} />
 
           {/* Related prompts */}
           {relatedPrompts.length > 0 && (
             <div className="border-t border-hairline pt-10 mb-10">
-              <h2 className="eyebrow block mb-5">Prompts that work great with {tool.name}</h2>
+              <h2 className="eyebrow block mb-5">{UI.tool.relatedPrompts(tool.name)}</h2>
               <div className="flex flex-col gap-3">
                 {relatedPrompts.map(p => (
                   <Link
@@ -211,7 +221,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           {/* Related tools */}
           {related.length > 0 && (
             <div className="border-t border-hairline pt-10">
-              <h2 className="eyebrow block mb-5">More {cat?.label ?? ""} tools</h2>
+              <h2 className="eyebrow block mb-5">{UI.tool.moreIn(cat?.label ?? "")}</h2>
               <div className="flex flex-col gap-3">
                 {related.map(r => (
                   <Link

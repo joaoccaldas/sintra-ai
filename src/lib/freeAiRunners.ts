@@ -1,3 +1,5 @@
+import { UI } from "./uiText";
+
 /**
  * Free, no-login AI tools a visitor can use to run a prompt directly — no
  * account, no API key. Used by the "Try free" control on prompt cards.
@@ -27,28 +29,28 @@ export const FREE_AI_RUNNERS: FreeAiRunner[] = [
     name: "Perplexity",
     url: (p) => `https://www.perplexity.ai/search?q=${encodeURIComponent(p)}`,
     prefills: true,
-    blurb: "Web-grounded answers · opens prefilled",
+    blurb: UI.runners["perplexity"],
   },
   {
     id: "duckduckgo",
     name: "DuckDuckGo AI",
     url: (p) => `https://duckduckgo.com/?q=${encodeURIComponent(p)}&ia=chat`,
     prefills: true,
-    blurb: "Anonymous AI chat (GPT, Llama, Mistral)",
+    blurb: UI.runners["duckduckgo"],
   },
   {
     id: "lmarena",
     name: "LMArena",
     url: () => "https://lmarena.ai/",
     prefills: false,
-    blurb: "Chat with frontier models free · paste the prompt",
+    blurb: UI.runners["lmarena"],
   },
   {
     id: "perchance",
     name: "Perchance AI",
     url: () => "https://perchance.org/ai-chat",
     prefills: false,
-    blurb: "No-login AI chat · paste the prompt",
+    blurb: UI.runners["perchance"],
   },
 ];
 

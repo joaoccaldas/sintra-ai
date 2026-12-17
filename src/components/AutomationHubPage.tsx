@@ -2,7 +2,7 @@
 
 import { useReducedMotion } from "@/lib/hooks";
 
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import {
   ArrowRight,
   Bot,

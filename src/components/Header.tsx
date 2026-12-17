@@ -40,6 +40,15 @@ export default function Header({ total: _total }: Props) {
   const [scrolled, setScrolled] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [savedPanelOpen, setSavedPanelOpen] = useState(false);
+  // The palette carries the whole search index (every prompt, news item, tool,
+  // concept) and the saved panel the prompt library: ~1.5 MB of JS together.
+  // Mount each only once it has been opened, so pages don't download them up front.
+  const [paletteMounted, setPaletteMounted] = useState(false);
+  const [savedPanelMounted, setSavedPanelMounted] = useState(false);
+  useEffect(() => { if (paletteOpen) setPaletteMounted(true); }, [paletteOpen]);
+  useEffect(() => { if (savedPanelOpen) setSavedPanelMounted(true); }, [savedPanelOpen]);
+  const preloadPalette = () => { void import("./CommandPalette"); };
+  const preloadSavedPanel = () => { void import("./SavedPanel"); };
 
   const segment = activeSegment(pathname);
   const crumbKey = PATH_LABEL_KEY[segment];
@@ -107,6 +116,8 @@ export default function Header({ total: _total }: Props) {
           <button
             type="button"
             onClick={() => setPaletteOpen(true)}
+            onPointerEnter={preloadPalette}
+            onFocus={preloadPalette}
             className="flex items-center gap-2 h-9 px-3 rounded-lg border border-hairline text-fg-4 hover:text-fg-2 hover:border-violet/30 transition-colors"
             aria-label={t.hdr_open_search}
           >
@@ -118,6 +129,8 @@ export default function Header({ total: _total }: Props) {
           <button
             type="button"
             onClick={() => setSavedPanelOpen(true)}
+            onPointerEnter={preloadSavedPanel}
+            onFocus={preloadSavedPanel}
             className="relative flex items-center justify-center w-9 h-9 rounded-lg text-fg-4 hover:text-fg-2 hover:bg-white/[0.05] transition-colors"
             aria-label={t.hdr_saved}
           >
@@ -161,8 +174,8 @@ export default function Header({ total: _total }: Props) {
         </div>
       </header>
 
-      <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
-      <SavedPanel open={savedPanelOpen} onClose={() => setSavedPanelOpen(false)} />
+      {(paletteOpen || paletteMounted) && <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />}
+      {(savedPanelOpen || savedPanelMounted) && <SavedPanel open={savedPanelOpen} onClose={() => setSavedPanelOpen(false)} />}
       <MobileDock />
     </>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { X, BookOpen, ExternalLink, ChevronRight, Search } from "lucide-react";
 import {
   RESEARCH_PAPERS,

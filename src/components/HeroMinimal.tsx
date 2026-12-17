@@ -5,7 +5,7 @@ import { useReducedMotion } from "@/lib/hooks";
 import { useFeedClock } from "@/hooks/useFeedClock";
 
 import { useEffect, useRef } from "react";
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { ArrowRight, Radio, ShieldCheck, Workflow } from "lucide-react";
 import { BASE_PATH } from "@/lib/constants";
 import { LIVE_FEED, LIVE_ITEMS } from "@/lib/liveFeedData";

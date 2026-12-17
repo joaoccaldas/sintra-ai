@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { ExternalLink } from "lucide-react";
 import { BASE_PATH } from "@/lib/constants";
 import { AI_NEWS } from "@/lib/newsDataCombined";

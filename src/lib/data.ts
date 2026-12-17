@@ -1,6 +1,7 @@
 import rawData from "@/data/useCases.json";
 import { promptText } from "./promptsI18n";
 import { slugify, type Category, type Difficulty, type OutputKind, type UseCase } from "./constants";
+import { UI } from "./uiText";
 
 export * from "./constants";
 
@@ -119,37 +120,37 @@ export const USE_CASES: UseCase[] = (rawData as any[])
   .sort((a, b) => b.dateAdded.localeCompare(a.dateAdded));
 
 export const CATEGORIES: { id: Category; label: string }[] = [
-  { id: "all",            label: "All" },
-  { id: "quick-wins",     label: "Quick Wins" },
-  { id: "productivity",   label: "Productivity" },
-  { id: "writing",        label: "Writing & Copy" },
-  { id: "research",       label: "Research" },
-  { id: "finance",        label: "Finance & FP&A" },
-  { id: "data-analytics", label: "Data & Analytics" },
-  { id: "coding",         label: "Code & Automation" },
-  { id: "creative-ai",    label: "Creative & Design" },
-  { id: "game-advanced",  label: "Game & Advanced" },
-  { id: "security",       label: "Security & Risk" },
+  { id: "all",            label: UI.categories["all"] },
+  { id: "quick-wins",     label: UI.categories["quick-wins"] },
+  { id: "productivity",   label: UI.categories["productivity"] },
+  { id: "writing",        label: UI.categories["writing"] },
+  { id: "research",       label: UI.categories["research"] },
+  { id: "finance",        label: UI.categories["finance"] },
+  { id: "data-analytics", label: UI.categories["data-analytics"] },
+  { id: "coding",         label: UI.categories["coding"] },
+  { id: "creative-ai",    label: UI.categories["creative-ai"] },
+  { id: "game-advanced",  label: UI.categories["game-advanced"] },
+  { id: "security",       label: UI.categories["security"] },
 ];
 
 export const DIFFICULTIES: { id: Difficulty; label: string; color: string }[] = [
-  { id: "all",          label: "All",          color: "" },
-  { id: "beginner",     label: "Beginner",     color: "#F26D6D" },
-  { id: "intermediate", label: "Intermediate", color: "#F2C46D" },
-  { id: "advanced",     label: "Advanced",     color: "#8FE3D2" },
-  { id: "expert",       label: "Expert",       color: "#9F8CFF" },
+  { id: "all",          label: UI.difficulties["all"],          color: "" },
+  { id: "beginner",     label: UI.difficulties["beginner"],     color: "#F26D6D" },
+  { id: "intermediate", label: UI.difficulties["intermediate"], color: "#F2C46D" },
+  { id: "advanced",     label: UI.difficulties["advanced"],     color: "#8FE3D2" },
+  { id: "expert",       label: UI.difficulties["expert"],       color: "#9F8CFF" },
 ];
 
 export const DISCIPLINES = [
-  { id: "quick-wins",     label: "Quick Wins",        essence: "5-min wins anyone can use today." },
-  { id: "productivity",   label: "Productivity",       essence: "Scheduling, notes, planning, automation." },
-  { id: "writing",        label: "Writing & Copy",     essence: "Long-form, email, social, brand voice." },
-  { id: "research",       label: "Research",           essence: "Deep dives, synthesis, competitive intel." },
-  { id: "finance",        label: "Finance & FP&A",     essence: "Forecasting, modeling, variance, board decks." },
-  { id: "data-analytics", label: "Data & Analytics",   essence: "BI dashboards, data pipelines, insight automation." },
-  { id: "coding",         label: "Code & Automation",  essence: "Apps, APIs, scripts, architecture." },
-  { id: "creative-ai",    label: "Creative & Design",  essence: "Image gen, UI/UX, visual direction, branding." },
-  { id: "game-advanced",  label: "Game & Advanced",    essence: "Game dev, 3D, agents, LLM pipelines." },
+  { id: "quick-wins",     label: UI.categories["quick-wins"],        essence: UI.essence["quick-wins"] },
+  { id: "productivity",   label: UI.categories["productivity"],       essence: UI.essence["productivity"] },
+  { id: "writing",        label: UI.categories["writing"],     essence: UI.essence["writing"] },
+  { id: "research",       label: UI.categories["research"],           essence: UI.essence["research"] },
+  { id: "finance",        label: UI.categories["finance"],     essence: UI.essence["finance"] },
+  { id: "data-analytics", label: UI.categories["data-analytics"],   essence: UI.essence["data-analytics"] },
+  { id: "coding",         label: UI.categories["coding"],  essence: UI.essence["coding"] },
+  { id: "creative-ai",    label: UI.categories["creative-ai"],  essence: UI.essence["creative-ai"] },
+  { id: "game-advanced",  label: UI.categories["game-advanced"],    essence: UI.essence["game-advanced"] },
 ];
 
 export const DISC_COUNTS: Record<string, number> = Object.fromEntries(

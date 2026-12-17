@@ -2,7 +2,7 @@
 
 import { useState, useMemo, useEffect } from "react";
 import dynamic from "next/dynamic";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/lib/motion";
 import { Search, X } from "lucide-react";
 import { USE_CASES, DISC_COUNTS, matchesUseCase, DIFF_COLOR, type UseCase } from "@/lib/data";
 import { CAROUSEL_ITEMS } from "@/lib/carouselData";

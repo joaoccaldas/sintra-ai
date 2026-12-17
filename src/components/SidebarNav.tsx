@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "framer-motion";
 import {
   Archive,
   BookOpen,
@@ -205,15 +204,8 @@ function SidebarTree({ collapsed, onNavigate }: { collapsed: boolean; onNavigate
                 {openGroups[group.id] ? <ChevronLeft size={12} className="-rotate-90" /> : <ChevronRight size={12} />}
               </button>
             )}
-            <AnimatePresence initial={false}>
-              {(collapsed || openGroups[group.id]) && (
-                <motion.div
-                  initial={collapsed ? false : { height: 0, opacity: 0 }}
-                  animate={collapsed ? undefined : { height: "auto", opacity: 1 }}
-                  exit={collapsed ? undefined : { height: 0, opacity: 0 }}
-                  transition={{ duration: 0.18 }}
-                  className="space-y-0.5 overflow-hidden"
-                >
+            {(collapsed || openGroups[group.id]) && (
+                <div className={collapsed ? "space-y-0.5" : "space-y-0.5 sidebar-group-in"}>
                   {group.items.filter(item => !PRIMARY_NAV.some(primary => primary.pathKey === item.pathKey)).map(item => {
                     const label = t[item.labelKey] as string;
                     return (
@@ -228,9 +220,8 @@ function SidebarTree({ collapsed, onNavigate }: { collapsed: boolean; onNavigate
                       </div>
                     );
                   })}
-                </motion.div>
+                </div>
               )}
-            </AnimatePresence>
           </div>
         ))}
       </nav>
@@ -304,24 +295,20 @@ export default function SidebarNav() {
         <SidebarTree collapsed={collapsed} />
       </aside>
 
-      <AnimatePresence>
-        {mobileOpen && (
+      {mobileOpen && (
           <>
-            <motion.button
+            <button
               type="button"
               aria-label={t.side_close_nav}
-              className="fixed inset-0 z-50 bg-black/60 lg:hidden"
-              initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+              className="fixed inset-0 z-50 bg-black/60 lg:hidden sidebar-scrim-in"
               onClick={() => setMobileOpen(false)}
             />
-            <motion.aside
+            <aside
               ref={drawerRef}
               role="dialog"
               aria-modal="true"
               aria-label={t.hdr_open_nav}
-              initial={{ x: -320 }} animate={{ x: 0 }} exit={{ x: -320 }}
-              transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-              className="sidebar-rail fixed left-0 top-0 bottom-0 z-[60] w-[min(86vw,320px)] flex flex-col border-r border-hairline bg-abyss shadow-2xl lg:hidden"
+              className="sidebar-drawer-in sidebar-rail fixed left-0 top-0 bottom-0 z-[60] w-[min(86vw,320px)] flex flex-col border-r border-hairline bg-abyss shadow-2xl lg:hidden"
             >
               <div className="h-16 flex items-center gap-2 px-4 border-b border-hairline">
                 <SintraBrandLockup compact />
@@ -335,10 +322,9 @@ export default function SidebarNav() {
                 </button>
               </div>
               <SidebarTree collapsed={false} onNavigate={() => setMobileOpen(false)} />
-            </motion.aside>
+            </aside>
           </>
         )}
-      </AnimatePresence>
     </>
   );
 }

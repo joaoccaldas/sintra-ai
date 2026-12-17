@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "@/lib/motion";
 import { ArrowLeft, ExternalLink, Terminal, Zap, GitBranch, Cpu, CheckCircle2 } from "lucide-react";
 import {
   CLAUDE_MODELS,
