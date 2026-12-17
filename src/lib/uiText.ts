@@ -38,7 +38,7 @@ const UI_ALL = {
       clear: "Clear search", results: "Search results", noResults: "No results for",
       intro: (n: number) => `Search across ${n} documents including prompts, tools, concepts, news, labs and models.`,
       hint: "Enter opens the selected result. Prompt results also include a separate copy action.",
-      more: (n: number, kind: string) => `+${n} more matching ${kind}`, navigate: "navigate", open: "open", close: "close",
+      more: (n: number, kind: string) => `+${n} more ${kind}`, navigate: "navigate", open: "open", close: "close",
       copy: "Copy prompt", copyNamed: (title: string) => `Copy prompt: ${title}`,
       kinds: {
         knowledge: ["Knowledge", "Knowledge"], use_case: ["Use Case", "Use Cases"], tool: ["Tool", "Tools"], concept: ["Concept", "Concepts"],
@@ -84,7 +84,7 @@ const UI_ALL = {
       clear: "Limpar busca", results: "Resultados da busca", noResults: "Nenhum resultado para",
       intro: (n: number) => `Busque em ${n} documentos: prompts, ferramentas, conceitos, notícias, laboratórios e modelos.`,
       hint: "Enter abre o resultado selecionado. Nos prompts também há um botão para copiar.",
-      more: (n: number, kind: string) => `+${n} ${kind} encontrados`, navigate: "navegar", open: "abrir", close: "fechar",
+      more: (n: number, _kind: string) => `+${n} resultados`, navigate: "navegar", open: "abrir", close: "fechar",
       copy: "Copiar prompt", copyNamed: (title: string) => `Copiar prompt: ${title}`,
       kinds: {
         knowledge: ["Conhecimento", "Conhecimento"], use_case: ["Prompt", "Prompts"], tool: ["Ferramenta", "Ferramentas"], concept: ["Conceito", "Conceitos"],
@@ -129,7 +129,7 @@ const UI_ALL = {
       clear: "Borrar búsqueda", results: "Resultados de búsqueda", noResults: "Sin resultados para",
       intro: (n: number) => `Busca en ${n} documentos: prompts, herramientas, conceptos, noticias, laboratorios y modelos.`,
       hint: "Enter abre el resultado seleccionado. Los prompts también tienen un botón para copiar.",
-      more: (n: number, kind: string) => `+${n} ${kind} más`, navigate: "navegar", open: "abrir", close: "cerrar",
+      more: (n: number, _kind: string) => `+${n} resultados más`, navigate: "navegar", open: "abrir", close: "cerrar",
       copy: "Copiar prompt", copyNamed: (title: string) => `Copiar prompt: ${title}`,
       kinds: {
         knowledge: ["Conocimiento", "Conocimiento"], use_case: ["Prompt", "Prompts"], tool: ["Herramienta", "Herramientas"], concept: ["Concepto", "Conceptos"],

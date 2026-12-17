@@ -113,7 +113,7 @@ export default function CommandPalette({ open, onClose }: Props) {
 
           <motion.div
             key="palette"
-            className="fixed z-[100] top-[14vh] left-1/2 -translate-x-1/2 w-full max-w-2xl px-4"
+            className="fixed z-[100] top-[14vh] inset-x-0 mx-auto w-full max-w-2xl px-4"
             initial={{ opacity: 0, y: -12, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
