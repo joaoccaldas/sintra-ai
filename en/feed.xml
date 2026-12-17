@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 06:11:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:16:02 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[These 10 charts show what changed in AI in 2026]]></title>
+    <description><![CDATA[It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handfu]]></description>
+    <link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
+
+  <item>
+    <title><![CDATA[How Higgsfield built a fast-growing business around AI video]]></title>
+    <description><![CDATA[Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.]]></description>
+    <link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Meta’s Muse can now make images and videos, so brace for holiday AI slop]]></title>
@@ -26,6 +44,15 @@
     <guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[PerfectTed is making AI everyone’s advantage]]></title>
+    <description><![CDATA[Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.]]></description>
+    <link>https://openai.com/business/customer-stories/perfectted</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -69,15 +96,6 @@
     <description><![CDATA[Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.]]></description>
     <link>https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Muse arrives on Meta AI glasses in the US]]></title>
-    <description><![CDATA[The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.]]></description>
-    <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
@@ -141,24 +159,6 @@
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
     <guid isPermaLink="true">https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette 1.0a49]]></title>
-    <description><![CDATA[Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The ]]></description>
-    <link>https://simonwillison.net/2026/Dec/16/datasette</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[tokenizers v1.0.0: Faster. Correct. Everywhere.]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
   </item>
