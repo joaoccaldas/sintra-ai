@@ -16,6 +16,7 @@ import OutputKindIcon, { outputKindLabel } from "./OutputKindIcon";
 import { useLanguage } from "@/context/LanguageContext";
 import { recordCopy } from "@/lib/copyCountStore";
 import { useSavedPrompts } from "@/context/SavedPromptsContext";
+import { UI } from "@/lib/uiText";
 
 interface Props {
   item: UseCase | null;
@@ -42,7 +43,7 @@ function RelatedRail({ shown, onOpen }: { shown: UseCase; onOpen: (u: UseCase) =
 
   return (
     <div className="mt-6 pt-5 border-t border-hairline">
-      <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-3">Related prompts</span>
+      <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-3">{UI.card.related}</span>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         {related.map(u => (
           <button
@@ -245,7 +246,7 @@ export default function ExpandedCard({ item, onClose, items }: Props) {
                 {/* Related tools — linked */}
                 {shown.related_tools && shown.related_tools.length > 0 && (
                   <div className="flex flex-wrap items-center gap-2 mb-6">
-                    <span className="font-mono text-[10px] tracking-[0.10em] uppercase text-fg-4">Try with:</span>
+                    <span className="font-mono text-[10px] tracking-[0.10em] uppercase text-fg-4">{UI.card.tryWith}</span>
                     {shown.related_tools.map(toolId => (
                       <Link
                         key={toolId}
@@ -371,7 +372,7 @@ export default function ExpandedCard({ item, onClose, items }: Props) {
                 <div className="flex items-start gap-3 rounded-lg px-4 py-3 mb-6 border border-violet/20 bg-violet/[0.06]">
                   <span className="font-mono text-[18px] text-violet-bright leading-none mt-0.5">⬡</span>
                   <div>
-                    <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">Suggested model</span>
+                    <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">{UI.card.suggestedModel}</span>
                     <span className="font-serif text-[15px] text-fg-1 font-medium">{shown.best_llm}</span>
                     <p className="font-sans text-[13px] text-fg-3 mt-0.5 leading-[1.45]">{shown.llm_reason}</p>
                   </div>
@@ -432,7 +433,7 @@ export default function ExpandedCard({ item, onClose, items }: Props) {
                     onClick={() => { if (hasPrev) { setCopied(false); setCurrentItem(items[shownIdx - 1]); } }}
                     disabled={!hasPrev}
                     className="flex items-center justify-center w-8 h-8 rounded-full border border-violet/20 text-fg-3 hover:text-fg-1 hover:border-violet/50 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
-                    aria-label="Previous use case"
+                    aria-label={UI.card.prev}
                   >
                     <ChevronLeft size={15} />
                   </button>
@@ -440,7 +441,7 @@ export default function ExpandedCard({ item, onClose, items }: Props) {
                     onClick={() => { if (hasNext) { setCopied(false); setCurrentItem(items[shownIdx + 1]); } }}
                     disabled={!hasNext}
                     className="flex items-center justify-center w-8 h-8 rounded-full border border-violet/20 text-fg-3 hover:text-fg-1 hover:border-violet/50 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
-                    aria-label="Next use case"
+                    aria-label={UI.card.next}
                   >
                     <ChevronRight size={15} />
                   </button>
@@ -458,14 +459,14 @@ export default function ExpandedCard({ item, onClose, items }: Props) {
               <button className="btn btn-ghost" onClick={copy}>
                 {copied ? <><Check size={14} /> {t.expanded_copied}</> : <><Copy size={14} /> {t.expanded_copy}</>}
               </button>
-              <button className="btn btn-ghost" onClick={share} title="Copy link to this prompt">
+              <button className="btn btn-ghost" onClick={share} title={UI.card.copyLink}>
                 {shared ? <><Check size={14} /> Link copied!</> : <><Share2 size={14} /> Share</>}
               </button>
               <button
                 className="btn btn-ghost"
                 onClick={() => toggle(shown.id)}
                 aria-pressed={isSaved(shown.id)}
-                title={isSaved(shown.id) ? "Remove from saved" : "Save this prompt"}
+                title={isSaved(shown.id) ? UI.card.unsave : UI.card.save}
               >
                 <Bookmark size={14} fill={isSaved(shown.id) ? "currentColor" : "none"} /> {isSaved(shown.id) ? "Saved" : "Save"}
               </button>

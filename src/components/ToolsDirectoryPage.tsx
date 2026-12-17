@@ -8,15 +8,11 @@ import { BASE_PATH } from "@/lib/constants";
 import ToolModal from "./ToolModal";
 import ToolDirectoryCard from "./ToolDirectoryCard";
 import { ToolCompareBar, ToolCompareModal } from "./ToolCompareTray";
+import { UI } from "@/lib/uiText";
 
 const MAX_COMPARE = 4;
 
-const PRICING_LABEL: Record<AITool["pricing"], string> = {
-  free: "Free",
-  freemium: "Freemium",
-  paid: "Paid",
-  enterprise: "Enterprise",
-};
+const PRICING_LABEL = UI.pricing;
 
 export default function ToolsDirectoryPage() {
   const [selectedTool, setSelectedTool] = useState<AITool | null>(null);
@@ -124,7 +120,7 @@ export default function ToolsDirectoryPage() {
                 type="search"
                 value={search}
                 onChange={event => setSearch(event.target.value)}
-                placeholder="Search tools, providers, or tasks…"
+                placeholder={UI.tool.search}
                 aria-label="Search AI tools"
                 className="w-full bg-white/[0.04] border border-hairline rounded-lg pl-8 pr-9 py-2 font-mono text-[12px] text-fg-1 placeholder:text-fg-4 outline-none focus:border-violet/60 transition-colors"
               />
@@ -133,14 +129,14 @@ export default function ToolsDirectoryPage() {
                   type="button"
                   onClick={() => setSearch("")}
                   className="absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 flex items-center justify-center text-fg-4 hover:text-fg-1"
-                  aria-label="Clear tool search"
+                  aria-label={UI.tool.clearSearch}
                 >
                   <X size={12} />
                 </button>
               )}
             </div>
 
-            <div className="flex gap-1.5 flex-wrap" role="group" aria-label="Pricing filter">
+            <div className="flex gap-1.5 flex-wrap" role="group" aria-label={UI.tool.pricingFilter}>
               {(["all", "free", "freemium", "paid", "enterprise"] as const).map(pricing => (
                 <button
                   type="button"
@@ -154,7 +150,7 @@ export default function ToolsDirectoryPage() {
                     color: activePricing === pricing ? "#B6A6FF" : "var(--fg-4)",
                   }}
                 >
-                  {pricing === "all" ? "All pricing" : PRICING_LABEL[pricing]}
+                  {pricing === "all" ? UI.tool.allPricing : PRICING_LABEL[pricing]}
                 </button>
               ))}
             </div>
@@ -163,7 +159,7 @@ export default function ToolsDirectoryPage() {
           </div>
         </div>
 
-        <div className="flex gap-3 overflow-x-auto scrollbar-none py-8 border-b border-violet/[0.06]" role="group" aria-label="Tool category">
+        <div className="flex gap-3 overflow-x-auto scrollbar-none py-8 border-b border-violet/[0.06]" role="group" aria-label={UI.tool.categoryFilter}>
           <button
             type="button"
             onClick={() => setActiveCategory("all")}
@@ -175,7 +171,7 @@ export default function ToolsDirectoryPage() {
             }}
           >
             <span className="text-xl" aria-hidden="true">🌐</span>
-            <span className="font-mono text-[11px] tracking-[0.06em] whitespace-nowrap" style={{ color: activeCategory === "all" ? "#B6A6FF" : "var(--fg-4)" }}>All</span>
+            <span className="font-mono text-[11px] tracking-[0.06em] whitespace-nowrap" style={{ color: activeCategory === "all" ? "#B6A6FF" : "var(--fg-4)" }}>{UI.tool.all}</span>
           </button>
           {TOOL_CATEGORIES.map(category => (
             <button
@@ -199,8 +195,8 @@ export default function ToolsDirectoryPage() {
         <div className="py-10 mb-20">
           {filtered.length === 0 ? (
             <div className="text-center py-24">
-              <p className="font-serif text-[24px] text-fg-3 mb-3">No tools match these filters</p>
-              <button type="button" onClick={clearFilters} className="font-mono text-[12px] text-violet-bright hover:underline">Clear filters</button>
+              <p className="font-serif text-[24px] text-fg-3 mb-3">{UI.tool.noMatch}</p>
+              <button type="button" onClick={clearFilters} className="font-mono text-[12px] text-violet-bright hover:underline">{UI.tool.clearFilters}</button>
             </div>
           ) : (
             <AnimatePresence mode="wait">

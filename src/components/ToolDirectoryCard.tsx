@@ -2,6 +2,7 @@
 
 import { Check, ExternalLink, Scale } from "lucide-react";
 import { TOOL_CATEGORIES, type AITool } from "@/lib/toolsData";
+import { UI } from "@/lib/uiText";
 
 const PRICING_COLOR: Record<AITool["pricing"], string> = {
   free: "#10b981",
@@ -10,12 +11,7 @@ const PRICING_COLOR: Record<AITool["pricing"], string> = {
   enterprise: "#e8c089",
 };
 
-const PRICING_LABEL: Record<AITool["pricing"], string> = {
-  free: "Free",
-  freemium: "Freemium",
-  paid: "Paid",
-  enterprise: "Enterprise",
-};
+const PRICING_LABEL = UI.pricing;
 
 interface Props {
   tool: AITool;
@@ -47,7 +43,7 @@ export default function ToolDirectoryCard({
         disabled={cannotAdd}
         aria-pressed={isComparing}
         aria-label={isComparing ? `Remove ${tool.name} from comparison` : `Add ${tool.name} to comparison`}
-        title={cannotAdd ? "You can compare up to four tools" : isComparing ? "Remove from comparison" : "Add to comparison"}
+        title={cannotAdd ? UI.tool.compareMax : isComparing ? UI.tool.compareRemove : UI.tool.compareAdd}
         className={`absolute top-3 right-3 z-10 flex items-center justify-center w-8 h-8 rounded-full border transition-all ${
           isComparing
             ? "bg-violet border-violet text-fg-on-violet"
@@ -68,10 +64,10 @@ export default function ToolDirectoryCard({
             <div className="flex items-center gap-2 flex-wrap mb-1">
               <h2 className="font-serif text-[17px] text-fg-1 leading-none">{tool.name}</h2>
               {tool.status === "beta" && (
-                <span className="font-mono text-[9px] px-1.5 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em]">Beta</span>
+                <span className="font-mono text-[9px] px-1.5 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em]">{UI.tool.beta}</span>
               )}
               {tool.status === "waitlist" && (
-                <span className="font-mono text-[9px] px-1.5 py-0.5 rounded-full border border-violet/30 text-violet-bright bg-violet/10 uppercase tracking-[0.08em]">Waitlist</span>
+                <span className="font-mono text-[9px] px-1.5 py-0.5 rounded-full border border-violet/30 text-violet-bright bg-violet/10 uppercase tracking-[0.08em]">{UI.tool.waitlist}</span>
               )}
             </div>
             <p className="font-sans text-[12px] text-fg-4">{tool.provider}</p>

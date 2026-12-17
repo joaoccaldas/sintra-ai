@@ -7,12 +7,12 @@ import { AI_TOOLS, TOOL_CATEGORIES } from "@/lib/toolsData";
 import ToolPageClient from "./ToolPageClient";
 import { EDITION_URL } from "@/lib/constants";
 import { jsonLdHtml } from "@/lib/jsonLd";
+import { UI } from "@/lib/uiText";
+import { PT_INTERFACE } from "@/lib/toolsI18n";
 
 const SITE_URL = EDITION_URL;
 
-const PRICING_LABEL: Record<string, string> = {
-  free: "Free", freemium: "Freemium", paid: "Paid", enterprise: "Enterprise",
-};
+const PRICING_LABEL = UI.pricing;
 
 export function generateStaticParams() {
   return AI_TOOLS.map(t => ({ slug: t.id }));
@@ -135,7 +135,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
                   {tool.name}
                 </h1>
                 {tool.status === "beta" && (
-                  <span className="font-mono text-[10px] px-2 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em] self-end mb-1">Beta</span>
+                  <span className="font-mono text-[10px] px-2 py-0.5 rounded-full border border-amber-500/40 text-amber-400 bg-amber-500/10 uppercase tracking-[0.08em] self-end mb-1">{UI.tool.beta}</span>
                 )}
               </div>
               <p className="font-sans text-[15px] text-fg-4">{tool.provider}</p>
@@ -154,7 +154,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
 
           {/* About */}
           <div className="mb-8">
-            <h2 className="eyebrow block mb-3">About</h2>
+            <h2 className="eyebrow block mb-3">{UI.tool.about}</h2>
             <p className="font-sans text-[15px] leading-[1.65] text-fg-2">{tool.description}</p>
           </div>
 
@@ -163,13 +163,22 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             <div className="flex items-start gap-3 rounded-xl px-4 py-3 mb-8 border border-violet/20 bg-violet/[0.06]">
               <span className="text-violet-bright text-[16px] leading-none mt-0.5">★</span>
               <div>
-                <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">Key differentiator</span>
+                <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-fg-4 block mb-1">{UI.tool.keyDifferentiator}</span>
                 <p className="font-sans text-[14px] text-fg-1 leading-[1.55]">{tool.highlight}</p>
               </div>
             </div>
           )}
 
           {/* Pricing note */}
+          {UI.tool.ptInterface && PT_INTERFACE.has(tool.id) && (
+            <p className="inline-flex items-center gap-1.5 font-mono text-[11px] px-2.5 py-1 rounded-full border border-emerald-500/40 text-emerald-400 bg-emerald-500/10 mb-4">
+              🇧🇷 {UI.tool.ptInterface}
+            </p>
+          )}
+
+          {tool.priceNote && UI.tool.fxNote && tool.priceNote.includes("R$") && (
+            <p className="font-sans text-[11px] text-fg-4 -mb-1">{UI.tool.fxNote}</p>
+          )}
           {tool.priceNote && (
             <p className="font-mono text-[12px] text-fg-4 mb-8">{tool.priceNote}</p>
           )}

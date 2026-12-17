@@ -1,3 +1,6 @@
+import { BUILD_LOCALE } from "./constants";
+import { localizeTool } from "./toolsI18n";
+
 export type ToolCategory =
   | "chat"         // AI chatbots and assistants
   | "writing"      // Writing, copy, editing
@@ -21,60 +24,57 @@ export interface AITool {
   tags: string[];
   status: "available" | "beta" | "waitlist";
   highlight: string;
+  /** Language the text fields are written in (set by localizeTool). */
+  textLang?: string;
 }
 
-export const TOOL_CATEGORIES: { id: ToolCategory; label: string; icon: string; desc: string }[] = [
-  {
-    id: "chat",
-    label: "Chat & Assistants",
-    icon: "💬",
-    desc: "AI chatbots and general-purpose assistants",
+const TOOL_CATEGORY_TEXT: Record<"pt" | "en" | "es", Record<ToolCategory, [label: string, desc: string]>> = {
+  en: {
+    chat: ["Chat & Assistants", "AI chatbots and general-purpose assistants"],
+    writing: ["Writing & Copy", "AI writing assistants, copywriting, and editing tools"],
+    code: ["Code & Dev", "AI coding assistants, IDEs, and developer tools"],
+    image: ["Image Generation", "AI image generation and photo editing tools"],
+    video: ["Video Generation", "AI video generation, editing, and animation tools"],
+    audio: ["Audio & Voice", "AI voice cloning, text-to-speech, and music generation"],
+    research: ["Research & Search", "AI-powered research, search, and knowledge tools"],
+    productivity: ["Productivity & Agents", "AI workflow automation, agents, and productivity tools"],
   },
-  {
-    id: "writing",
-    label: "Writing & Copy",
-    icon: "✍️",
-    desc: "AI writing assistants, copywriting, and editing tools",
+  pt: {
+    chat: ["Chat e assistentes", "Chatbots de IA e assistentes de uso geral"],
+    writing: ["Escrita e texto", "Assistentes de escrita, redação publicitária e revisão com IA"],
+    code: ["Código e desenvolvimento", "Assistentes de programação, IDEs e ferramentas para desenvolvedores"],
+    image: ["Geração de imagens", "Geração de imagens e edição de fotos com IA"],
+    video: ["Geração de vídeo", "Geração, edição e animação de vídeo com IA"],
+    audio: ["Áudio e voz", "Clonagem de voz, texto em fala e geração de música com IA"],
+    research: ["Pesquisa e busca", "Pesquisa, busca e ferramentas de conhecimento com IA"],
+    productivity: ["Produtividade e agentes", "Automação de fluxos, agentes e produtividade com IA"],
   },
-  {
-    id: "code",
-    label: "Code & Dev",
-    icon: "💻",
-    desc: "AI coding assistants, IDEs, and developer tools",
+  es: {
+    chat: ["Chat y asistentes", "Chatbots de IA y asistentes de uso general"],
+    writing: ["Escritura y textos", "Asistentes de escritura, redacción publicitaria y revisión con IA"],
+    code: ["Código y desarrollo", "Asistentes de programación, IDE y herramientas para desarrolladores"],
+    image: ["Generación de imágenes", "Generación de imágenes y edición de fotos con IA"],
+    video: ["Generación de vídeo", "Generación, edición y animación de vídeo con IA"],
+    audio: ["Audio y voz", "Clonación de voz, texto a voz y generación de música con IA"],
+    research: ["Investigación y búsqueda", "Investigación, búsqueda y herramientas de conocimiento con IA"],
+    productivity: ["Productividad y agentes", "Automatización de flujos, agentes y productividad con IA"],
   },
-  {
-    id: "image",
-    label: "Image Generation",
-    icon: "🎨",
-    desc: "AI image generation and photo editing tools",
-  },
-  {
-    id: "video",
-    label: "Video Generation",
-    icon: "🎬",
-    desc: "AI video generation, editing, and animation tools",
-  },
-  {
-    id: "audio",
-    label: "Audio & Voice",
-    icon: "🎙️",
-    desc: "AI voice cloning, text-to-speech, and music generation",
-  },
-  {
-    id: "research",
-    label: "Research & Search",
-    icon: "🔍",
-    desc: "AI-powered research, search, and knowledge tools",
-  },
-  {
-    id: "productivity",
-    label: "Productivity & Agents",
-    icon: "⚡",
-    desc: "AI workflow automation, agents, and productivity tools",
-  },
-];
+};
 
-export const AI_TOOLS: AITool[] = [
+const TOOL_CATEGORY_ICON: Record<ToolCategory, string> = {
+  chat: "💬", writing: "✍️", code: "💻", image: "🎨", video: "🎬", audio: "🎙️", research: "🔍", productivity: "⚡",
+};
+
+export const TOOL_CATEGORIES: { id: ToolCategory; label: string; icon: string; desc: string }[] =
+  (Object.keys(TOOL_CATEGORY_ICON) as ToolCategory[]).map(id => ({
+    id,
+    label: TOOL_CATEGORY_TEXT[BUILD_LOCALE][id][0],
+    icon: TOOL_CATEGORY_ICON[id],
+    desc: TOOL_CATEGORY_TEXT[BUILD_LOCALE][id][1],
+  }));
+
+/** English source records. Pages use AI_TOOLS, which carries the edition's language. */
+export const SOURCE_TOOLS: AITool[] = [
   // ─── CHAT ────────────────────────────────────────────────────────────────
   {
     id: "claude",
@@ -1210,3 +1210,5 @@ export const AI_TOOLS: AITool[] = [
     highlight: "Open-source VLA model converts spoken commands into real-time robot motor actions.",
   },
 ];
+
+export const AI_TOOLS: AITool[] = SOURCE_TOOLS.map(t => localizeTool(t, BUILD_LOCALE));
