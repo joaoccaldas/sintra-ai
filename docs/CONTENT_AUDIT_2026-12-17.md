@@ -61,3 +61,21 @@ Corrected in place (ids kept so links still work, `checkedAt: 2026-12-17`):
 All three are retitled "Correction: …", downgraded from landmark to notable, re-sourced to the Câmara record, and their recommendations to act on an "approved" law were removed. `brazil-ai-startup-chilling-effect-warnings` is reworded to "ahead of the vote then scheduled". The pre-correction file is kept outside the repo, and `scripts/tests/regulation-hub.test.ts` now fails if a news item claims passage again.
 
 **Process gap:** these items appear to come from automated news ingestion that took "vote scheduled" for "vote held". Before ingesting legislative items, compare them against the official record.
+
+## 7. Open: tool detail pages carry the directory's JS (~250 KB)
+
+Diagnosed 17/12/2026 in phase 2d, not fixed. In `.next/server/app/tools/[slug]/page_client-reference-manifest.js` the shared `Header` client module is mapped to the chunk list of the `/tools/` directory page: framer-motion, the full tool table and `app/tools/page`. Next merges the client-reference manifests of routes under one path segment, so every `/tools/<id>/` page loads those chunks. The build manifest itself lists only 6 small chunks for that route.
+
+Tried, with no effect, and reverted:
+- moving the directory into a route group `(directory)/tools`;
+- loading `ToolsDirectoryPage` with `next/dynamic`.
+
+Options to evaluate:
+- make the directory client component lighter, e.g. pass tool data as props from the server page instead of importing `toolsData` in client components;
+- check whether a newer Next version changes the merge.
+
+Measured impact: the live tool page is ~704 KB of JS, against ~470 KB on pages without the issue.
+
+## 8. Console error "An unknown error occurred when fetching the script"
+
+Not a site bug. It comes from service-worker registration in the Claude app's embedded browser: the same page fetches `/sintra-ai/sw.js` fine (200, `application/javascript`), but registration fails in that browser. `ServiceWorkerRegister` already catches the rejection; Chromium logs it anyway. Re-check in a regular Chrome if it ever shows up in real-user reports.
