@@ -5,6 +5,7 @@ import { ArrowRight, Check, Copy, Search, X } from "lucide-react";
 import { AnimatePresence, motion } from "@/lib/motion";
 import { searchAll, KIND_META, SEARCH_INDEX, type SearchDocument, type EntityKind } from "@/lib/searchIndex";
 import { USE_CASES } from "@/lib/data";
+import { UI } from "@/lib/uiText";
 
 const MAX_PER_GROUP = 3;
 
@@ -119,7 +120,7 @@ export default function CommandPalette({ open, onClose }: Props) {
             transition={{ type: "spring", stiffness: 400, damping: 32 }}
             role="dialog"
             aria-modal="true"
-            aria-label="Search Praça IA"
+            aria-label={UI.search.dialog}
           >
             <div
               ref={dialogRef}
@@ -132,8 +133,8 @@ export default function CommandPalette({ open, onClose }: Props) {
                   type="search"
                   value={query}
                   onChange={event => setQuery(event.target.value)}
-                  placeholder="Search prompts, tools, concepts, news…"
-                  aria-label="Search prompts, tools, concepts and news"
+                  placeholder={UI.search.placeholder}
+                  aria-label={UI.search.inputLabel}
                   className="min-w-0 flex-1 bg-transparent font-mono text-[14px] text-fg-1 placeholder:text-fg-4 outline-none"
                   autoComplete="off"
                   spellCheck={false}
@@ -143,7 +144,7 @@ export default function CommandPalette({ open, onClose }: Props) {
                     type="button"
                     onClick={() => setQuery("")}
                     className="text-fg-4 hover:text-fg-2 transition-colors"
-                    aria-label="Clear search"
+                    aria-label={UI.search.clear}
                   >
                     <X size={13} />
                   </button>
@@ -151,19 +152,19 @@ export default function CommandPalette({ open, onClose }: Props) {
                 <kbd className="font-mono text-[10px] text-fg-4 px-1.5 py-0.5 rounded border border-hairline bg-white/[0.04] leading-none">esc</kbd>
               </div>
 
-              <div className="max-h-[55vh] overflow-y-auto" role="listbox" aria-label="Search results">
+              <div className="max-h-[55vh] overflow-y-auto" role="listbox" aria-label={UI.search.results}>
                 {!query.trim() ? (
                   <div className="px-4 py-8 text-center">
                     <p className="font-mono text-[12px] text-fg-4 leading-relaxed">
-                      Search across <span className="text-fg-2">{SEARCH_INDEX.length} documents</span> including prompts, tools, concepts, news, labs and models.
+                      {UI.search.intro(SEARCH_INDEX.length)}
                     </p>
                     <p className="font-mono text-[10px] text-fg-4 mt-2 opacity-70">
-                      Enter opens the selected result. Prompt results also include a separate copy action.
+                      {UI.search.hint}
                     </p>
                   </div>
                 ) : groups.length === 0 ? (
                   <div className="px-4 py-8 text-center" role="status">
-                    <p className="font-mono text-[12px] text-fg-4">No results for <span className="text-fg-2">“{query}”</span></p>
+                    <p className="font-mono text-[12px] text-fg-4">{UI.search.noResults} <span className="text-fg-2">“{query}”</span></p>
                   </div>
                 ) : (
                   <div className="py-1.5">
@@ -197,7 +198,7 @@ export default function CommandPalette({ open, onClose }: Props) {
                             })}
                             {docs.length > MAX_PER_GROUP && (
                               <p className="px-4 py-1.5 font-mono text-[10px] text-fg-4">
-                                +{docs.length - MAX_PER_GROUP} more matching {meta.pluralLabel.toLowerCase()}
+                                {UI.search.more(docs.length - MAX_PER_GROUP, meta.pluralLabel.toLowerCase())}
                               </p>
                             )}
                           </div>
@@ -209,9 +210,9 @@ export default function CommandPalette({ open, onClose }: Props) {
               </div>
 
               <div className="px-4 py-2 border-t border-hairline flex items-center gap-5 font-mono text-[10px] text-fg-4">
-                <span className="flex items-center gap-1.5"><Kbd>↑↓</Kbd> navigate</span>
-                <span className="flex items-center gap-1.5"><Kbd>↵</Kbd> open</span>
-                <span className="flex items-center gap-1.5"><Kbd>esc</Kbd> close</span>
+                <span className="flex items-center gap-1.5"><Kbd>↑↓</Kbd> {UI.search.navigate}</span>
+                <span className="flex items-center gap-1.5"><Kbd>↵</Kbd> {UI.search.open}</span>
+                <span className="flex items-center gap-1.5"><Kbd>esc</Kbd> {UI.search.close}</span>
               </div>
             </div>
           </motion.div>
@@ -268,8 +269,8 @@ function PaletteRow({
         <button
           type="button"
           onClick={onCopy}
-          title="Copy prompt"
-          aria-label={`Copy prompt: ${doc.title}`}
+          title={UI.search.copy}
+          aria-label={UI.search.copyNamed(doc.title)}
           className="shrink-0 flex items-center justify-center w-8 h-8 rounded border border-violet/20 text-violet-bright hover:bg-violet/10 hover:border-violet/40 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-violet-bright"
         >
           {isCopied ? <Check size={12} /> : <Copy size={12} />}

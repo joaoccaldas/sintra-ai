@@ -10,6 +10,7 @@ import { RESOURCES } from "./resourcesData";
 import { TOPIC_HUBS } from "./topicsData";
 import { AI_MODELS } from "./modelsData";
 import { AUTOMATION_WORKFLOWS } from "./automationData";
+import { UI } from "./uiText";
 
 export type EntityKind =
   | "knowledge"
@@ -35,19 +36,15 @@ export interface SearchDocument {
   useCaseId?: number;
 }
 
-export const KIND_META: Record<EntityKind, { label: string; pluralLabel: string; color: string }> = {
-  knowledge: { label: "Knowledge", pluralLabel: "Knowledge", color: "#c15f3c" },
-  use_case: { label: "Use Case", pluralLabel: "Use Cases", color: "#9F8CFF" },
-  tool: { label: "Tool", pluralLabel: "Tools", color: "#8FE3D2" },
-  concept: { label: "Concept", pluralLabel: "Concepts", color: "#F4D06F" },
-  lab: { label: "AI Lab", pluralLabel: "AI Labs", color: "#F08CA8" },
-  news: { label: "News", pluralLabel: "News", color: "#6EE7A0" },
-  path: { label: "Learning Path", pluralLabel: "Learning Paths", color: "#E8C089" },
-  resource: { label: "Resource", pluralLabel: "Resources", color: "#B6A6FF" },
-  topic: { label: "Topic Hub", pluralLabel: "Topic Hubs", color: "#FDA4AF" },
-  model: { label: "AI Model", pluralLabel: "AI Models", color: "#E879F9" },
-  automation: { label: "Automation", pluralLabel: "Automation", color: "#8FE3D2" },
+const KIND_COLOR: Record<EntityKind, string> = {
+  knowledge: "#c15f3c", use_case: "#9F8CFF", tool: "#8FE3D2", concept: "#F4D06F", lab: "#F08CA8", news: "#6EE7A0",
+  path: "#E8C089", resource: "#B6A6FF", topic: "#FDA4AF", model: "#E879F9", automation: "#8FE3D2",
 };
+
+/** Kind labels follow the edition's language (UI.search.kinds). */
+export const KIND_META = Object.fromEntries(
+  (Object.keys(KIND_COLOR) as EntityKind[]).map(kind => [kind, { label: UI.search.kinds[kind][0], pluralLabel: UI.search.kinds[kind][1], color: KIND_COLOR[kind] }]),
+) as Record<EntityKind, { label: string; pluralLabel: string; color: string }>;
 
 const KIND_ORDER: EntityKind[] = ["knowledge", "use_case", "automation", "model", "tool", "concept", "news", "lab", "path", "resource", "topic"];
 
