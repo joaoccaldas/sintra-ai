@@ -7,10 +7,10 @@
   "language": "en-us",
   "items": [
     {
-      "id": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "content_text": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "content_text": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -23,6 +23,186 @@
         "TechCrunch AI",
         "TechCrunch AI",
         "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "content_text": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datas",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "content_text": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "content_text": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "content_text": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "content_text": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality,",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "content_text": "Hugging Face — Open Source",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "Hugging Face",
+        "Hugging Face",
+        "Open Source",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "content_text": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "TechCrunch AI",
+        "TechCrunch AI",
+        "Press",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "content_text": "Hugging Face — Open Source",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "Hugging Face",
+        "Hugging Face",
+        "Open Source",
+        "Live"
+      ]
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "content_text": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "Google AI",
+        "Google AI",
+        "Labs",
         "Live"
       ]
     },
@@ -47,10 +227,10 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "content_text": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "id": "https://openai.com/index/global-post-election-report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "title": "Global post-election report",
+      "content_text": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -60,29 +240,9 @@
       },
       "date_published": "2026-12-17T00:00:00.000Z",
       "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "content_text": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-17T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
+        "OpenAI",
+        "OpenAI",
+        "Labs",
         "Live"
       ]
     },
@@ -127,10 +287,10 @@
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "content_text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "content_text": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edit",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -140,17 +300,17 @@
       },
       "date_published": "2026-12-17T00:00:00.000Z",
       "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
         "Live"
       ]
     },
     {
-      "id": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "content_text": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "id": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+      "title": "re2-pyodide v1.1.20261208",
+      "content_text": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance ",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
@@ -160,29 +320,9 @@
       },
       "date_published": "2026-12-17T00:00:00.000Z",
       "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "content_text": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-17T00:00:00.000Z",
-      "tags": [
-        "TechCrunch AI",
-        "TechCrunch AI",
-        "Press",
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
         "Live"
       ]
     },
@@ -223,146 +363,6 @@
         "Hugging Face",
         "Hugging Face",
         "Open Source",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/perfectted",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "content_text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-17T00:00:00.000Z",
-      "tags": [
-        "OpenAI",
-        "OpenAI",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "title": "datasette-enrichments 0.7a0",
-      "content_text": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades e",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-16T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "title": "xkcd 3338: Internet Friends",
-      "content_text": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-16T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "content_text": "Google DeepMind — Labs",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-16T00:00:00.000Z",
-      "tags": [
-        "Google DeepMind",
-        "Google DeepMind",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "content_text": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-16T00:00:00.000Z",
-      "tags": [
-        "Google AI",
-        "Google AI",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "title": "California Brown Pelican",
-      "content_text": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their ra",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-16T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "content_text": "Google DeepMind — Labs",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-16T00:00:00.000Z",
-      "tags": [
-        "Google DeepMind",
-        "Google DeepMind",
-        "Labs",
         "Live"
       ]
     },
