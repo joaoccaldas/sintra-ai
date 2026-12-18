@@ -7,8 +7,53 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 12:06:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:59:22 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18)]]></title>
+    <description><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-sea]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/search-open-data-portals</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Anthropic wants to pace AI development. Wall Street is betting on acceleration.]]></title>
+    <description><![CDATA[Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.]]></description>
+    <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Google’s 2026 year in review: Research breakthroughs for the agentic era]]></title>
+    <description><![CDATA[Look back on a year of progress at Google that transformed how people work, create, and solve problems.]]></description>
+    <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI adds live video chat to ChatGPT]]></title>
+    <description><![CDATA[This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.]]></description>
+    <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Staying in the loop: Measuring human oversight of agent-mediated AI research]]></title>
+    <description><![CDATA[OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.]]></description>
+    <link>https://openai.com/index/human-oversight-of-ai-research</link>
+    <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
 
   <item>
     <title><![CDATA[Quoting Hang Xu]]></title>
@@ -17,6 +62,24 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Introducing GPT-Live-1.2 with full-duplex video]]></title>
+    <description><![CDATA[GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.]]></description>
+    <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[How we built Intelligent UI in ChatGPT]]></title>
+    <description><![CDATA[Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.]]></description>
+    <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+    <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -38,8 +101,8 @@
   </item>
 
   <item>
-    <title><![CDATA[Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it]]></title>
-    <description><![CDATA[After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.]]></description>
+    <title><![CDATA[Thinking Machines launches its real-time AI model in limited preview]]></title>
+    <description><![CDATA[After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.]]></description>
     <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
@@ -65,6 +128,24 @@
   </item>
 
   <item>
+    <title><![CDATA[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Market beyond your means]]></title>
+    <description><![CDATA[Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.]]></description>
+    <link>https://openai.com/index/market-beyond-your-means</link>
+    <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
     <title><![CDATA[Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
@@ -84,92 +165,11 @@
 
   <item>
     <title><![CDATA[Grok offered suicide advice to a man who gambled away his savings, lawsuit says]]></title>
-    <description><![CDATA[The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.]]></description>
+    <description><![CDATA[The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.]]></description>
     <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)]]></title>
-    <description><![CDATA[Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datas]]></description>
-    <link>https://simonwillison.net/2026/Dec/17/datasette-paper</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/datasette-paper</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Mercor acknowledges customers paused projects after security incident]]></title>
-    <description><![CDATA[The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.]]></description>
-    <link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Lutnick stands by embattled Nvidia CEO Jensen Huang]]></title>
-    <description><![CDATA["You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.]]></description>
-    <link>https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
-    <description><![CDATA[Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.]]></description>
-    <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Adding segmentation and text-free pointing to vLLM for Molmo 3]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing EmbeddingGemma for Biomedicine]]></title>
-    <description><![CDATA[Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.]]></description>
-    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Try the new Google Finance app on iOS for real-time market data and instant insights.]]></title>
-    <description><![CDATA[The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.]]></description>
-    <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app</link>
-    <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Global post-election report]]></title>
-    <description><![CDATA[OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.]]></description>
-    <link>https://openai.com/index/global-post-election-report</link>
-    <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
   </item>
 
   <item>
