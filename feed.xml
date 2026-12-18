@@ -7,8 +7,35 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 08:33:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:03:27 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Quoting Hang Xu]]></title>
+    <description><![CDATA[Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make deci]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/hang-xu</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[llm-openai-via-codex 0.1a1]]></title>
+    <description><![CDATA[Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
 
   <item>
     <title><![CDATA[Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it]]></title>
@@ -143,33 +170,6 @@
     <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[What artists taught us about creative tools in 2026]]></title>
-    <description><![CDATA[Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.]]></description>
-    <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[These 10 charts show what changed in AI in 2026]]></title>
-    <description><![CDATA[It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handfu]]></description>
-    <link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-enrichments-re2 0.2a0]]></title>
-    <description><![CDATA[Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edit]]></description>
-    <link>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
