@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:57:18.112951+00:00",
+  "generatedAt": "2026-12-18T13:54:06.916709+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -116,7 +116,7 @@
     },
     {
       "id": "2a479877d2b07d12b6a9194ff7ad2c1456f2acfbed0dc388f20fc894ab6575a3",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "publishedAt": "2026-12-18T01:32:25+00:00",
@@ -142,6 +142,16 @@
       "publishedAt": "2026-12-18T00:27:27+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
@@ -178,7 +188,7 @@
       "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "134 points · 186 comments on Hacker News",
+      "summary": "137 points · 198 comments on Hacker News",
       "publishedAt": "2026-12-17T21:33:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -228,7 +238,7 @@
       "id": "df5f8b9d12160ca7427ef3fda113f2a7de40ba4db0216a5b400bb9e45fabea38",
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://whiteboard.build/",
-      "summary": "51 points · 19 comments on Hacker News",
+      "summary": "55 points · 21 comments on Hacker News",
       "publishedAt": "2026-12-17T19:35:30+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -308,7 +318,7 @@
       "id": "1868313c1684a18fdafc3ee7afd8a2a8a49edfede003defa776df2cbccd28a77",
       "title": "Mistral 5 Flash and Nano",
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "summary": "308 points · 9 comments on Hacker News",
+      "summary": "309 points · 9 comments on Hacker News",
       "publishedAt": "2026-12-17T16:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -348,16 +358,6 @@
       "id": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "url": "https://huggingface.co/blog/smolswarm",
-      "summary": "",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "summary": "",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "source": "Hugging Face",
