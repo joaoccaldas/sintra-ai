@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:32:14.476179+00:00",
+  "generatedAt": "2026-12-18T02:56:59.974206+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,36 @@
   ],
   "itemCount": 55,
   "items": [
+    {
+      "id": "2a479877d2b07d12b6a9194ff7ad2c1456f2acfbed0dc388f20fc894ab6575a3",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "019c9b4a2a8a02e5f79fb870c42427195f6c87efbfa93a6606a30afc4c4fb145",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "publishedAt": "2026-12-18T01:02:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "3ca93efdfa3c5790a25c3e70e1fdb78bb000c13f2d212582e7c353711a499164",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send ",
+      "publishedAt": "2026-12-18T00:27:27+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -49,7 +79,7 @@
       "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "115 points · 120 comments on Hacker News",
+      "summary": "128 points · 170 comments on Hacker News",
       "publishedAt": "2026-12-17T21:33:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -96,13 +126,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "73e1e7dda6881f0af1b181996f7600e71fcadab1dc64bce4110d6e316dbf4881",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality,",
-      "publishedAt": "2026-12-17T19:30:32+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "df5f8b9d12160ca7427ef3fda113f2a7de40ba4db0216a5b400bb9e45fabea38",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "summary": "Comments",
+      "publishedAt": "2026-12-17T19:35:30+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -126,20 +156,10 @@
       "color": "#5B48D9"
     },
     {
-      "id": "fa4fe6f1d0157298c467de281ca2a5072e0dc22a67a5c589bed29b0039d4d451",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "publishedAt": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "7f542a1bad197181780b8152c8ebeb506348bd940a96267442c80167e6404277",
       "title": "Mistral 5 Flash",
       "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "summary": "80 points · 10 comments on Hacker News",
+      "summary": "81 points · 10 comments on Hacker News",
       "publishedAt": "2026-12-17T17:56:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -189,7 +209,7 @@
       "id": "1868313c1684a18fdafc3ee7afd8a2a8a49edfede003defa776df2cbccd28a77",
       "title": "Mistral 5 Flash and Nano",
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "summary": "306 points · 9 comments on Hacker News",
+      "summary": "307 points · 9 comments on Hacker News",
       "publishedAt": "2026-12-17T16:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -213,16 +233,6 @@
       "publishedAt": "2026-12-17T14:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2d82edaf61ee47d317a73771464e4ab7698937adfe9fcc781a25adade2c10f16",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "summary": "97 points · 253 comments on Hacker News",
-      "publishedAt": "2026-12-17T13:40:46+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -351,16 +361,6 @@
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
       "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades e",
       "publishedAt": "2026-12-16T22:37:40+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0c113c9069004a966bb37149c03fa7912f217471651e7ff6150a67503d76808a",
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "publishedAt": "2026-12-16T22:17:40+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
