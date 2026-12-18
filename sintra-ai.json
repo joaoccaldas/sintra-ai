@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-18T08:58:45.456081+00:00",
-  "sourceCount": 10,
+  "generatedAt": "2026-12-18T10:57:18.112951+00:00",
+  "sourceCount": 9,
   "sources": [
-    "BAIR Berkeley",
     "Google AI",
     "Google DeepMind",
     "Hacker News · AI",
@@ -13,8 +12,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 55,
+  "itemCount": 52,
   "items": [
+    {
+      "id": "259b49d0f833a9c134c3d34eacbedcbdf0391daaeeaab70e79bdcef26b42dbb0",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "summary": "Comments",
+      "publishedAt": "2026-12-18T08:44:07+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "0a47a8499f4a4b0cb15ec4cb7f0635f2f75209f186b7ae84c33cb768af8725d2",
       "title": "Quoting Hang Xu",
@@ -46,11 +55,61 @@
       "color": "#5B48D9"
     },
     {
-      "id": "bc3b7049edb44023310b6d505542b1db0adc296c3fe167563eb2346216105d47",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "summary": "Authors: Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam Schlesinger, Karn Seth, Jonathan Katz, Charles Sutton, Pushmeet Kohli · arXiv:2612.26424v1 Announce Type: new Abstract: Formal verification is an approach to software correctness in",
-      "publishedAt": "2026-12-18T02:53:49+00:00",
+      "id": "01b21ec69764aec6c836f92675122e829770358141c98158f8c221319bca14c8",
+      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+      "url": "https://arxiv.org/abs/2612.29028",
+      "summary": "Authors: Yukai Wu, Yunpeng Huan, Shuai Zheng, Hongguang Zhu, Zhenfeng Zhu, Chuangchuang Tan, Yao Zhao, Kunlun He · arXiv:2612.29028v1 Announce Type: new Abstract: Long-term memory systems enable LLM agents to retain and reuse information across long-horizon in",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "021aa544424639e12d6e33780f0f8af322d34032b759062e1130a1361adb7202",
+      "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "url": "https://arxiv.org/abs/2612.28517",
+      "summary": "Authors: Ruohan Xu, Anjie Xu, Leye Wang · arXiv:2612.28517v1 Announce Type: new Abstract: Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mecha",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "06c5eafc3d810661310d60ecdd2023f8b91a604cce66352c969c3d1dc524028a",
+      "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+      "url": "https://arxiv.org/abs/2612.28115",
+      "summary": "Authors: Chi-Jen Wu, Jerry Chun-Wei Lin · arXiv:2612.28115v1 Announce Type: new Abstract: Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending t",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "07d0ac90593b01742c2e51eb1f9889abfa4d414d64e2d5e18578327998d22f17",
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "summary": "Authors: Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato, Gauthier Gidel, Leo Schwinn · arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. ",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0821b05e47a56ed761dcfb35d515bb89cb3ba624b0f7c76c3fd76eaad96b8b76",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "summary": "Authors: G. Niklas Nor\\'en, Jos\\'e Antonio Maza Larrea, Jim W. Barrett · arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational re",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0c4eaa76a73090bc2f316ea03d4aa2aaf7f93abe635885a7a2b04880b48477ff",
+      "title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
+      "url": "https://arxiv.org/abs/2612.28790",
+      "summary": "Authors: Ranya El Hadri, Daniel Beqaj, Ali Ait-Bachir · arXiv:2612.28790v1 Announce Type: new Abstract: ITSM tickets contain heterogeneous information combining textual, categorical, and numerical data. In this study, we investigate the use of real data to pre",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
       "color": "#5B48D9"
@@ -119,7 +178,7 @@
       "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "134 points · 181 comments on Hacker News",
+      "summary": "134 points · 186 comments on Hacker News",
       "publishedAt": "2026-12-17T21:33:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -169,7 +228,7 @@
       "id": "df5f8b9d12160ca7427ef3fda113f2a7de40ba4db0216a5b400bb9e45fabea38",
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://whiteboard.build/",
-      "summary": "49 points · 19 comments on Hacker News",
+      "summary": "51 points · 19 comments on Hacker News",
       "publishedAt": "2026-12-17T19:35:30+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -249,18 +308,8 @@
       "id": "1868313c1684a18fdafc3ee7afd8a2a8a49edfede003defa776df2cbccd28a77",
       "title": "Mistral 5 Flash and Nano",
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "summary": "307 points · 9 comments on Hacker News",
+      "summary": "308 points · 9 comments on Hacker News",
       "publishedAt": "2026-12-17T16:05:10+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "Comments",
-      "publishedAt": "2026-12-17T15:01:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -283,56 +332,6 @@
       "publishedAt": "2026-12-17T09:40:09+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "067093e6cf77546ff19a70cd662c8e477cbb080dbe74324d8b91b83f472ea199",
-      "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
-      "url": "https://arxiv.org/abs/2612.25201",
-      "summary": "Authors: Zhiwu Yin, Jianbiao Dai · arXiv:2612.25201v1 Announce Type: cross Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interact",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "08bd6a5e215037f857933ba9ede331e777ddfdf34210f60d40771329c3f4526b",
-      "title": "When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning",
-      "url": "https://arxiv.org/abs/2612.26098",
-      "summary": "Authors: Xiang Chen, Futao Su, Kong Wang, Yan Wu, Jiayi Chen · arXiv:2612.26098v1 Announce Type: cross Abstract: A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attemp",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "09a7b01c08b672e4e51071cd8076e339478acde28876177beda5eb5c1534267b",
-      "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
-      "url": "https://arxiv.org/abs/2612.26457",
-      "summary": "Authors: Jinguang Gu, Zixiang Meng, Haijiang Liu · arXiv:2612.26457v1 Announce Type: cross Abstract: Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic pre",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0e73275b5e51a72c6e19694f56080de2b84c94157e3291eae831268928602063",
-      "title": "Can LLMs Plan Without PDDL Post-Training?",
-      "url": "https://arxiv.org/abs/2612.25471",
-      "summary": "Authors: Augusto B. Corr\\^ea, Alexander Tuisov, Alexander Shleyfman, Andr\\'e G. Pereira · arXiv:2612.25471v1 Announce Type: new Abstract: In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of ",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "115a1297b32b9c264013b7913863abd79bf1fdce41c72170bc6391ebdb9a97a2",
-      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
-      "url": "https://arxiv.org/abs/2612.25397",
-      "summary": "Authors: Xuechun Luo, Ray Zhang, Haoyu Zhou, William Yolland, Shashank Kedia, Ximing Chen, Hengji Wang, Sunil Kumar Garg, Yi Meng, Hao Yan, Wenlin Chen, Shuo Chang, Xiaorui Gan, Yijia Liu, Santanu Kolay, Gursharan Singh, Chenchen Ma, Weicheng Wang · arXiv:2612",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -534,41 +533,11 @@
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
-    },
-    {
-      "id": "fa0d3ef09ce9df110f0c85383c0c3ad5fac54bd84f4ed1c5682e284d1fb0afd7",
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who",
-      "publishedAt": "2026-12-14T18:07:49+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9b80275cf74f03613525b2a5aafb38c38505020e78c69182f8426027b835bbef",
-      "title": "BAIR at CDC 2026",
-      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026",
-      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning,",
-      "publishedAt": "2026-12-14T09:00:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "39df299fe79737b8334d678adb502c68ce387a21f068c21b7b62e3d9e7893c8a",
-      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
-      "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-17T22:17:30.057268+00:00",
+    "generatedAt": "2026-12-18T11:36:38.301390+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1747,8 +1716,8 @@
         ],
         "value": 6.1274,
         "period": "2026-12-17",
-        "retrievedAt": "2026-12-17T22:17:30.057240+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-18T11:36:38.301356+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2927,8 +2896,8 @@
         ],
         "value": 11.3355,
         "period": "2026-12-17",
-        "retrievedAt": "2026-12-17T22:17:30.057265+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-18T11:36:38.301383+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -4107,8 +4076,8 @@
         ],
         "value": 1.0711,
         "period": "2026-12-17",
-        "retrievedAt": "2026-12-17T22:17:30.057268+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-18T11:36:38.301390+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
