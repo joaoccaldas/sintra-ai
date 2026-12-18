@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:57:10.707150+00:00",
+  "generatedAt": "2026-12-18T08:58:45.456081+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,36 @@
   ],
   "itemCount": 55,
   "items": [
+    {
+      "id": "0a47a8499f4a4b0cb15ec4cb7f0635f2f75209f186b7ae84c33cb768af8725d2",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make deci",
+      "publishedAt": "2026-12-18T08:03:51+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8b3ab1cf59458ed82bb2ab4d65d8a42314be8519ca283598f7d0930d160ae3bf",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "publishedAt": "2026-12-18T07:10:13+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
     {
       "id": "bc3b7049edb44023310b6d505542b1db0adc296c3fe167563eb2346216105d47",
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
@@ -89,7 +119,7 @@
       "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "129 points · 171 comments on Hacker News",
+      "summary": "134 points · 181 comments on Hacker News",
       "publishedAt": "2026-12-17T21:33:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -139,7 +169,7 @@
       "id": "df5f8b9d12160ca7427ef3fda113f2a7de40ba4db0216a5b400bb9e45fabea38",
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://whiteboard.build/",
-      "summary": "Comments",
+      "summary": "49 points · 19 comments on Hacker News",
       "publishedAt": "2026-12-17T19:35:30+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -159,7 +189,7 @@
       "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5",
-      "summary": "1077 points · 298 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-17T18:33:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -169,7 +199,7 @@
       "id": "7f542a1bad197181780b8152c8ebeb506348bd940a96267442c80167e6404277",
       "title": "Mistral 5 Flash",
       "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "summary": "81 points · 10 comments on Hacker News",
+      "summary": "83 points · 10 comments on Hacker News",
       "publishedAt": "2026-12-17T17:56:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -316,16 +346,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "d5c838ae7e38afbc13fe71266ae8dfc775da07a4ccd2e508d061150e64e1318c",
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
-      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance ",
-      "publishedAt": "2026-12-17T00:42:42+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "url": "https://huggingface.co/blog/smolswarm",
@@ -353,16 +373,6 @@
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1986f8ffe7740a502eefad5d11f0fa1d4aad43c45ff8c7b82a499d50a95936fd",
-      "title": "datasette-enrichments 0.7a0",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades e",
-      "publishedAt": "2026-12-16T22:37:40+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -423,16 +433,6 @@
       "publishedAt": "2026-12-16T13:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "summary": "",
-      "publishedAt": "2026-12-16T12:20:44+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
