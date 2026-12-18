@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:56:59.974206+00:00",
+  "generatedAt": "2026-12-18T03:57:10.707150+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 55,
   "items": [
+    {
+      "id": "bc3b7049edb44023310b6d505542b1db0adc296c3fe167563eb2346216105d47",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "summary": "Authors: Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam Schlesinger, Karn Seth, Jonathan Katz, Charles Sutton, Pushmeet Kohli · arXiv:2612.26424v1 Announce Type: new Abstract: Formal verification is an approach to software correctness in",
+      "publishedAt": "2026-12-18T02:53:49+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
     {
       "id": "2a479877d2b07d12b6a9194ff7ad2c1456f2acfbed0dc388f20fc894ab6575a3",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -79,7 +89,7 @@
       "id": "3fd5342efb14135dddb04281a9b14761ff1986f1e068425cc013dcb76209c52b",
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "128 points · 170 comments on Hacker News",
+      "summary": "129 points · 171 comments on Hacker News",
       "publishedAt": "2026-12-17T21:33:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -149,7 +159,7 @@
       "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5",
-      "summary": "Comments",
+      "summary": "1077 points · 298 comments on Hacker News",
       "publishedAt": "2026-12-17T18:33:57+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -290,16 +300,6 @@
       "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
       "url": "https://arxiv.org/abs/2612.25397",
       "summary": "Authors: Xuechun Luo, Ray Zhang, Haoyu Zhou, William Yolland, Shashank Kedia, Ximing Chen, Hengji Wang, Sunil Kumar Garg, Yi Meng, Hao Yan, Wenlin Chen, Shuo Chang, Xiaorui Gan, Yijia Liu, Santanu Kolay, Gursharan Singh, Chenchen Ma, Weicheng Wang · arXiv:2612",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "131518bea8fe3daf0fdf0a6d4e75082fcdce18444fed58d0a0bc1233ecfb79f6",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://arxiv.org/abs/2612.25282",
-      "summary": "Authors: Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He · arXiv:2612.25282v1 Announce Type: cross Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
@@ -1748,7 +1748,7 @@
         "value": 6.1274,
         "period": "2026-12-17",
         "retrievedAt": "2026-12-17T22:17:30.057240+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2928,7 +2928,7 @@
         "value": 11.3355,
         "period": "2026-12-17",
         "retrievedAt": "2026-12-17T22:17:30.057265+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -4108,7 +4108,7 @@
         "value": 1.0711,
         "period": "2026-12-17",
         "retrievedAt": "2026-12-17T22:17:30.057268+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
