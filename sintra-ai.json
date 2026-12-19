@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:10:35.366474+00:00",
+  "generatedAt": "2026-12-19T22:25:04.071581+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,36 @@
   "itemCount": 52,
   "items": [
     {
+      "id": "8033923ccfbafa08423c38b82c4ebff5dc22aaf78c78f9b7384928e08b3467d0",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology",
+      "publishedAt": "2026-12-19T21:53:24+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f7a20a189848fca7ca84e189bde6426c2db9b5847f57c8a25cbb838700e35685",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "summary": "141 points · 27 comments on Hacker News",
+      "publishedAt": "2026-12-19T21:29:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ab0fb5c294ff6c6542bd52f9085b9c3321ee8bbd8282de4a89c92ded74c11555",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "publishedAt": "2026-12-19T20:43:28+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "0a7cb7050698551fd426571132411385b7f3fe22a5dc8512e6bca02a3ff4b728",
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
@@ -28,7 +58,7 @@
       "id": "5f53f1416664f49383fa0f4e28a21ff9920d8fa75f43094e30ace709505b59c0",
       "title": "It's Time to Declaude",
       "url": "https://twitter.com/ylecun/status/2134295429923676256",
-      "summary": "Comments",
+      "summary": "156 points · 5 comments on Hacker News",
       "publishedAt": "2026-12-19T18:51:14+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +78,7 @@
       "id": "54c0130a11713aee3750dc7b4bbe4a9e3575a84b20a1cb0eed14439ff45c5dc7",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "73 points · 18 comments on Hacker News",
+      "summary": "84 points · 23 comments on Hacker News",
       "publishedAt": "2026-12-19T16:58:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -68,7 +98,7 @@
       "id": "56acda677a15eae6e85ac873a27a561abf8c6c38cc9f135573526a68396ca199",
       "title": "Muse Video 2",
       "url": "https://dev.meta.ai/models/muse-video",
-      "summary": "113 points · 86 comments on Hacker News",
+      "summary": "114 points · 88 comments on Hacker News",
       "publishedAt": "2026-12-19T01:23:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -95,16 +125,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "1d8cbc65c1e8556862b0e0c07e7bfc8b58391236c5332f31b35b2c82940c1e56",
-      "title": "AIs Shouldn't Be Landlords",
-      "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords",
-      "summary": "48 points · 27 comments on Hacker News",
-      "publishedAt": "2026-12-18T21:42:04+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "29cedc996d6b20418c3ea319ae7ad598b4213bc670d0683f08114370e2f9e6ab",
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
@@ -122,6 +142,36 @@
       "publishedAt": "2026-12-18T20:48:26+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "25836cce9a584c550cc7203332dfe9f10479a540dbac1d932507389e1ccbcc4f",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "publishedAt": "2026-12-18T19:58:31+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "59056a2989d41c4a322ed9a826393176d7d3777b7f4d5e412c6687cd72459193",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "publishedAt": "2026-12-18T19:54:46+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7d7402a027ce7cb36d1a3d15fdaf4895325892e201bdccf7d4420322deffda15",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in p",
+      "publishedAt": "2026-12-18T17:30:39+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -145,6 +195,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "c8b759bbf9024fbb85df5b7e1dec5b97e0312807ea99cf23894b283790ec7b7d",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development s",
+      "publishedAt": "2026-12-18T15:33:37+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -152,16 +212,6 @@
       "publishedAt": "2026-12-18T11:30:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0a47a8499f4a4b0cb15ec4cb7f0635f2f75209f186b7ae84c33cb768af8725d2",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make deci",
-      "publishedAt": "2026-12-18T08:03:51+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -182,16 +232,6 @@
       "publishedAt": "2026-12-18T08:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8b3ab1cf59458ed82bb2ab4d65d8a42314be8519ca283598f7d0930d160ae3bf",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "publishedAt": "2026-12-18T07:10:13+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -265,26 +305,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "2a479877d2b07d12b6a9194ff7ad2c1456f2acfbed0dc388f20fc894ab6575a3",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "publishedAt": "2026-12-18T01:32:25+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3ca93efdfa3c5790a25c3e70e1fdb78bb000c13f2d212582e7c353711a499164",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send ",
-      "publishedAt": "2026-12-18T00:27:27+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183",
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
@@ -332,26 +352,6 @@
       "publishedAt": "2026-12-17T22:51:03+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "872a8b929c87769bee204905f59277430c725e50b27583383ed702db3c46ea0c",
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Glou",
-      "publishedAt": "2026-12-17T22:32:19+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "11f9faa2f1c43a76a3d70fe44b0f932817b49dc011d7b090e7a1f3e65f15e71b",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
-      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datas",
-      "publishedAt": "2026-12-17T21:14:21+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
