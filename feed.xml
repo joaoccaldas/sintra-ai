@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 06:10:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:58:54 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse]]></title>
+    <description><![CDATA[Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.]]></description>
+    <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension]]></title>
+    <description><![CDATA[The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.]]></description>
+    <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18)]]></title>
@@ -128,48 +146,30 @@
   </item>
 
   <item>
+    <title><![CDATA[From better models to faster inference with Etched]]></title>
+    <description><![CDATA[OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.]]></description>
+    <link>https://openai.com/index/faster-inference-with-etched</link>
+    <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[How a small wealth firm puts ChatGPT, Codex, and dots to work]]></title>
+    <description><![CDATA[Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.]]></description>
+    <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
+  </item>
+
+  <item>
     <title><![CDATA[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
     <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Market beyond your means]]></title>
-    <description><![CDATA[Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.]]></description>
-    <link>https://openai.com/index/market-beyond-your-means</link>
-    <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
-  </item>
-
-  <item>
-    <title><![CDATA[UK mountains in the Grand Canyon]]></title>
-    <description><![CDATA[Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Glou]]></description>
-    <link>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Grok offered suicide advice to a man who gambled away his savings, lawsuit says]]></title>
-    <description><![CDATA[The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.]]></description>
-    <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
   </item>
 
   <item>
