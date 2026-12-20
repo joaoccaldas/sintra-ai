@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:25:04.071581+00:00",
+  "generatedAt": "2026-12-20T00:41:18.208177+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -28,7 +28,7 @@
       "id": "f7a20a189848fca7ca84e189bde6426c2db9b5847f57c8a25cbb838700e35685",
       "title": "Cancel Claude and Keep AI Research Open",
       "url": "https://dumpclaude.com/",
-      "summary": "141 points · 27 comments on Hacker News",
+      "summary": "197 points · 46 comments on Hacker News",
       "publishedAt": "2026-12-19T21:29:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -55,10 +55,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "6f6224e794b83090dbe75acc1afb8caef296922357c18a7234c0dc25f526a2d8",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+      "summary": "45 points · 8 comments on Hacker News",
+      "publishedAt": "2026-12-19T20:04:52+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "5f53f1416664f49383fa0f4e28a21ff9920d8fa75f43094e30ace709505b59c0",
       "title": "It's Time to Declaude",
       "url": "https://twitter.com/ylecun/status/2134295429923676256",
-      "summary": "156 points · 5 comments on Hacker News",
+      "summary": "169 points · 5 comments on Hacker News",
       "publishedAt": "2026-12-19T18:51:14+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -78,7 +88,7 @@
       "id": "54c0130a11713aee3750dc7b4bbe4a9e3575a84b20a1cb0eed14439ff45c5dc7",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "84 points · 23 comments on Hacker News",
+      "summary": "93 points · 27 comments on Hacker News",
       "publishedAt": "2026-12-19T16:58:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -88,18 +98,8 @@
       "id": "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "summary": "Comments",
+      "summary": "752 points · 765 comments on Hacker News",
       "publishedAt": "2026-12-19T01:45:19+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "56acda677a15eae6e85ac873a27a561abf8c6c38cc9f135573526a68396ca199",
-      "title": "Muse Video 2",
-      "url": "https://dev.meta.ai/models/muse-video",
-      "summary": "114 points · 88 comments on Hacker News",
-      "publishedAt": "2026-12-19T01:23:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -537,7 +537,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-19T17:56:29.380469+00:00",
+    "generatedAt": "2026-12-20T00:41:34.395255+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1720,7 +1720,7 @@
         ],
         "value": 6.0752,
         "period": "2026-12-18",
-        "retrievedAt": "2026-12-19T17:56:29.380439+00:00",
+        "retrievedAt": "2026-12-20T00:41:34.395213+00:00",
         "stale": false
       },
       {
@@ -2904,7 +2904,7 @@
         ],
         "value": 11.283,
         "period": "2026-12-18",
-        "retrievedAt": "2026-12-19T17:56:29.380462+00:00",
+        "retrievedAt": "2026-12-20T00:41:34.395247+00:00",
         "stale": false
       },
       {
@@ -4088,7 +4088,7 @@
         ],
         "value": 1.0704,
         "period": "2026-12-18",
-        "retrievedAt": "2026-12-19T17:56:29.380469+00:00",
+        "retrievedAt": "2026-12-20T00:41:34.395255+00:00",
         "stale": false
       },
       {
