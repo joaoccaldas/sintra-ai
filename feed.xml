@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 20:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:13:34 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Quoting Maciej Cegłowski]]></title>
+    <description><![CDATA[There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology]]></description>
+    <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’]]></title>
+    <description><![CDATA[An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”]]></description>
+    <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?]]></title>
@@ -56,6 +74,33 @@
   </item>
 
   <item>
+    <title><![CDATA[datasette-import-from-url 0.1a1]]></title>
+    <description><![CDATA[Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[datasette-open-data-search 0.1a0]]></title>
+    <description><![CDATA[Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-open-data-search</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[ijson-pyodide 3.6.0.post1]]></title>
+    <description><![CDATA[Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in p]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/ijson-pyodide</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/ijson-pyodide</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
     <title><![CDATA[Google’s 2026 year in review: Research breakthroughs for the agentic era]]></title>
     <description><![CDATA[Look back on a year of progress at Google that transformed how people work, create, and solve problems.]]></description>
     <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</link>
@@ -74,21 +119,21 @@
   </item>
 
   <item>
+    <title><![CDATA[datasette-unsafe-root-for-all 0.1a0]]></title>
+    <description><![CDATA[Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my local development s]]></description>
+    <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
     <title><![CDATA[Staying in the loop: Measuring human oversight of agent-mediated AI research]]></title>
     <description><![CDATA[OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.]]></description>
     <link>https://openai.com/index/human-oversight-of-ai-research</link>
     <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Hang Xu]]></title>
-    <description><![CDATA[Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make deci]]></description>
-    <link>https://simonwillison.net/2026/Dec/18/hang-xu</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
@@ -110,15 +155,6 @@
   </item>
 
   <item>
-    <title><![CDATA[llm-openai-via-codex 0.1a1]]></title>
-    <description><![CDATA[Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm]]></description>
-    <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
@@ -128,48 +164,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Thinking Machines launches its real-time AI model in limited preview]]></title>
-    <description><![CDATA[After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.]]></description>
-    <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Gilad Edelman]]></title>
-    <description><![CDATA[The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send ]]></description>
-    <link>https://simonwillison.net/2026/Dec/18/gilad-edelman</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/gilad-edelman</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[From better models to faster inference with Etched]]></title>
     <description><![CDATA[OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.]]></description>
     <link>https://openai.com/index/faster-inference-with-etched</link>
     <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How a small wealth firm puts ChatGPT, Codex, and dots to work]]></title>
-    <description><![CDATA[Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.]]></description>
-    <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level]]></title>
-    <description><![CDATA[Hugging Face — Open Source]]></description>
-    <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Hugging Face</category>
   </item>
 
   <item>
