@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:38:34.412627+00:00",
+  "generatedAt": "2026-12-21T11:38:54.796045+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,78 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 52,
+  "itemCount": 47,
   "items": [
+    {
+      "id": "5ffcbe0ba20220aed2b04d1499fff16520cda5927d7333e5e0b3931110a33f96",
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "summary": "Comments",
+      "publishedAt": "2026-12-21T09:38:13+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "01c958a8c37f4e6293d8ab2c0097614598719f9118161eb1bdc31e460b5c6d51",
+      "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
+      "url": "https://arxiv.org/abs/2612.31009",
+      "summary": "Authors: Huaxi Huang, Jiaming Liu, Xi Zhou, Zhihang Zhong, Le Ma, Xiao Sun · arXiv:2612.31009v1 Announce Type: new Abstract: Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "027cf70cca5fdfdc7abb92c5350d42c890143210694f475660a8fc333e27f9c0",
+      "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+      "url": "https://arxiv.org/abs/2612.29976",
+      "summary": "Authors: Qiming Zhu, Shunian Chen, Wentao Ge, Zhengyang Tang, Xiaoguang Li, Pinjia He, Benyou Wang · arXiv:2612.29976v1 Announce Type: new Abstract: Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continu",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "03010275b84bf7d8be86f087bdb34117a7c73e3255e5b82321dcf6b1aaf3f623",
+      "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
+      "url": "https://arxiv.org/abs/2612.30927",
+      "summary": "Authors: Dani Termaat, Marios Avgeris, Chrysa Papagianni · arXiv:2612.30927v1 Announce Type: new Abstract: Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "03cb091e182380aefd93c78df69611b4ecd98d44e1df5964148d24b3cfdcc95f",
+      "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.31111",
+      "summary": "Authors: Chenyu Wang, Yi Liu, Baoqing Li, Min Tu · arXiv:2612.31111v1 Announce Type: new Abstract: In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft ",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "051479c4d35e02cec4d4f1e1bd7f8c196c2a439fffc389c59c4d957ead86d256",
+      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+      "url": "https://arxiv.org/abs/2612.29963",
+      "summary": "Authors: Daichi Zhang, Tianyu Cui, Yong Xiao, Hang Su, Ke Xu, Qi Li · arXiv:2612.29963v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities,",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0b073d60fe2b252cae44159ce5008e7f300a8ae770db9a78bf1f45fa77d5b290",
+      "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+      "url": "https://arxiv.org/abs/2612.31107",
+      "summary": "Authors: Rifat Rafiuddin, Faria Zarin Subah · arXiv:2612.31107v1 Announce Type: new Abstract: Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating ",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
     {
       "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
@@ -28,7 +98,7 @@
       "id": "afc6227e7b308127d609127068279b2cd452189e7e700104b3922e0d97ce2b77",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "summary": "182 points · 113 comments on Hacker News",
+      "summary": "184 points · 115 comments on Hacker News",
       "publishedAt": "2026-12-21T01:45:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -38,7 +108,7 @@
       "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "546 points · 122 comments on Hacker News",
+      "summary": "551 points · 122 comments on Hacker News",
       "publishedAt": "2026-12-21T01:30:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +128,7 @@
       "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "562 points · 208 comments on Hacker News",
+      "summary": "567 points · 210 comments on Hacker News",
       "publishedAt": "2026-12-21T00:41:17+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -82,16 +152,6 @@
       "publishedAt": "2026-12-20T22:50:17+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c199846214b8da291b28478a9d68f4b41fd76bc88516a4c67d837f06682ac909",
-      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
-      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
-      "summary": "31 points · 1 comments on Hacker News",
-      "publishedAt": "2026-12-20T22:35:00+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -242,66 +302,6 @@
       "publishedAt": "2026-12-18T05:00:13+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "01b21ec69764aec6c836f92675122e829770358141c98158f8c221319bca14c8",
-      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
-      "url": "https://arxiv.org/abs/2612.29028",
-      "summary": "Authors: Yukai Wu, Yunpeng Huan, Shuai Zheng, Hongguang Zhu, Zhenfeng Zhu, Chuangchuang Tan, Yao Zhao, Kunlun He · arXiv:2612.29028v1 Announce Type: new Abstract: Long-term memory systems enable LLM agents to retain and reuse information across long-horizon in",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "021aa544424639e12d6e33780f0f8af322d34032b759062e1130a1361adb7202",
-      "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
-      "url": "https://arxiv.org/abs/2612.28517",
-      "summary": "Authors: Ruohan Xu, Anjie Xu, Leye Wang · arXiv:2612.28517v1 Announce Type: new Abstract: Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mecha",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "06c5eafc3d810661310d60ecdd2023f8b91a604cce66352c969c3d1dc524028a",
-      "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
-      "url": "https://arxiv.org/abs/2612.28115",
-      "summary": "Authors: Chi-Jen Wu, Jerry Chun-Wei Lin · arXiv:2612.28115v1 Announce Type: new Abstract: Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending t",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "07d0ac90593b01742c2e51eb1f9889abfa4d414d64e2d5e18578327998d22f17",
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "summary": "Authors: Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato, Gauthier Gidel, Leo Schwinn · arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. ",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0821b05e47a56ed761dcfb35d515bb89cb3ba624b0f7c76c3fd76eaad96b8b76",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "summary": "Authors: G. Niklas Nor\\'en, Jos\\'e Antonio Maza Larrea, Jim W. Barrett · arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational re",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0c4eaa76a73090bc2f316ea03d4aa2aaf7f93abe635885a7a2b04880b48477ff",
-      "title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
-      "url": "https://arxiv.org/abs/2612.28790",
-      "summary": "Authors: Ranya El Hadri, Daniel Beqaj, Ali Ait-Bachir · arXiv:2612.28790v1 Announce Type: new Abstract: ITSM tickets contain heterogeneous information combining textual, categorical, and numerical data. In this study, we investigate the use of real data to pre",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -480,56 +480,6 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they ",
       "publishedAt": "2026-12-16T13:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f32437f6f03eec581593db0143720b9ea4cfd349e5b37364bc248291e8bdf573",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c6f69cb6981c8bfd8f3562b8ed9ce72ffac425d67a79510460408759c8b49d87",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "33f75fa8623c51b024d4cc1cc44ad641e11ebcb3c2e0ad4f134c343594e8db03",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "47d388dc203a71739a1d21d33dec8dd749863570e2f39611674c90cd311242a9",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be prac",
-      "publishedAt": "2026-12-15T08:24:23+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
