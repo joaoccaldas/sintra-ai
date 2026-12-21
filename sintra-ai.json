@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:18:51.999797+00:00",
+  "generatedAt": "2026-12-21T19:42:03.427965+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,6 +15,86 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "573baa22f4c74270bedffe395ce909629332f188cc0023675a8872587cb4506b",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "publishedAt": "2026-12-21T18:13:37+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "summary": "",
+      "publishedAt": "2026-12-21T18:12:39+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0160cfa9012b528e5faa95ac3127173bfb396bc0728f6ea2d81ba69a09a704c9",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "publishedAt": "2026-12-21T18:05:35+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b2c1c3eca715260efa94a257f9797c492634b2be31a38c55b5fdeea434a4b59b",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "publishedAt": "2026-12-21T17:42:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "",
+      "publishedAt": "2026-12-21T17:08:49+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "03c0ca85acbc4827aca7e03e7812c213b24e25ff5123d85898adcf11d1db868a",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ec0e3bd95f307419562be10fde0bdd8c8085938931750907baf5918f8bac3e74",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "summary": "56 points · 77 comments on Hacker News",
+      "publishedAt": "2026-12-21T16:49:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "817078e406db368bb91e7eeabb0c38cf22a234c097b3325ae6cc8404e47cbc59",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "publishedAt": "2026-12-21T16:42:11+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "d0d62d9c79f15de0d28b14eec730c7497e31960c8669843fb829c9388a0a6a6b",
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
@@ -25,13 +105,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "cc28d28f073806ac574962d2cd43eeea3ede156bf02c19ec31db14286d63c3b5",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "publishedAt": "2026-12-21T14:34:10+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "4d3051cd92f6f7bde234680f45c9ccfa250104fd6034ead815cb890b8e5fc216",
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence",
+      "summary": "33 points · 52 comments on Hacker News",
+      "publishedAt": "2026-12-21T14:47:59+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -58,7 +138,7 @@
       "id": "5ffcbe0ba20220aed2b04d1499fff16520cda5927d7333e5e0b3931110a33f96",
       "title": "Epic Games Prohibits AI Models to Train on Their Content",
       "url": "https://legal.epicgames.com/epicgames/tos/preview",
-      "summary": "60 points · 61 comments on Hacker News",
+      "summary": "61 points · 63 comments on Hacker News",
       "publishedAt": "2026-12-21T09:38:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -158,40 +238,10 @@
       "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "305 points · 202 comments on Hacker News",
+      "summary": "308 points · 210 comments on Hacker News",
       "publishedAt": "2026-12-21T01:58:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "afc6227e7b308127d609127068279b2cd452189e7e700104b3922e0d97ce2b77",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "summary": "187 points · 123 comments on Hacker News",
-      "publishedAt": "2026-12-21T01:45:19+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "557 points · 125 comments on Hacker News",
-      "publishedAt": "2026-12-21T01:30:52+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6533b85e72a4e38066c0806ba46108bd231d2df739427612482fde8d8af20a28",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "publishedAt": "2026-12-21T01:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -202,36 +252,6 @@
       "publishedAt": "2026-12-20T22:50:17+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0862516e6ecb2380dda22f1e46327c99537ef3a6df6d73e022f0370863c775a4",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "publishedAt": "2026-12-20T21:48:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "998e9911033b9622b49a75baa43f7eaab1ac27c64095f9f1576cce741e4d3cc2",
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-      "summary": "The House could take up the bill on Monday.",
-      "publishedAt": "2026-12-20T21:05:06+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "030052648d12f39bad953e240b5ee2e3f3776cef00a722ca3dfc6f95c1663071",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "publishedAt": "2026-12-20T17:26:34+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -365,16 +385,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "summary": "",
-      "publishedAt": "2026-12-17T17:52:43+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4b512fbdde871c84489d8811c5da92f5c57be4e208a7e12446d26b407b903db4",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
@@ -412,16 +422,6 @@
       "publishedAt": "2026-12-17T09:40:09+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "summary": "",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
       "color": "#5B48D9"
     },
     {
