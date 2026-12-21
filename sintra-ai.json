@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:58:01.467227+00:00",
+  "generatedAt": "2026-12-21T06:37:49.499949+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -18,7 +18,7 @@
       "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "64 points · 27 comments on Hacker News",
+      "summary": "194 points · 87 comments on Hacker News",
       "publishedAt": "2026-12-21T01:58:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -28,7 +28,7 @@
       "id": "afc6227e7b308127d609127068279b2cd452189e7e700104b3922e0d97ce2b77",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "summary": "79 points · 40 comments on Hacker News",
+      "summary": "150 points · 84 comments on Hacker News",
       "publishedAt": "2026-12-21T01:45:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -38,7 +38,7 @@
       "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "173 points · 34 comments on Hacker News",
+      "summary": "368 points · 71 comments on Hacker News",
       "publishedAt": "2026-12-21T01:30:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +58,7 @@
       "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "253 points · 66 comments on Hacker News",
+      "summary": "486 points · 161 comments on Hacker News",
       "publishedAt": "2026-12-21T00:41:17+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +98,7 @@
       "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
       "title": "3FS: High Performance Distributed Filesystem",
       "url": "https://github.com/deepseek-ai/3fs",
-      "summary": "269 points · 56 comments on Hacker News",
+      "summary": "279 points · 58 comments on Hacker News",
       "publishedAt": "2026-12-20T18:22:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -4665,7 +4665,7 @@
         "value": 5.97,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-20T05:45:48.150262+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4729,7 +4729,7 @@
         "value": 6.28355946264135,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-20T05:45:48.150371+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4793,7 +4793,7 @@
         "value": 8.694,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-20T05:45:48.150383+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4857,7 +4857,7 @@
         "value": 4.198,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-20T05:45:48.150386+00:00",
-        "stale": false
+        "stale": true
       }
     ]
   }
