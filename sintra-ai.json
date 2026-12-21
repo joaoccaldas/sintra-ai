@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:38:01.071060+00:00",
+  "generatedAt": "2026-12-21T08:38:09.468591+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -28,7 +28,7 @@
       "id": "afc6227e7b308127d609127068279b2cd452189e7e700104b3922e0d97ce2b77",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "summary": "Comments",
+      "summary": "179 points · 110 comments on Hacker News",
       "publishedAt": "2026-12-21T01:45:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,8 +58,18 @@
       "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "546 points · 192 comments on Hacker News",
+      "summary": "554 points · 204 comments on Hacker News",
       "publishedAt": "2026-12-21T00:41:17+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "aad0480f03307824b6f4ed6bcf5ba7347b93ccffeb0383ec8d3432f265e06bbe",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+      "summary": "Comments",
+      "publishedAt": "2026-12-20T23:00:07+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -102,16 +112,6 @@
       "publishedAt": "2026-12-20T21:05:06+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "summary": "279 points · 58 comments on Hacker News",
-      "publishedAt": "2026-12-20T18:22:56+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
