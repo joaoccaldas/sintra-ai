@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:38:54.796045+00:00",
+  "generatedAt": "2026-12-21T15:18:06.798895+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,13 +15,83 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "d0d62d9c79f15de0d28b14eec730c7497e31960c8669843fb829c9388a0a6a6b",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "publishedAt": "2026-12-21T14:52:36+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "cc28d28f073806ac574962d2cd43eeea3ede156bf02c19ec31db14286d63c3b5",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "publishedAt": "2026-12-21T14:34:10+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4fb4ca59bb2f9df9f1efea49c17b6b799dcffc71b740fd77e0e7b7fa0c407536",
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics",
+      "summary": "Comments",
+      "publishedAt": "2026-12-21T12:25:03+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "5ffcbe0ba20220aed2b04d1499fff16520cda5927d7333e5e0b3931110a33f96",
       "title": "Epic Games Prohibits AI Models to Train on Their Content",
       "url": "https://legal.epicgames.com/epicgames/tos/preview",
-      "summary": "Comments",
+      "summary": "60 points · 61 comments on Hacker News",
       "publishedAt": "2026-12-21T09:38:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "16b6a5424df0fb28695745de76139da95d7054e1e757bc7c4618d4a6b1109798",
+      "title": "I believe Anna's Archive did a planned exit",
+      "url": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
+      "summary": "33 points · 9 comments on Hacker News",
+      "publishedAt": "2026-12-21T06:01:14+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "publishedAt": "2026-12-21T05:44:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -88,7 +158,7 @@
       "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "Comments",
+      "summary": "304 points · 191 comments on Hacker News",
       "publishedAt": "2026-12-21T01:58:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -98,7 +168,7 @@
       "id": "afc6227e7b308127d609127068279b2cd452189e7e700104b3922e0d97ce2b77",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "summary": "184 points · 115 comments on Hacker News",
+      "summary": "186 points · 122 comments on Hacker News",
       "publishedAt": "2026-12-21T01:45:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -108,7 +178,7 @@
       "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "551 points · 122 comments on Hacker News",
+      "summary": "556 points · 125 comments on Hacker News",
       "publishedAt": "2026-12-21T01:30:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -122,26 +192,6 @@
       "publishedAt": "2026-12-21T01:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "567 points · 210 comments on Hacker News",
-      "publishedAt": "2026-12-21T00:41:17+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "aad0480f03307824b6f4ed6bcf5ba7347b93ccffeb0383ec8d3432f265e06bbe",
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
-      "summary": "Comments",
-      "publishedAt": "2026-12-20T23:00:07+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -185,16 +235,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "9fbc684402e294246fcfe29776f37acd49cff605b530e8fccd6045a2ca99b271",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "publishedAt": "2026-12-20T16:10:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "5602dab254674f2cd18708f2605721da0a31d574febaab79cfcaf3a3ce61561c",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
@@ -212,16 +252,6 @@
       "publishedAt": "2026-12-19T21:53:24+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ab0fb5c294ff6c6542bd52f9085b9c3321ee8bbd8282de4a89c92ded74c11555",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "publishedAt": "2026-12-19T20:43:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -305,26 +335,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -332,16 +342,6 @@
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -487,7 +487,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-21T09:55:10.219857+00:00",
+    "generatedAt": "2026-12-21T16:15:02.973040+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1666,11 +1666,15 @@
           {
             "date": "2026-12-18",
             "value": 6.0752
+          },
+          {
+            "date": "2026-12-21",
+            "value": 6.0768
           }
         ],
-        "value": 6.0752,
-        "period": "2026-12-18",
-        "retrievedAt": "2026-12-21T09:55:10.219843+00:00",
+        "value": 6.0768,
+        "period": "2026-12-21",
+        "retrievedAt": "2026-12-21T16:15:02.973025+00:00",
         "stale": false
       },
       {
@@ -2850,11 +2854,15 @@
           {
             "date": "2026-12-18",
             "value": 11.283
+          },
+          {
+            "date": "2026-12-21",
+            "value": 11.2465
           }
         ],
-        "value": 11.283,
-        "period": "2026-12-18",
-        "retrievedAt": "2026-12-21T09:55:10.219855+00:00",
+        "value": 11.2465,
+        "period": "2026-12-21",
+        "retrievedAt": "2026-12-21T16:15:02.973037+00:00",
         "stale": false
       },
       {
@@ -4034,11 +4042,15 @@
           {
             "date": "2026-12-18",
             "value": 1.0704
+          },
+          {
+            "date": "2026-12-21",
+            "value": 1.0707
           }
         ],
-        "value": 1.0704,
-        "period": "2026-12-18",
-        "retrievedAt": "2026-12-21T09:55:10.219857+00:00",
+        "value": 1.0707,
+        "period": "2026-12-21",
+        "retrievedAt": "2026-12-21T16:15:02.973040+00:00",
         "stale": false
       },
       {
