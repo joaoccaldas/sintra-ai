@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:30:14.598383+00:00",
+  "generatedAt": "2026-12-22T18:17:49.496456+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,26 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "publishedAt": "2026-12-22T16:41:50+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2a519ed88fc78ce24f5d64470dd48d94931856e6c753565f64d2bd0271bd806d",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "summary": "Comments",
+      "publishedAt": "2026-12-22T15:58:09+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "1847ea4fb5a34b43f86e49494db246c2c4106aeef81c2f864e7e6be52eb0ffc2",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
@@ -29,7 +49,7 @@
       "id": "fe5b08f752c018d44dd3f5bfe6dc8cdfdc1178b10ed7b01dad2a7ac47c078695",
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "summary": "56 points · 61 comments on Hacker News",
+      "summary": "69 points · 93 comments on Hacker News",
       "publishedAt": "2026-12-22T15:33:22+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,8 +69,18 @@
       "id": "7f90002aefff03f0782dda93de39d5af71cf70f555c9b69a0be6e1166094cfaf",
       "title": "Please Stop Talking to Me with AI",
       "url": "https://www.404media.co/please-stop-talking-to-me-with-ai",
-      "summary": "32 points · 10 comments on Hacker News",
+      "summary": "51 points · 19 comments on Hacker News",
       "publishedAt": "2026-12-22T14:13:17+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f374f4b3cc7ab3856f35f7c55ac0d05a7d84a1a9de55f562188323ccef2c8d1d",
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "url": "https://apollo.rokas.dev/",
+      "summary": "Comments",
+      "publishedAt": "2026-12-22T14:07:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -79,7 +109,7 @@
       "id": "bbeb9d3e7e9824cea561bdfa263b4e81bd19f2f4af8ea10c3b36ba33c89c4574",
       "title": "A Language Model Built by Hand",
       "url": "https://www.vals.ai/research/hand-built-language-model",
-      "summary": "64 points · 20 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-22T11:50:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,18 +119,8 @@
       "id": "d4d8afd24b0c9c4ae61645866436f3d0efa41cec26f7a9eb7dc2f2e513dc9463",
       "title": "The Profound Unlikability of Tech Leaders",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833",
-      "summary": "39 points · 6 comments on Hacker News",
+      "summary": "48 points · 6 comments on Hacker News",
       "publishedAt": "2026-12-22T10:22:52+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2da866786568ae79bf77c0a98c3851c4ea0f0ca583b60f3e2cdce9807e830ffe",
-      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
-      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "summary": "44 points · 58 comments on Hacker News",
-      "publishedAt": "2026-12-22T10:00:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -113,16 +133,6 @@
       "publishedAt": "2026-12-22T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c29f4b23a5aef2642461a5f57f6db9a560558273d93925681a2cc61ef10d57ea",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "summary": "1345 points · 398 comments on Hacker News",
-      "publishedAt": "2026-12-22T06:05:14+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -263,16 +273,6 @@
       "publishedAt": "2026-12-21T20:27:51+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ac92d9bcd184c0b241957cf8ad7b5b3c29bbc096321584012e31eedddae478b9",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "publishedAt": "2026-12-21T20:14:47+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -488,7 +488,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-22T11:10:48.934587+00:00",
+    "generatedAt": "2026-12-22T17:17:12.205393+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1671,11 +1671,15 @@
           {
             "date": "2026-12-21",
             "value": 6.0768
+          },
+          {
+            "date": "2026-12-22",
+            "value": 6.0686
           }
         ],
-        "value": 6.0768,
-        "period": "2026-12-21",
-        "retrievedAt": "2026-12-22T11:10:48.934558+00:00",
+        "value": 6.0686,
+        "period": "2026-12-22",
+        "retrievedAt": "2026-12-22T17:17:12.205358+00:00",
         "stale": false
       },
       {
@@ -2859,11 +2863,15 @@
           {
             "date": "2026-12-21",
             "value": 11.2465
+          },
+          {
+            "date": "2026-12-22",
+            "value": 11.2555
           }
         ],
-        "value": 11.2465,
-        "period": "2026-12-21",
-        "retrievedAt": "2026-12-22T11:10:48.934582+00:00",
+        "value": 11.2555,
+        "period": "2026-12-22",
+        "retrievedAt": "2026-12-22T17:17:12.205387+00:00",
         "stale": false
       },
       {
@@ -4047,11 +4055,15 @@
           {
             "date": "2026-12-21",
             "value": 1.0707
+          },
+          {
+            "date": "2026-12-22",
+            "value": 1.069
           }
         ],
-        "value": 1.0707,
-        "period": "2026-12-21",
-        "retrievedAt": "2026-12-22T11:10:48.934587+00:00",
+        "value": 1.069,
+        "period": "2026-12-22",
+        "retrievedAt": "2026-12-22T17:17:12.205393+00:00",
         "stale": false
       },
       {
