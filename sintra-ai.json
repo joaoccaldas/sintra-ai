@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:05:38.563089+00:00",
+  "generatedAt": "2026-12-22T03:06:00.754025+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,21 +16,31 @@
   "itemCount": 51,
   "items": [
     {
-      "id": "8ebce5f7b4b9b2275b292036d73c469f194fbd19aed16d6ba72f6aaed0b084cb",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 po",
-      "publishedAt": "2026-12-21T23:59:32+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
+      "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "summary": "Comments",
+      "publishedAt": "2026-12-22T02:10:43+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
       "id": "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usa",
-      "publishedAt": "2026-12-21T23:47:39+00:00",
+      "summary": "Comments",
+      "publishedAt": "2026-12-22T00:09:39+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8ebce5f7b4b9b2275b292036d73c469f194fbd19aed16d6ba72f6aaed0b084cb",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 po",
+      "publishedAt": "2026-12-21T23:59:32+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -69,7 +79,7 @@
       "id": "070995fc09b2f428b9a038583e08664ca445d3dbcae2594c5db04fbc695c0594",
       "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
       "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
-      "summary": "53 points · 7 comments on Hacker News",
+      "summary": "56 points · 6 comments on Hacker News",
       "publishedAt": "2026-12-21T21:46:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,7 +119,7 @@
       "id": "3aa087254c43d37c13281e45ffea4592089f9f3da92759cfb4f8a7d84fb88ca1",
       "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
       "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "summary": "44 points · 2 comments on Hacker News",
+      "summary": "45 points · 2 comments on Hacker News",
       "publishedAt": "2026-12-21T20:35:49+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -199,7 +209,7 @@
       "id": "ec0e3bd95f307419562be10fde0bdd8c8085938931750907baf5918f8bac3e74",
       "title": "Japan favoured by AI models when tested on open-ended cultural questions",
       "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "summary": "73 points · 106 comments on Hacker News",
+      "summary": "76 points · 106 comments on Hacker News",
       "publishedAt": "2026-12-21T16:49:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -213,16 +223,6 @@
       "publishedAt": "2026-12-21T16:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4d3051cd92f6f7bde234680f45c9ccfa250104fd6034ead815cb890b8e5fc216",
-      "title": "The psychological operation of sentient artificial intelligence",
-      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence",
-      "summary": "34 points · 66 comments on Hacker News",
-      "publishedAt": "2026-12-21T14:47:59+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
