@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 13:33:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:35:58 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Bringing real-time security oversight to AI agents]]></title>
+    <description><![CDATA[An early assessment of Google DeepMind’s built-in security oversight agent.]]></description>
+    <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Google DeepMind</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed]]></title>
+    <description><![CDATA[Meta’s Muse faces an antitrust challenge in India just days after its debut.]]></description>
+    <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[AI in science: 5 existential questions, answered]]></title>
@@ -110,15 +128,6 @@
   </item>
 
   <item>
-    <title><![CDATA[OpenAI wants partners for GPT-Ada, a powerful unreleased AI model]]></title>
-    <description><![CDATA[OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.]]></description>
-    <link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
@@ -159,15 +168,6 @@
     <description><![CDATA[OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]></description>
     <link>https://openai.com/index/next-generation-game-development</link>
     <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
-    <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
-    <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
   </item>
