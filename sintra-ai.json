@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:17:49.496456+00:00",
+  "generatedAt": "2026-12-22T19:35:54.434986+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 47,
   "items": [
+    {
+      "id": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
     {
       "id": "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -49,7 +59,7 @@
       "id": "fe5b08f752c018d44dd3f5bfe6dc8cdfdc1178b10ed7b01dad2a7ac47c078695",
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "summary": "69 points · 93 comments on Hacker News",
+      "summary": "75 points · 99 comments on Hacker News",
       "publishedAt": "2026-12-22T15:33:22+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +79,7 @@
       "id": "7f90002aefff03f0782dda93de39d5af71cf70f555c9b69a0be6e1166094cfaf",
       "title": "Please Stop Talking to Me with AI",
       "url": "https://www.404media.co/please-stop-talking-to-me-with-ai",
-      "summary": "51 points · 19 comments on Hacker News",
+      "summary": "62 points · 24 comments on Hacker News",
       "publishedAt": "2026-12-22T14:13:17+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -106,10 +116,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "bbeb9d3e7e9824cea561bdfa263b4e81bd19f2f4af8ea10c3b36ba33c89c4574",
       "title": "A Language Model Built by Hand",
       "url": "https://www.vals.ai/research/hand-built-language-model",
-      "summary": "Comments",
+      "summary": "87 points · 32 comments on Hacker News",
       "publishedAt": "2026-12-22T11:50:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -341,26 +361,6 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "publishedAt": "2026-12-21T05:44:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
