@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:20:53.957877+00:00",
+  "generatedAt": "2026-12-22T14:25:15.812642+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,14 +13,54 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 52,
+  "itemCount": 47,
   "items": [
+    {
+      "id": "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "55d207cb0ca7c29d6109718f73a5c26cbbbde57338c3d22549b0f221ed322b77",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "publishedAt": "2026-12-22T13:33:18+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "bbeb9d3e7e9824cea561bdfa263b4e81bd19f2f4af8ea10c3b36ba33c89c4574",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "summary": "Comments",
+      "publishedAt": "2026-12-22T11:50:33+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "d4d8afd24b0c9c4ae61645866436f3d0efa41cec26f7a9eb7dc2f2e513dc9463",
       "title": "The Profound Unlikability of Tech Leaders",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833",
-      "summary": "31 points · 5 comments on Hacker News",
+      "summary": "33 points · 5 comments on Hacker News",
       "publishedAt": "2026-12-22T10:22:52+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2da866786568ae79bf77c0a98c3851c4ea0f0ca583b60f3e2cdce9807e830ffe",
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "summary": "37 points · 46 comments on Hacker News",
+      "publishedAt": "2026-12-22T10:00:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -46,6 +86,66 @@
       "color": "#5B48D9"
     },
     {
+      "id": "05deee722bc4203bf167a86fc72e80029c6b236bf6e36689122a8f73c8777a22",
+      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+      "url": "https://arxiv.org/abs/2612.31936",
+      "summary": "Authors: Binfeng Xu, Jian Hu, Hao Zhang, Shaokun Zhang, Yifan Zhang, Michael Demoret, Jan Kautz, Yi Dong · arXiv:2612.31936v1 Announce Type: new Abstract: We introduce Skill2Env, a human-aligned and scalable data recipe for modern agentic RL. The path to safe ",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "09f104af55973c527deb9521024e806f7493ef040b15a948c281bf7fd4d24f25",
+      "title": "Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development",
+      "url": "https://arxiv.org/abs/2612.32220",
+      "summary": "Authors: Yang Liu, He Wang, Qianqian Xu, Peisong Wen, Siran Dai, Qingming Huang · arXiv:2612.32220v1 Announce Type: new Abstract: Virtual embryo modeling aims to predict how embryonic cells modulate gene expression, organize into 3D tissues, and respond to gen",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0b01712cbf80b58c15d0cbb194dddd85960058454bdaca4735bc913247c2e5f5",
+      "title": "Single-Scan Brain-Age Outpaces Two-Scan Pace Models",
+      "url": "https://arxiv.org/abs/2612.32095",
+      "summary": "Authors: \\.Ilke Z\\\"ulal \\.Ibicek, \\\"Omer Faruk Durug\\\"ol, Bernhard Kainz · arXiv:2612.32095v1 Announce Type: new Abstract: Brain-age from a single MRI scan is a widely used marker of brain health, but estimating the pace of brain aging (years of brain aging pe",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0d050cbf7e65e70dc84f6a438d71712e9a508cc0805b6ae84046aa72223bfc68",
+      "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
+      "url": "https://arxiv.org/abs/2612.32236",
+      "summary": "Authors: Wenyu He, Qiusheng Zhao, Tiancheng Cai, Cheng Gu, Jiyuan Li, Anbang Liu, Shaochong Lin, Zuo-Jun Max Shen · arXiv:2612.32236v1 Announce Type: new Abstract: In industrial transport networks, such as automated material handling systems (AMHS) in modern s",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "10f37ea16ab848d45114146991575ab8e7c6906dcb427e937278227d16be198b",
+      "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+      "url": "https://arxiv.org/abs/2612.33056",
+      "summary": "Authors: Wenhao Yuan, Chenchen Lin, Jian Chen, Jinfeng Xu, Shujie Li, Edith Cheuk-Han Ngai · arXiv:2612.33056v1 Announce Type: new Abstract: Long-horizon LLM agents can continually improve by consolidating accumulated experience into their model parameters, ye",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1ba2d8780088d83509b4756d21027c61a4d046f0408149ce074b51792c4b7376",
+      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
+      "url": "https://arxiv.org/abs/2612.33108",
+      "summary": "Authors: Nicolas Schuler, Vincenzo Scotti, Raffaela Mirandola · arXiv:2612.33108v1 Announce Type: new Abstract: Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Un",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
       "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
       "title": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
@@ -59,7 +159,7 @@
       "id": "d1ae67130d7ce6a19c1dfdc3e1786d80810dd4c0a47e1593e2f07fd8c10c89d6",
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "summary": "36 points · 37 comments on Hacker News",
+      "summary": "37 points · 37 comments on Hacker News",
       "publishedAt": "2026-12-22T00:22:44+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -83,26 +183,6 @@
       "publishedAt": "2026-12-21T23:59:32+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2d83cc92713d29fbca219ec1e970b4872a7f01b1c230e36c6e30ae4838d35cb8",
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "summary": "Comments",
-      "publishedAt": "2026-12-21T23:34:20+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "cb48398d1c16e61ec1a0768641b231c4797b7bda13c140788bc26fee0ab740c1",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "summary": "101 points · 21 comments on Hacker News",
-      "publishedAt": "2026-12-21T22:56:11+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -206,16 +286,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "0160cfa9012b528e5faa95ac3127173bfb396bc0728f6ea2d81ba69a09a704c9",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "publishedAt": "2026-12-21T18:05:35+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -263,66 +333,6 @@
       "publishedAt": "2026-12-21T05:44:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "01c958a8c37f4e6293d8ab2c0097614598719f9118161eb1bdc31e460b5c6d51",
-      "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
-      "url": "https://arxiv.org/abs/2612.31009",
-      "summary": "Authors: Huaxi Huang, Jiaming Liu, Xi Zhou, Zhihang Zhong, Le Ma, Xiao Sun · arXiv:2612.31009v1 Announce Type: new Abstract: Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "027cf70cca5fdfdc7abb92c5350d42c890143210694f475660a8fc333e27f9c0",
-      "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
-      "url": "https://arxiv.org/abs/2612.29976",
-      "summary": "Authors: Qiming Zhu, Shunian Chen, Wentao Ge, Zhengyang Tang, Xiaoguang Li, Pinjia He, Benyou Wang · arXiv:2612.29976v1 Announce Type: new Abstract: Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continu",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "03010275b84bf7d8be86f087bdb34117a7c73e3255e5b82321dcf6b1aaf3f623",
-      "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
-      "url": "https://arxiv.org/abs/2612.30927",
-      "summary": "Authors: Dani Termaat, Marios Avgeris, Chrysa Papagianni · arXiv:2612.30927v1 Announce Type: new Abstract: Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "03cb091e182380aefd93c78df69611b4ecd98d44e1df5964148d24b3cfdcc95f",
-      "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.31111",
-      "summary": "Authors: Chenyu Wang, Yi Liu, Baoqing Li, Min Tu · arXiv:2612.31111v1 Announce Type: new Abstract: In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft ",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "051479c4d35e02cec4d4f1e1bd7f8c196c2a439fffc389c59c4d957ead86d256",
-      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
-      "url": "https://arxiv.org/abs/2612.29963",
-      "summary": "Authors: Daichi Zhang, Tianyu Cui, Yong Xiao, Hang Su, Ke Xu, Qi Li · arXiv:2612.29963v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities,",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0b073d60fe2b252cae44159ce5008e7f300a8ae770db9a78bf1f45fa77d5b290",
-      "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
-      "url": "https://arxiv.org/abs/2612.31107",
-      "summary": "Authors: Rifat Rafiuddin, Faria Zarin Subah · arXiv:2612.31107v1 Announce Type: new Abstract: Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating ",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
@@ -471,66 +481,6 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handfu",
       "publishedAt": "2026-12-17T09:40:09+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c58100fb1a64f0b80ac8607197243012e3cafbf01d97f0f8f027126b43be9a09",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet com",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5f6f56d9fead80bc97097bd3504cae07d03561335dfc4fad0a18f03ccca5093d",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key b",
-      "publishedAt": "2026-12-16T13:30:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a89db8f6c16f0d6afa8464315093fb8b2f61b1b073cb173849215b9ad581be1a",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they ",
-      "publishedAt": "2026-12-16T13:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
       "color": "#5B48D9"
