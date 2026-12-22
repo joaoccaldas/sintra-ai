@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:06:52.428711+00:00",
+  "generatedAt": "2026-12-22T06:47:40.857168+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 51,
   "items": [
     {
+      "id": "c29f4b23a5aef2642461a5f57f6db9a560558273d93925681a2cc61ef10d57ea",
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "Comments",
+      "publishedAt": "2026-12-22T06:05:14+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
       "title": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
@@ -29,7 +39,7 @@
       "id": "d1ae67130d7ce6a19c1dfdc3e1786d80810dd4c0a47e1593e2f07fd8c10c89d6",
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "summary": "32 points · 28 comments on Hacker News",
+      "summary": "32 points · 29 comments on Hacker News",
       "publishedAt": "2026-12-22T00:22:44+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,7 +99,7 @@
       "id": "070995fc09b2f428b9a038583e08664ca445d3dbcae2594c5db04fbc695c0594",
       "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
       "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
-      "summary": "61 points · 6 comments on Hacker News",
+      "summary": "62 points · 6 comments on Hacker News",
       "publishedAt": "2026-12-21T21:46:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -123,16 +133,6 @@
       "publishedAt": "2026-12-21T20:54:00+00:00",
       "source": "BAIR Berkeley",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3aa087254c43d37c13281e45ffea4592089f9f3da92759cfb4f8a7d84fb88ca1",
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "summary": "48 points · 2 comments on Hacker News",
-      "publishedAt": "2026-12-21T20:35:49+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
