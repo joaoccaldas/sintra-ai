@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:25:15.812642+00:00",
+  "generatedAt": "2026-12-22T16:30:14.598383+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,46 @@
   ],
   "itemCount": 47,
   "items": [
+    {
+      "id": "1847ea4fb5a34b43f86e49494db246c2c4106aeef81c2f864e7e6be52eb0ffc2",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "publishedAt": "2026-12-22T15:45:15+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "fe5b08f752c018d44dd3f5bfe6dc8cdfdc1178b10ed7b01dad2a7ac47c078695",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "summary": "56 points · 61 comments on Hacker News",
+      "publishedAt": "2026-12-22T15:33:22+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "47faceabab2e388ea559f71d2d919501d89cb6a76371422affee05047174872d",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "publishedAt": "2026-12-22T15:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7f90002aefff03f0782dda93de39d5af71cf70f555c9b69a0be6e1166094cfaf",
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai",
+      "summary": "32 points · 10 comments on Hacker News",
+      "publishedAt": "2026-12-22T14:13:17+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
       "title": "Bringing real-time security oversight to AI agents",
@@ -39,7 +79,7 @@
       "id": "bbeb9d3e7e9824cea561bdfa263b4e81bd19f2f4af8ea10c3b36ba33c89c4574",
       "title": "A Language Model Built by Hand",
       "url": "https://www.vals.ai/research/hand-built-language-model",
-      "summary": "Comments",
+      "summary": "64 points · 20 comments on Hacker News",
       "publishedAt": "2026-12-22T11:50:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +89,7 @@
       "id": "d4d8afd24b0c9c4ae61645866436f3d0efa41cec26f7a9eb7dc2f2e513dc9463",
       "title": "The Profound Unlikability of Tech Leaders",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833",
-      "summary": "33 points · 5 comments on Hacker News",
+      "summary": "39 points · 6 comments on Hacker News",
       "publishedAt": "2026-12-22T10:22:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +99,7 @@
       "id": "2da866786568ae79bf77c0a98c3851c4ea0f0ca583b60f3e2cdce9807e830ffe",
       "title": "Does Software Architecture Still Matter When AI Writes All the Code",
       "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "summary": "37 points · 46 comments on Hacker News",
+      "summary": "44 points · 58 comments on Hacker News",
       "publishedAt": "2026-12-22T10:00:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +119,7 @@
       "id": "c29f4b23a5aef2642461a5f57f6db9a560558273d93925681a2cc61ef10d57ea",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "summary": "Comments",
+      "summary": "1345 points · 398 comments on Hacker News",
       "publishedAt": "2026-12-22T06:05:14+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -146,26 +186,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "summary": "Comments",
-      "publishedAt": "2026-12-22T02:10:43+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d1ae67130d7ce6a19c1dfdc3e1786d80810dd4c0a47e1593e2f07fd8c10c89d6",
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "summary": "37 points · 37 comments on Hacker News",
-      "publishedAt": "2026-12-22T00:22:44+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
@@ -173,6 +193,16 @@
       "publishedAt": "2026-12-22T00:09:39+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -246,32 +276,12 @@
       "color": "#5B48D9"
     },
     {
-      "id": "185177abc14da3a32160627e1f1968c27aa6ea916daf640084d91cf1a9f3c669",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
-      "summary": "Pricing will remain the same for both models.",
-      "publishedAt": "2026-12-21T19:30:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "ee1c08d1485d9edbb495c66ef5de62a28ed580c936007625f511e656cb3a8417",
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes ",
       "publishedAt": "2026-12-21T19:26:41+00:00",
       "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "573baa22f4c74270bedffe395ce909629332f188cc0023675a8872587cb4506b",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "publishedAt": "2026-12-21T18:13:37+00:00",
-      "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
     },
@@ -392,16 +402,6 @@
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "publishedAt": "2026-12-18T11:30:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     },
