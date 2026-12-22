@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 14:35:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:50:55 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Have your Muse talk to my Muse, and we’ll get something on the calendar]]></title>
+    <description><![CDATA[Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.]]></description>
+    <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Are we in the middle of the next crypto war?]]></title>
+    <description><![CDATA[Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.]]></description>
+    <link>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Bringing real-time security oversight to AI agents]]></title>
@@ -44,6 +62,15 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Opening an OpenAI Office in Canada]]></title>
+    <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
+    <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+    <guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -92,30 +119,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Anthropic releases new Sonnet and Opus models with enhanced 3D skills]]></title>
-    <description><![CDATA[Pricing will remain the same for both models.]]></description>
-    <link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Why biologists sense an AI reckoning ahead]]></title>
     <description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes ]]></description>
     <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead</link>
     <guid isPermaLink="true">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Another AI employee leaves Google over frontier pacing concerns]]></title>
-    <description><![CDATA[Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.]]></description>
-    <link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
   </item>
 
   <item>
@@ -159,15 +168,6 @@
     <description><![CDATA[In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.]]></description>
     <link>https://openai.com/index/gpt-ada-physics</link>
     <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[The next generation of game development]]></title>
-    <description><![CDATA[OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]></description>
-    <link>https://openai.com/index/next-generation-game-development</link>
-    <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
   </item>
