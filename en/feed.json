@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "title": "AI in science: 5 existential questions, answered",
+      "content_text": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unk",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-22T00:00:00.000Z",
+      "tags": [
+        "MIT Technology Review",
+        "MIT Technology Review",
+        "Press",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -331,26 +351,6 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "content_text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-21T00:00:00.000Z",
-      "tags": [
-        "OpenAI",
-        "OpenAI",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "content_text": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
