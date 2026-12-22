@@ -7,8 +7,80 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 20:21:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:06:15 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Quoting Artificial Analysis]]></title>
+    <description><![CDATA[Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 po]]></description>
+    <link>https://simonwillison.net/2026/Dec/21/artificial-analysis</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]]></title>
+    <description><![CDATA[Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usa]]></description>
+    <link>https://simonwillison.net/2026/Dec/21/claude-5-6</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it]]></title>
+    <description><![CDATA[In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.]]></description>
+    <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[OpenAI is loosening restrictions on its models for cybersecurity pros]]></title>
+    <description><![CDATA[Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.]]></description>
+    <link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Datasette Files (Datasette Advent Day 21)]]></title>
+    <description><![CDATA[Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attac]]></description>
+    <link>https://simonwillison.net/2026/Dec/21/datasette-files</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/datasette-files</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines]]></title>
+    <description><![CDATA[The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.]]></description>
+    <link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Anthropic releases new Sonnet and Opus models with enhanced 3D skills]]></title>
+    <description><![CDATA[Pricing will remain the same for both models.]]></description>
+    <link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Why biologists sense an AI reckoning ahead]]></title>
+    <description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes ]]></description>
+    <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead</link>
+    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>MIT Technology Review</category>
+  </item>
 
   <item>
     <title><![CDATA[Another AI employee leaves Google over frontier pacing concerns]]></title>
@@ -38,15 +110,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Proton takes on Google Translate with a privacy-focused translation service]]></title>
-    <description><![CDATA[The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.]]></description>
-    <link>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano]]></title>
     <description><![CDATA[Hugging Face — Open Source]]></description>
     <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
@@ -56,30 +119,12 @@
   </item>
 
   <item>
-    <title><![CDATA[Earendil releases Pi Roam, an open source agentic operating system]]></title>
-    <description><![CDATA[Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.]]></description>
-    <link>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system</guid>
+    <title><![CDATA[70 of our most helpful tips and prompts of 2026]]></title>
+    <description><![CDATA[Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.]]></description>
+    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</link>
+    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.]]></title>
-    <description><![CDATA[OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.]]></description>
-    <link>https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out]]></title>
-    <description><![CDATA[Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.]]></description>
-    <link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
+    <category>Google AI</category>
   </item>
 
   <item>
@@ -110,66 +155,21 @@
   </item>
 
   <item>
-    <title><![CDATA[The Web Component (Datasette Advent Day 20)]]></title>
-    <description><![CDATA[The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own ]]></description>
-    <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/20/datasette-lite-web-component</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
+    <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
+    <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
+    <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
-    <title><![CDATA[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)]]></title>
-    <description><![CDATA[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed usin]]></description>
-    <link>https://simonwillison.net/2026/Dec/19/datasette-io</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/datasette-io</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Maciej Cegłowski]]></title>
-    <description><![CDATA[There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology]]></description>
-    <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18)]]></title>
-    <description><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-sea]]></description>
-    <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/search-open-data-portals</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-import-from-url 0.1a1]]></title>
-    <description><![CDATA[Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette]]></description>
-    <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-open-data-search 0.1a0]]></title>
-    <description><![CDATA[Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette]]></description>
-    <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-open-data-search</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Google’s 2026 year in review: Research breakthroughs for the agentic era]]></title>
-    <description><![CDATA[Look back on a year of progress at Google that transformed how people work, create, and solve problems.]]></description>
-    <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</link>
-    <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Google AI</category>
+    <title><![CDATA[Hebbia gets the right answer in 40% fewer steps with GPT-6.3]]></title>
+    <description><![CDATA[With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.]]></description>
+    <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
