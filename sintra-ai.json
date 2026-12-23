@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:52:30.689645+00:00",
+  "generatedAt": "2026-12-23T14:52:36.982206+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,20 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "462a08d85d7aead4fd1ddd87ef0eb097f2d675d2d664a627188ce340d7379c14",
+      "title": "The Great AI Freakout Is Coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+      "summary": "Comments",
+      "publishedAt": "2026-12-23T13:24:42+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "340449fcf9e01bfd2da2307ed1010ac64f6e324e86217a52cf062bc989762dac",
       "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
       "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "summary": "Comments",
+      "summary": "35 points · 45 comments on Hacker News",
       "publishedAt": "2026-12-23T11:41:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +39,7 @@
       "id": "a6af70a27b63a14c5e868d02d410285636c6097bea9a5ae954dcd78b645241c5",
       "title": "Are We Starting to Talk Like Chatbots?",
       "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "summary": "45 points · 54 comments on Hacker News",
+      "summary": "46 points · 55 comments on Hacker News",
       "publishedAt": "2026-12-23T10:46:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +69,7 @@
       "id": "ac1ca5b3d72871ea4f909bc7e98dcfe9c55968c12819bed3f8cd85b15db65e93",
       "title": "JP Morgan AI Tracker report [pdf]",
       "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "summary": "39 points · 10 comments on Hacker News",
+      "summary": "41 points · 10 comments on Hacker News",
       "publishedAt": "2026-12-23T05:03:17+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +79,7 @@
       "id": "232e7cf5b1ff734af78978dad68db409645df5ac639277ff85c92760e587bdb7",
       "title": "The bitter lesson is still upon us",
       "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
-      "summary": "250 points · 141 comments on Hacker News",
+      "summary": "262 points · 154 comments on Hacker News",
       "publishedAt": "2026-12-23T02:59:09+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -113,16 +123,6 @@
       "publishedAt": "2026-12-22T23:49:26+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3ee7f1651226c2d70f6345a4877777f72182b4aade1e2931b6837bc57a947ba6",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing",
-      "summary": "Comments",
-      "publishedAt": "2026-12-22T22:02:33+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
