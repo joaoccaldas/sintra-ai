@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:53:31.983182+00:00",
+  "generatedAt": "2026-12-23T20:15:22.830873+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,13 +13,83 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 47,
+  "itemCount": 49,
   "items": [
     {
+      "id": "e6b031edacd42ec55fc4dd370c8d9e70ab0f9fc5382755a0c6e81ce76ebd4211",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "publishedAt": "2026-12-23T18:51:10+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2c289ed596b8445aed65aa2a3b2d048eebb362e93d221d55cd3e25973eb25717",
+      "title": "No human or AI has collected our security bounty yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty",
+      "summary": "Comments",
+      "publishedAt": "2026-12-23T18:20:05+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7c874882b5df32f6147ea22e276ab5c69bf6aabd806f62b8c7e60bb7a8c0c7c7",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "summary": "Comments",
+      "publishedAt": "2026-12-23T17:46:50+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "52d1500161dc006dc1b7dc774c3ed8b8a8254802c5bf43bc315764ba05ba4a17",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in ",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "5a9800605d49b0f96b7de49b698617ca0e1a07c919e2fe1596776d2c021b9f82",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and bu",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "208aef7a332faa93d62d3be20ce978d00bd3369621ee8188ef556d6f0cebedfb",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "publishedAt": "2026-12-23T16:43:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "8ce766e19637dd0311fda7e66dd9b39836e5c5d84bf558499883b1abeb08309b",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "summary": "Comments",
+      "publishedAt": "2026-12-23T14:00:19+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "462a08d85d7aead4fd1ddd87ef0eb097f2d675d2d664a627188ce340d7379c14",
-      "title": "The Great AI Freakout Is Coming",
+      "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
-      "summary": "100 points · 159 comments on Hacker News",
+      "summary": "134 points · 250 comments on Hacker News",
       "publishedAt": "2026-12-23T13:24:42+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +99,7 @@
       "id": "b0fb7e6e1d5e0d58b0e772b1e0d9895f010fe0f52e7f1076e46783daa6d038df",
       "title": "Show HN: Cubicles",
       "url": "https://karimmaassen.com/cubicles",
-      "summary": "Comments",
+      "summary": "47 points · 23 comments on Hacker News",
       "publishedAt": "2026-12-23T11:58:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -39,18 +109,8 @@
       "id": "340449fcf9e01bfd2da2307ed1010ac64f6e324e86217a52cf062bc989762dac",
       "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
       "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "summary": "36 points · 45 comments on Hacker News",
+      "summary": "37 points · 46 comments on Hacker News",
       "publishedAt": "2026-12-23T11:41:05+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a6af70a27b63a14c5e868d02d410285636c6097bea9a5ae954dcd78b645241c5",
-      "title": "Are We Starting to Talk Like Chatbots?",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "summary": "47 points · 57 comments on Hacker News",
-      "publishedAt": "2026-12-23T10:46:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -66,23 +126,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "summary": "Comments",
-      "publishedAt": "2026-12-23T06:27:34+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ac1ca5b3d72871ea4f909bc7e98dcfe9c55968c12819bed3f8cd85b15db65e93",
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "summary": "43 points · 10 comments on Hacker News",
-      "publishedAt": "2026-12-23T05:03:17+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
+      "id": "7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "Labs",
       "color": "#5B48D9"
     },
     {
@@ -176,16 +226,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "47faceabab2e388ea559f71d2d919501d89cb6a76371422affee05047174872d",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "publishedAt": "2026-12-22T15:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
@@ -193,16 +233,6 @@
       "publishedAt": "2026-12-22T14:02:46+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "55d207cb0ca7c29d6109718f73a5c26cbbbde57338c3d22549b0f221ed322b77",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "publishedAt": "2026-12-22T13:33:18+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -386,16 +416,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "publishedAt": "2026-12-21T05:44:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4f3661a5955767928c8c801bcc573ca9ebac4a3959326534f2cb0a4cb9808a3b",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
@@ -488,7 +508,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-23T13:40:50.652615+00:00",
+    "generatedAt": "2026-12-23T20:15:24.996278+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1675,11 +1695,15 @@
           {
             "date": "2026-12-22",
             "value": 6.0686
+          },
+          {
+            "date": "2026-12-23",
+            "value": 6.0352
           }
         ],
-        "value": 6.0686,
-        "period": "2026-12-22",
-        "retrievedAt": "2026-12-23T13:40:50.652597+00:00",
+        "value": 6.0352,
+        "period": "2026-12-23",
+        "retrievedAt": "2026-12-23T20:15:24.996238+00:00",
         "stale": false
       },
       {
@@ -2867,11 +2891,15 @@
           {
             "date": "2026-12-22",
             "value": 11.2555
+          },
+          {
+            "date": "2026-12-23",
+            "value": 11.2235
           }
         ],
-        "value": 11.2555,
-        "period": "2026-12-22",
-        "retrievedAt": "2026-12-23T13:40:50.652613+00:00",
+        "value": 11.2235,
+        "period": "2026-12-23",
+        "retrievedAt": "2026-12-23T20:15:24.996271+00:00",
         "stale": false
       },
       {
@@ -4059,11 +4087,15 @@
           {
             "date": "2026-12-22",
             "value": 1.069
+          },
+          {
+            "date": "2026-12-23",
+            "value": 1.0678
           }
         ],
-        "value": 1.069,
-        "period": "2026-12-22",
-        "retrievedAt": "2026-12-23T13:40:50.652615+00:00",
+        "value": 1.0678,
+        "period": "2026-12-23",
+        "retrievedAt": "2026-12-23T20:15:24.996278+00:00",
         "stale": false
       },
       {
