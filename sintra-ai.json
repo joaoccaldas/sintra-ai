@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:40:12.236071+00:00",
+  "generatedAt": "2026-12-23T13:52:30.689645+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,20 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "340449fcf9e01bfd2da2307ed1010ac64f6e324e86217a52cf062bc989762dac",
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "summary": "Comments",
+      "publishedAt": "2026-12-23T11:41:05+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "a6af70a27b63a14c5e868d02d410285636c6097bea9a5ae954dcd78b645241c5",
       "title": "Are We Starting to Talk Like Chatbots?",
       "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "summary": "42 points · 44 comments on Hacker News",
+      "summary": "45 points · 54 comments on Hacker News",
       "publishedAt": "2026-12-23T10:46:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -39,7 +49,7 @@
       "id": "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "summary": "233 points · 58 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-23T06:27:34+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +59,7 @@
       "id": "ac1ca5b3d72871ea4f909bc7e98dcfe9c55968c12819bed3f8cd85b15db65e93",
       "title": "JP Morgan AI Tracker report [pdf]",
       "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "summary": "37 points · 10 comments on Hacker News",
+      "summary": "39 points · 10 comments on Hacker News",
       "publishedAt": "2026-12-23T05:03:17+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +69,7 @@
       "id": "232e7cf5b1ff734af78978dad68db409645df5ac639277ff85c92760e587bdb7",
       "title": "The bitter lesson is still upon us",
       "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
-      "summary": "225 points · 122 comments on Hacker News",
+      "summary": "250 points · 141 comments on Hacker News",
       "publishedAt": "2026-12-23T02:59:09+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,18 +119,8 @@
       "id": "3ee7f1651226c2d70f6345a4877777f72182b4aade1e2931b6837bc57a947ba6",
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing",
-      "summary": "362 points · 100 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-22T22:02:33+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b27d7dc2f2612842f64e50cb856c5e3ab965f0a5a7d9c840ca6618dc997fe1a9",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "summary": "Authors: Bram Cohen · arXiv:2612.32595v1 Announce Type: new Abstract: Hyperbolic space, a non-Euclidean geometry in which volume grows exponentially with distance, has become the standard setting for embedding hierarchies such as taxonomies and lexical databas",
-      "publishedAt": "2026-12-22T21:20:14+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
