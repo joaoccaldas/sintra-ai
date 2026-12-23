@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:35:54.434986+00:00",
+  "generatedAt": "2026-12-23T00:53:37.691653+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,56 @@
   ],
   "itemCount": 47,
   "items": [
+    {
+      "id": "c25c9f08a59442b56edf3688caad3d12944ead0e753dc8011257dd6591ee2e11",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "publishedAt": "2026-12-22T23:57:20+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "50cf734ff5980a81f1e985806947b26ead825f822f281298ad2dd3bbadf2122c",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "publishedAt": "2026-12-22T23:53:09+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0f2acb62b22c7ce9fdcda2ad69750563f234c2d3a5f854e271e222831cb70d7e",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression ta",
+      "publishedAt": "2026-12-22T23:49:26+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "4916f460d95c00c83260be89e5734f98c1182dfed64b7712e6cfd353ab6d9f31",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "publishedAt": "2026-12-22T21:13:30+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "b364f0c034ed7c26ff86191305aaa47887bfea5cea387f38254c8729abfa1d7a",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "publishedAt": "2026-12-22T20:43:51+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -69,7 +119,7 @@
       "id": "47faceabab2e388ea559f71d2d919501d89cb6a76371422affee05047174872d",
       "title": "Are we in the middle of the next crypto war?",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "publishedAt": "2026-12-22T15:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
@@ -216,16 +266,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "summary": "Comments",
-      "publishedAt": "2026-12-22T00:09:39+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -246,23 +286,13 @@
       "color": "#5B48D9"
     },
     {
-      "id": "4c4137f7e110523a2af78e689ce087d38479c8f9e681c4b6ac92f8b6c0c7748b",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "publishedAt": "2026-12-21T21:55:48+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "84fa61836dd1ca8c45b3e4a1b918c3afd2e3565d805d9b3214db9ae8e89ce0db",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "publishedAt": "2026-12-21T21:35:40+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
+      "id": "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usa",
+      "publishedAt": "2026-12-21T23:47:39+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -366,36 +396,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "13aad096794888b0e1b7e7b23a40ae50727bb4f86f3ea3f4fa8b214e67612b95",
-      "title": "The Web Component (Datasette Advent Day 20)",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
-      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own ",
-      "publishedAt": "2026-12-20T22:50:17+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "5602dab254674f2cd18708f2605721da0a31d574febaab79cfcaf3a3ce61561c",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed usin",
-      "publishedAt": "2026-12-19T23:56:01+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "8033923ccfbafa08423c38b82c4ebff5dc22aaf78c78f9b7384928e08b3467d0",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology",
-      "publishedAt": "2026-12-19T21:53:24+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "4f3661a5955767928c8c801bcc573ca9ebac4a3959326534f2cb0a4cb9808a3b",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
@@ -488,7 +488,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-22T17:17:12.205393+00:00",
+    "generatedAt": "2026-12-23T01:08:47.152298+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1679,7 +1679,7 @@
         ],
         "value": 6.0686,
         "period": "2026-12-22",
-        "retrievedAt": "2026-12-22T17:17:12.205358+00:00",
+        "retrievedAt": "2026-12-23T01:08:47.152254+00:00",
         "stale": false
       },
       {
@@ -2871,7 +2871,7 @@
         ],
         "value": 11.2555,
         "period": "2026-12-22",
-        "retrievedAt": "2026-12-22T17:17:12.205387+00:00",
+        "retrievedAt": "2026-12-23T01:08:47.152291+00:00",
         "stale": false
       },
       {
@@ -4063,7 +4063,7 @@
         ],
         "value": 1.069,
         "period": "2026-12-22",
-        "retrievedAt": "2026-12-22T17:17:12.205393+00:00",
+        "retrievedAt": "2026-12-23T01:08:47.152298+00:00",
         "stale": false
       },
       {
