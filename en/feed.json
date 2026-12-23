@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "title": "Quoting Boris Cherny",
+      "content_text": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I sta",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -311,26 +331,6 @@
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
       "title": "Quoting Artificial Analysis",
       "content_text": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 po",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-21T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "content_text": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usa",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
