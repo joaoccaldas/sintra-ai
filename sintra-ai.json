@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:27:52.441284+00:00",
+  "generatedAt": "2026-12-23T09:22:06.609982+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,30 @@
   "itemCount": 47,
   "items": [
     {
+      "id": "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "summary": "Comments",
+      "publishedAt": "2026-12-23T06:27:34+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ac1ca5b3d72871ea4f909bc7e98dcfe9c55968c12819bed3f8cd85b15db65e93",
+      "title": "JP Morgan AI Tracker report [pdf]",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "summary": "32 points · 6 comments on Hacker News",
+      "publishedAt": "2026-12-23T05:03:17+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "232e7cf5b1ff734af78978dad68db409645df5ac639277ff85c92760e587bdb7",
       "title": "The bitter lesson is still upon us",
       "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
-      "summary": "67 points · 24 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-23T02:59:09+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +89,7 @@
       "id": "3ee7f1651226c2d70f6345a4877777f72182b4aade1e2931b6837bc57a947ba6",
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing",
-      "summary": "240 points · 55 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-22T22:02:33+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,18 +119,8 @@
       "id": "58adffbf5c40c0cfff2130eb97254c6680d242683c450c6eb154b231541c5138",
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "summary": "229 points · 155 comments on Hacker News",
+      "summary": "233 points · 158 comments on Hacker News",
       "publishedAt": "2026-12-22T21:02:33+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "69b56e7dec2f9170e194ceae1431b657ddbe18e637f4b8940956408672721d29",
-      "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
-      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "summary": "69 points · 1 comments on Hacker News",
-      "publishedAt": "2026-12-22T20:56:14+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -123,16 +133,6 @@
       "publishedAt": "2026-12-22T20:43:51+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7de1d1a9e2b79462279c2ac3125b9407e8746197921230f00c3ad9ae8dcbf6f8",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "summary": "433 points · 193 comments on Hacker News",
-      "publishedAt": "2026-12-22T20:33:31+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
