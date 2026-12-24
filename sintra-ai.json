@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:50:48.785268+00:00",
+  "generatedAt": "2026-12-24T15:51:11.346322+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,26 @@
   ],
   "itemCount": 50,
   "items": [
+    {
+      "id": "a185b8617d74741000700cf7789de120f5d4891f23ed37d340ed10743b1da262",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "033c47c46bd6dfbadb7b6ca2d0876c23c26497a580153575805de150c174fbcf",
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "summary": "Comments",
+      "publishedAt": "2026-12-24T13:33:24+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -79,7 +99,7 @@
       "id": "85bbee8419a9f73d67a49321a0904504bbf4768d26ab0994ffe2fc1a6b623957",
       "title": "Perplexity for Engineering",
       "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "summary": "86 points · 38 comments on Hacker News",
+      "summary": "87 points · 38 comments on Hacker News",
       "publishedAt": "2026-12-23T20:41:53+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,18 +109,8 @@
       "id": "1d6c4a6dd94e5f0a78b1bd4002b62f1365732a061743da6e1047c53744064d3f",
       "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
       "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence",
-      "summary": "32 points · 8 comments on Hacker News",
+      "summary": "33 points · 8 comments on Hacker News",
       "publishedAt": "2026-12-23T20:32:09+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "af2e248fe0dadfbff2cdc823cbce5f81e9cde1b84ab35dcf63fab62d22e1441d",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "193 points · 93 comments on Hacker News",
-      "publishedAt": "2026-12-23T19:56:25+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -231,16 +241,6 @@
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "publishedAt": "2026-12-22T21:13:30+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b364f0c034ed7c26ff86191305aaa47887bfea5cea387f38254c8729abfa1d7a",
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "publishedAt": "2026-12-22T20:43:51+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
