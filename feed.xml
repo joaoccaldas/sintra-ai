@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 00:24:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:56:02 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Datasette Edit (Datasette Advent Day 23)]]></title>
+    <description><![CDATA[Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser ]]></description>
+    <link>https://simonwillison.net/2026/Dec/23/datasette-edit</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/datasette-edit</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’]]></title>
@@ -62,6 +71,15 @@
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny</guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[A Sonnet for Another Machine]]></title>
+    <description><![CDATA[OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.]]></description>
+    <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+    <guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>OpenAI</category>
   </item>
 
   <item>
@@ -152,24 +170,6 @@
     <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Google DeepMind</category>
-  </item>
-
-  <item>
-    <title><![CDATA[An update on OpenAI’s approach to safety cases]]></title>
-    <description><![CDATA[OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]></description>
-    <link>https://openai.com/index/openai-safety-cases-update</link>
-    <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI in science: 5 existential questions, answered]]></title>
-    <description><![CDATA[The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unk]]></description>
-    <link>https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
   </item>
 
   <item>
