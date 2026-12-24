@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:57:00.390314+00:00",
+  "generatedAt": "2026-12-24T22:57:19.771386+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,13 +13,33 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 50,
+  "itemCount": 49,
   "items": [
+    {
+      "id": "125c1291bcb99fb7c0fe3b0736c85603e8bf37c41ed6f0adc80d2d06bfeb5c2b",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "publishedAt": "2026-12-24T22:32:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7d92af8bf3713448b624b01db43694a38a227eeebaf1b840bbe6278ff9e70432",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "summary": "Comments",
+      "publishedAt": "2026-12-24T22:16:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "745b564e49eb8f59269c5718dd0e0f8005f4f73ae475a30b81542c3fa11c6189",
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-      "summary": "31 points · 10 comments on Hacker News",
+      "summary": "35 points · 13 comments on Hacker News",
       "publishedAt": "2026-12-24T18:55:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +49,7 @@
       "id": "a1170d1f891dc653dfa3e7183044620163731aa24f1dc684226ffb8dbed9f6b6",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
-      "summary": "41 points · 14 comments on Hacker News",
+      "summary": "50 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-24T17:17:48+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +69,7 @@
       "id": "97a16d254f71db6ac7156134ccdb0fbaf6389d02ccae9693aa6021794321333d",
       "title": "I'm an AI Researcher. I Had AI Psychosis",
       "url": "https://thewalrus.ca/ai-psychosis",
-      "summary": "42 points · 38 comments on Hacker News",
+      "summary": "46 points · 44 comments on Hacker News",
       "publishedAt": "2026-12-24T15:18:54+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -106,16 +126,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "summary": "520 points · 185 comments on Hacker News",
-      "publishedAt": "2026-12-23T23:51:07+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "d725068dc77236aefb9db8b1db061ed0150d63d305e43b275d74b7ff3cdff23b",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
@@ -162,16 +172,6 @@
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and bu",
       "publishedAt": "2026-12-23T17:00:00+00:00",
       "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "208aef7a332faa93d62d3be20ce978d00bd3369621ee8188ef556d6f0cebedfb",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "publishedAt": "2026-12-23T16:43:29+00:00",
-      "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
     },
@@ -503,16 +503,6 @@
       "publishedAt": "2026-12-17T14:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "da82f599e542f574965cf59a8c275ae4035926ccf99047573a95b9e963a00a4e",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handfu",
-      "publishedAt": "2026-12-17T09:40:09+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
       "color": "#5B48D9"
     }
   ],
