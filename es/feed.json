@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "title": "AI is giving people an extreme case of future shock",
+      "content_text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what wou",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-24T00:00:00.000Z",
+      "tags": [
+        "MIT Technology Review",
+        "MIT Technology Review",
+        "Press",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/23/datasette-edit",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -342,26 +362,6 @@
       "tags": [
         "OpenAI",
         "OpenAI",
-        "Labs",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "title": "Bringing real-time security oversight to AI agents",
-      "content_text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-22T00:00:00.000Z",
-      "tags": [
-        "Google DeepMind",
-        "Google DeepMind",
         "Labs",
         "Live"
       ]
