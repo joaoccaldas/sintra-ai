@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:48:51.354674+00:00",
+  "generatedAt": "2026-12-25T12:23:45.493198+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 43,
   "items": [
+    {
+      "id": "ab31e03bd1d23021b73e5f01e909da8a1b9d6ceb8e5ebd75836c50f1a59c3b52",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built",
+      "publishedAt": "2026-12-25T11:31:54+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "00131e8ef942a935239bc610d6ab69c2ac36c8a0e851a8b00b2f4e63666f1d71",
       "title": "KDA: Kernel Design Agents",
@@ -119,7 +129,7 @@
       "id": "745b564e49eb8f59269c5718dd0e0f8005f4f73ae475a30b81542c3fa11c6189",
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-      "summary": "52 points · 28 comments on Hacker News",
+      "summary": "54 points · 30 comments on Hacker News",
       "publishedAt": "2026-12-24T18:55:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -129,7 +139,7 @@
       "id": "a1170d1f891dc653dfa3e7183044620163731aa24f1dc684226ffb8dbed9f6b6",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
-      "summary": "73 points · 20 comments on Hacker News",
+      "summary": "74 points · 21 comments on Hacker News",
       "publishedAt": "2026-12-24T17:17:48+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -291,16 +301,6 @@
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
       "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
       "publishedAt": "2026-12-22T23:57:20+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "50cf734ff5980a81f1e985806947b26ead825f822f281298ad2dd3bbadf2122c",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "publishedAt": "2026-12-22T23:53:09+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
