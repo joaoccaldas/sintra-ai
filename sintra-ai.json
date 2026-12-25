@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:58:44.942702+00:00",
+  "generatedAt": "2026-12-25T06:00:47.311513+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,68 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 49,
+  "itemCount": 43,
   "items": [
+    {
+      "id": "00131e8ef942a935239bc610d6ab69c2ac36c8a0e851a8b00b2f4e63666f1d71",
+      "title": "KDA: Kernel Design Agents",
+      "url": "https://arxiv.org/abs/2612.38337",
+      "summary": "Authors: Dongyun Zou, Yixin Dong, Junxian Guo, Song Bian, Hongyi Jin, Yahui Cui, Avery Huang, Mengmeng Sun, Alan Wang, Junlin Liu, Haozheng Fan, Zihao Ye, Junru Shao, Ruyi Xu, Xingyang Li, Sihao Liu, Xiaoyu Zhang, Lesheng Jin, Jiacheng Yang, Tianqi Chen, Luis ",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "024ae98c7a511da4ed3ead2d6dc83f20eefad2a900b0bdb05f87c036dbb2d64a",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "url": "https://arxiv.org/abs/2612.39379",
+      "summary": "Authors: Yaoxin Wu, Yue Yu, Hexiang Li, Jie Gao, Yingqian Zhang, Zhiyuan Liu · arXiv:2612.39379v1 Announce Type: new Abstract: Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0296e98b8c55f63fc01ffc77af5fed60f1ab68e80d8990615e99a5e62e406724",
+      "title": "Using Epistemic Observability in Agentic Systems for Combating Hallucinations",
+      "url": "https://arxiv.org/abs/2612.39299",
+      "summary": "Authors: Tony Mason, Vaastav Anand · arXiv:2612.39299v1 Announce Type: new Abstract: LLMs are increasingly deployed as components of production systems, introducing a fundamental challenge: generated outputs may contain fabrications, while verification incurs ",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "02bed726291a5992c00e27eeca6356c74f7e7d79ae78bdaba886a9b2002472e3",
+      "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+      "url": "https://arxiv.org/abs/2612.39217",
+      "summary": "Authors: Withanage Bhagya Madushani Perera, Smitha Devidas Kumar · arXiv:2612.39217v1 Announce Type: new Abstract: The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating extensive resources can be d",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0431aeb1f1c4913d887bf30d8114235d8e536886ec40c328ff1117184f90dbdc",
+      "title": "Reveal Policies in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "summary": "Authors: Xingzi Xu, Karim Bouyarmane · arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is p",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "05cca3b6210180bde5fe8e2a44fd69e93da6d696ec54b3bb8cf045946ba817b3",
+      "title": "Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks",
+      "url": "https://arxiv.org/abs/2612.39582",
+      "summary": "Authors: Haoyi Zhang · arXiv:2612.39582v1 Announce Type: new Abstract: A world action model (WAM) predicts how a scene will evolve together with the actions of the robot, and this prediction makes every decision expensive. The cost is uniform, whereas the need",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
     {
       "id": "8fa5dc6547451b699068d8fb763fe75b3e141a6f7f2bf387f42dcdb533dcbec6",
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -39,7 +99,7 @@
       "id": "7d92af8bf3713448b624b01db43694a38a227eeebaf1b840bbe6278ff9e70432",
       "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "102 points · 33 comments on Hacker News",
+      "summary": "102 points · 34 comments on Hacker News",
       "publishedAt": "2026-12-24T22:16:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +119,7 @@
       "id": "745b564e49eb8f59269c5718dd0e0f8005f4f73ae475a30b81542c3fa11c6189",
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-      "summary": "47 points · 23 comments on Hacker News",
+      "summary": "49 points · 24 comments on Hacker News",
       "publishedAt": "2026-12-24T18:55:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +129,7 @@
       "id": "a1170d1f891dc653dfa3e7183044620163731aa24f1dc684226ffb8dbed9f6b6",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
-      "summary": "63 points · 20 comments on Hacker News",
+      "summary": "64 points · 20 comments on Hacker News",
       "publishedAt": "2026-12-24T17:17:48+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -286,66 +346,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "05deee722bc4203bf167a86fc72e80029c6b236bf6e36689122a8f73c8777a22",
-      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
-      "url": "https://arxiv.org/abs/2612.31936",
-      "summary": "Authors: Binfeng Xu, Jian Hu, Hao Zhang, Shaokun Zhang, Yifan Zhang, Michael Demoret, Jan Kautz, Yi Dong · arXiv:2612.31936v1 Announce Type: new Abstract: We introduce Skill2Env, a human-aligned and scalable data recipe for modern agentic RL. The path to safe ",
-      "publishedAt": "2026-12-22T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "09f104af55973c527deb9521024e806f7493ef040b15a948c281bf7fd4d24f25",
-      "title": "Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development",
-      "url": "https://arxiv.org/abs/2612.32220",
-      "summary": "Authors: Yang Liu, He Wang, Qianqian Xu, Peisong Wen, Siran Dai, Qingming Huang · arXiv:2612.32220v1 Announce Type: new Abstract: Virtual embryo modeling aims to predict how embryonic cells modulate gene expression, organize into 3D tissues, and respond to gen",
-      "publishedAt": "2026-12-22T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0b01712cbf80b58c15d0cbb194dddd85960058454bdaca4735bc913247c2e5f5",
-      "title": "Single-Scan Brain-Age Outpaces Two-Scan Pace Models",
-      "url": "https://arxiv.org/abs/2612.32095",
-      "summary": "Authors: \\.Ilke Z\\\"ulal \\.Ibicek, \\\"Omer Faruk Durug\\\"ol, Bernhard Kainz · arXiv:2612.32095v1 Announce Type: new Abstract: Brain-age from a single MRI scan is a widely used marker of brain health, but estimating the pace of brain aging (years of brain aging pe",
-      "publishedAt": "2026-12-22T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0d050cbf7e65e70dc84f6a438d71712e9a508cc0805b6ae84046aa72223bfc68",
-      "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
-      "url": "https://arxiv.org/abs/2612.32236",
-      "summary": "Authors: Wenyu He, Qiusheng Zhao, Tiancheng Cai, Cheng Gu, Jiyuan Li, Anbang Liu, Shaochong Lin, Zuo-Jun Max Shen · arXiv:2612.32236v1 Announce Type: new Abstract: In industrial transport networks, such as automated material handling systems (AMHS) in modern s",
-      "publishedAt": "2026-12-22T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "10f37ea16ab848d45114146991575ab8e7c6906dcb427e937278227d16be198b",
-      "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
-      "url": "https://arxiv.org/abs/2612.33056",
-      "summary": "Authors: Wenhao Yuan, Chenchen Lin, Jian Chen, Jinfeng Xu, Shujie Li, Edith Cheuk-Han Ngai · arXiv:2612.33056v1 Announce Type: new Abstract: Long-horizon LLM agents can continually improve by consolidating accumulated experience into their model parameters, ye",
-      "publishedAt": "2026-12-22T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1ba2d8780088d83509b4756d21027c61a4d046f0408149ce074b51792c4b7376",
-      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
-      "url": "https://arxiv.org/abs/2612.33108",
-      "summary": "Authors: Nicolas Schuler, Vincenzo Scotti, Raffaela Mirandola · arXiv:2612.33108v1 Announce Type: new Abstract: Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Un",
-      "publishedAt": "2026-12-22T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
       "id": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -443,66 +443,6 @@
       "publishedAt": "2026-12-18T05:00:13+00:00",
       "source": "Hugging Face",
       "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "summary": "",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "summary": "",
-      "publishedAt": "2026-12-17T22:51:03+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "summary": "",
-      "publishedAt": "2026-12-17T19:24:18+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "4b512fbdde871c84489d8811c5da92f5c57be4e208a7e12446d26b407b903db4",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "78f8c504bb7bc87e0a2761dad1ef2fb445399ccbf573531d7b95bd787ed818bb",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9c77a1b5e0b6291529fcce0bc511cee8606f260a55f12933d545b739e30106bd",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "publishedAt": "2026-12-17T14:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
       "color": "#5B48D9"
     }
   ],
