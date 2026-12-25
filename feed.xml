@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 23:12:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:12:35 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)]]></title>
+    <description><![CDATA[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, ]]></description>
+    <link>https://simonwillison.net/2026/Dec/24/dbshare-town</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/24/dbshare-town</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[In defense of OpenAI’s anti-capitalist poet AI agents]]></title>
@@ -150,15 +159,6 @@
     <description><![CDATA[Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude]]></description>
     <link>https://simonwillison.net/2026/Dec/22/llm-anthropic</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/22/llm-anthropic</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[asgi-gzip 0.4]]></title>
-    <description><![CDATA[Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression ta]]></description>
-    <link>https://simonwillison.net/2026/Dec/22/asgi-gzip</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/22/asgi-gzip</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
