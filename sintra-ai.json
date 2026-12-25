@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:24:15.445693+00:00",
+  "generatedAt": "2026-12-25T16:24:34.839535+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,30 @@
   "itemCount": 43,
   "items": [
     {
+      "id": "6808078777b577340b4852edd799fae4fb53f7ee2a46022a38138181c9b8ae09",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl",
+      "publishedAt": "2026-12-25T15:45:33+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "414d06010e291d0430e7f8a7be5f09597a9e9b36750a517009b8534793c7f04b",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "summary": "35 points · 4 comments on Hacker News",
+      "publishedAt": "2026-12-25T14:59:14+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "873d3ef410f6b1e7c379bde49155772e75c79d7ff26f6fb95090291508afc64b",
       "title": "Show HN: Open-source Pixel Art games harness",
       "url": "https://pixelart.studio/",
-      "summary": "Comments",
+      "summary": "59 points · 44 comments on Hacker News",
       "publishedAt": "2026-12-25T11:34:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -119,7 +139,7 @@
       "id": "7d92af8bf3713448b624b01db43694a38a227eeebaf1b840bbe6278ff9e70432",
       "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "111 points · 34 comments on Hacker News",
+      "summary": "112 points · 34 comments on Hacker News",
       "publishedAt": "2026-12-24T22:16:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -163,16 +183,6 @@
       "publishedAt": "2026-12-24T16:01:28+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "97a16d254f71db6ac7156134ccdb0fbaf6389d02ccae9693aa6021794321333d",
-      "title": "I'm an AI Researcher. I Had AI Psychosis",
-      "url": "https://thewalrus.ca/ai-psychosis",
-      "summary": "51 points · 50 comments on Hacker News",
-      "publishedAt": "2026-12-24T15:18:54+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -291,16 +301,6 @@
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
       "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 mill",
       "publishedAt": "2026-12-22T23:58:27+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c25c9f08a59442b56edf3688caad3d12944ead0e753dc8011257dd6591ee2e11",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-      "publishedAt": "2026-12-22T23:57:20+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
