@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:57:19.771386+00:00",
+  "generatedAt": "2026-12-24T23:57:37.136565+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 49,
   "items": [
     {
+      "id": "8fa5dc6547451b699068d8fb763fe75b3e141a6f7f2bf387f42dcdb533dcbec6",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, ",
+      "publishedAt": "2026-12-24T22:58:15+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
       "id": "125c1291bcb99fb7c0fe3b0736c85603e8bf37c41ed6f0adc80d2d06bfeb5c2b",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
@@ -29,8 +39,18 @@
       "id": "7d92af8bf3713448b624b01db43694a38a227eeebaf1b840bbe6278ff9e70432",
       "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "Comments",
+      "summary": "92 points · 30 comments on Hacker News",
       "publishedAt": "2026-12-24T22:16:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "525c6cccb8035dcb6d66c15da61af62a5396762b49b361795556914f59c22ab0",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "summary": "Comments",
+      "publishedAt": "2026-12-24T21:42:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -39,7 +59,7 @@
       "id": "745b564e49eb8f59269c5718dd0e0f8005f4f73ae475a30b81542c3fa11c6189",
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-      "summary": "35 points · 13 comments on Hacker News",
+      "summary": "41 points · 14 comments on Hacker News",
       "publishedAt": "2026-12-24T18:55:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +69,7 @@
       "id": "a1170d1f891dc653dfa3e7183044620163731aa24f1dc684226ffb8dbed9f6b6",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
-      "summary": "50 points · 17 comments on Hacker News",
+      "summary": "56 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-24T17:17:48+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +89,7 @@
       "id": "97a16d254f71db6ac7156134ccdb0fbaf6389d02ccae9693aa6021794321333d",
       "title": "I'm an AI Researcher. I Had AI Psychosis",
       "url": "https://thewalrus.ca/ai-psychosis",
-      "summary": "46 points · 44 comments on Hacker News",
+      "summary": "48 points · 44 comments on Hacker News",
       "publishedAt": "2026-12-24T15:18:54+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,18 +109,8 @@
       "id": "033c47c46bd6dfbadb7b6ca2d0876c23c26497a580153575805de150c174fbcf",
       "title": "Loyal Puli 1.5",
       "url": "https://loyal.ai/puli1.5",
-      "summary": "140 points · 41 comments on Hacker News",
+      "summary": "144 points · 41 comments on Hacker News",
       "publishedAt": "2026-12-24T13:33:24+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Comments",
-      "publishedAt": "2026-12-24T11:33:09+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -231,16 +241,6 @@
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "publishedAt": "2026-12-22T23:53:09+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0f2acb62b22c7ce9fdcda2ad69750563f234c2d3a5f854e271e222831cb70d7e",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression ta",
-      "publishedAt": "2026-12-22T23:49:26+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
