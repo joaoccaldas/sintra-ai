@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:27:12.245424+00:00",
+  "generatedAt": "2026-12-25T23:27:25.412508+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 43,
   "items": [
+    {
+      "id": "b41328d61c54e820632350440d9d929af2ccc320f5814c4aea281292962d0495",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "publishedAt": "2026-12-25T23:25:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "30c9e9989bca1a5dd2122c74b72b83efc4ec55ea977cedcc0fd5f5a0019aa37c",
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -36,10 +46,20 @@
       "color": "#5B48D9"
     },
     {
+      "id": "039e875e65cd9b2e22fbe58d32d3c8b8995b93e6703792606235410f2dce98bd",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "summary": "Comments",
+      "publishedAt": "2026-12-25T17:35:19+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "6f940f7178d27e4e8a2b87899502cff16f97ddc2a484c055df5a60360a269ebe",
       "title": "AI Is an Anti-Tool",
       "url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-      "summary": "49 points · 34 comments on Hacker News",
+      "summary": "53 points · 36 comments on Hacker News",
       "publishedAt": "2026-12-25T16:21:01+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,18 +89,8 @@
       "id": "414d06010e291d0430e7f8a7be5f09597a9e9b36750a517009b8534793c7f04b",
       "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "summary": "65 points · 12 comments on Hacker News",
+      "summary": "68 points · 13 comments on Hacker News",
       "publishedAt": "2026-12-25T14:59:14+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "59dfe4b3e1da1147c7866c0ef0c626964094836e1241ebfceb6b28a71ed65809",
-      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "url": "https://github.com/cl3m/swift-native",
-      "summary": "39 points · 12 comments on Hacker News",
-      "publishedAt": "2026-12-25T14:02:29+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -231,16 +241,6 @@
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "publishedAt": "2026-12-23T18:51:10+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d3cd5d84a6bbe43a66c5af0d1d72df211730ae0137e986da5b71fd2667bee69b",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "publishedAt": "2026-12-23T18:12:10+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
