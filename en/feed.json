@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "title": "Pelican brass band Christmas carols",
+      "content_text": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-25T00:00:00.000Z",
+      "tags": [
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
@@ -311,26 +331,6 @@
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
       "content_text": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 mill",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-22T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
-      "title": "datasette-export-database 0.3a3",
-      "content_text": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,

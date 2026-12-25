@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 15:25:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:25:39 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Pelican brass band Christmas carols]]></title>
+    <description><![CDATA[For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl]]></description>
+    <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/pelican-brass-band</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[How I build and release Datasette plugins (Datasette Advent Day 25)]]></title>
@@ -150,15 +159,6 @@
     <description><![CDATA[Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 mill]]></description>
     <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/22/opentelemetry-traces</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[datasette-export-database 0.3a3]]></title>
-    <description><![CDATA[Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.]]></description>
-    <link>https://simonwillison.net/2026/Dec/22/datasette-export-database</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/22/datasette-export-database</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
