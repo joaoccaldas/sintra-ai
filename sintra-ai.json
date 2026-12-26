@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:00:09.857424+00:00",
+  "generatedAt": "2026-12-26T08:04:14.717223+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 41,
   "items": [
+    {
+      "id": "6cd86eead6df60771d0defcc05598824ee79cf7dd90ae192afde206b7cf80555",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the iss",
+      "publishedAt": "2026-12-26T05:10:47+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "0058352346aaa50a10a11b4cbee5ce707f29be2cb4580ba969ad45e1d543acf8",
       "title": "Design and Analysis of Nano Medical Foundation Models",
@@ -79,7 +89,7 @@
       "id": "73c102af9ecdce169f14bea5aa6b1ef2924d5782c91590d0d0889ee5b91061ea",
       "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "77 points · 89 comments on Hacker News",
+      "summary": "84 points · 93 comments on Hacker News",
       "publishedAt": "2026-12-26T01:55:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +109,7 @@
       "id": "30c9e9989bca1a5dd2122c74b72b83efc4ec55ea977cedcc0fd5f5a0019aa37c",
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://github.com/daedlock/hyperbox",
-      "summary": "144 points · 75 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-25T20:26:59+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,7 +119,7 @@
       "id": "0633cc0096e4c15b7052f96c21e4c7f70dd0afeb5e8d7b03b1fc99811d9d4dea",
       "title": "Jev 1.16",
       "url": "https://typesafe.ai/blog/jev-1-16",
-      "summary": "154 points · 86 comments on Hacker News",
+      "summary": "158 points · 87 comments on Hacker News",
       "publishedAt": "2026-12-25T19:15:02+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -129,7 +139,7 @@
       "id": "039e875e65cd9b2e22fbe58d32d3c8b8995b93e6703792606235410f2dce98bd",
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-      "summary": "57 points · 2 comments on Hacker News",
+      "summary": "Comments",
       "publishedAt": "2026-12-25T17:35:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -293,16 +303,6 @@
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "09e764d8e7ce7bb52d74dd4e8c6f2522d715cdb7db6026d37c5cb2170f923db0",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 mill",
-      "publishedAt": "2026-12-22T23:58:27+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
