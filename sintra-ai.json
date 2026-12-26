@@ -428,7 +428,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-25T20:28:09.295539+00:00",
+    "generatedAt": "2026-12-26T14:43:54.730776+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1627,8 +1627,8 @@
         ],
         "value": 6.0418,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-25T20:28:09.295495+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-26T14:43:54.730733+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2827,8 +2827,8 @@
         ],
         "value": 11.238,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-25T20:28:09.295532+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-26T14:43:54.730771+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -4027,8 +4027,8 @@
         ],
         "value": 1.0695,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-25T20:28:09.295539+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-26T14:43:54.730776+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
