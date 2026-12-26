@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 07:36:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:06:53 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Quoting Sholto Douglas, Anthropic]]></title>
+    <description><![CDATA[5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the iss]]></description>
+    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/26/sholto-douglas</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[2026 was the year AI pace-quitting became a thing]]></title>
@@ -152,15 +161,6 @@
     <guid isPermaLink="true">https://openai.com/index/animating-worlds</guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>OpenAI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)]]></title>
-    <description><![CDATA[Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 mill]]></description>
-    <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/22/opentelemetry-traces</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
   </item>
 
   <item>
