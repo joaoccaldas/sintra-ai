@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:07:24.167126+00:00",
+  "generatedAt": "2026-12-26T20:07:45.300410+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -23,6 +23,16 @@
       "publishedAt": "2026-12-26T18:25:12+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c98127a17945221df89875d39b1fc327767c433c46690d0670fedac6307539df",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "summary": "59 points · 12 comments on Hacker News",
+      "publishedAt": "2026-12-26T17:32:50+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -139,28 +149,18 @@
       "id": "30c9e9989bca1a5dd2122c74b72b83efc4ec55ea977cedcc0fd5f5a0019aa37c",
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://github.com/daedlock/hyperbox",
-      "summary": "213 points · 143 comments on Hacker News",
+      "summary": "213 points · 149 comments on Hacker News",
       "publishedAt": "2026-12-25T20:26:59+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "0633cc0096e4c15b7052f96c21e4c7f70dd0afeb5e8d7b03b1fc99811d9d4dea",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "summary": "179 points · 89 comments on Hacker News",
-      "publishedAt": "2026-12-25T19:15:02+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a6995c58c35bac430c5416125a1d043bade1a84d1734a396388680a1eba6c969",
-      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
-      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-      "summary": "40 points · 31 comments on Hacker News",
-      "publishedAt": "2026-12-25T18:29:40+00:00",
+      "id": "45e8fffd69ed3725d8af01c2408667b25d28d6c8e3e32e51c94d2ee1a6a5a7de",
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
+      "summary": "Comments",
+      "publishedAt": "2026-12-25T19:46:29+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
