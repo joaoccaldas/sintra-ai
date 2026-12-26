@@ -4092,7 +4092,7 @@
         "value": 2.2857464902475,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.969016+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4156,7 +4156,7 @@
         "value": 1.2284785040422,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.969031+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4220,7 +4220,7 @@
         "value": 1.39683405129519,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.969033+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4284,7 +4284,7 @@
         "value": 2.16138195623856,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.969035+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4348,7 +4348,7 @@
         "value": 5.01675279604836,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:26:00.934809+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4412,7 +4412,7 @@
         "value": 2.46605755272817,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:26:00.934890+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4476,7 +4476,7 @@
         "value": 0.679015259300199,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:26:00.934898+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4540,7 +4540,7 @@
         "value": 2.94952520485207,
         "period": "2024-01-01",
         "retrievedAt": "2026-12-25T06:26:00.934902+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4604,7 +4604,7 @@
         "value": 5.97,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.962859+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4668,7 +4668,7 @@
         "value": 6.28387535643148,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.962877+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4732,7 +4732,7 @@
         "value": 8.694,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.962880+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4796,7 +4796,7 @@
         "value": 4.198,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-25T06:25:29.962882+00:00",
-        "stale": false
+        "stale": true
       }
     ]
   }
