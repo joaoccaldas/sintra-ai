@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:47:19.678284+00:00",
+  "generatedAt": "2026-12-27T20:47:45.354817+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -26,6 +26,26 @@
       "color": "#5B48D9"
     },
     {
+      "id": "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary": "46 points · 8 comments on Hacker News",
+      "publishedAt": "2026-12-27T19:28:49+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6a91f453d22cfea2c8c0580efdffbae7a7fa1b1cbb60ee4279a99f11c492d59f",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "summary": "76 points · 65 comments on Hacker News",
+      "publishedAt": "2026-12-27T19:18:59+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "c35754e170ee60530a801b09748e2be8271d2f01775bce5a21119d4d92f976ec",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
@@ -49,7 +69,7 @@
       "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "251 points · 173 comments on Hacker News",
+      "summary": "284 points · 196 comments on Hacker News",
       "publishedAt": "2026-12-27T13:29:24+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,7 +109,7 @@
       "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "424 points · 226 comments on Hacker News",
+      "summary": "446 points · 232 comments on Hacker News",
       "publishedAt": "2026-12-27T09:16:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +119,7 @@
       "id": "5233420ebe3f11ceed25f80130593653bd0522001cbd09588fcf906f6dd846ea",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "summary": "126 points · 63 comments on Hacker News",
+      "summary": "132 points · 66 comments on Hacker News",
       "publishedAt": "2026-12-27T04:46:00+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -111,26 +131,6 @@
       "url": "https://osaidefense.org/",
       "summary": "Comments",
       "publishedAt": "2026-12-27T04:16:32+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "efdd5b455868ebf7a53b8db5d09928e896229b2cc9e17e0ef829f768e4a63f0e",
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "134 points · 73 comments on Hacker News",
-      "publishedAt": "2026-12-26T23:38:35+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c15b90e3fae5242d5000c635734304dccd8519ae2e87f739830727918c91990e",
-      "title": "Can AI do your taxes? Not quite yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "summary": "32 points · 72 comments on Hacker News",
-      "publishedAt": "2026-12-26T22:49:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -438,7 +438,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-27T14:44:55.373578+00:00",
+    "generatedAt": "2026-12-27T20:45:04.125958+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1637,7 +1637,7 @@
         ],
         "value": 6.0418,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-27T14:44:55.373554+00:00",
+        "retrievedAt": "2026-12-27T20:45:04.125932+00:00",
         "stale": false
       },
       {
@@ -2837,7 +2837,7 @@
         ],
         "value": 11.238,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-27T14:44:55.373574+00:00",
+        "retrievedAt": "2026-12-27T20:45:04.125951+00:00",
         "stale": false
       },
       {
@@ -4037,7 +4037,7 @@
         ],
         "value": 1.0695,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-27T14:44:55.373578+00:00",
+        "retrievedAt": "2026-12-27T20:45:04.125958+00:00",
         "stale": false
       },
       {
