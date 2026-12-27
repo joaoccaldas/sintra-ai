@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:44:54.180710+00:00",
+  "generatedAt": "2026-12-27T15:45:26.807876+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,28 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 41,
+  "itemCount": 42,
   "items": [
+    {
+      "id": "626a9cf1fa76876d35b8ec4fccc917817e5db7dedb391111c7b33855eeee7e7f",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "summary": "",
+      "publishedAt": "2026-12-27T14:50:31+00:00",
+      "source": "Google DeepMind",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "summary": "Comments",
+      "publishedAt": "2026-12-27T13:29:24+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "bd28c6e529969bc7921617bbd1ae1651b8456e002edf64c9823b68538ae62480",
       "title": "Publishing Git repos with a static site generator",
@@ -79,8 +99,18 @@
       "id": "efdd5b455868ebf7a53b8db5d09928e896229b2cc9e17e0ef829f768e4a63f0e",
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "130 points · 68 comments on Hacker News",
+      "summary": "131 points · 70 comments on Hacker News",
       "publishedAt": "2026-12-26T23:38:35+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "c15b90e3fae5242d5000c635734304dccd8519ae2e87f739830727918c91990e",
+      "title": "Can AI do your taxes? Not quite yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "summary": "31 points · 69 comments on Hacker News",
+      "publishedAt": "2026-12-26T22:49:13+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -103,26 +133,6 @@
       "publishedAt": "2026-12-26T18:25:12+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c98127a17945221df89875d39b1fc327767c433c46690d0670fedac6307539df",
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "summary": "68 points · 14 comments on Hacker News",
-      "publishedAt": "2026-12-26T17:32:50+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "summary": "Comments",
-      "publishedAt": "2026-12-26T16:19:19+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
