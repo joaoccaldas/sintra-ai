@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:46:56.683829+00:00",
+  "generatedAt": "2026-12-27T19:47:19.678284+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 42,
   "items": [
+    {
+      "id": "20ffc8394e1413d47cb26cc0eba4dee7a0531e7aaa019cba02032672cf2ad1b3",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "publishedAt": "2026-12-27T19:32:22+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
     {
       "id": "c35754e170ee60530a801b09748e2be8271d2f01775bce5a21119d4d92f976ec",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -39,7 +49,7 @@
       "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "221 points · 147 comments on Hacker News",
+      "summary": "251 points · 173 comments on Hacker News",
       "publishedAt": "2026-12-27T13:29:24+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "398 points · 221 comments on Hacker News",
+      "summary": "424 points · 226 comments on Hacker News",
       "publishedAt": "2026-12-27T09:16:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,7 +99,7 @@
       "id": "5233420ebe3f11ceed25f80130593653bd0522001cbd09588fcf906f6dd846ea",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "summary": "121 points · 61 comments on Hacker News",
+      "summary": "126 points · 63 comments on Hacker News",
       "publishedAt": "2026-12-27T04:46:00+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -251,16 +261,6 @@
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "publishedAt": "2026-12-24T22:32:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f04b1baec72bcfd8c214931696c35d7b8305b77039eb601f5616f6885dc6a61e",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "publishedAt": "2026-12-24T16:01:28+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
