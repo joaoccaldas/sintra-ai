@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:43:01.585836+00:00",
+  "generatedAt": "2026-12-27T12:43:58.143660+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,36 @@
   ],
   "itemCount": 41,
   "items": [
+    {
+      "id": "bd28c6e529969bc7921617bbd1ae1651b8456e002edf64c9823b68538ae62480",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a reposit",
+      "publishedAt": "2026-12-27T12:25:25+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e47576676425218ae7ecc06c5104ebd0c2e1f2fe4a55e395196aa7ae2fd9eb0e",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the p",
+      "publishedAt": "2026-12-27T11:54:04+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "57aa2403c8e75b79c011007ae80da85413a27a8abbd30be4825ee0500a86120e",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical d",
+      "publishedAt": "2026-12-27T10:05:56+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -49,7 +79,7 @@
       "id": "efdd5b455868ebf7a53b8db5d09928e896229b2cc9e17e0ef829f768e4a63f0e",
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "128 points · 63 comments on Hacker News",
+      "summary": "128 points · 66 comments on Hacker News",
       "publishedAt": "2026-12-26T23:38:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -196,16 +226,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "8fa5dc6547451b699068d8fb763fe75b3e141a6f7f2bf387f42dcdb533dcbec6",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
-      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, ",
-      "publishedAt": "2026-12-24T22:58:15+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "125c1291bcb99fb7c0fe3b0736c85603e8bf37c41ed6f0adc80d2d06bfeb5c2b",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
@@ -246,16 +266,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "61805c940f9adc71ee99591f01df21cbb0261a146dd580aad91d8be4d7cc0664",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
-      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser ",
-      "publishedAt": "2026-12-23T23:55:15+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "52d1500161dc006dc1b7dc774c3ed8b8a8254802c5bf43bc315764ba05ba4a17",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
@@ -273,16 +283,6 @@
       "publishedAt": "2026-12-23T17:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "fde318c80e4b4db026c5bb828215bccc332fd83472e756ff69a390d75a1d7131",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I sta",
-      "publishedAt": "2026-12-23T10:29:47+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
