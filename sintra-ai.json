@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:45:56.928667+00:00",
+  "generatedAt": "2026-12-27T17:46:25.964192+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 42,
   "items": [
     {
+      "id": "c35754e170ee60530a801b09748e2be8271d2f01775bce5a21119d4d92f976ec",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "publishedAt": "2026-12-27T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "626a9cf1fa76876d35b8ec4fccc917817e5db7dedb391111c7b33855eeee7e7f",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -29,7 +39,7 @@
       "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "Comments",
+      "summary": "173 points · 96 comments on Hacker News",
       "publishedAt": "2026-12-27T13:29:24+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +79,7 @@
       "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "Comments",
+      "summary": "363 points · 211 comments on Hacker News",
       "publishedAt": "2026-12-27T09:16:39+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "5233420ebe3f11ceed25f80130593653bd0522001cbd09588fcf906f6dd846ea",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "summary": "Comments",
+      "summary": "113 points · 55 comments on Hacker News",
       "publishedAt": "2026-12-27T04:46:00+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +109,7 @@
       "id": "efdd5b455868ebf7a53b8db5d09928e896229b2cc9e17e0ef829f768e4a63f0e",
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "132 points · 71 comments on Hacker News",
+      "summary": "132 points · 73 comments on Hacker News",
       "publishedAt": "2026-12-26T23:38:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -251,16 +261,6 @@
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "publishedAt": "2026-12-24T16:01:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "a185b8617d74741000700cf7789de120f5d4891f23ed37d340ed10743b1da262",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "publishedAt": "2026-12-24T15:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
