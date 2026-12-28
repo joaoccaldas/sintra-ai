@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:49:04.318841+00:00",
+  "generatedAt": "2026-12-28T02:49:18.617851+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 42,
   "items": [
     {
+      "id": "7bba698e06b332624e024e4245eea457e2b129400c3be6ed5ab5381f26ddd8ca",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "summary": "76 points · 18 comments on Hacker News",
+      "publishedAt": "2026-12-28T00:07:54+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "7f526381658765fe30471e9a90b52b26d8b23c061455e50785b69a140367d1ba",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
@@ -29,7 +39,7 @@
       "id": "e7f481b37cf3426ce3cecf8096d3f03c7c5f331ac58112b77a19b7e56f023e1c",
       "title": "US AI Compute to More Than Quintuple by 2028",
       "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "summary": "66 points · 70 comments on Hacker News",
+      "summary": "67 points · 71 comments on Hacker News",
       "publishedAt": "2026-12-27T21:24:28+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +69,7 @@
       "id": "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
       "title": "AI debt insurance cost surges to record level",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "summary": "177 points · 112 comments on Hacker News",
+      "summary": "190 points · 130 comments on Hacker News",
       "publishedAt": "2026-12-27T19:28:49+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +79,7 @@
       "id": "6a91f453d22cfea2c8c0580efdffbae7a7fa1b1cbb60ee4279a99f11c492d59f",
       "title": "Things AI won't do in 2027",
       "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "summary": "101 points · 95 comments on Hacker News",
+      "summary": "101 points · 97 comments on Hacker News",
       "publishedAt": "2026-12-27T19:18:59+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +109,7 @@
       "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "355 points · 281 comments on Hacker News",
+      "summary": "362 points · 289 comments on Hacker News",
       "publishedAt": "2026-12-27T13:29:24+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -133,16 +143,6 @@
       "publishedAt": "2026-12-27T10:05:56+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "518 points · 250 comments on Hacker News",
-      "publishedAt": "2026-12-27T09:16:39+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -438,7 +438,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-27T20:45:04.125958+00:00",
+    "generatedAt": "2026-12-28T02:45:35.542645+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1637,7 +1637,7 @@
         ],
         "value": 6.0418,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-27T20:45:04.125932+00:00",
+        "retrievedAt": "2026-12-28T02:45:35.542622+00:00",
         "stale": false
       },
       {
@@ -2837,7 +2837,7 @@
         ],
         "value": 11.238,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-27T20:45:04.125951+00:00",
+        "retrievedAt": "2026-12-28T02:45:35.542642+00:00",
         "stale": false
       },
       {
@@ -4037,7 +4037,7 @@
         ],
         "value": 1.0695,
         "period": "2026-12-24",
-        "retrievedAt": "2026-12-27T20:45:04.125958+00:00",
+        "retrievedAt": "2026-12-28T02:45:35.542645+00:00",
         "stale": false
       },
       {
