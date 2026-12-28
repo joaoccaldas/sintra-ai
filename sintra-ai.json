@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:08:02.652850+00:00",
+  "generatedAt": "2026-12-28T19:31:25.302260+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,34 +13,74 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 42,
+  "itemCount": 43,
   "items": [
     {
-      "id": "795a79fcaa7b96bfddee24993637324be0a0574df58da710b1e3f52016503afa",
-      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-      "summary": "35 points · 5 comments on Hacker News",
-      "publishedAt": "2026-12-28T03:46:30+00:00",
+      "id": "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "summary": "49 points · 9 comments on Hacker News",
+      "publishedAt": "2026-12-28T18:06:20+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "72209a6e923f295fd9a82ac696c11f813204b2c7f62ffd711fe4cb17b46de08f",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "summary": "Comments",
-      "publishedAt": "2026-12-28T00:19:36+00:00",
+      "id": "c90e3d466e2db4dc693452ebf353b8d41abac99cd5ec99573e23315bfdbdcdff",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "summary": "117 points · 195 comments on Hacker News",
+      "publishedAt": "2026-12-28T16:47:41+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
     },
     {
-      "id": "7bba698e06b332624e024e4245eea457e2b129400c3be6ed5ab5381f26ddd8ca",
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "summary": "151 points · 4 comments on Hacker News",
-      "publishedAt": "2026-12-28T00:07:54+00:00",
+      "id": "2962f1a0774c099d51eb5fc6b880f252fc90aaf34aebdd73c380dbfb1f3943b5",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "30d5c1f0444e7c91217fea48f336e484a6150fdda062fa6c0da39e8709550e97",
+      "title": "US launches airstrikes on Cuba after threatening the island for months",
+      "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+      "summary": "31 points · 1 comments on Hacker News",
+      "publishedAt": "2026-12-28T14:12:10+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "7ada39ee0f7c108c482e61daeb371e185c08bbf5ebe9a3af368f75cd6d7a1107",
+      "title": "AI will go down as the worst invention by humankind",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind",
+      "summary": "49 points · 53 comments on Hacker News",
+      "publishedAt": "2026-12-28T13:25:04+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "d221217932351ee07be4dd868c73b9cd64dfe2ff58b9ea57004b2578ce31006a",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "summary": "349 points · 160 comments on Hacker News",
+      "publishedAt": "2026-12-28T12:39:41+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "49ddc422e2a7a75812ec9bab7bfb6c3dea4951c94adca78ba103f666aa8ebcb3",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "summary": "543 points · 1521 comments on Hacker News",
+      "publishedAt": "2026-12-28T07:39:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -56,26 +96,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "e7f481b37cf3426ce3cecf8096d3f03c7c5f331ac58112b77a19b7e56f023e1c",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "summary": "68 points · 80 comments on Hacker News",
-      "publishedAt": "2026-12-27T21:24:28+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "16728aa6084035300f49aaf249b44c73ea51fc4995123d5d52f5c9ec4b91cbb7",
-      "title": "You Had No Taste Before AI",
-      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai",
-      "summary": "34 points · 17 comments on Hacker News",
-      "publishedAt": "2026-12-27T19:57:12+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
       "id": "20ffc8394e1413d47cb26cc0eba4dee7a0531e7aaa019cba02032672cf2ad1b3",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
@@ -83,16 +103,6 @@
       "publishedAt": "2026-12-27T19:32:22+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "summary": "218 points · 154 comments on Hacker News",
-      "publishedAt": "2026-12-27T19:28:49+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -1638,7 +1648,7 @@
         "value": 6.0418,
         "period": "2026-12-24",
         "retrievedAt": "2026-12-28T08:45:49.558188+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-SEK",
@@ -2838,7 +2848,7 @@
         "value": 11.238,
         "period": "2026-12-24",
         "retrievedAt": "2026-12-28T08:45:49.558206+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "EUR-USD",
@@ -4038,7 +4048,7 @@
         "value": 1.0695,
         "period": "2026-12-24",
         "retrievedAt": "2026-12-28T08:45:49.558209+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
