@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:03:07.667807+00:00",
+  "generatedAt": "2026-12-29T21:03:26.980630+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,30 @@
   "itemCount": 45,
   "items": [
     {
+      "id": "b43fb694a8894f0715bc7801bd2ab133a0ed73babbeb45655a494b552b01ca29",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the ",
+      "publishedAt": "2026-12-29T20:24:35+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "05ae997afa8534001ef9415e9063be2a444ad484e4cbb2822d8b53cff4d738b9",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "publishedAt": "2026-12-29T20:15:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
       "url": "https://osano.ai/words/anthropic-is-evil",
-      "summary": "217 points · 98 comments on Hacker News",
+      "summary": "396 points · 167 comments on Hacker News",
       "publishedAt": "2026-12-29T18:35:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +49,7 @@
       "id": "77bc1da3a2cf97d77fe7b97723672baf829dbe9e791475b899319e9cf56c9d07",
       "title": "I put a 2048 game in front of fake admin routes; bots play it",
       "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
-      "summary": "32 points · 32 comments on Hacker News",
+      "summary": "34 points · 32 comments on Hacker News",
       "publishedAt": "2026-12-29T17:03:22+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -39,7 +59,7 @@
       "id": "376c6c9453f30ec9fc66d988129abd2c03aef16989341aa2e70fba0625f6df08",
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "summary": "31 points · 0 comments on Hacker News",
+      "summary": "37 points · 0 comments on Hacker News",
       "publishedAt": "2026-12-29T16:35:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,7 +109,7 @@
       "id": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "summary": "1189 points · 620 comments on Hacker News",
+      "summary": "1295 points · 675 comments on Hacker News",
       "publishedAt": "2026-12-29T14:16:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -99,7 +119,7 @@
       "id": "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "summary": "614 points · 348 comments on Hacker News",
+      "summary": "660 points · 365 comments on Hacker News",
       "publishedAt": "2026-12-29T11:37:46+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -109,8 +129,8 @@
       "id": "5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "556 points · 222 comments on Hacker News",
-      "publishedAt": "2026-12-29T11:12:53+00:00",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncove",
+      "publishedAt": "2026-12-29T11:11:29+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -153,16 +173,6 @@
       "publishedAt": "2026-12-28T16:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7f526381658765fe30471e9a90b52b26d8b23c061455e50785b69a140367d1ba",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "publishedAt": "2026-12-27T22:15:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -281,16 +291,6 @@
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl",
       "publishedAt": "2026-12-25T15:45:33+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ab31e03bd1d23021b73e5f01e909da8a1b9d6ceb8e5ebd75836c50f1a59c3b52",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built",
-      "publishedAt": "2026-12-25T11:31:54+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
