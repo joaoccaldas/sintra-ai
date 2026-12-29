@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 20:06:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:07:43 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Datasette video advent calendar retrospective]]></title>
+    <description><![CDATA[From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the ]]></description>
+    <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[XPeng CEO says humanoid robots could become more profitable than its cars]]></title>
+    <description><![CDATA[XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.]]></description>
+    <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[Nvidia’s biggest startup bets since 2023, from AI labs to robots]]></title>
@@ -83,15 +101,6 @@
   </item>
 
   <item>
-    <title><![CDATA[Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’]]></title>
-    <description><![CDATA[A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."]]></description>
-    <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
     <title><![CDATA[Dedicated cryptanalysis safeguards for Gemini]]></title>
     <description><![CDATA[Google DeepMind — Labs]]></description>
     <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</link>
@@ -141,15 +150,6 @@
     <description><![CDATA[For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl]]></description>
     <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/pelican-brass-band</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[How I build and release Datasette plugins (Datasette Advent Day 25)]]></title>
-    <description><![CDATA[How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built]]></description>
-    <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/building-datasette-plugins</guid>
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
