@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:47:16.025342+00:00",
+  "generatedAt": "2026-12-29T05:47:22.073455+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,20 @@
   "itemCount": 43,
   "items": [
     {
+      "id": "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "summary": "140 points · 67 comments on Hacker News",
+      "publishedAt": "2026-12-29T04:13:21+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "aee40ad89eeb7dd8fd30e88134fd0d3714cf36ca5909fad36a53a67d0d6d231f",
       "title": "American companies must protect 'open-weight' AI from regulatory capture",
       "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
-      "summary": "49 points · 2 comments on Hacker News",
+      "summary": "57 points · 2 comments on Hacker News",
       "publishedAt": "2026-12-28T23:38:45+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +59,7 @@
       "id": "32699dd8aa9388fd76e29053c46b77f3a7f2908697f7529bc210628072e33b13",
       "title": "AI is becoming a second brain at the expense of your first one",
       "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one",
-      "summary": "31 points · 12 comments on Hacker News",
+      "summary": "33 points · 12 comments on Hacker News",
       "publishedAt": "2026-12-28T21:00:54+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354",
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "summary": "387 points · 207 comments on Hacker News",
+      "summary": "428 points · 226 comments on Hacker News",
       "publishedAt": "2026-12-28T19:51:59+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,18 +99,8 @@
       "id": "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "summary": "154 points · 26 comments on Hacker News",
+      "summary": "155 points · 26 comments on Hacker News",
       "publishedAt": "2026-12-28T18:06:20+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c90e3d466e2db4dc693452ebf353b8d41abac99cd5ec99573e23315bfdbdcdff",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "summary": "287 points · 363 comments on Hacker News",
-      "publishedAt": "2026-12-28T16:47:41+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
