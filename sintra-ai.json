@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:31:25.302260+00:00",
+  "generatedAt": "2026-12-29T02:41:56.245190+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,60 @@
   "itemCount": 43,
   "items": [
     {
+      "id": "758f553da310a2db4593286926a13cf92e3f2e02b73fdc9a32bc6b613b1b90c7",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "publishedAt": "2026-12-28T22:30:28+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f1ea883f120616cf9f3ec727abc1eaa66e04fdfa038df2aa765dae174f65921d",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "publishedAt": "2026-12-28T21:27:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "20ef8f16fc8bf7619158c741c1ca74e752ee8c32fb1f322f40f9ec015c85f2a1",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "publishedAt": "2026-12-28T20:33:01+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "ba727775aff0d81150199431c775d7bff31c3f18aa324fd81ba3bc3f68fc444d",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "summary": "Comments",
+      "publishedAt": "2026-12-28T20:15:36+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "summary": "Comments",
+      "publishedAt": "2026-12-28T19:51:59+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "summary": "49 points · 9 comments on Hacker News",
+      "summary": "149 points · 24 comments on Hacker News",
       "publishedAt": "2026-12-28T18:06:20+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +79,7 @@
       "id": "c90e3d466e2db4dc693452ebf353b8d41abac99cd5ec99573e23315bfdbdcdff",
       "title": "Geoffrey Hinton wants open weights banned",
       "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "summary": "117 points · 195 comments on Hacker News",
+      "summary": "277 points · 358 comments on Hacker News",
       "publishedAt": "2026-12-28T16:47:41+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,28 +109,8 @@
       "id": "7ada39ee0f7c108c482e61daeb371e185c08bbf5ebe9a3af368f75cd6d7a1107",
       "title": "AI will go down as the worst invention by humankind",
       "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind",
-      "summary": "49 points · 53 comments on Hacker News",
+      "summary": "51 points · 53 comments on Hacker News",
       "publishedAt": "2026-12-28T13:25:04+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "d221217932351ee07be4dd868c73b9cd64dfe2ff58b9ea57004b2578ce31006a",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
-      "summary": "349 points · 160 comments on Hacker News",
-      "publishedAt": "2026-12-28T12:39:41+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "49ddc422e2a7a75812ec9bab7bfb6c3dea4951c94adca78ba103f666aa8ebcb3",
-      "title": "US launches airstrikes on Cuba",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "summary": "543 points · 1521 comments on Hacker News",
-      "publishedAt": "2026-12-28T07:39:31+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -156,26 +186,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "61370bd397a66a4711660bc4aabd4b3dc34abb7bbb26b321c091328226bb4da9",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "publishedAt": "2026-12-26T21:30:32+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c342217317bff1dbca4d50c9fc9c45ca8091ef1a82b4b67fc6642f3e44cdf533",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "publishedAt": "2026-12-26T18:25:12+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
       "id": "6cd86eead6df60771d0defcc05598824ee79cf7dd90ae192afde206b7cf80555",
       "title": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
@@ -243,16 +253,6 @@
       "publishedAt": "2026-12-26T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b41328d61c54e820632350440d9d929af2ccc320f5814c4aea281292962d0495",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "publishedAt": "2026-12-25T23:25:29+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
@@ -448,7 +448,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-28T08:45:49.558209+00:00",
+    "generatedAt": "2026-12-29T00:15:25.942407+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1643,12 +1643,16 @@
           {
             "date": "2026-12-24",
             "value": 6.0418
+          },
+          {
+            "date": "2026-12-28",
+            "value": 6.0621
           }
         ],
-        "value": 6.0418,
-        "period": "2026-12-24",
-        "retrievedAt": "2026-12-28T08:45:49.558188+00:00",
-        "stale": true
+        "value": 6.0621,
+        "period": "2026-12-28",
+        "retrievedAt": "2026-12-29T00:15:25.942369+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2843,12 +2847,16 @@
           {
             "date": "2026-12-24",
             "value": 11.238
+          },
+          {
+            "date": "2026-12-28",
+            "value": 11.2335
           }
         ],
-        "value": 11.238,
-        "period": "2026-12-24",
-        "retrievedAt": "2026-12-28T08:45:49.558206+00:00",
-        "stale": true
+        "value": 11.2335,
+        "period": "2026-12-28",
+        "retrievedAt": "2026-12-29T00:15:25.942400+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -4043,12 +4051,16 @@
           {
             "date": "2026-12-24",
             "value": 1.0695
+          },
+          {
+            "date": "2026-12-28",
+            "value": 1.0677
           }
         ],
-        "value": 1.0695,
-        "period": "2026-12-24",
-        "retrievedAt": "2026-12-28T08:45:49.558209+00:00",
-        "stale": true
+        "value": 1.0677,
+        "period": "2026-12-28",
+        "retrievedAt": "2026-12-29T00:15:25.942407+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
