@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:47:22.073455+00:00",
+  "generatedAt": "2026-12-29T08:05:35.332703+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,20 @@
   "itemCount": 43,
   "items": [
     {
+      "id": "72fa526c7d36970bf123df79523ad7c2f41e2863190fbf5696f9c8504d86e3e9",
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "summary": "109 points · 56 comments on Hacker News",
+      "publishedAt": "2026-12-29T05:47:47+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2",
-      "summary": "140 points · 67 comments on Hacker News",
+      "summary": "284 points · 142 comments on Hacker News",
       "publishedAt": "2026-12-29T04:13:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +39,7 @@
       "id": "aee40ad89eeb7dd8fd30e88134fd0d3714cf36ca5909fad36a53a67d0d6d231f",
       "title": "American companies must protect 'open-weight' AI from regulatory capture",
       "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
-      "summary": "57 points · 2 comments on Hacker News",
+      "summary": "72 points · 2 comments on Hacker News",
       "publishedAt": "2026-12-28T23:38:45+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +69,7 @@
       "id": "32699dd8aa9388fd76e29053c46b77f3a7f2908697f7529bc210628072e33b13",
       "title": "AI is becoming a second brain at the expense of your first one",
       "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one",
-      "summary": "33 points · 12 comments on Hacker News",
+      "summary": "35 points · 12 comments on Hacker News",
       "publishedAt": "2026-12-28T21:00:54+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "ba727775aff0d81150199431c775d7bff31c3f18aa324fd81ba3bc3f68fc444d",
       "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
       "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "summary": "34 points · 1 comments on Hacker News",
+      "summary": "35 points · 1 comments on Hacker News",
       "publishedAt": "2026-12-28T20:15:36+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,18 +99,8 @@
       "id": "098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354",
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "summary": "428 points · 226 comments on Hacker News",
+      "summary": "525 points · 262 comments on Hacker News",
       "publishedAt": "2026-12-28T19:51:59+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "summary": "155 points · 26 comments on Hacker News",
-      "publishedAt": "2026-12-28T18:06:20+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -4124,7 +4124,7 @@
         "value": 2.2857464902475,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.238431+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4188,7 +4188,7 @@
         "value": 1.2284785040422,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.238455+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4252,7 +4252,7 @@
         "value": 1.39683405129519,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.238463+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4316,7 +4316,7 @@
         "value": 2.16138195623856,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.238468+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4380,7 +4380,7 @@
         "value": 5.01675279604836,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:59.427344+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4444,7 +4444,7 @@
         "value": 2.46605755272817,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:59.427374+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4508,7 +4508,7 @@
         "value": 0.679015259300199,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:59.427381+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4572,7 +4572,7 @@
         "value": 2.94952520485207,
         "period": "2024-01-01",
         "retrievedAt": "2026-12-28T06:26:59.427387+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4636,7 +4636,7 @@
         "value": 5.97,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.344901+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4700,7 +4700,7 @@
         "value": 6.28387535643148,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.344924+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4764,7 +4764,7 @@
         "value": 8.694,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.344932+00:00",
-        "stale": false
+        "stale": true
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4828,7 +4828,7 @@
         "value": 4.198,
         "period": "2025-01-01",
         "retrievedAt": "2026-12-28T06:26:26.344937+00:00",
-        "stale": false
+        "stale": true
       }
     ]
   }
