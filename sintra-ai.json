@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:01:58.623990+00:00",
+  "generatedAt": "2026-12-29T18:02:22.468613+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,7 +13,7 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 43,
+  "itemCount": 45,
   "items": [
     {
       "id": "1b541ee49c9594c2a85f775d77fa4a2bbfce9c9f88ac0690ec5c0628f6692d50",
@@ -36,10 +36,30 @@
       "color": "#5B48D9"
     },
     {
+      "id": "cfa353ab78cfbcc42a2257a4530f4e6761457448f90e6b307da737b19a6d1873",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "e69ef195ac7c92080dfb1493096cdb161f5fed97473bb80415a9151f8895a391",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "source": "Google AI",
+      "category": "Labs",
+      "color": "#5B48D9"
+    },
+    {
       "id": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "summary": "688 points · 389 comments on Hacker News",
+      "summary": "863 points · 494 comments on Hacker News",
       "publishedAt": "2026-12-29T14:16:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +69,7 @@
       "id": "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "summary": "482 points · 256 comments on Hacker News",
+      "summary": "530 points · 293 comments on Hacker News",
       "publishedAt": "2026-12-29T11:37:46+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,8 +79,8 @@
       "id": "5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncove",
-      "publishedAt": "2026-12-29T11:11:29+00:00",
+      "summary": "460 points · 184 comments on Hacker News",
+      "publishedAt": "2026-12-29T11:12:53+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -69,7 +89,7 @@
       "id": "8ae73541b1f508c801419d8f5e0fe44cfc8d323967b0969d150c37a407778141",
       "title": "UK jobs being 'devoured' by AI",
       "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "summary": "65 points · 103 comments on Hacker News",
+      "summary": "67 points · 109 comments on Hacker News",
       "publishedAt": "2026-12-29T10:41:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +99,7 @@
       "id": "72fa526c7d36970bf123df79523ad7c2f41e2863190fbf5696f9c8504d86e3e9",
       "title": "AI is making everything sound the same",
       "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
-      "summary": "151 points · 78 comments on Hacker News",
+      "summary": "151 points · 79 comments on Hacker News",
       "publishedAt": "2026-12-29T05:47:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,7 +109,7 @@
       "id": "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2",
-      "summary": "424 points · 211 comments on Hacker News",
+      "summary": "431 points · 212 comments on Hacker News",
       "publishedAt": "2026-12-29T04:13:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
