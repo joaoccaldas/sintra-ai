@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:01:23.291350+00:00",
+  "generatedAt": "2026-12-29T17:01:58.623990+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 43,
   "items": [
     {
+      "id": "1b541ee49c9594c2a85f775d77fa4a2bbfce9c9f88ac0690ec5c0628f6692d50",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "publishedAt": "2026-12-29T16:05:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "74533c66aa4ec120df46ac24730f230ea13a04e8c84bf2cffa6772b73e91249c",
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
@@ -29,7 +39,7 @@
       "id": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "summary": "473 points · 272 comments on Hacker News",
+      "summary": "688 points · 389 comments on Hacker News",
       "publishedAt": "2026-12-29T14:16:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -39,7 +49,7 @@
       "id": "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "summary": "421 points · 232 comments on Hacker News",
+      "summary": "482 points · 256 comments on Hacker News",
       "publishedAt": "2026-12-29T11:37:46+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +69,7 @@
       "id": "8ae73541b1f508c801419d8f5e0fe44cfc8d323967b0969d150c37a407778141",
       "title": "UK jobs being 'devoured' by AI",
       "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "summary": "61 points · 98 comments on Hacker News",
+      "summary": "65 points · 103 comments on Hacker News",
       "publishedAt": "2026-12-29T10:41:16+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +79,7 @@
       "id": "72fa526c7d36970bf123df79523ad7c2f41e2863190fbf5696f9c8504d86e3e9",
       "title": "AI is making everything sound the same",
       "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
-      "summary": "150 points · 78 comments on Hacker News",
+      "summary": "151 points · 78 comments on Hacker News",
       "publishedAt": "2026-12-29T05:47:47+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2",
-      "summary": "418 points · 209 comments on Hacker News",
+      "summary": "424 points · 211 comments on Hacker News",
       "publishedAt": "2026-12-29T04:13:21+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -131,16 +141,6 @@
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "publishedAt": "2026-12-27T22:15:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "20ffc8394e1413d47cb26cc0eba4dee7a0531e7aaa019cba02032672cf2ad1b3",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "publishedAt": "2026-12-27T19:32:22+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
