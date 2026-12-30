@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:32:13.597379+00:00",
+  "generatedAt": "2026-12-30T16:32:40.998402+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 45,
   "items": [
     {
+      "id": "fd4f1e2541cf0cd0b5000af3fbaaec43d4f46769aac8391ff5504d00ca57147a",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "publishedAt": "2026-12-30T15:27:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "a9672faeed382c7ebf793122b10ba523b1fe176cf5320dd45f2accc3800e37c5",
       "title": "Quoting Helen Toner",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
@@ -23,6 +33,16 @@
       "publishedAt": "2026-12-30T12:44:22+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "51a741208226a7658724b7279c89dbffa5c9c6504c737c315a604e9cc3b0f475",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "43 points · 15 comments on Hacker News",
+      "publishedAt": "2026-12-30T12:10:02+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -39,7 +59,7 @@
       "id": "ff4476206bc50de60f5c8c7590ac3a7819ce391fa14d93efba79a662058dbe3c",
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "summary": "103 points · 119 comments on Hacker News",
+      "summary": "104 points · 121 comments on Hacker News",
       "publishedAt": "2026-12-30T02:47:06+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -96,6 +116,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "ceaa8aa84b3d55a2612f18d3f12e82b872a85526cf5f4bcb6a14d35bd6cfe76b",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "summary": "31 points · 5 comments on Hacker News",
+      "publishedAt": "2026-12-29T20:25:42+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "b43fb694a8894f0715bc7801bd2ab133a0ed73babbeb45655a494b552b01ca29",
       "title": "Datasette video advent calendar retrospective",
       "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
@@ -119,28 +149,8 @@
       "id": "785cb5a608106971b5a25cff6202991ac054e1acab925aa9cd07c7f14a68dbd4",
       "title": "Cybersecurity's Holiday from Hell",
       "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
-      "summary": "54 points · 16 comments on Hacker News",
+      "summary": "54 points · 17 comments on Hacker News",
       "publishedAt": "2026-12-29T18:40:17+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "summary": "748 points · 351 comments on Hacker News",
-      "publishedAt": "2026-12-29T18:35:08+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "77bc1da3a2cf97d77fe7b97723672baf829dbe9e791475b899319e9cf56c9d07",
-      "title": "I put a 2048 game in front of fake admin routes; bots play it",
-      "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
-      "summary": "36 points · 32 comments on Hacker News",
-      "publishedAt": "2026-12-29T17:03:22+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -183,16 +193,6 @@
       "publishedAt": "2026-12-29T15:00:00+00:00",
       "source": "Google AI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "758f553da310a2db4593286926a13cf92e3f2e02b73fdc9a32bc6b613b1b90c7",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "publishedAt": "2026-12-28T22:30:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
       "color": "#5B48D9"
     },
     {
