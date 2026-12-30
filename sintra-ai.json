@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:04:14.521021+00:00",
+  "generatedAt": "2026-12-30T00:04:24.474389+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,30 @@
   "itemCount": 45,
   "items": [
     {
+      "id": "307960b2b7004a7526bd354c2fe816932d456fca8e7bb1dd6bad1850a9193d8a",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "publishedAt": "2026-12-30T00:02:26+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "38c697830291ac26fc78604719a99930ee13bfbe6615c469a94f0ae1afea6f1e",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "publishedAt": "2026-12-29T23:23:56+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "b587a567b4f54bd67219d3f0dd4ba881d6f8a6e60cceac6d24b25f9846e53b3a",
       "title": "Opus 5.6 refuses to write Umber Finch",
       "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
-      "summary": "83 points · 21 comments on Hacker News",
+      "summary": "83 points · 22 comments on Hacker News",
       "publishedAt": "2026-12-29T20:34:54+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,7 +79,7 @@
       "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
       "title": "Why Anthropic is a bad company",
       "url": "https://osano.ai/words/anthropic-is-evil",
-      "summary": "578 points · 242 comments on Hacker News",
+      "summary": "600 points · 254 comments on Hacker News",
       "publishedAt": "2026-12-29T18:35:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -129,7 +149,7 @@
       "id": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "summary": "1429 points · 731 comments on Hacker News",
+      "summary": "1474 points · 743 comments on Hacker News",
       "publishedAt": "2026-12-29T14:16:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -141,26 +161,6 @@
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "publishedAt": "2026-12-28T22:30:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f1ea883f120616cf9f3ec727abc1eaa66e04fdfa038df2aa765dae174f65921d",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "publishedAt": "2026-12-28T21:27:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "20ef8f16fc8bf7619158c741c1ca74e752ee8c32fb1f322f40f9ec015c85f2a1",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "publishedAt": "2026-12-28T20:33:01+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
