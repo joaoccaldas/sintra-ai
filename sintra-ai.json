@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:04:49.277427+00:00",
+  "generatedAt": "2026-12-30T02:05:07.452321+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,26 @@
   ],
   "itemCount": 45,
   "items": [
+    {
+      "id": "7576effde48e39524747f9242ef4ac293fcd61b90f237c85aae9a25331ced016",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llm",
+      "publishedAt": "2026-12-30T01:28:11+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "2e3587f8971567adad587c043eaaf8ce17a4fb7d683a0badc9e4a4c6b8ada71d",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I",
+      "publishedAt": "2026-12-30T01:19:23+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "307960b2b7004a7526bd354c2fe816932d456fca8e7bb1dd6bad1850a9193d8a",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -69,7 +89,7 @@
       "id": "785cb5a608106971b5a25cff6202991ac054e1acab925aa9cd07c7f14a68dbd4",
       "title": "Cybersecurity's Holiday from Hell",
       "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
-      "summary": "50 points · 14 comments on Hacker News",
+      "summary": "51 points · 14 comments on Hacker News",
       "publishedAt": "2026-12-29T18:40:17+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +99,7 @@
       "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
       "title": "Why Anthropic is a bad company",
       "url": "https://osano.ai/words/anthropic-is-evil",
-      "summary": "615 points · 269 comments on Hacker News",
+      "summary": "632 points · 281 comments on Hacker News",
       "publishedAt": "2026-12-29T18:35:08+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -149,7 +169,7 @@
       "id": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "summary": "1513 points · 747 comments on Hacker News",
+      "summary": "1542 points · 768 comments on Hacker News",
       "publishedAt": "2026-12-29T14:16:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -216,16 +236,6 @@
       "color": "#5B48D9"
     },
     {
-      "id": "6cd86eead6df60771d0defcc05598824ee79cf7dd90ae192afde206b7cf80555",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the iss",
-      "publishedAt": "2026-12-26T05:10:47+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "0058352346aaa50a10a11b4cbee5ce707f29be2cb4580ba969ad45e1d543acf8",
       "title": "Design and Analysis of Nano Medical Foundation Models",
       "url": "https://arxiv.org/abs/2612.39824",
@@ -283,16 +293,6 @@
       "publishedAt": "2026-12-26T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6808078777b577340b4852edd799fae4fb53f7ee2a46022a38138181c9b8ae09",
-      "title": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
-      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl",
-      "publishedAt": "2026-12-25T15:45:33+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
