@@ -7,8 +7,17 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 13:43:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:27:32 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Quoting Helen Toner]]></title>
+    <description><![CDATA[If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — ]]></description>
+    <link>https://simonwillison.net/2026/Dec/30/helen-toner</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/helen-toner</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[Jarvis]]></title>
@@ -141,15 +150,6 @@
     <description><![CDATA[Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the p]]></description>
     <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/endings-and-beginnings</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[You Can't Force People to Fix Things: An Interview with Colin Percival]]></title>
-    <description><![CDATA[My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical d]]></description>
-    <link>https://simonwillison.net/2026/Dec/27/hn-51072289</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/hn-51072289</guid>
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>

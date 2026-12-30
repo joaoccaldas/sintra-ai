@@ -7,6 +7,26 @@
   "language": "en-us",
   "items": [
     {
+      "id": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "title": "Quoting Helen Toner",
+      "content_text": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — ",
+      "_sintra": {
+        "origin": "aggregated",
+        "checkedAt": null,
+        "knowledgeUrl": null,
+        "workflowResource": null,
+        "verification": "not-reverified"
+      },
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "tags": [
+        "Simon Willison",
+        "Simon Willison",
+        "Practitioner",
+        "Live"
+      ]
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/30/jarvis",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis",
       "title": "Jarvis",
@@ -291,26 +311,6 @@
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
       "title": "Endings and Beginnings",
       "content_text": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the p",
-      "_sintra": {
-        "origin": "aggregated",
-        "checkedAt": null,
-        "knowledgeUrl": null,
-        "workflowResource": null,
-        "verification": "not-reverified"
-      },
-      "date_published": "2026-12-27T00:00:00.000Z",
-      "tags": [
-        "Simon Willison",
-        "Simon Willison",
-        "Practitioner",
-        "Live"
-      ]
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/27/hn-51072289",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "content_text": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical d",
       "_sintra": {
         "origin": "aggregated",
         "checkedAt": null,
