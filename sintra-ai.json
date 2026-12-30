@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:01:11.896503+00:00",
+  "generatedAt": "2026-12-30T14:25:30.433209+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -15,6 +15,16 @@
   ],
   "itemCount": 45,
   "items": [
+    {
+      "id": "a9672faeed382c7ebf793122b10ba523b1fe176cf5320dd45f2accc3800e37c5",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — ",
+      "publishedAt": "2026-12-30T12:44:22+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
     {
       "id": "ff4476206bc50de60f5c8c7590ac3a7819ce391fa14d93efba79a662058dbe3c",
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
@@ -221,16 +231,6 @@
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
       "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the p",
       "publishedAt": "2026-12-27T11:54:04+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "57aa2403c8e75b79c011007ae80da85413a27a8abbd30be4825ee0500a86120e",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
-      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical d",
-      "publishedAt": "2026-12-27T10:05:56+00:00",
       "source": "Simon Willison",
       "category": "Practitioner",
       "color": "#5B48D9"
@@ -468,7 +468,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-30T00:16:11.152972+00:00",
+    "generatedAt": "2026-12-30T14:25:36.798965+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1675,8 +1675,8 @@
         ],
         "value": 6.0564,
         "period": "2026-12-29",
-        "retrievedAt": "2026-12-30T00:16:11.152929+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-30T14:25:36.798927+00:00",
+        "stale": false
       },
       {
         "id": "EUR-SEK",
@@ -2883,8 +2883,8 @@
         ],
         "value": 11.238,
         "period": "2026-12-29",
-        "retrievedAt": "2026-12-30T00:16:11.152964+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-30T14:25:36.798960+00:00",
+        "stale": false
       },
       {
         "id": "EUR-USD",
@@ -4091,8 +4091,8 @@
         ],
         "value": 1.0662,
         "period": "2026-12-29",
-        "retrievedAt": "2026-12-30T00:16:11.152972+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-30T14:25:36.798965+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-BRA",
