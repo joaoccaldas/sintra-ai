@@ -7,8 +7,26 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 01:10:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:15:29 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Jarvis]]></title>
+    <description><![CDATA[Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llm]]></description>
+    <link>https://simonwillison.net/2026/Dec/30/jarvis</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/jarvis</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Quoting Amos Wenger]]></title>
+    <description><![CDATA[I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I]]></description>
+    <link>https://simonwillison.net/2026/Dec/30/amos-wenger</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/amos-wenger</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
 
   <item>
     <title><![CDATA[Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture]]></title>
@@ -133,24 +151,6 @@
     <link>https://simonwillison.net/2026/Dec/27/hn-51072289</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/hn-51072289</guid>
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Quoting Sholto Douglas, Anthropic]]></title>
-    <description><![CDATA[5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the iss]]></description>
-    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/26/sholto-douglas</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Pelican brass band Christmas carols]]></title>
-    <description><![CDATA[For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: cl]]></description>
-    <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/pelican-brass-band</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>Simon Willison</category>
   </item>
 
