@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:39:17.371156+00:00",
+  "generatedAt": "2026-12-31T10:49:25.950553+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,8 +13,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 45,
+  "itemCount": 44,
   "items": [
+    {
+      "id": "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "summary": "Comments",
+      "publishedAt": "2026-12-31T09:16:33+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "df776ae752ff0ccc8ca1fd21c0217eb66d28ff5640c4bbc339f4ff3893c0bd6a",
       "title": "California outlaws free AI tools that won't tag your pictures",
@@ -29,7 +39,7 @@
       "id": "1c83ee1062fabd963adf1284f6c36adb725a39da54ca6997cab4c2d215339081",
       "title": "The Most Important Question of the Post-AI Era",
       "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "62 points · 66 comments on Hacker News",
+      "summary": "65 points · 67 comments on Hacker News",
       "publishedAt": "2026-12-30T23:16:43+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +59,7 @@
       "id": "bdab50ca3a24c55e0ea55c5247a2ac8155821ac3c1ede320662205f5cde23f55",
       "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
       "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "summary": "41 points · 27 comments on Hacker News",
+      "summary": "42 points · 29 comments on Hacker News",
       "publishedAt": "2026-12-30T20:20:51+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,18 +69,8 @@
       "id": "0e93454cb2159b50d474cf459310f1ced9f4a6e9c64279e91252932362c09d0b",
       "title": "Nobody asked for this AI future",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "summary": "191 points · 208 comments on Hacker News",
+      "summary": "191 points · 209 comments on Hacker News",
       "publishedAt": "2026-12-30T20:14:05+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "b374323a084a770c247fda03e481d572e4e12208fdc8d6fdeaa7ee4858ffe550",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "summary": "64 points · 28 comments on Hacker News",
-      "publishedAt": "2026-12-30T19:16:35+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -452,16 +452,6 @@
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "publishedAt": "2026-12-21T16:00:00+00:00",
       "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "source": "OpenAI",
       "category": "Labs",
       "color": "#5B48D9"
     }
