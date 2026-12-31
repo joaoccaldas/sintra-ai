@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:33:03.171279+00:00",
+  "generatedAt": "2026-12-31T08:39:04.923610+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,10 +16,20 @@
   "itemCount": 45,
   "items": [
     {
+      "id": "df776ae752ff0ccc8ca1fd21c0217eb66d28ff5640c4bbc339f4ff3893c0bd6a",
+      "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "summary": "33 points · 2 comments on Hacker News",
+      "publishedAt": "2026-12-31T08:00:01+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "1c83ee1062fabd963adf1284f6c36adb725a39da54ca6997cab4c2d215339081",
       "title": "The Most Important Question of the Post-AI Era",
       "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "58 points · 66 comments on Hacker News",
+      "summary": "61 points · 66 comments on Hacker News",
       "publishedAt": "2026-12-30T23:16:43+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -29,7 +39,7 @@
       "id": "e002be22f0d8040df3b994204a6e2467f66643f474375f587526672dc24158a3",
       "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
       "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "summary": "41 points · 1 comments on Hacker News",
+      "summary": "43 points · 1 comments on Hacker News",
       "publishedAt": "2026-12-30T22:32:15+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +59,7 @@
       "id": "0e93454cb2159b50d474cf459310f1ced9f4a6e9c64279e91252932362c09d0b",
       "title": "Nobody asked for this AI future",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "summary": "185 points · 202 comments on Hacker News",
+      "summary": "188 points · 207 comments on Hacker News",
       "publishedAt": "2026-12-30T20:14:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -59,18 +69,8 @@
       "id": "b374323a084a770c247fda03e481d572e4e12208fdc8d6fdeaa7ee4858ffe550",
       "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
       "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "summary": "60 points · 28 comments on Hacker News",
+      "summary": "63 points · 28 comments on Hacker News",
       "publishedAt": "2026-12-30T19:16:35+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0f4a0e08f828f99666649354d5ef62d222018f57f0cd3543ad6e175176f69eb9",
-      "title": "Claude 5.6 now bans genealogical research?",
-      "url": "https://imgur.com/a/3YQon9a",
-      "summary": "119 points · 88 comments on Hacker News",
-      "publishedAt": "2026-12-30T19:13:52+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -468,7 +468,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-31T06:33:09.695396+00:00",
+    "generatedAt": "2026-12-31T08:39:43.447067+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -4167,8 +4167,8 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.238431+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.447042+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-EMU",
@@ -4231,8 +4231,8 @@
         ],
         "value": 1.2284785040422,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.238455+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.447058+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-SWE",
@@ -4295,8 +4295,8 @@
         ],
         "value": 1.39683405129519,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.238463+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.447064+00:00",
+        "stale": false
       },
       {
         "id": "NY.GDP.MKTP.KD.ZG-USA",
@@ -4359,8 +4359,8 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.238468+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.447067+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-BRA",
@@ -4423,8 +4423,8 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:59.427344+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:42.775943+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-EMU",
@@ -4487,8 +4487,8 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:59.427374+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:42.776057+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-SWE",
@@ -4551,8 +4551,8 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:59.427381+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:42.776066+00:00",
+        "stale": false
       },
       {
         "id": "FP.CPI.TOTL.ZG-USA",
@@ -4615,8 +4615,8 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-28T06:26:59.427387+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:42.776072+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-BRA",
@@ -4679,8 +4679,8 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.344901+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.175355+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-EMU",
@@ -4743,8 +4743,8 @@
         ],
         "value": 6.28387535643148,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.344924+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.175369+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-SWE",
@@ -4807,8 +4807,8 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.344932+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.175373+00:00",
+        "stale": false
       },
       {
         "id": "SL.UEM.TOTL.ZS-USA",
@@ -4871,8 +4871,8 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-28T06:26:26.344937+00:00",
-        "stale": true
+        "retrievedAt": "2026-12-31T08:39:43.175376+00:00",
+        "stale": false
       }
     ]
   }
