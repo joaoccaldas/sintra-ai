@@ -7,8 +7,53 @@
     <atom:link href="https://joaoccaldas.github.io/sintra-ai/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Open source · sintra-ai</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 15:51:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:49:11 GMT</lastBuildDate>
     <ttl>1440</ttl>
+
+  <item>
+    <title><![CDATA[Quoting Ben Collins]]></title>
+    <description><![CDATA[The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. M]]></description>
+    <link>https://simonwillison.net/2027/Jan/1/ben-collins</link>
+    <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/ben-collins</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[unkernel]]></title>
+    <description><![CDATA[unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for runni]]></description>
+    <link>https://simonwillison.net/2026/Dec/31/unkernel</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[Grok 5 and River-1-Base]]></title>
+    <description><![CDATA[It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just ann]]></description>
+    <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1</link>
+    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Simon Willison</category>
+  </item>
+
+  <item>
+    <title><![CDATA[AI is coming up with math that even experts find strange]]></title>
+    <description><![CDATA[AI may be coming up with ideas of its own now, including a strange new kind of math.]]></description>
+    <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
+
+  <item>
+    <title><![CDATA[The AI graveyard: a running list of projects and startups that didn’t make it]]></title>
+    <description><![CDATA[From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.]]></description>
+    <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>TechCrunch AI</category>
+  </item>
 
   <item>
     <title><![CDATA[How to get the AI pop-ups in your Google Docs to go away]]></title>
@@ -56,6 +101,15 @@
   </item>
 
   <item>
+    <title><![CDATA[Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data]]></title>
+    <description><![CDATA[Hugging Face — Open Source]]></description>
+    <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/agentic-resource-discovery</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Hugging Face</category>
+  </item>
+
+  <item>
     <title><![CDATA[We dug, we pestered, we published: our favorite scoops of 2026]]></title>
     <description><![CDATA[Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.]]></description>
     <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026</link>
@@ -65,37 +119,10 @@
   </item>
 
   <item>
-    <title><![CDATA[Datasette video advent calendar retrospective]]></title>
-    <description><![CDATA[From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the ]]></description>
-    <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[XPeng CEO says humanoid robots could become more profitable than its cars]]></title>
     <description><![CDATA[XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.]]></description>
     <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Nvidia’s biggest startup bets since 2023, from AI labs to robots]]></title>
-    <description><![CDATA[Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.]]></description>
-    <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>TechCrunch AI</category>
-  </item>
-
-  <item>
-    <title><![CDATA[AI will get cheaper to use, and pricier to build, in 2027]]></title>
-    <description><![CDATA[AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.]]></description>
-    <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027</guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>TechCrunch AI</category>
   </item>
@@ -137,38 +164,11 @@
   </item>
 
   <item>
-    <title><![CDATA[Publishing Git repos with a static site generator]]></title>
-    <description><![CDATA[Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's " dumb protocol ", which supports serving a read-only copy of a reposit]]></description>
-    <link>https://simonwillison.net/2026/Dec/27/git-repos-static</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/git-repos-static</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Endings and Beginnings]]></title>
-    <description><![CDATA[Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the p]]></description>
-    <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/endings-and-beginnings</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Simon Willison</category>
-  </item>
-
-  <item>
     <title><![CDATA[AI is giving people an extreme case of future shock]]></title>
     <description><![CDATA[Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what wou]]></description>
     <link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock</link>
     <guid isPermaLink="true">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock</guid>
     <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>MIT Technology Review</category>
-  </item>
-
-  <item>
-    <title><![CDATA[Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.]]></title>
-    <description><![CDATA[After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in ]]></description>
-    <link>https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out</link>
-    <guid isPermaLink="true">https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>MIT Technology Review</category>
   </item>
 
