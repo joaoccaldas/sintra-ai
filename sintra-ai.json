@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:58:02.566156+00:00",
+  "generatedAt": "2027-01-01T21:58:34.761186+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -12,8 +12,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 39,
+  "itemCount": 38,
   "items": [
+    {
+      "id": "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "summary": "Comments",
+      "publishedAt": "2027-01-01T20:54:03+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "ab2c18cb3db2a7db4c611e8c333c8ce900ba3d3dfa51bedc4c55a02005e9a53f",
       "title": "How to regain control of your feed if you’re sticking with social media",
@@ -65,21 +75,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "summary": "967 points · 2 comments on Hacker News",
-      "publishedAt": "2027-01-01T07:21:10+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0287d6921bde546d478875bbd6fca46562afafd6c6a9ccb48090bfb559ca47d1",
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "url": "https://henrygetz.github.io/PhotoBomb3D",
-      "summary": "53 points · 5 comments on Hacker News",
-      "publishedAt": "2027-01-01T06:00:27+00:00",
+      "id": "7128eb069081aad5ad874804e037446f14d603c50cc9cfb2fb599a1ca2ec9e68",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "summary": "Comments",
+      "publishedAt": "2027-01-01T13:29:19+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -392,16 +392,6 @@
       "publishedAt": "2026-12-22T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "publishedAt": "2026-12-22T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "Labs",
       "color": "#5B48D9"
     }
   ],
