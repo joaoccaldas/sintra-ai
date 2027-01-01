@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:53:13.726710+00:00",
+  "generatedAt": "2027-01-01T08:52:04.118605+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -16,6 +16,16 @@
   "itemCount": 41,
   "items": [
     {
+      "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "summary": "85 points · 17 comments on Hacker News",
+      "publishedAt": "2027-01-01T07:21:10+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
       "id": "791bba1623b3285366bcf0de52702b4e8a73c7fe92b261d3d9f545ade9ec0a36",
       "title": "Quoting Ben Collins",
       "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
@@ -29,7 +39,7 @@
       "id": "c2c6c554baa61431591baf7ce2eef6133d09ce70d0c0bb6ffb79416f58372c70",
       "title": "Open Game Master – Self Hosted D&D Server with AI DM",
       "url": "https://opengamemaster.com/",
-      "summary": "34 points · 28 comments on Hacker News",
+      "summary": "34 points · 30 comments on Hacker News",
       "publishedAt": "2027-01-01T01:22:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -39,7 +49,7 @@
       "id": "b6778c55dd7a2b251bdf081bfdf653cc47d0ba558a3f089c3087cab4999aad77",
       "title": "AI isn't out of control. Its CEOs are",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "summary": "161 points · 39 comments on Hacker News",
+      "summary": "164 points · 41 comments on Hacker News",
       "publishedAt": "2027-01-01T01:20:18+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -69,7 +79,7 @@
       "id": "70079174d1ae7aa2aa28dcd06ad8c3c47841205424a6437a6c7fca55cc5151dc",
       "title": "Plaud – Cybersecurity Incident",
       "url": "https://security.plaud.ai/notice",
-      "summary": "46 points · 15 comments on Hacker News",
+      "summary": "48 points · 15 comments on Hacker News",
       "publishedAt": "2026-12-31T23:32:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad",
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "Comments",
+      "summary": "187 points · 132 comments on Hacker News",
       "publishedAt": "2026-12-31T22:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -101,16 +111,6 @@
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "summary": "98 points · 36 comments on Hacker News",
       "publishedAt": "2026-12-31T19:27:22+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "summary": "Comments",
-      "publishedAt": "2026-12-31T18:35:42+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -428,7 +428,7 @@
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2027-01-01T08:12:54.665979+00:00",
+    "generatedAt": "2027-01-01T08:40:27.832156+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -4139,7 +4139,7 @@
         ],
         "value": 2.2857464902475,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.447042+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831889+00:00",
         "stale": false
       },
       {
@@ -4203,7 +4203,7 @@
         ],
         "value": 1.2284785040422,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.447058+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831896+00:00",
         "stale": false
       },
       {
@@ -4267,7 +4267,7 @@
         ],
         "value": 1.39683405129519,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.447064+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831899+00:00",
         "stale": false
       },
       {
@@ -4331,7 +4331,7 @@
         ],
         "value": 2.16138195623856,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.447067+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831901+00:00",
         "stale": false
       },
       {
@@ -4395,7 +4395,7 @@
         ],
         "value": 5.01675279604836,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:42.775943+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831226+00:00",
         "stale": false
       },
       {
@@ -4459,7 +4459,7 @@
         ],
         "value": 2.46605755272817,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:42.776057+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831319+00:00",
         "stale": false
       },
       {
@@ -4523,7 +4523,7 @@
         ],
         "value": 0.679015259300199,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:42.776066+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831323+00:00",
         "stale": false
       },
       {
@@ -4587,7 +4587,7 @@
         ],
         "value": 2.94952520485207,
         "period": "2024-01-01",
-        "retrievedAt": "2026-12-31T08:39:42.776072+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.831326+00:00",
         "stale": false
       },
       {
@@ -4651,7 +4651,7 @@
         ],
         "value": 5.97,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.175355+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.832144+00:00",
         "stale": false
       },
       {
@@ -4715,7 +4715,7 @@
         ],
         "value": 6.28387535643148,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.175369+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.832151+00:00",
         "stale": false
       },
       {
@@ -4779,7 +4779,7 @@
         ],
         "value": 8.694,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.175373+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.832154+00:00",
         "stale": false
       },
       {
@@ -4843,7 +4843,7 @@
         ],
         "value": 4.198,
         "period": "2025-01-01",
-        "retrievedAt": "2026-12-31T08:39:43.175376+00:00",
+        "retrievedAt": "2027-01-01T08:40:27.832156+00:00",
         "stale": false
       }
     ]
