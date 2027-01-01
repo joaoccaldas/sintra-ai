@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:48:03.390795+00:00",
+  "generatedAt": "2027-01-01T03:48:30.313348+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,64 +13,114 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 44,
+  "itemCount": 41,
   "items": [
+    {
+      "id": "791bba1623b3285366bcf0de52702b4e8a73c7fe92b261d3d9f545ade9ec0a36",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. M",
+      "publishedAt": "2027-01-01T01:39:12+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "716bb1da2d4dc130f5e49b20334a66e4c03e54de8b2da6175f6b724103a47c87",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for runni",
+      "publishedAt": "2026-12-31T23:47:39+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "1ccd002b76f4572a309aad40366aaf00c22955908494ebb8414995f06f0593c8",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just ann",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "source": "Simon Willison",
+      "category": "Practitioner",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "70079174d1ae7aa2aa28dcd06ad8c3c47841205424a6437a6c7fca55cc5151dc",
+      "title": "Plaud – Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "summary": "31 points · 10 comments on Hacker News",
+      "publishedAt": "2026-12-31T23:32:05+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "131 points · 94 comments on Hacker News",
+      "publishedAt": "2026-12-31T22:05:10+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0a9da094656c9387d1ccbb73bd3558cdcb406ee444c59cf4a7e28ce2050b14cb",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "publishedAt": "2026-12-31T19:27:58+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "bb1429515c277ff4fa3eaa52d814ec210faa4f2be394fcfa23b0d7e92c0fbb87",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "summary": "97 points · 36 comments on Hacker News",
+      "publishedAt": "2026-12-31T19:27:22+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": "593 points · 142 comments on Hacker News",
+      "publishedAt": "2026-12-31T18:35:42+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "34c9f6034f0eee03a4c5290ed3f3ab536aa7455888c069367cb403a7fd6131f3",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "publishedAt": "2026-12-31T18:30:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "f1a701c72a8c1fe7ebcdb271a464d7a6e492aeb6b2668fe3da37d6d1974ebb13",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "summary": "67 points · 75 comments on Hacker News",
+      "publishedAt": "2026-12-31T16:34:00+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "d59d8da9730c08063c2dde9169659a8a492cc2ca8b0e6410e889c3b5d2556bf2",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "summary": "Comments",
+      "summary": "1318 points · 469 comments on Hacker News",
       "publishedAt": "2026-12-31T15:01:25+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "summary": "Comments",
-      "publishedAt": "2026-12-31T09:16:33+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "df776ae752ff0ccc8ca1fd21c0217eb66d28ff5640c4bbc339f4ff3893c0bd6a",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "summary": "165 points · 75 comments on Hacker News",
-      "publishedAt": "2026-12-31T08:00:01+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1c83ee1062fabd963adf1284f6c36adb725a39da54ca6997cab4c2d215339081",
-      "title": "The Most Important Question of the Post-AI Era",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "68 points · 71 comments on Hacker News",
-      "publishedAt": "2026-12-30T23:16:43+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e002be22f0d8040df3b994204a6e2467f66643f474375f587526672dc24158a3",
-      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "summary": "44 points · 1 comments on Hacker News",
-      "publishedAt": "2026-12-30T22:32:15+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bdab50ca3a24c55e0ea55c5247a2ac8155821ac3c1ede320662205f5cde23f55",
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "summary": "44 points · 29 comments on Hacker News",
-      "publishedAt": "2026-12-30T20:20:51+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -126,6 +176,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "publishedAt": "2026-12-30T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
       "id": "38c697830291ac26fc78604719a99930ee13bfbe6615c469a94f0ae1afea6f1e",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
@@ -136,41 +196,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "b43fb694a8894f0715bc7801bd2ab133a0ed73babbeb45655a494b552b01ca29",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the ",
-      "publishedAt": "2026-12-29T20:24:35+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
       "id": "05ae997afa8534001ef9415e9063be2a444ad484e4cbb2822d8b53cff4d738b9",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
       "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "publishedAt": "2026-12-29T20:15:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "1b541ee49c9594c2a85f775d77fa4a2bbfce9c9f88ac0690ec5c0628f6692d50",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "publishedAt": "2026-12-29T16:05:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "74533c66aa4ec120df46ac24730f230ea13a04e8c84bf2cffa6772b73e91249c",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "publishedAt": "2026-12-29T15:45:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
@@ -213,26 +243,6 @@
       "publishedAt": "2026-12-27T14:50:31+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bd28c6e529969bc7921617bbd1ae1651b8456e002edf64c9823b68538ae62480",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a reposit",
-      "publishedAt": "2026-12-27T12:25:25+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e47576676425218ae7ecc06c5104ebd0c2e1f2fe4a55e395196aa7ae2fd9eb0e",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
-      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the p",
-      "publishedAt": "2026-12-27T11:54:04+00:00",
-      "source": "Simon Willison",
-      "category": "Practitioner",
       "color": "#5B48D9"
     },
     {
@@ -414,51 +424,11 @@
       "source": "BAIR Berkeley",
       "category": "Research",
       "color": "#5B48D9"
-    },
-    {
-      "id": "ee1c08d1485d9edbb495c66ef5de62a28ed580c936007625f511e656cb3a8417",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes ",
-      "publishedAt": "2026-12-21T19:26:41+00:00",
-      "source": "MIT Technology Review",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "summary": "",
-      "publishedAt": "2026-12-21T18:12:39+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "summary": "",
-      "publishedAt": "2026-12-21T17:08:49+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "f4ae65540302e79dac62dbcb9c3e6bfc67c8d4fa03fd84d4ebde28f738356104",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "publishedAt": "2026-12-21T16:00:00+00:00",
-      "source": "Google AI",
-      "category": "Labs",
-      "color": "#5B48D9"
     }
   ],
   "markets": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-31T12:33:23.258891+00:00",
+    "generatedAt": "2027-01-01T02:12:32.776212+00:00",
     "rows": [
       {
         "id": "EUR-BRL",
@@ -1665,11 +1635,15 @@
           {
             "date": "2026-12-30",
             "value": 6.0104
+          },
+          {
+            "date": "2026-12-31",
+            "value": 6.0522
           }
         ],
-        "value": 6.0104,
-        "period": "2026-12-30",
-        "retrievedAt": "2026-12-31T12:33:23.258862+00:00",
+        "value": 6.0522,
+        "period": "2026-12-31",
+        "retrievedAt": "2027-01-01T02:12:32.776193+00:00",
         "stale": false
       },
       {
@@ -2877,11 +2851,15 @@
           {
             "date": "2026-12-30",
             "value": 11.2325
+          },
+          {
+            "date": "2026-12-31",
+            "value": 11.2275
           }
         ],
-        "value": 11.2325,
-        "period": "2026-12-30",
-        "retrievedAt": "2026-12-31T12:33:23.258886+00:00",
+        "value": 11.2275,
+        "period": "2026-12-31",
+        "retrievedAt": "2027-01-01T02:12:32.776209+00:00",
         "stale": false
       },
       {
@@ -4089,11 +4067,15 @@
           {
             "date": "2026-12-30",
             "value": 1.0597
+          },
+          {
+            "date": "2026-12-31",
+            "value": 1.0585
           }
         ],
-        "value": 1.0597,
-        "period": "2026-12-30",
-        "retrievedAt": "2026-12-31T12:33:23.258891+00:00",
+        "value": 1.0585,
+        "period": "2026-12-31",
+        "retrievedAt": "2027-01-01T02:12:32.776212+00:00",
         "stale": false
       },
       {
