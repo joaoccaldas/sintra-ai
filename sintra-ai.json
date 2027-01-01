@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:53:43.209565+00:00",
+  "generatedAt": "2027-01-01T09:55:22.886316+00:00",
   "sourceCount": 10,
   "sources": [
     "BAIR Berkeley",
@@ -13,7 +13,7 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 41,
+  "itemCount": 40,
   "items": [
     {
       "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
@@ -21,6 +21,16 @@
       "url": "https://github.com/openai/codex/issues/71902",
       "summary": "Comments",
       "publishedAt": "2027-01-01T07:21:10+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0287d6921bde546d478875bbd6fca46562afafd6c6a9ccb48090bfb559ca47d1",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D",
+      "summary": "Comments",
+      "publishedAt": "2027-01-01T06:00:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -39,7 +49,7 @@
       "id": "c2c6c554baa61431591baf7ce2eef6133d09ce70d0c0bb6ffb79416f58372c70",
       "title": "Open Game Master – Self Hosted D&D Server with AI DM",
       "url": "https://opengamemaster.com/",
-      "summary": "34 points · 30 comments on Hacker News",
+      "summary": "36 points · 30 comments on Hacker News",
       "publishedAt": "2027-01-01T01:22:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +59,7 @@
       "id": "b6778c55dd7a2b251bdf081bfdf653cc47d0ba558a3f089c3087cab4999aad77",
       "title": "AI isn't out of control. Its CEOs are",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "summary": "164 points · 41 comments on Hacker News",
+      "summary": "166 points · 43 comments on Hacker News",
       "publishedAt": "2027-01-01T01:20:18+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -79,7 +89,7 @@
       "id": "70079174d1ae7aa2aa28dcd06ad8c3c47841205424a6437a6c7fca55cc5151dc",
       "title": "Plaud – Cybersecurity Incident",
       "url": "https://security.plaud.ai/notice",
-      "summary": "48 points · 15 comments on Hacker News",
+      "summary": "49 points · 15 comments on Hacker News",
       "publishedAt": "2026-12-31T23:32:05+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -103,16 +113,6 @@
       "publishedAt": "2026-12-31T19:27:58+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "bb1429515c277ff4fa3eaa52d814ec210faa4f2be394fcfa23b0d7e92c0fbb87",
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "summary": "98 points · 36 comments on Hacker News",
-      "publishedAt": "2026-12-31T19:27:22+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -411,16 +411,6 @@
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
       "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detecto",
       "publishedAt": "2026-12-21T21:30:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "e8db166bbdc7f95236b4d20b8d99c025d57ab57aa23b98ea076a09b602651f48",
-      "title": "Learning Continually from Inference Compute",
-      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
-      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) ",
-      "publishedAt": "2026-12-21T20:54:00+00:00",
       "source": "BAIR Berkeley",
       "category": "Research",
       "color": "#5B48D9"
