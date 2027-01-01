@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:57:38.939538+00:00",
+  "generatedAt": "2027-01-01T18:57:42.792530+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -15,10 +15,20 @@
   "itemCount": 39,
   "items": [
     {
+      "id": "ab2c18cb3db2a7db4c611e8c333c8ce900ba3d3dfa51bedc4c55a02005e9a53f",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
       "id": "9f820c21494a961e1c1a998e5da0148b844938fc8a2c1199384b59f163249c2e",
       "title": "Crusader Kings III and AI Use",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "summary": "Comments",
+      "summary": "63 points · 68 comments on Hacker News",
       "publishedAt": "2027-01-01T16:24:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -48,7 +58,7 @@
       "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "url": "https://github.com/openai/codex/issues/71902",
-      "summary": "956 points · 2 comments on Hacker News",
+      "summary": "959 points · 2 comments on Hacker News",
       "publishedAt": "2027-01-01T07:21:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +68,7 @@
       "id": "0287d6921bde546d478875bbd6fca46562afafd6c6a9ccb48090bfb559ca47d1",
       "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
       "url": "https://henrygetz.github.io/PhotoBomb3D",
-      "summary": "49 points · 5 comments on Hacker News",
+      "summary": "52 points · 5 comments on Hacker News",
       "publishedAt": "2027-01-01T06:00:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -68,7 +78,7 @@
       "id": "7ebc79783228d8e107d1bb4186642e83b7a421310f4a736ac42596dd556c4d4c",
       "title": "Many Copies: Distributed Anna's Archive",
       "url": "https://manycopies.org/",
-      "summary": "31 points · 1 comments on Hacker News",
+      "summary": "33 points · 2 comments on Hacker News",
       "publishedAt": "2027-01-01T05:16:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -125,6 +135,16 @@
       "color": "#5B48D9"
     },
     {
+      "id": "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "publishedAt": "2026-12-31T00:00:00+00:00",
+      "source": "Hugging Face",
+      "category": "Open Source",
+      "color": "#5B48D9"
+    },
+    {
       "id": "fd4f1e2541cf0cd0b5000af3fbaaec43d4f46769aac8391ff5504d00ca57147a",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
@@ -175,31 +195,11 @@
       "color": "#5B48D9"
     },
     {
-      "id": "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "publishedAt": "2026-12-30T00:00:00+00:00",
-      "source": "Hugging Face",
-      "category": "Open Source",
-      "color": "#5B48D9"
-    },
-    {
       "id": "38c697830291ac26fc78604719a99930ee13bfbe6615c469a94f0ae1afea6f1e",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "publishedAt": "2026-12-29T23:23:56+00:00",
-      "source": "TechCrunch AI",
-      "category": "Press",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "05ae997afa8534001ef9415e9063be2a444ad484e4cbb2822d8b53cff4d738b9",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "publishedAt": "2026-12-29T20:15:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
       "color": "#5B48D9"
