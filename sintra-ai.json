@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2027-01-01T14:57:01.507872+00:00",
-  "sourceCount": 10,
+  "generatedAt": "2027-01-01T15:57:03.353278+00:00",
+  "sourceCount": 9,
   "sources": [
-    "BAIR Berkeley",
     "Google AI",
     "Google DeepMind",
     "Hacker News · AI",
@@ -13,8 +12,18 @@
     "TechCrunch AI",
     "arXiv cs.AI"
   ],
-  "itemCount": 40,
+  "itemCount": 39,
   "items": [
+    {
+      "id": "76827ba187889bec73b47d2bb6f1c6c7e8c138728ba8a165b3bd26a2fc5e75d0",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "summary": "Comments",
+      "publishedAt": "2027-01-01T15:04:49+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
+      "color": "#5B48D9"
+    },
     {
       "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
@@ -29,7 +38,7 @@
       "id": "0287d6921bde546d478875bbd6fca46562afafd6c6a9ccb48090bfb559ca47d1",
       "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
       "url": "https://henrygetz.github.io/PhotoBomb3D",
-      "summary": "45 points · 5 comments on Hacker News",
+      "summary": "47 points · 5 comments on Hacker News",
       "publishedAt": "2027-01-01T06:00:27+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -49,7 +58,7 @@
       "id": "c2c6c554baa61431591baf7ce2eef6133d09ce70d0c0bb6ffb79416f58372c70",
       "title": "Open Game Master – Self Hosted D&D Server with AI DM",
       "url": "https://opengamemaster.com/",
-      "summary": "39 points · 34 comments on Hacker News",
+      "summary": "39 points · 35 comments on Hacker News",
       "publishedAt": "2027-01-01T01:22:38+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -89,18 +98,8 @@
       "id": "70079174d1ae7aa2aa28dcd06ad8c3c47841205424a6437a6c7fca55cc5151dc",
       "title": "Plaud – Cybersecurity Incident",
       "url": "https://security.plaud.ai/notice",
-      "summary": "52 points · 18 comments on Hacker News",
+      "summary": "52 points · 19 comments on Hacker News",
       "publishedAt": "2026-12-31T23:32:05+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "204 points · 154 comments on Hacker News",
-      "publishedAt": "2026-12-31T22:05:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
@@ -403,16 +402,6 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "source": "OpenAI",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "c8166988990c0a49eeb15ea083384e429110b2d59fad92a70a3ac1a4fe780c3d",
-      "title": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
-      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detecto",
-      "publishedAt": "2026-12-21T21:30:00+00:00",
-      "source": "BAIR Berkeley",
-      "category": "Research",
       "color": "#5B48D9"
     }
   ],
