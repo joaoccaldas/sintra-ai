@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:57:55.871621+00:00",
+  "generatedAt": "2027-01-01T20:58:02.566156+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -22,6 +22,16 @@
       "publishedAt": "2027-01-01T18:00:00+00:00",
       "source": "TechCrunch AI",
       "category": "Press",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent",
+      "publishedAt": "2027-01-01T16:56:47+00:00",
+      "source": "Hacker News · AI",
+      "category": "Community",
       "color": "#5B48D9"
     },
     {
@@ -58,7 +68,7 @@
       "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "url": "https://github.com/openai/codex/issues/71902",
-      "summary": "964 points · 2 comments on Hacker News",
+      "summary": "967 points · 2 comments on Hacker News",
       "publishedAt": "2027-01-01T07:21:10+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -70,16 +80,6 @@
       "url": "https://henrygetz.github.io/PhotoBomb3D",
       "summary": "53 points · 5 comments on Hacker News",
       "publishedAt": "2027-01-01T06:00:27+00:00",
-      "source": "Hacker News · AI",
-      "category": "Community",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "7ebc79783228d8e107d1bb4186642e83b7a421310f4a736ac42596dd556c4d4c",
-      "title": "Many Copies: Distributed Anna's Archive",
-      "url": "https://manycopies.org/",
-      "summary": "36 points · 2 comments on Hacker News",
-      "publishedAt": "2027-01-01T05:16:56+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
       "color": "#5B48D9"
