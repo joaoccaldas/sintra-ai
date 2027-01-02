@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:23:11.194033+00:00",
+  "generatedAt": "2027-01-02T05:23:40.913931+00:00",
   "sourceCount": 9,
   "sources": [
     "Google AI",
@@ -14,6 +14,66 @@
   ],
   "itemCount": 38,
   "items": [
+    {
+      "id": "017f02f207884b2f53868fe51d94e2bf7ebce3fa47a7b27be0835597f2ee0b36",
+      "title": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.50663",
+      "summary": "Authors: Jie Wang, Hongxiang Peng, Longyi Liu, Gene Wen, Yuxing Han · arXiv:2612.50663v1 Announce Type: new Abstract: Reasoning models gain accuracy by generating long chains of thought, but incur substantial inference cost and often continue reasoning after r",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "03b4f51c8bf224c80963c72972ae62642fc9e20bacc7b25c9a330e0794e59ffe",
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "url": "https://arxiv.org/abs/2612.49633",
+      "summary": "Authors: Hyunwoong Bae, Jihwan Kwak, Taesup Moon · arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentati",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "090e70760e93238e629563c10e9508c17ad0005ad6ad4d350c0f99fa24df8cf8",
+      "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+      "url": "https://arxiv.org/abs/2612.49913",
+      "summary": "Authors: Changshuo Wang, Jiangming Wang, Ke-Yue Zhang, Mingyi Zhu, Taiping Yao, Shouhong Ding, Ran Yi, Lizhuang Ma · arXiv:2612.49913v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs) show promise for AI-generated image detection, but e",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0b73b4a464f41bc2d42c6a73cfc6aacc854049a3a0fb3d8596048d43a16d28a2",
+      "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "url": "https://arxiv.org/abs/2612.50984",
+      "summary": "Authors: Hongwei Zhang, Xixin Wu, Helen Meng · arXiv:2612.50984v1 Announce Type: new Abstract: When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitt",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0c7651882c9784e2349182a5e6da1116e5c5e70734462f144396ce3a0b9674fc",
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "url": "https://arxiv.org/abs/2612.49496",
+      "summary": "Authors: Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi · arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building the",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
+    {
+      "id": "0d8b2352def6671af7486240269b93a979cfb445159a7002a016a33b2f97fc8f",
+      "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+      "url": "https://arxiv.org/abs/2612.49969",
+      "summary": "Authors: Miao Lu, Zhiding Yu, Jose Blanchet, Oreste Villa, Yaosheng Fu · arXiv:2612.49969v1 Announce Type: cross Abstract: Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories.",
+      "publishedAt": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "Research",
+      "color": "#5B48D9"
+    },
     {
       "id": "aafb8bd68d2a675eb3edf592f137fc343c134558f629d40584bd3742f803c375",
       "title": "2026 in LLMs: The year of tools in a loop",
@@ -48,7 +108,7 @@
       "id": "84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210",
       "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "summary": "63 points · 13 comments on Hacker News",
+      "summary": "64 points · 13 comments on Hacker News",
       "publishedAt": "2027-01-01T17:20:37+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -58,7 +118,7 @@
       "id": "9f820c21494a961e1c1a998e5da0148b844938fc8a2c1199384b59f163249c2e",
       "title": "Crusader Kings III and AI Use",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "summary": "104 points · 145 comments on Hacker News",
+      "summary": "106 points · 145 comments on Hacker News",
       "publishedAt": "2027-01-01T16:24:32+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -78,7 +138,7 @@
       "id": "76827ba187889bec73b47d2bb6f1c6c7e8c138728ba8a165b3bd26a2fc5e75d0",
       "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "summary": "438 points · 389 comments on Hacker News",
+      "summary": "440 points · 391 comments on Hacker News",
       "publishedAt": "2027-01-01T15:04:49+00:00",
       "source": "Hacker News · AI",
       "category": "Community",
@@ -242,66 +302,6 @@
       "publishedAt": "2026-12-27T14:50:31+00:00",
       "source": "Google DeepMind",
       "category": "Labs",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0058352346aaa50a10a11b4cbee5ce707f29be2cb4580ba969ad45e1d543acf8",
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "summary": "Authors: Yen-Che Hsiao, Abhishek Dutta · arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answ",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "03026dedb6535e90a20f87ad56f44e0207004239f3ff5c404a21533ed924d664",
-      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
-      "url": "https://arxiv.org/abs/2612.40894",
-      "summary": "Authors: Yusheng Chen, Ziyu Xu, Yi-Xin Liu, Jianfeng Li · arXiv:2612.40894v1 Announce Type: new Abstract: A table of planetary trajectories hides much of the work of discovery: deciding what to follow and how to measure its motion. Digital Tycho asks AI agents",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0720b19880dbbf23eae50e9ca1ff5781ad368c9e080a08559c6deaf702759adb",
-      "title": "A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem",
-      "url": "https://arxiv.org/abs/2612.40714",
-      "summary": "Authors: Archibald Browne, Fangming Li, Cristopher Salvi · arXiv:2612.40714v1 Announce Type: new Abstract: Hochster's theorem is a classical result connecting commutative algebra, algebraic geometry, and general topology. In this paper, we present two Lean for",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0b211aa5df16f20768d6c4f4baff54ebf29e103d287dff6697f91e913ef83c01",
-      "title": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
-      "url": "https://arxiv.org/abs/2612.40784",
-      "summary": "Authors: Hari Mohan Rai, Anwar Ghani, Aditya Pal · arXiv:2612.40784v1 Announce Type: new Abstract: Breast cancer remains one of the most commonly diagnosed cancers among women worldwide and a leading cause of cancer-related mortality, making early and accurate",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0bc0186e8c4e37be8c1104fcbcc75d5b27cd4981c9e9a7e7bf2b7da9ea1ca4a9",
-      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
-      "url": "https://arxiv.org/abs/2612.40152",
-      "summary": "Authors: Chaerin Kong, Nojun Kwak · arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in vi",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
-      "color": "#5B48D9"
-    },
-    {
-      "id": "0d3c93a406af25fe5fa909aba9b8cd01c9dc05f2da48b6279e68614b47d0ba0e",
-      "title": "A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations",
-      "url": "https://arxiv.org/abs/2612.40833",
-      "summary": "Authors: Marcelo Arenas, Ricardo Rodriguez-Reveco, Mar\\'ia Alejandra Schild · arXiv:2612.40833v1 Announce Type: new Abstract: Recent work has derived a closed-form expression for SHAP values in terms of the Walsh-Hadamard representation of Boolean functions. M",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "Research",
       "color": "#5B48D9"
     },
     {
